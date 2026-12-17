@@ -4,3 +4,4 @@ __debug_bin*
 *.tmp
 app/daten/bilder/
 *.msi
+docs/Warnungen.md
