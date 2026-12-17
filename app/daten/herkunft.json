@@ -8,7 +8,8 @@
   "standard": "Standard-Gebet",
   "quest": "Quest",
   "event": "Event",
-  "gebet": "Gebet (Waffenbanner)"
+  "gebet": "Gebet (Waffenbanner)",
+  "geschenk": "Geschenk"
  },
  "weapons": {
   "PrototypeRancour": "schmiede",
@@ -204,12 +205,38 @@
   "Silverdawn": "gebet",
   "TorrentsOfSpring": "gebet",
   "PrizedIsshinBlade": "quest",
-  "KagotsurubeIsshin": "quest"
+  "KagotsurubeIsshin": "quest",
+  "AshGravenDrinkingHorn": "event",
+  "DialoguesOfTheDesertSages": "event",
+  "MitternachtsWaltz": "gebet",
+  "SwordOfDescension": "geschenk",
+  "CalamityOfEshu": "event",
+  "RainbowSerpentsRainBow": "event",
+  "MissiveWindspear": "event",
+  "LuxuriousSeaLord": "event",
+  "SnareHook": "schmiede",
+  "ToukabouShigure": "event",
+  "WaveridingWhirl": "gebet",
+  "MoonweaversDawn": "gebet",
+  "FlameForgedInsight": "event",
+  "Predator": "geschenk",
+  "MailedFlower": "event",
+  "OathswornEye": "event",
+  "BalladOfTheBoundlessBlue": "event",
+  "EtherlightSpindlelute": "event",
+  "SilverLight": "event",
+  "UltimateOverlordsMegaMagicSword": "event",
+  "CinnabarSpindle": "event",
+  "MountainBracingBolt": "gebet",
+  "IbisPiercer": "event"
  },
  "hinweise": {
   "SwordOfNarzissenkreuz": "Quest „Rowboat's Wake“",
   "PrizedIsshinBlade": "nur während der Kazuha-Story-Quest „A Strange and Friendless Road“, nicht dauerhaft erhältlich",
-  "KagotsurubeIsshin": "Quest „Ere the End, a Glance Back“"
+  "KagotsurubeIsshin": "Quest „Ere the End, a Glance Back“",
+  "SwordOfDescension": "PlayStation-Bonus per Post, über Cross-Save auch auf PC/Handy nutzbar",
+  "MoonweaversDawn": "auch über Quest „Echoes of an Unfinished Past“",
+  "Predator": "PlayStation-Bonus per Post, über Cross-Save auch auf PC/Handy nutzbar"
  },
  "_info_hinweise": "hinweise: optionaler Zusatztext je Waffe (z. B. Questname auf Englisch zum Googeln); wird in Klammern hinter der Herkunft angezeigt."
 }

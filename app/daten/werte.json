@@ -352,7 +352,7 @@
   "HuTao": 150,
   "Vesna": 150
  },
- "_info": "Werte-Tabellen für die Gesamtwert-Berechnung: mainv=Hauptwerte 4/5★ (min,max), set2=2er-Set-Bonus, wsub=Waffen-Nebenwert Lv90 (null = irrelevant), asc=Aufstiegswert Lv90 je Charakter (null=irrelevant), extra=feste Boni, crcap=KT-Obergrenze, erz=Aufladerate-Ziel, emz=EK-Richtwert. set2all=2er-Bonus aller Sets (aus genshin-db, nur feste Werte). hauptwerte=Artefakt-Hauptwerte je Seltenheit.",
+ "_info": "Werte-Tabellen für die Gesamtwert-Berechnung: mainv=Hauptwerte 4/5★ (min,max), set2=2er-Set-Bonus, wsub=Waffen-Nebenwert Lv90 (null = irrelevant), asc=Aufstiegswert Lv90 je Charakter (null=irrelevant), extra=feste Boni, crcap=KT-Obergrenze, erz=Aufladerate-Ziel, emz=EK-Richtwert. set2all=2er-Bonus aller Sets (aus genshin-db, nur feste Werte). hauptwerte=Artefakt-Hauptwerte je Seltenheit. set2all: null = Set hat keinen rechenbaren Stat-2er-Bonus (z. B. Schadensbonus nur für bestimmte Angriffe).",
  "set2all": {
   "ADayCarvedFromRisingWinds": [
    "atk_",
@@ -529,6 +529,39 @@
   "WanderersTroupe": [
    "eleMas",
    80.0
+  ],
+  "TinyMiracle": null,
+  "MartialArtist": null,
+  "Gambler": null,
+  "Thundersoother": null,
+  "Lavawalker": null,
+  "NoblesseOblige": null,
+  "RetracingBolide": null,
+  "MarechausseeHunter": null,
+  "GoldenTroupe": null,
+  "ScrollOfTheHeroOfCinderCity": null,
+  "ObsidianCodex": null,
+  "LongNightsOath": null,
+  "Adventurer": [
+   "hp",
+   1000.0
+  ],
+  "LuckyDog": [
+   "def",
+   100.0
+  ],
+  "PrayersForDestiny": null,
+  "PrayersForIllumination": null,
+  "PrayersForWisdom": null,
+  "PrayersToSpringtime": null,
+  "TravelingDoctor": null,
+  "EpochalAdvent": [
+   "atk_",
+   18.0
+  ],
+  "EmpyreanSojourn": [
+   "enerRech_",
+   20.0
   ]
  },
  "hauptwerte": {

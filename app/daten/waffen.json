@@ -509,7 +509,11 @@
    "de": "Exaiphanes-Klinge",
    "rar": 5,
    "type": "S",
-   "icon": "Sword_WeaponQuestSnezhnaya"
+   "icon": "Sword_WeaponQuestSnezhnaya",
+   "pruefen_ignorieren": [
+    "prof"
+   ],
+   "pruefen_grund": "Quest-Waffe; yatta liefert kein Aufstiegsmaterial (ascension leer, Stand 17.12.2026)."
   },
   "FerrousShadow": {
    "de": "Eiserner Schatten",
@@ -4334,7 +4338,12 @@
    "de": "Berühmtes Schwert der „Isshin-Schule“",
    "rar": 4,
    "type": "S",
-   "icon": "Sword_YoutouEnchanted"
+   "icon": "Sword_YoutouEnchanted",
+   "pruefen_ignorieren": [
+    "prof",
+    "bild"
+   ],
+   "pruefen_grund": "Nur während einer Story-Quest geliehen; yatta führt weder Bild noch Aufstiegsmaterial."
   },
   "ProspectorsDrill": {
    "de": "Erkundungsbohrer",

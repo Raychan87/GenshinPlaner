@@ -5355,6 +5355,38 @@
   "UnblemishedLunarIron": {
    "art": "Monster",
    "text": "Geheimquell-Steuerformation der Pioniere"
+  },
+  "Anemoculus": {
+   "art": "Sammelitem",
+   "text": "Überall in der jeweiligen Region (für die Statuen der Sieben bzw. das regionale Opfer)"
+  },
+  "Cryoculus": {
+   "art": "Sammelitem",
+   "text": "Überall in der jeweiligen Region (für die Statuen der Sieben bzw. das regionale Opfer)"
+  },
+  "Dendroculus": {
+   "art": "Sammelitem",
+   "text": "Überall in der jeweiligen Region (für die Statuen der Sieben bzw. das regionale Opfer)"
+  },
+  "Electroculus": {
+   "art": "Sammelitem",
+   "text": "Überall in der jeweiligen Region (für die Statuen der Sieben bzw. das regionale Opfer)"
+  },
+  "Geoculus": {
+   "art": "Sammelitem",
+   "text": "Überall in der jeweiligen Region (für die Statuen der Sieben bzw. das regionale Opfer)"
+  },
+  "Hydroculus": {
+   "art": "Sammelitem",
+   "text": "Überall in der jeweiligen Region (für die Statuen der Sieben bzw. das regionale Opfer)"
+  },
+  "Lunoculus": {
+   "art": "Sammelitem",
+   "text": "Überall in der jeweiligen Region (für die Statuen der Sieben bzw. das regionale Opfer)"
+  },
+  "Pyroculus": {
+   "art": "Sammelitem",
+   "text": "Überall in der jeweiligen Region (für die Statuen der Sieben bzw. das regionale Opfer)"
   }
  },
  "_info_herkunft": "herkunft: key -> {art: Monster | Bossmonster | Gebietssäuberung | Domäne | Sammelitem | Sonstiges, text: Name/Ort}. Quelle: gi.yatta.moe /api/v2/de/material/<ID> (source, droppedBy)."

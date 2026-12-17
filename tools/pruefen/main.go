@@ -55,6 +55,17 @@ func keys(m M) []string {
 	sort.Strings(r)
 	return r
 }
+
+// ign: Eintrag hat "pruefen_ignorieren": ["prof","bild",...] (bekannte, begründete Ausnahme, Grund in "pruefen_grund")
+func ign(m M, what string) bool {
+	for _, x := range list(m["pruefen_ignorieren"]) {
+		if x == what {
+			return true
+		}
+	}
+	return false
+}
+
 func exists(rel string) bool { _, err := os.Stat(filepath.Join(data, rel)); return err == nil }
 
 func main() {
@@ -146,7 +157,9 @@ func main() {
 			e("%s: „rar“ fehlt", wo)
 		}
 		if p := sub(x, "prof"); len(p) == 0 {
-			w("%s: „prof“ fehlt (ToDo kann Aufstiegsmaterial nicht rechnen)", wo)
+			if !ign(x, "prof") {
+				w("%s: „prof“ fehlt (ToDo kann Aufstiegsmaterial nicht rechnen)", wo)
+			}
 		} else {
 			checkProf(wo, p, nil, []string{"dom", "elite", "com"})
 		}
@@ -158,7 +171,7 @@ func main() {
 				w("%s: keine Herkunft in herkunft.json (4★ ohne Eintrag = „nicht hinterlegt“)", wo)
 			}
 		}
-		if ic := str(x, "icon"); ic != "" && !exists("bilder/waffen/UI_EquipIcon_"+ic+".png") {
+		if ic := str(x, "icon"); ic != "" && !ign(x, "bild") && !exists("bilder/waffen/UI_EquipIcon_"+ic+".png") {
 			w("%s: Bild fehlt lokal (Planer lädt es aus dem Netz)", wo)
 		}
 	}
@@ -171,11 +184,14 @@ func main() {
 				e("%s: Feld „%s“ fehlt", wo, f)
 			}
 		}
+		if nk, _ := x["nurKrone"].(bool); nk {
+			continue // Gebets-Sets: nur ein Teil, kein 2er-Bonus
+		}
 		if str(x, "b2") == "" {
-			w("%s: kein 2er-Bonus-Text „b2“ (bei Gebets-Sets mit nur einem Teil normal)", wo)
+			w("%s: kein 2er-Bonus-Text „b2“", wo)
 		}
 		if _, ok := set2[k]; !ok {
-			w("%s: fehlt in werte.json → set2all (2er-Bonus wird nicht eingerechnet)", wo)
+			w("%s: fehlt in werte.json → set2all (Stat-Bonus als [\"stat\", Wert] oder null = kein rechenbarer Stat)", wo)
 		}
 	}
 	// Materialien

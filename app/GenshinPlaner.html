@@ -689,7 +689,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('[data-uc]'
 function gcard(k,o){
   o=o||{};
   var info=D.chars[k]||{de:nice(k),el:''},c=curOf(k);
-  if(!c)return '<div class="ccard gcard ucard el-'+(info.el||'')+(ucOpen[k]?' uopen':'')+'" data-k="'+esc(k)+'"><div class="chead">'+charIcon(k,'portrait')+'<div class="grow"><div class="cname">'+esc(info.de)+'</div><div class="csub">nicht im Besitz · '+esc(ELDE[info.el]||info.el||'?')+(info.rar?' · '+info.rar+'★':'')+(info.neu?' · neu in '+esc(info.neu):'')+'</div><div class="roles">'+rollChips(k)+'</div>'+fxChips(k)+'</div><button class="ubtn" data-uc=""'+esc(k)+'">'+(ucOpen[k]?'Details ▲':'Details ▼')+'</button></div>'+edUnownedBtn(k)+(ucOpen[k]?udetail(k):'')+'</div>';
+  if(!c)return '<div class="ccard gcard ucard el-'+(info.el||'')+(ucOpen[k]?' uopen':'')+'" data-k="'+esc(k)+'"><div class="chead">'+charIcon(k,'portrait')+'<div class="grow"><div class="cname">'+esc(info.de)+'</div><div class="csub">nicht im Besitz · '+esc(ELDE[info.el]||info.el||'?')+(info.rar?' · '+info.rar+'★':'')+(info.neu?' · neu in '+esc(info.neu):'')+'</div><div class="roles">'+rollChips(k)+'</div>'+fxChips(k)+'</div><button class="ubtn" data-uc="'+esc(k)+'">'+(ucOpen[k]?'Details ▲':'Details ▼')+'</button></div>'+edUnownedBtn(k)+(ucOpen[k]?udetail(k):'')+'</div>';
   var g=o.goal||goalOf(k),n=needsOf(k,g),ro=!!o.ro,ed=(!ro&&edit&&edit.k===k)?edit.f:null,t=c.talent||{},r=recOf(k),N=function(b){return b?' need':'';};
   var E=function(f){return ro?'':' data-ed="'+f+'"';},has=!!S.wunschziele[k];
   var h='<div class="ccard gcard el-'+(info.el||'')+(n.count?'':' ready')+(has&&!ro?' hasgoal':'')+(glowKey===k?' glow':'')+'" data-k="'+esc(k)+'">';
