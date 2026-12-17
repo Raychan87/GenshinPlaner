@@ -1,0 +1,39 @@
+MIT License
+
+Copyright (c) 2026 Raychan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------------------------------------------------------------------------
+Hinweis / Notice (gilt nicht als Teil der MIT-Lizenz)
+
+Die MIT-Lizenz gilt nur für den selbst geschriebenen Code und die Texte dieses
+Projekts (Go-Programm, HTML/JavaScript-Oberfläche, Skripte, Dokumentation).
+
+Genshin Impact, alle Namen, Bilder, Texte und Spielwerte sind Eigentum von
+HoYoverse (COGNOSPHERE PTE. LTD. / miHoYo). Sie sind NICHT von dieser Lizenz
+umfasst. Dieses Projekt ist ein inoffizielles, nicht-kommerzielles Fan-Projekt
+und steht in keiner Verbindung zu HoYoverse. Spielinhalte in `app/daten/`
+(Namen, Beschreibungen, Werte) stammen aus öffentlich zugänglichen Datenbanken
+und bleiben Eigentum ihrer Rechteinhaber. Bilder liegen nicht im Repository.
+
+Genshin Impact and all related names, images, texts and game data are the
+property of HoYoverse (COGNOSPHERE PTE. LTD. / miHoYo) and are not covered by
+this license. This is an unofficial, non-commercial fan project and is not
+affiliated with or endorsed by HoYoverse.

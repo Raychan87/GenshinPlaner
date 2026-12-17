@@ -1,0 +1,80 @@
+{
+ "_info": "LEERE VORLAGE. Kopieren nach daten/meta/meta-<Version>.json (z. B. meta-7.4.json), Beispiel-Eintrag ersetzen/ergänzen, in daten/meta/index.json eintragen. Schema: siehe KI-Vorlage-Meta.md. Fallback: Fehlt ein Charakter oder ein einzelnes Feld in dieser Datei, nimmt der Planer den Wert aus der nächstälteren Meta-Datei (laut index.json). Eine neue Datei muss also nur geänderte oder neue Charaktere enthalten, darf aber auch komplette Einträge haben.",
+ "stand": "7.4",
+ "quellen": [
+  "Quelle, Seite, Abrufdatum (z. B. game8.co, Nahida-Build, 20.01.2027)"
+ ],
+ "chars": {
+  "Nahida": {
+   "waffen": [
+    {
+     "key": "A_WAFFEN_KEY",
+     "rang": 1,
+     "notiz": "warum (kurz)"
+    },
+    {
+     "key": "ANDERER_KEY",
+     "rang": 2,
+     "notiz": "Alternative, z. B. F2P"
+    }
+   ],
+   "sets": [
+    {
+     "key": "A_SET_KEY",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "SET_A",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "2+2 mit SET_B"
+    },
+    {
+     "key": "SET_B",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "2+2 mit SET_A"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "eleMas"
+    ],
+    "goblet": [
+     "dendro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "eleMas",
+     "richtwert": 800
+    },
+    {
+     "stat": "enerRech_",
+     "min": 120,
+     "optional": true
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "krit_wert": null,
+   "hinweis": "",
+   "notiz": ""
+  }
+ }
+}

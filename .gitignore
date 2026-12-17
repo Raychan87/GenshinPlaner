@@ -1,0 +1,6 @@
+bin/
+spielstand/
+__debug_bin*
+*.tmp
+app/daten/bilder/
+*.msi

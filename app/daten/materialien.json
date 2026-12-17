@@ -1,0 +1,5361 @@
+{
+ "_info": "Items. Format: key -> [Name, Seltenheit, ID]. Ketten (chains) = Stufen eines Materials, weekly = Wochenboss-Drops.",
+ "mats": {
+  "JueyunChili": [
+   "Jueyun-Peperoni",
+   1,
+   100027
+  ],
+  "NoctilucousJade": [
+   "Nachtjade",
+   1,
+   100028
+  ],
+  "SilkFlower": [
+   "Seidenblume",
+   1,
+   100029
+  ],
+  "GlazeLily": [
+   "Glaslilie",
+   1,
+   100030
+  ],
+  "Qingxin": [
+   "Qingxin",
+   1,
+   100031
+  ],
+  "Starconch": [
+   "Sternmuschel",
+   1,
+   100033
+  ],
+  "Violetgrass": [
+   "Glasglöckchen",
+   1,
+   100034
+  ],
+  "CallaLily": [
+   "Wasserlilie",
+   1,
+   100056
+  ],
+  "SakuraBloom": [
+   "Sakura-Blüte",
+   1,
+   101202
+  ],
+  "Dendrobium": [
+   "Dendrobium",
+   1,
+   101204
+  ],
+  "AmakumoFruit": [
+   "Amakumo-Frucht",
+   1,
+   101208
+  ],
+  "Padisarah": [
+   "Padisarah",
+   1,
+   101214
+  ],
+  "KalpalataLotus": [
+   "Kalpalata-Lotos",
+   1,
+   101217
+  ],
+  "HennaBerry": [
+   "Hennabeere",
+   1,
+   101220
+  ],
+  "BerylConch": [
+   "Beryllmuschel",
+   1,
+   101232
+  ],
+  "LumidouceBell": [
+   "Lumidouce-Glockenblume",
+   1,
+   101235
+  ],
+  "LakelightLily": [
+   "Seeschimmer-Maiglöckchen",
+   1,
+   101238
+  ],
+  "SubdetectionUnit": [
+   "Subdetektionseinheit",
+   1,
+   101239
+  ],
+  "GlowingHornshroom": [
+   "Leuchthornpilz",
+   1,
+   101252
+  ],
+  "SkysplitGembloom": [
+   "Wolkenfels-Spaltblatt",
+   1,
+   101254
+  ],
+  "PortableBearing": [
+   "Tragbares Achslager",
+   1,
+   101257
+  ],
+  "MoonfallSilver": [
+   "Mondsilber",
+   1,
+   101263
+  ],
+  "WinterIcelea": [
+   "Winterweidenkraut",
+   1,
+   101268
+  ],
+  "PineAmber": [
+   "Bernharzkraut",
+   1,
+   101269
+  ],
+  "EtherwingMoth": [
+   "Ätherflügelfalter",
+   1,
+   101272
+  ],
+  "GoldenFern": [
+   "Goldfarn",
+   1,
+   101277
+  ],
+  "HerosWit": [
+   "Eines Helden Weisheit",
+   4,
+   104003
+  ],
+  "AgnidusAgateSliver": [
+   "Agnidus-Achat-Splitter",
+   2,
+   104111
+  ],
+  "AgnidusAgateFragment": [
+   "Agnidus-Achat-Bruchstück",
+   3,
+   104112
+  ],
+  "AgnidusAgateChunk": [
+   "Agnidus-Achat-Brocken",
+   4,
+   104113
+  ],
+  "AgnidusAgateGemstone": [
+   "Agnidus-Achat",
+   5,
+   104114
+  ],
+  "VarunadaLazuriteSliver": [
+   "Varunada-Lasurit-Splitter",
+   2,
+   104121
+  ],
+  "VarunadaLazuriteFragment": [
+   "Varunada-Lasurit-Bruchstück",
+   3,
+   104122
+  ],
+  "VarunadaLazuriteChunk": [
+   "Varunada-Lasurit-Brocken",
+   4,
+   104123
+  ],
+  "VarunadaLazuriteGemstone": [
+   "Varunada-Lasurit",
+   5,
+   104124
+  ],
+  "NagadusEmeraldSliver": [
+   "Nagadus-Smaragd-Splitter",
+   2,
+   104131
+  ],
+  "NagadusEmeraldFragment": [
+   "Nagadus-Smaragd-Bruchstück",
+   3,
+   104132
+  ],
+  "NagadusEmeraldChunk": [
+   "Nagadus-Smaragd-Brocken",
+   4,
+   104133
+  ],
+  "NagadusEmeraldGemstone": [
+   "Nagadus-Smaragd",
+   5,
+   104134
+  ],
+  "VajradaAmethystSliver": [
+   "Vajrada-Amethyst-Splitter",
+   2,
+   104141
+  ],
+  "VajradaAmethystFragment": [
+   "Vajrada-Amethyst-Bruchstück",
+   3,
+   104142
+  ],
+  "VajradaAmethystChunk": [
+   "Vajrada-Amethyst-Brocken",
+   4,
+   104143
+  ],
+  "VajradaAmethystGemstone": [
+   "Vajrada-Amethyst",
+   5,
+   104144
+  ],
+  "VayudaTurquoiseSliver": [
+   "Vayuda-Türkis-Splitter",
+   2,
+   104151
+  ],
+  "VayudaTurquoiseFragment": [
+   "Vayuda-Türkis-Bruchstück",
+   3,
+   104152
+  ],
+  "VayudaTurquoiseChunk": [
+   "Vayuda-Türkis-Brocken",
+   4,
+   104153
+  ],
+  "VayudaTurquoiseGemstone": [
+   "Vayuda-Türkis",
+   5,
+   104154
+  ],
+  "ShivadaJadeSliver": [
+   "Shivada-Jade-Splitter",
+   2,
+   104161
+  ],
+  "ShivadaJadeFragment": [
+   "Shivada-Jade-Bruchstück",
+   3,
+   104162
+  ],
+  "ShivadaJadeChunk": [
+   "Shivada-Jade-Brocken",
+   4,
+   104163
+  ],
+  "ShivadaJadeGemstone": [
+   "Shivada-Jade",
+   5,
+   104164
+  ],
+  "PrithivaTopazSliver": [
+   "Prithiva-Topas-Splitter",
+   2,
+   104171
+  ],
+  "PrithivaTopazFragment": [
+   "Prithiva-Topas-Bruchstück",
+   3,
+   104172
+  ],
+  "PrithivaTopazChunk": [
+   "Prithiva-Topas-Brocken",
+   4,
+   104173
+  ],
+  "PrithivaTopazGemstone": [
+   "Prithiva-Topas",
+   5,
+   104174
+  ],
+  "TeachingsOfFreedom": [
+   "Lehren der „Freiheit“",
+   2,
+   104301
+  ],
+  "GuideToFreedom": [
+   "Anleitung zur „Freiheit“",
+   3,
+   104302
+  ],
+  "PhilosophiesOfFreedom": [
+   "Philosophie der „Freiheit“",
+   4,
+   104303
+  ],
+  "TeachingsOfProsperity": [
+   "Lehren des „Wohlstands“",
+   2,
+   104310
+  ],
+  "GuideToProsperity": [
+   "Anleitung zum „Wohlstand“",
+   3,
+   104311
+  ],
+  "PhilosophiesOfProsperity": [
+   "Philosophie des „Wohlstands“",
+   4,
+   104312
+  ],
+  "TeachingsOfDiligence": [
+   "Lehren des „Fleißes“",
+   2,
+   104313
+  ],
+  "GuideToDiligence": [
+   "Anleitung zum „Fleiß“",
+   3,
+   104314
+  ],
+  "PhilosophiesOfDiligence": [
+   "Philosophie des „Fleißes“",
+   4,
+   104315
+  ],
+  "TeachingsOfGold": [
+   "Lehren des „Golds“",
+   2,
+   104316
+  ],
+  "GuideToGold": [
+   "Anleitung zum „Gold“",
+   3,
+   104317
+  ],
+  "PhilosophiesOfGold": [
+   "Philosophie des „Golds“",
+   4,
+   104318
+  ],
+  "CrownOfInsight": [
+   "Krone der Weisheit",
+   5,
+   104319
+  ],
+  "TeachingsOfElegance": [
+   "Lehren der „Eleganz“",
+   2,
+   104323
+  ],
+  "GuideToElegance": [
+   "Anleitung zur „Eleganz“",
+   3,
+   104324
+  ],
+  "PhilosophiesOfElegance": [
+   "Philosophie der „Eleganz“",
+   4,
+   104325
+  ],
+  "TeachingsOfLight": [
+   "Lehren des „Lichts“",
+   2,
+   104326
+  ],
+  "GuideToLight": [
+   "Anleitung zum „Licht“",
+   3,
+   104327
+  ],
+  "PhilosophiesOfLight": [
+   "Philosophie des „Lichts“",
+   4,
+   104328
+  ],
+  "TeachingsOfAdmonition": [
+   "Lehren der „Ermahnung“",
+   2,
+   104329
+  ],
+  "GuideToAdmonition": [
+   "Anleitung zur „Ermahnung“",
+   3,
+   104330
+  ],
+  "PhilosophiesOfAdmonition": [
+   "Philosophie der „Ermahnung“",
+   4,
+   104331
+  ],
+  "TeachingsOfIngenuity": [
+   "Lehren der „Findigkeit“",
+   2,
+   104332
+  ],
+  "GuideToIngenuity": [
+   "Anleitung zur „Findigkeit“",
+   3,
+   104333
+  ],
+  "PhilosophiesOfIngenuity": [
+   "Philosophie der „Findigkeit“",
+   4,
+   104334
+  ],
+  "TeachingsOfPraxis": [
+   "Lehren der „Praxis“",
+   2,
+   104335
+  ],
+  "GuideToPraxis": [
+   "Anleitung zur „Praxis“",
+   3,
+   104336
+  ],
+  "PhilosophiesOfPraxis": [
+   "Philosophie der „Praxis“",
+   4,
+   104337
+  ],
+  "TeachingsOfJustice": [
+   "Lehren der „Gerechtigkeit“",
+   2,
+   104341
+  ],
+  "GuideToJustice": [
+   "Anleitung zur „Gerechtigkeit“",
+   3,
+   104342
+  ],
+  "PhilosophiesOfJustice": [
+   "Philosophie der „Gerechtigkeit“",
+   4,
+   104343
+  ],
+  "TeachingsOfOrder": [
+   "Lehren der „Ordnung“",
+   2,
+   104344
+  ],
+  "GuideToOrder": [
+   "Anleitung zur „Ordnung“",
+   3,
+   104345
+  ],
+  "PhilosophiesOfOrder": [
+   "Philosophie der „Ordnung“",
+   4,
+   104346
+  ],
+  "TeachingsOfContention": [
+   "Lehren des „Wettstreits“",
+   2,
+   104347
+  ],
+  "GuideToContention": [
+   "Anleitung zum „Wettstreit“",
+   3,
+   104348
+  ],
+  "PhilosophiesOfContention": [
+   "Philosophie des „Wettstreits“",
+   4,
+   104349
+  ],
+  "TeachingsOfConflict": [
+   "Lehren der „Zwietracht“",
+   2,
+   104353
+  ],
+  "GuideToConflict": [
+   "Anleitung zur „Zwietracht“",
+   3,
+   104354
+  ],
+  "PhilosophiesOfConflict": [
+   "Philosophie der „Zwietracht“",
+   4,
+   104355
+  ],
+  "TeachingsOfMoonlight": [
+   "Lehren des „Mondlichts“",
+   2,
+   104356
+  ],
+  "GuideToMoonlight": [
+   "Anleitung zum „Mondlicht“",
+   3,
+   104357
+  ],
+  "PhilosophiesOfMoonlight": [
+   "Philosophie des „Mondlichts“",
+   4,
+   104358
+  ],
+  "TeachingsOfElysium": [
+   "Lehren des „Elysiums“",
+   2,
+   104359
+  ],
+  "GuideToElysium": [
+   "Anleitung zum „Elysium“",
+   3,
+   104360
+  ],
+  "PhilosophiesOfElysium": [
+   "Philosophie des „Elysiums“",
+   4,
+   104361
+  ],
+  "TeachingsOfVagrancy": [
+   "Lehren der „Wanderschaft“",
+   2,
+   104362
+  ],
+  "GuideToVagrancy": [
+   "Anleitung zur „Wanderschaft“",
+   3,
+   104363
+  ],
+  "PhilosophiesOfVagrancy": [
+   "Philosophie der „Wanderschaft“",
+   4,
+   104364
+  ],
+  "TeachingsOfGlory": [
+   "Lehren des „Ruhms“",
+   2,
+   104371
+  ],
+  "GuideToGlory": [
+   "Anleitung zum „Ruhm“",
+   3,
+   104372
+  ],
+  "PhilosophiesOfGlory": [
+   "Philosophie des „Ruhms“",
+   4,
+   104373
+  ],
+  "Anemoculus": [
+   "Verlorener Anemoculus",
+   1,
+   107001
+  ],
+  "Geoculus": [
+   "Verlorener Geoculus",
+   1,
+   107003
+  ],
+  "Electroculus": [
+   "Verlorener Elektroculus",
+   1,
+   107014
+  ],
+  "Dendroculus": [
+   "Verlorener Dendroculus",
+   1,
+   107017
+  ],
+  "Hydroculus": [
+   "Verlorener Hydroculus",
+   1,
+   107023
+  ],
+  "Pyroculus": [
+   "Verlorener Pyroculus",
+   1,
+   107028
+  ],
+  "Lunoculus": [
+   "Verlorener Mond-Oculus",
+   1,
+   107030
+  ],
+  "SlimeCondensate": [
+   "Schleimabsonderung",
+   1,
+   112002
+  ],
+  "SlimeSecretions": [
+   "Schleimkondensat",
+   2,
+   112003
+  ],
+  "SlimeConcentrate": [
+   "Schleimkonzentrat",
+   3,
+   112004
+  ],
+  "DamagedMask": [
+   "Zerbrochene Maske",
+   1,
+   112005
+  ],
+  "StainedMask": [
+   "Verdreckte Maske",
+   2,
+   112006
+  ],
+  "OminousMask": [
+   "Unheilvolle Maske",
+   3,
+   112007
+  ],
+  "DiviningScroll": [
+   "Leitende Schriftrolle",
+   1,
+   112008
+  ],
+  "SealedScroll": [
+   "Zaubersiegel-Schriftrolle",
+   2,
+   112009
+  ],
+  "ForbiddenCurseScroll": [
+   "Fluchschriftrolle",
+   3,
+   112010
+  ],
+  "FirmArrowhead": [
+   "Stabile Bolzenspitze",
+   1,
+   112011
+  ],
+  "SharpArrowhead": [
+   "Scharfe Bolzenspitze",
+   2,
+   112012
+  ],
+  "WeatheredArrowhead": [
+   "Abgenutzte Bolzenspitze",
+   3,
+   112013
+  ],
+  "HeavyHorn": [
+   "Schweres Horn",
+   2,
+   112014
+  ],
+  "BlackBronzeHorn": [
+   "Kupferhorn",
+   3,
+   112015
+  ],
+  "BlackCrystalHorn": [
+   "Schwarzes Kristallhorn",
+   4,
+   112016
+  ],
+  "GloomyStatuette": [
+   "Figur der Dunkelheit",
+   2,
+   112017
+  ],
+  "DarkStatuette": [
+   "Figur der Nacht",
+   3,
+   112018
+  ],
+  "DeathlyStatuette": [
+   "Figur der Finsternis",
+   4,
+   112019
+  ],
+  "DeadLeyLineBranch": [
+   "Alte Rute des Flusses der Elemente",
+   2,
+   112020
+  ],
+  "DeadLeyLineLeaves": [
+   "Verdorrte Blätter des Flusses der Elemente",
+   3,
+   112021
+  ],
+  "LeyLineSprout": [
+   "Frische Triebe des Flusses der Elemente",
+   4,
+   112022
+  ],
+  "ChaosDevice": [
+   "Chaos-Apparat",
+   2,
+   112023
+  ],
+  "ChaosCircuit": [
+   "Chaos-Schaltkreis",
+   3,
+   112024
+  ],
+  "ChaosCore": [
+   "Chaos-Getriebe",
+   4,
+   112025
+  ],
+  "MistGrassPollen": [
+   "Nebelgraspollen",
+   2,
+   112026
+  ],
+  "MistGrass": [
+   "Nebelgrassäckchen",
+   3,
+   112027
+  ],
+  "MistGrassWick": [
+   "Nebelgrasdocht",
+   4,
+   112028
+  ],
+  "HuntersSacrificialKnife": [
+   "Zeremonielles Jagdschwert",
+   2,
+   112029
+  ],
+  "AgentsSacrificialKnife": [
+   "Zeremonielles Agentenschwert",
+   3,
+   112030
+  ],
+  "InspectorsSacrificialKnife": [
+   "Zeremonielles Kundschafterlangschwert",
+   4,
+   112031
+  ],
+  "RecruitsInsignia": [
+   "Abzeichen für neue Rekruten",
+   1,
+   112032
+  ],
+  "SergeantsInsignia": [
+   "Abzeichen für Unteroffiziere",
+   2,
+   112033
+  ],
+  "LieutenantsInsignia": [
+   "Abzeichen für Offiziere",
+   3,
+   112034
+  ],
+  "TreasureHoarderInsignia": [
+   "Krähenwappen der Schatzsuche",
+   1,
+   112035
+  ],
+  "SilverRavenInsignia": [
+   "Krähenwappen der Silberschätze",
+   2,
+   112036
+  ],
+  "GoldenRavenInsignia": [
+   "Krähenwappen der Goldschätze",
+   3,
+   112037
+  ],
+  "WhopperflowerNectar": [
+   "Vaniloqua-Nektar",
+   1,
+   112038
+  ],
+  "ShimmeringNectar": [
+   "Leuchtender Nektar",
+   2,
+   112039
+  ],
+  "EnergyNectar": [
+   "Elementarnektar",
+   3,
+   112040
+  ],
+  "FragileBoneShard": [
+   "Zerbrechliches Knochenstück",
+   2,
+   112041
+  ],
+  "SturdyBoneShard": [
+   "Stabiles Knochenstück",
+   3,
+   112042
+  ],
+  "FossilizedBoneShard": [
+   "Versteinertes Knochenstück",
+   4,
+   112043
+  ],
+  "OldHandguard": [
+   "Alter Handschutz",
+   1,
+   112044
+  ],
+  "KageuchiHandguard": [
+   "Kageuchi-Handschutz",
+   2,
+   112045
+  ],
+  "FamedHandguard": [
+   "Berühmter Handschutz",
+   3,
+   112046
+  ],
+  "ChaosGear": [
+   "Chaos-Vorrichtung",
+   2,
+   112047
+  ],
+  "ChaosAxis": [
+   "Chaos-Achse",
+   3,
+   112048
+  ],
+  "ChaosOculus": [
+   "Chaos-Oculus",
+   4,
+   112049
+  ],
+  "SpectralHusk": [
+   "Geisterhülle",
+   1,
+   112053
+  ],
+  "SpectralHeart": [
+   "Gespensterherz",
+   2,
+   112054
+  ],
+  "SpectralNucleus": [
+   "Gespensterkern",
+   3,
+   112055
+  ],
+  "ConcealedClaw": [
+   "Kralle der versteckten Monster",
+   2,
+   112056
+  ],
+  "ConcealedUnguis": [
+   "Versteckte Monsterklauen",
+   3,
+   112057
+  ],
+  "ConcealedTalon": [
+   "Versteckte Monsterkrallen",
+   4,
+   112058
+  ],
+  "FungalSpores": [
+   "Sporen der Pilzbestie",
+   1,
+   112059
+  ],
+  "LuminescentPollen": [
+   "Leuchtendes Sporenpulver",
+   2,
+   112060
+  ],
+  "CrystallineCystDust": [
+   "Kristalliner Zystenstaub",
+   3,
+   112061
+  ],
+  "FadedRedSatin": [
+   "Verblasste rote Seide",
+   1,
+   112065
+  ],
+  "TrimmedRedSilk": [
+   "Geränderte rote Seide",
+   2,
+   112066
+  ],
+  "RichRedBrocade": [
+   "Goldverwobene rote Seide",
+   3,
+   112067
+  ],
+  "DesiccatedShell": [
+   "Zertrümmertes Rückgrat",
+   2,
+   112074
+  ],
+  "SturdyShell": [
+   "Festes Rückgrat",
+   3,
+   112075
+  ],
+  "MarkedShell": [
+   "Rückgrat mit gemeißeltem Muster",
+   4,
+   112076
+  ],
+  "TransoceanicPearl": [
+   "Transozeanische Perle",
+   1,
+   112080
+  ],
+  "TransoceanicChunk": [
+   "Transozeanischer Brocken",
+   2,
+   112081
+  ],
+  "XenochromaticCrystal": [
+   "Xenochromatischer Kristall",
+   3,
+   112082
+  ],
+  "MeshingGear": [
+   "Greifendes Zahnrad",
+   1,
+   112083
+  ],
+  "MechanicalSpurGear": [
+   "Mechanisches Stirnrad",
+   2,
+   112084
+  ],
+  "ArtificedDynamicGear": [
+   "Neuartiges Uhrwerk-Zahnrad",
+   3,
+   112085
+  ],
+  "DropOfTaintedWater": [
+   "Tropfen verunreinigten Wassers",
+   2,
+   112086
+  ],
+  "ScoopOfTaintedWater": [
+   "Portion verunreinigten Wassers",
+   3,
+   112087
+  ],
+  "NewbornTaintedHydroPhantasm": [
+   "Neugeborener Okeanospuk",
+   4,
+   112088
+  ],
+  "JuvenileFang": [
+   "Unreifer spitzer Zahn",
+   1,
+   112101
+  ],
+  "SeasonedFang": [
+   "Ausgereifter kräftiger Zahn",
+   2,
+   112102
+  ],
+  "TyrantsFang": [
+   "Schneidezahn des Eroberers",
+   3,
+   112103
+  ],
+  "SentrysWoodenWhistle": [
+   "Holzpfeife des Wächters",
+   1,
+   112104
+  ],
+  "WarriorsMetalWhistle": [
+   "Eisenpfeife des Kriegers",
+   2,
+   112105
+  ],
+  "SaurianCrownedWarriorsGoldenWhistle": [
+   "Goldpfeife des Saurierkriegers",
+   3,
+   112106
+  ],
+  "RefractiveBud": [
+   "Licht brechende Knospe",
+   2,
+   112116
+  ],
+  "BewilderingBroadleaf": [
+   "Licht verzauberndes breites Blatt",
+   3,
+   112117
+  ],
+  "IllusoryLeafcoil": [
+   "Licht verwirrender Blätterkern",
+   4,
+   112118
+  ],
+  "ColdCrackedShellshard": [
+   "Abgekühltes Panzerbruchstück",
+   2,
+   112119
+  ],
+  "WarmBackShell": [
+   "Warmes Panzerbruchstück",
+   3,
+   112120
+  ],
+  "BlazingPrismshell": [
+   "Loderndes Panzerbruchstück",
+   4,
+   112121
+  ],
+  "BrokenDriveShaft": [
+   "Zerstörte Maschinenachse",
+   1,
+   112122
+  ],
+  "ReinforcedDriveShaft": [
+   "Verstärkte Maschinenachse",
+   2,
+   112123
+  ],
+  "PrecisionDriveShaft": [
+   "Verfeinerte Maschinenachse",
+   3,
+   112124
+  ],
+  "TatteredWarrant": [
+   "Abgenutzter Amtsausweis",
+   1,
+   112125
+  ],
+  "ImmaculateWarrant": [
+   "Fein verarbeiteter Amtsausweis",
+   2,
+   112126
+  ],
+  "FrostEtchedWarrant": [
+   "Frostverzierter Amtsausweis",
+   3,
+   112127
+  ],
+  "LightlessBone": [
+   "Knochenstück mit erloschenem Licht",
+   2,
+   112131
+  ],
+  "GlowingRemains": [
+   "Schimmernde Überreste",
+   3,
+   112132
+  ],
+  "RadiantExoskeleton": [
+   "Leuchtendes Außenskelett",
+   4,
+   112133
+  ],
+  "MistshroudManifestation": [
+   "Gestalt gewordener Nebel",
+   2,
+   112134
+  ],
+  "MistshroudPlate": [
+   "Rüstungsfragment des Nebels",
+   3,
+   112135
+  ],
+  "MistshroudHelmet": [
+   "Helm des Nebels",
+   4,
+   112136
+  ],
+  "FracturedEyeOfTheDeepShadow": [
+   "Gebrochenes Auge der tiefen Schatten",
+   2,
+   112137
+  ],
+  "AberrantCoreOfTheDeepShadow": [
+   "Aberranter Kern der tiefen Schatten",
+   3,
+   112138
+  ],
+  "HookedBeakOfTheDeepShadow": [
+   "Schnabel der tiefen Schatten",
+   4,
+   112139
+  ],
+  "EtherealGlimmershard": [
+   "Ätherischer Glimmersplitter",
+   1,
+   112146
+  ],
+  "EtherealCrystal": [
+   "Ätherischer Kristall",
+   2,
+   112147
+  ],
+  "EtherealCrystalscaleStone": [
+   "Ätherischer Kristallschuppenstein",
+   3,
+   112148
+  ],
+  "LightningPrism": [
+   "Blitzprisma",
+   4,
+   113002
+  ],
+  "DvalinsPlume": [
+   "Schwanzfeder des Ostwinds",
+   5,
+   113003
+  ],
+  "DvalinsClaw": [
+   "Klaue des Ostwinds",
+   5,
+   113004
+  ],
+  "DvalinsSigh": [
+   "Atem des Ostwinds",
+   5,
+   113005
+  ],
+  "TailOfBoreas": [
+   "Schwanz des Nordwinds",
+   5,
+   113006
+  ],
+  "RingOfBoreas": [
+   "Ring des Nordwinds",
+   5,
+   113007
+  ],
+  "SpiritLocketOfBoreas": [
+   "Seele des Nordwinds",
+   5,
+   113008
+  ],
+  "HoarfrostCore": [
+   "Fluxeiskern",
+   4,
+   113010
+  ],
+  "EverflameSeed": [
+   "Fluxfeuersamen",
+   4,
+   113011
+  ],
+  "CleansingHeart": [
+   "Reinigendes Herz",
+   4,
+   113012
+  ],
+  "TuskOfMonocerosCaeli": [
+   "Hauer des Monoceros Caeli",
+   5,
+   113013
+  ],
+  "ShardOfAFoulLegacy": [
+   "Dämonengewand – Fragment",
+   5,
+   113014
+  ],
+  "ShadowOfTheWarrior": [
+   "Seele des Kriegers – Schatten",
+   5,
+   113015
+  ],
+  "JuvenileJade": [
+   "Junge Jade",
+   4,
+   113016
+  ],
+  "DragonLordsCrown": [
+   "Horn des Drachenkönigs",
+   5,
+   113017
+  ],
+  "BloodjadeBranch": [
+   "Ast des Drachenbluts",
+   5,
+   113018
+  ],
+  "GildedScale": [
+   "Schuppe der Vergoldung",
+   5,
+   113019
+  ],
+  "DreamSolvent": [
+   "Traumlösungsmittel",
+   4,
+   113021
+  ],
+  "PerpetualHeart": [
+   "Ewiges Herz",
+   4,
+   113023
+  ],
+  "MoltenMoment": [
+   "Moment der Kernschmelze",
+   5,
+   113025
+  ],
+  "HellfireButterfly": [
+   "Höllenfeuerfalter",
+   5,
+   113026
+  ],
+  "AshenHeart": [
+   "Ascheherz",
+   5,
+   113027
+  ],
+  "StormBeads": [
+   "Sturmperlen",
+   4,
+   113029
+  ],
+  "DragonheirsFalseFin": [
+   "Falsche Flosse der Drachennachfahren",
+   4,
+   113031
+  ],
+  "MudraOfTheMaleficGeneral": [
+   "Mudra des grimmigen Generals",
+   5,
+   113032
+  ],
+  "TearsOfTheCalamitousGod": [
+   "Tränen des unheilvollen Gottes",
+   5,
+   113033
+  ],
+  "TheMeaningOfAeons": [
+   "Sinn der Äonen",
+   5,
+   113034
+  ],
+  "RunicFang": [
+   "Runenzahn",
+   4,
+   113035
+  ],
+  "PerpetualCaliber": [
+   "Ewiges Uhrwerk",
+   4,
+   113038
+  ],
+  "LightGuidingTetrahedron": [
+   "Lichtgesteuerter Tetraeder",
+   4,
+   113039
+  ],
+  "QuelledCreeper": [
+   "Ranke der Auslöschung",
+   4,
+   113040
+  ],
+  "PuppetStrings": [
+   "Puppenstränge",
+   5,
+   113041
+  ],
+  "MirrorOfMushin": [
+   "Mushin-Abgrundspiegel",
+   5,
+   113042
+  ],
+  "DakasBell": [
+   "Schelle der Leere",
+   5,
+   113043
+  ],
+  "ArtificedSpareClockworkComponentCoppelia": [
+   "Neuartiges Uhrwerk-Ersatzteil – Coppelia",
+   4,
+   113049
+  ],
+  "FontemerUnihorn": [
+   "Fontemer-Horn",
+   4,
+   113053
+  ],
+  "LightlessSilkString": [
+   "Aphotischer Seidenfaden",
+   5,
+   113054
+  ],
+  "LightlessEyeOfTheMaelstrom": [
+   "Aphotisches Auge des Wirbels",
+   5,
+   113055
+  ],
+  "LightlessMass": [
+   "Aphotische Masse",
+   5,
+   113056
+  ],
+  "WaterThatFailedToTranscend": [
+   "Nicht transzendiertes Wasser",
+   4,
+   113057
+  ],
+  "FadingCandle": [
+   "Schwelende Kerze",
+   5,
+   113060
+  ],
+  "SilkenFeather": [
+   "Seidene Feder",
+   5,
+   113061
+  ],
+  "DenialAndJudgment": [
+   "Ablehnung und Urteilsspruch",
+   5,
+   113062
+  ],
+  "EnsnaringGaze": [
+   "Fesselnder Blick",
+   4,
+   113067
+  ],
+  "ErodedHorn": [
+   "Erodiertes Horn",
+   5,
+   113068
+  ],
+  "ErodedSunfire": [
+   "Erodiertes Sonnenfeuer",
+   5,
+   113069
+  ],
+  "ErodedScaleFeather": [
+   "Erodierte Schuppenfeder",
+   5,
+   113070
+  ],
+  "SparklessStatueCore": [
+   "Geistloser Kern einer Lavadrachengestalt",
+   4,
+   113072
+  ],
+  "AscendedSampleKnight": [
+   "Aufstiegsprobe – Springer",
+   5,
+   113073
+  ],
+  "AscendedSampleRook": [
+   "Aufstiegsprobe – Turm",
+   5,
+   113074
+  ],
+  "AscendedSampleQueen": [
+   "Aufstiegsprobe – Dame",
+   5,
+   113075
+  ],
+  "SecretSourceAirflowAccumulator": [
+   "Geheimquellen-Luftstromakkumulator",
+   4,
+   113076
+  ],
+  "PrecisionKuuvahkiStampingDie": [
+   "Präzise Kuuvahki-Entenkampf-Stanzform",
+   4,
+   113077
+  ],
+  "LightbearingScaleFeather": [
+   "Lichttragende Schuppenfeder",
+   4,
+   113078
+  ],
+  "RadiantAntler": [
+   "Strahlendes Geweih",
+   4,
+   113079
+  ],
+  "MaskOfTheVirtuousDoctor": [
+   "Maske des tugendhaften Arztes",
+   5,
+   113081
+  ],
+  "MadmansRestraint": [
+   "Fesseln des Verrückten",
+   5,
+   113082
+  ],
+  "ElixirOfTheHeretic": [
+   "Elixier des Ketzers",
+   5,
+   113083
+  ],
+  "RemnantOfTheDreadwing": [
+   "Überreste der Schreckensflügel",
+   4,
+   113084
+  ],
+  "PlumeOfTheFallenWatcher": [
+   "Feder des gefallenen Wächters",
+   4,
+   113086
+  ],
+  "CounterfeitResin": [
+   "Gefälschtes Harz",
+   5,
+   113087
+  ],
+  "TwistedWitheredBranch": [
+   "Verdrehter verdorrter Ast",
+   5,
+   113088
+  ],
+  "ProfanedSprout": [
+   "Entweihter Spross",
+   5,
+   113089
+  ],
+  "VagabondsCrackedArmor": [
+   "Zerschlagene Rüstung des Vagabunden",
+   4,
+   113092
+  ],
+  "TileOfDecarabiansTower": [
+   "Decarabians zerbrochener Ziegel",
+   2,
+   114001
+  ],
+  "DebrisOfDecarabiansCity": [
+   "Decarabians zerbröckelter Wall",
+   3,
+   114002
+  ],
+  "FragmentOfDecarabiansEpic": [
+   "Decarabians Palastfragment",
+   4,
+   114003
+  ],
+  "ScatteredPieceOfDecarabiansDream": [
+   "Decarabians zerstörter Traum",
+   5,
+   114004
+  ],
+  "BorealWolfsMilkTooth": [
+   "Milchzahn des borealischen Wolfs",
+   2,
+   114005
+  ],
+  "BorealWolfsCrackedTooth": [
+   "Zersplitterter Zahn des borealischen Wolfs",
+   3,
+   114006
+  ],
+  "BorealWolfsBrokenFang": [
+   "Abgebrochener Zahn des borealischen Wolfs",
+   4,
+   114007
+  ],
+  "BorealWolfsNostalgia": [
+   "Heimweh des borealischen Wolfs",
+   5,
+   114008
+  ],
+  "FettersOfTheDandelionGladiator": [
+   "Fesseln des Löwenzahnkämpfers",
+   2,
+   114009
+  ],
+  "ChainsOfTheDandelionGladiator": [
+   "Ketten des Löwenzahnkämpfers",
+   3,
+   114010
+  ],
+  "ShacklesOfTheDandelionGladiator": [
+   "Schellen des Löwenzahnkämpfers",
+   4,
+   114011
+  ],
+  "DreamOfTheDandelionGladiator": [
+   "Ideal des Löwenzahnkriegers",
+   5,
+   114012
+  ],
+  "LuminousSandsFromGuyun": [
+   "Leuchtender Sand von Guyun",
+   2,
+   114013
+  ],
+  "LustrousStoneFromGuyun": [
+   "Glänzender Stein von Guyun",
+   3,
+   114014
+  ],
+  "RelicFromGuyun": [
+   "Reliquie von Guyun",
+   4,
+   114015
+  ],
+  "DivineBodyFromGuyun": [
+   "Heiligtum von Guyun",
+   5,
+   114016
+  ],
+  "MistVeiledLeadElixir": [
+   "Bleikugeln des Nebelschleiers",
+   2,
+   114017
+  ],
+  "MistVeiledMercuryElixir": [
+   "Quecksilberkugeln des Nebelschleiers",
+   3,
+   114018
+  ],
+  "MistVeiledGoldElixir": [
+   "Goldkugel des Nebelschleiers",
+   4,
+   114019
+  ],
+  "MistVeiledPrimoElixir": [
+   "Wunderkugel des Nebelschleiers",
+   5,
+   114020
+  ],
+  "GrainOfAerosiderite": [
+   "Körnchen pechschwarzer Aerosiderit",
+   2,
+   114021
+  ],
+  "PieceOfAerosiderite": [
+   "Stückchen pechschwarzer Aerosiderit",
+   3,
+   114022
+  ],
+  "BitOfAerosiderite": [
+   "Klumpen pechschwarzer Aerosiderit",
+   4,
+   114023
+  ],
+  "ChunkOfAerosiderite": [
+   "Brocken pechschwarzer Aerosiderit",
+   5,
+   114024
+  ],
+  "CoralBranchOfADistantSea": [
+   "Korallenzweig eines fernen Meeres",
+   2,
+   114025
+  ],
+  "JeweledBranchOfADistantSea": [
+   "Juwelenzweig eines fernen Meeres",
+   3,
+   114026
+  ],
+  "JadeBranchOfADistantSea": [
+   "Jadezweig eines fernen Meeres",
+   4,
+   114027
+  ],
+  "GoldenBranchOfADistantSea": [
+   "Goldzweig eines fernen Meeres",
+   5,
+   114028
+  ],
+  "MaskOfTheWickedLieutenant": [
+   "Die Maske des bösen Leutnants",
+   2,
+   114033
+  ],
+  "MaskOfTheTigersBite": [
+   "Die Maske des Tigerbisses",
+   3,
+   114034
+  ],
+  "MaskOfTheOneHorned": [
+   "Maske des Einhörnigen",
+   4,
+   114035
+  ],
+  "MaskOfTheKijin": [
+   "Maske der Kijin",
+   5,
+   114036
+  ],
+  "DrossOfPureSacredDewdrop": [
+   "Rückstand reinen heiligen Taus",
+   2,
+   114053
+  ],
+  "SublimationOfPureSacredDewdrop": [
+   "Sublimation reinen heiligen Taus",
+   3,
+   114054
+  ],
+  "SpringOfPureSacredDewdrop": [
+   "Quelle reinen heiligen Taus",
+   4,
+   114055
+  ],
+  "EssenceOfPureSacredDewdrop": [
+   "Essenz reinen heiligen Taus",
+   5,
+   114056
+  ],
+  "DeliriousDecadenceOfTheSacredLord": [
+   "Verfall des wahnsinnigen Fürsten",
+   2,
+   114065
+  ],
+  "DeliriousDesolationOfTheSacredLord": [
+   "Leid des wahnsinnigen Fürsten",
+   3,
+   114066
+  ],
+  "DeliriousDemeanorOfTheSacredLord": [
+   "Glanz des wahnsinnigen Fürsten",
+   4,
+   114067
+  ],
+  "DeliriousDivinityOfTheSacredLord": [
+   "Antlitz des wahnsinnigen Fürsten",
+   5,
+   114068
+  ],
+  "EmberOfLongNightFlint": [
+   "Letzte Glut des Nachtfeuers",
+   2,
+   114077
+  ],
+  "AfterglowOfLongNightFlint": [
+   "Letztes Glimmen des Nachtfeuers",
+   3,
+   114078
+  ],
+  "FlareOfLongNightFlint": [
+   "Helle Flamme des Nachtfeuers",
+   4,
+   114079
+  ],
+  "BlazeOfLongNightFlint": [
+   "Gleißendes Licht des Nachtfeuers",
+   5,
+   114080
+  ],
+  "SunderedGloryOfTheFarNorthScions": [
+   "Traurige Glorie der Nachkommen des hohen Nordens",
+   2,
+   114081
+  ],
+  "UnyieldingDelusionOfTheFarNorthScions": [
+   "Verblendeter Trotz der Nachkommen des hohen Nordens",
+   3,
+   114082
+  ],
+  "OblationOfTheFarNorthScions": [
+   "Gebetsopfer der Nachkommen des hohen Nordens",
+   4,
+   114083
+  ],
+  "AureateRadianceOfTheFarNorthScions": [
+   "Strahlender Glanz der Nachkommen des hohen Nordens",
+   5,
+   114084
+  ],
+  "MysticEnhancementOre": [
+   "Mystisches Verstärkungserz",
+   3,
+   104013
+  ],
+  "Cryoculus": [
+   "Verlorener Kryoculus",
+   1,
+   0
+  ],
+  "FrostlampFlower": [
+   "Frostglocke",
+   1,
+   101261
+  ],
+  "Wolfhook": [
+   "Wolfshaken",
+   1,
+   100021
+  ],
+  "PseudoStamens": [
+   "Smaragdstaubgefäß",
+   4,
+   113044
+  ],
+  "TeachingsOfBallad": [
+   "Lehren der „Poesie“",
+   2,
+   104307
+  ],
+  "GuideToBallad": [
+   "Anleitung zur „Poesie“",
+   3,
+   104308
+  ],
+  "PhilosophiesOfBallad": [
+   "Philosophie der „Poesie“",
+   4,
+   104309
+  ],
+  "SmallLampGrass": [
+   "Lampenkraut",
+   1,
+   100055
+  ],
+  "DandelionSeed": [
+   "Löwenzahnsamen",
+   1,
+   100057
+  ],
+  "CrystallineBloom": [
+   "Ewige Eisblume",
+   4,
+   113020
+  ],
+  "TeachingsOfResistance": [
+   "Lehren des „Widerstands“",
+   2,
+   104304
+  ],
+  "GuideToResistance": [
+   "Anleitung zum „Widerstand“",
+   3,
+   104305
+  ],
+  "PhilosophiesOfResistance": [
+   "Philosophie des „Widerstands“",
+   4,
+   104306
+  ],
+  "MarkOfTheBindingBlessing": [
+   "Siegel des gebundenen Segens",
+   4,
+   113064
+  ],
+  "TeachingsOfKindling": [
+   "Lehren der „Verbrennung“",
+   2,
+   104350
+  ],
+  "GuideToKindling": [
+   "Anleitung zur „Verbrennung“",
+   3,
+   104351
+  ],
+  "PhilosophiesOfKindling": [
+   "Philosophie der „Verbrennung“",
+   4,
+   104352
+  ],
+  "SeaGanoderma": [
+   "Meereslackporling",
+   1,
+   101206
+  ],
+  "MarionetteCore": [
+   "Marionettenkern",
+   4,
+   113022
+  ],
+  "PhilanemoMushroom": [
+   "Philanemo-Pilz",
+   1,
+   100025
+  ],
+  "Onikabuto": [
+   "Onikabuto",
+   1,
+   101201
+  ],
+  "TeachingsOfTransience": [
+   "Lehren der „Vergänglichkeit“",
+   2,
+   104320
+  ],
+  "GuideToTransience": [
+   "Anleitung zur „Vergänglichkeit“",
+   3,
+   104321
+  ],
+  "PhilosophiesOfTransience": [
+   "Philosophie der „Vergänglichkeit“",
+   4,
+   104322
+  ],
+  "NakuWeed": [
+   "Naku-Kraut",
+   1,
+   101205
+  ],
+  "SangoPearl": [
+   "Sango-Perle",
+   1,
+   101207
+  ],
+  "DewOfRepudiation": [
+   "Tau der Abstoßung",
+   4,
+   113028
+  ],
+  "RiftbornRegalia": [
+   "Gehörn des Wolfskönigs",
+   4,
+   113030
+  ],
+  "PrimordialGreenbloom": [
+   "Urblüte der ersten Oase",
+   5,
+   113047
+  ],
+  "TourbillonDevice": [
+   "„Tourbillon-Apparat“",
+   4,
+   113052
+  ],
+  "ClearwaterJade": [
+   "Klarwasserjade",
+   1,
+   101241
+  ],
+  "GoldInscribedSecretSourceCore": [
+   "Energiekern mit mysteriösen goldenen Inschriften",
+   4,
+   113066
+  ],
+  "Flockingweed": [
+   "Wollgras",
+   1,
+   101276
+  ],
+  "SeveredTailOfTheSkyRoamer": [
+   "Abgetrennter Schweif des Himmelswanderers",
+   4,
+   113091
+  ],
+  "ChimericCore": [
+   "Chimärischer Kern",
+   1,
+   112149
+  ],
+  "SymbioticChimericNucleus": [
+   "Symbiontischer chimärischer Nukleus",
+   2,
+   112150
+  ],
+  "PrimeChimericNexus": [
+   "Primordiale Chimäre",
+   3,
+   112151
+  ],
+  "TeachingsOfFortitude": [
+   "Lehren der „Beharrlichkeit“",
+   2,
+   104368
+  ],
+  "GuideToFortitude": [
+   "Anleitung zur „Beharrlichkeit“",
+   3,
+   104369
+  ],
+  "PhilosophiesOfFortitude": [
+   "Philosophie der „Beharrlichkeit“",
+   4,
+   104370
+  ],
+  "RomaritimeFlower": [
+   "Romaritime-Blume",
+   1,
+   101233
+  ],
+  "WorldspanFern": [
+   "Farn aus der Oase",
+   5,
+   113046
+  ],
+  "ArtificedSpareClockworkComponentCoppelius": [
+   "Neuartiges Uhrwerk-Ersatzteil – Coppelius",
+   4,
+   113050
+  ],
+  "RainbowRose": [
+   "Regenbogenrose",
+   1,
+   101236
+  ],
+  "EmperorsResolution": [
+   "Des Kaisers Entschlossenheit",
+   4,
+   113051
+  ],
+  "TeachingsOfEquity": [
+   "Lehren der „Fairness“",
+   2,
+   104338
+  ],
+  "GuideToEquity": [
+   "Anleitung zur „Fairness“",
+   3,
+   104339
+  ],
+  "PhilosophiesOfEquity": [
+   "Philosophie der „Fairness“",
+   4,
+   104340
+  ],
+  "Valberry": [
+   "Valbeere",
+   1,
+   100022
+  ],
+  "Cecilia": [
+   "Cecilia",
+   1,
+   100023
+  ],
+  "HurricaneSeed": [
+   "Orkansamen",
+   4,
+   113001
+  ],
+  "MourningFlower": [
+   "Trauerblume",
+   1,
+   101223
+  ],
+  "CorLapis": [
+   "Cor Lapis",
+   1,
+   100058
+  ],
+  "BasaltPillar": [
+   "Steinturm",
+   4,
+   113009
+  ],
+  "Kristallfold": [
+   "Kristallpilz",
+   1,
+   101274
+  ],
+  "ShatteredStabilityAnchor": [
+   "Zerbrochene Stabilitätsanker",
+   4,
+   113093
+  ],
+  "TeachingsOfCharity": [
+   "Lehren der „Güte“",
+   2,
+   104365
+  ],
+  "GuideToCharity": [
+   "Anleitung zur „Güte“",
+   3,
+   104366
+  ],
+  "PhilosophiesOfCharity": [
+   "Philosophie der „Güte“",
+   4,
+   104367
+  ],
+  "CyclicMilitaryKuuvahkiCore": [
+   "Zyklischer Militär-Kuuvahki-Kern",
+   4,
+   113080
+  ],
+  "SprayfeatherGill": [
+   "Gischtfeder-Kieme",
+   1,
+   101247
+  ],
+  "SandGreasePupa": [
+   "Sandfettpuppe",
+   1,
+   101222
+  ],
+  "PrismaticSeveredTail": [
+   "Prismatischer abgetrennter Schweif",
+   4,
+   113085
+  ],
+  "FairyWormwood": [
+   "Feenwermut",
+   1,
+   101273
+  ],
+  "EffulgentIllusionsCrown": [
+   "Krone der lichtdurchfluteten Illusion",
+   5,
+   113095
+  ],
+  "Scarab": [
+   "Skarabäus",
+   1,
+   101225
+  ],
+  "ThunderclapFruitcore": [
+   "Donnerknall-Fruchtkern",
+   4,
+   113037
+  ],
+  "WindwheelAster": [
+   "Windmühlenaster",
+   1,
+   100024
+  ],
+  "RukkhashavaMushrooms": [
+   "Rukkhashava-Pilz",
+   1,
+   101213
+  ],
+  "MajesticHookedBeak": [
+   "Hakenschnabel des Pilzkönigs",
+   4,
+   113036
+  ],
+  "NilotpalaLotus": [
+   "Nilotpala-Lotos",
+   1,
+   101215
+  ],
+  "SpringOfTheFirstDewdrop": [
+   "Quelle des ersten Taus",
+   1,
+   101240
+  ],
+  "DamagedFlint": [
+   "Beschädigter Feuerstein",
+   4,
+   113097
+  ],
+  "Dracolite": [
+   "Schuppenkristall",
+   1,
+   101255
+  ],
+  "FluorescentFungus": [
+   "Leuchtpilz",
+   1,
+   101209
+  ],
+  "SmolderingPearl": [
+   "Schwelende Perle",
+   4,
+   113024
+  ],
+  "CloudseamScale": [
+   "Wolkennaht-Schuppenpanzer",
+   4,
+   113058
+  ],
+  "FrostfairyFlower": [
+   "Frostspringkraut",
+   1,
+   101275
+  ],
+  "UnscorchedBlossomBranch": [
+   "Unvergänglicher Blütenzweig in Flammen",
+   4,
+   113090
+  ],
+  "QuenepaBerry": [
+   "Quenepa-Beere",
+   1,
+   101249
+  ],
+  "TalismanOfTheEnigmaticLand": [
+   "Talisman des rätselhaften Landes",
+   4,
+   113071
+  ],
+  "EvergloomRing": [
+   "Ring der ewigen Finsternis",
+   4,
+   113045
+  ],
+  "Lumitoile": [
+   "Lumitoile",
+   1,
+   101237
+  ],
+  "Everamber": [
+   "Permabernstein",
+   5,
+   113048
+  ],
+  "OverripeFlamegranate": [
+   "Überreife Flammengranate",
+   4,
+   113065
+  ],
+  "WitheringPurpurbloom": [
+   "Verwelkte Purpurblüte",
+   1,
+   101253
+  ],
+  "FragmentOfAGoldenMelody": [
+   "Fragment einer goldenen Melodie",
+   4,
+   113059
+  ],
+  "Trishiraite": [
+   "Trishirait",
+   1,
+   101224
+  ],
+  "CrystalMarrow": [
+   "Kristallmark",
+   1,
+   101203
+  ],
+  "BrilliantChrysanthemum": [
+   "Brillante Chrysantheme",
+   1,
+   101248
+  ],
+  "SaurianClawSucculent": [
+   "Saurierklauen-Sukkulente",
+   1,
+   101250
+  ],
+  "NightWindsMysticConsideration": [
+   "Gedanken der Vergänglichkeit",
+   2,
+   114069
+  ],
+  "NightWindsMysticPremonition": [
+   "Vorahnung der Vergänglichkeit",
+   3,
+   114070
+  ],
+  "NightWindsMysticAugury": [
+   "Omen der Vergänglichkeit",
+   4,
+   114071
+  ],
+  "NightWindsMysticRevelation": [
+   "Offenbarung der Vergänglichkeit",
+   5,
+   114072
+  ],
+  "FeatheryFin": [
+   "Federflosse",
+   2,
+   112095
+  ],
+  "LunarFin": [
+   "Mondlichtflosse",
+   3,
+   112096
+  ],
+  "ChasmlightFin": [
+   "Abgrundlichtflosse",
+   4,
+   112097
+  ],
+  "BlazingSacrificialHeartsTerror": [
+   "Furcht der inbrünstigen Opfergabe",
+   2,
+   114061
+  ],
+  "BlazingSacrificialHeartsHesitance": [
+   "Zögern der inbrünstigen Opfergabe",
+   3,
+   114062
+  ],
+  "BlazingSacrificialHeartsResolve": [
+   "Entschlossenheit der inbrünstigen Opfergabe",
+   4,
+   114063
+  ],
+  "BlazingSacrificialHeartsSplendor": [
+   "Ruhm der inbrünstigen Opfergabe",
+   5,
+   114064
+  ],
+  "SnowbornHeartshard": [
+   "Zerbrochenes Herz aus Schnee",
+   2,
+   112158
+  ],
+  "SnowbornMirrorheart": [
+   "Gespiegeltes Herz aus Schnee",
+   3,
+   112159
+  ],
+  "SnowbornHeartOfIgnorance": [
+   "Unwissendes Herz aus Schnee",
+   4,
+   112160
+  ],
+  "DismalPrism": [
+   "Düsteres Prisma",
+   2,
+   112050
+  ],
+  "CrystalPrism": [
+   "Kristallprisma",
+   3,
+   112051
+  ],
+  "PolarizingPrism": [
+   "Polarisationsprisma",
+   4,
+   112052
+  ],
+  "ShardOfAShatteredWill": [
+   "Fragment des zersplitterten Willens",
+   2,
+   112107
+  ],
+  "LocusOfAClearWill": [
+   "Gestalt des klaren Willens",
+   3,
+   112108
+  ],
+  "SigilOfAStridingWill": [
+   "Talisman des wandernden Willens",
+   4,
+   112109
+  ],
+  "MeasuredPourOfTheCellaredSpiritualNectar": [
+   "Abgemessenes Aufgießen des eingelagerten spirituellen Nektars",
+   2,
+   114089
+  ],
+  "IntoxicationOfTheCellaredSpiritualNectar": [
+   "Rausch des eingelagerten spirituellen Nektars",
+   3,
+   114090
+  ],
+  "ExhilarationOfTheCellaredSpiritualNectar": [
+   "Hochgefühl des eingelagerten spirituellen Nektars",
+   4,
+   114091
+  ],
+  "RevelryOfTheCellaredSpiritualNectar": [
+   "Ausgelassenheit des eingelagerten spirituellen Nektars",
+   5,
+   114092
+  ],
+  "HollowRootOfLife": [
+   "Hohle Wurzel des Lebens",
+   2,
+   112155
+  ],
+  "SproutNodeOfLife": [
+   "Sprossknoten des Lebens",
+   3,
+   112156
+  ],
+  "CoiledCoreOfLife": [
+   "Gewundener Kern des Lebens",
+   4,
+   112157
+  ],
+  "TheFrostEmperorsRevival": [
+   "Wiederbelebung des Frostkaisers",
+   2,
+   114093
+  ],
+  "TheFrostEmperorsCeremony": [
+   "Zeremonie des Frostkaisers",
+   3,
+   114094
+  ],
+  "TheFrostEmperorsLament": [
+   "Klage des Frostkaisers",
+   4,
+   114095
+  ],
+  "TheFrostEmperorsFarewell": [
+   "Lebewohl des Frostkaisers",
+   5,
+   114096
+  ],
+  "AccretedFragment": [
+   "Abgelagertes Fragment",
+   2,
+   112152
+  ],
+  "AccretedMass": [
+   "Abgelagerte Masse",
+   3,
+   112153
+  ],
+  "AccretedGrowth": [
+   "Abgelagerte Wucherung",
+   4,
+   112154
+  ],
+  "EchoOfScorchingMight": [
+   "Echo der sengenden Macht",
+   2,
+   114045
+  ],
+  "RemnantGlowOfScorchingMight": [
+   "Nachglimmen der sengenden Macht",
+   3,
+   114046
+  ],
+  "DreamOfScorchingMight": [
+   "Traum der sengenden Macht",
+   4,
+   114047
+  ],
+  "OldenDaysOfScorchingMight": [
+   "Vergangenheit der sengenden Macht",
+   5,
+   114048
+  ],
+  "InactivatedFungalNucleus": [
+   "Inaktives Sklerotium",
+   2,
+   112062
+  ],
+  "DormantFungalNucleus": [
+   "Schlafendes Sklerotium",
+   3,
+   112063
+  ],
+  "RobustFungalNucleus": [
+   "Robustes Sklerotium",
+   4,
+   112064
+  ],
+  "CopperTalismanOfTheForestDew": [
+   "Kupfertalisman des Waldtaus",
+   2,
+   114037
+  ],
+  "IronTalismanOfTheForestDew": [
+   "Eisentalisman des Waldtaus",
+   3,
+   114038
+  ],
+  "SilverTalismanOfTheForestDew": [
+   "Silbertalisman des Waldtaus",
+   4,
+   114039
+  ],
+  "GoldenTalismanOfTheForestDew": [
+   "Goldtalisman des Waldtaus",
+   5,
+   114040
+  ],
+  "DamagedPrism": [
+   "Zerbrochenes Prisma",
+   2,
+   112071
+  ],
+  "TurbidPrism": [
+   "Trübes Prisma",
+   3,
+   112072
+  ],
+  "RadiantPrism": [
+   "Leuchtendes Prisma",
+   4,
+   112073
+  ],
+  "RiseOfThePaleStarArmy": [
+   "Aufstieg der Armee des Bleichsterns",
+   2,
+   114085
+  ],
+  "MusterOfThePaleStarArmy": [
+   "Zusammenziehung der Armee des Bleichsterns",
+   3,
+   114086
+  ],
+  "ClarionOfThePaleStarArmy": [
+   "Fanfare der Armee des Bleichsterns",
+   4,
+   114087
+  ],
+  "TriumphOfThePaleStarArmy": [
+   "Triumph der Armee des Bleichsterns",
+   5,
+   114088
+  ],
+  "ArtfulDeviceFragment": [
+   "Überreste der raffinierten Geheimgeräte",
+   2,
+   114073
+  ],
+  "ArtfulDeviceReplica": [
+   "Modell der raffinierten Geheimgeräte",
+   3,
+   114074
+  ],
+  "ArtfulDeviceInheritance": [
+   "Vermächtnis der raffinierten Geheimgeräte",
+   4,
+   114075
+  ],
+  "ArtfulDeviceWish": [
+   "Wunsch der raffinierten Geheimgeräte",
+   5,
+   114076
+  ],
+  "FrostnightsGlimmer": [
+   "Schimmer der Frostnacht",
+   2,
+   112128
+  ],
+  "FrostnightsGlow": [
+   "Sanfter Glanz der Frostnacht",
+   3,
+   112129
+  ],
+  "FrostnightsGlory": [
+   "Glorienschein der Frostnacht",
+   4,
+   112130
+  ],
+  "NarukamisWisdom": [
+   "Narukamis Weisheit",
+   2,
+   114029
+  ],
+  "NarukamisJoy": [
+   "Narukamis Freude",
+   3,
+   114030
+  ],
+  "NarukamisAffection": [
+   "Narukamis Zuneigung",
+   4,
+   114031
+  ],
+  "NarukamisValor": [
+   "Narukamis Tapferkeit",
+   5,
+   114032
+  ],
+  "OasisGardensReminiscence": [
+   "Reminiszenz der Oase der blühenden Blumen",
+   2,
+   114041
+  ],
+  "OasisGardensKindness": [
+   "Gnade der Oase der blühenden Blumen",
+   3,
+   114042
+  ],
+  "OasisGardensMourning": [
+   "Trauer der Oase der blühenden Blumen",
+   4,
+   114043
+  ],
+  "OasisGardensTruth": [
+   "Wahrheit der Oase der blühenden Blumen",
+   5,
+   114044
+  ],
+  "ChaosStorage": [
+   "Chaos-Speicher",
+   2,
+   112068
+  ],
+  "ChaosModule": [
+   "Chaos-Modul",
+   3,
+   112069
+  ],
+  "ChaosBolt": [
+   "Chaos-Anker",
+   4,
+   112070
+  ],
+  "IgnitedStone": [
+   "Lodernder Steinbrocken",
+   2,
+   112110
+  ],
+  "IgnitedSeedOfLife": [
+   "Entzündete Saat des Lebens",
+   3,
+   112111
+  ],
+  "IgnitedSeeingEye": [
+   "Loderndes Gestaltauge",
+   4,
+   112112
+  ],
+  "OldOperativesPocketWatch": [
+   "Alte Taschenuhr der Dienerin",
+   2,
+   112092
+  ],
+  "OperativesStandardPocketWatch": [
+   "Standardtaschenuhr der Dienerin",
+   3,
+   112093
+  ],
+  "OperativesConstancy": [
+   "Beständigkeit der Dienerin",
+   4,
+   112094
+  ],
+  "BrokenGobletOfThePristineSea": [
+   "Zerbrochener Kelch des unberührten Meers",
+   2,
+   114057
+  ],
+  "WineGobletOfThePristineSea": [
+   "Weinkelch des unberührten Meers",
+   3,
+   114058
+  ],
+  "SilverGobletOfThePristineSea": [
+   "Silberkelch des unberührten Meers",
+   4,
+   114059
+  ],
+  "GoldenGobletOfThePristineSea": [
+   "Goldkelch des unberührten Meers",
+   5,
+   114060
+  ],
+  "RiftCore": [
+   "Risskern",
+   2,
+   112089
+  ],
+  "ForeignSynapse": [
+   "Außerweltliche Synapse",
+   3,
+   112090
+  ],
+  "AlienLifeCore": [
+   "Außerweltlicher Lebenskern",
+   4,
+   112091
+  ],
+  "FadedFlamingHilt": [
+   "Verblasster Flammengriff",
+   2,
+   112140
+  ],
+  "FracturedFlamingHilt": [
+   "Zerbrochener Flammengriff",
+   3,
+   112141
+  ],
+  "JeweledFlamingHilt": [
+   "Juwelenbesetzter Flammengriff",
+   4,
+   112142
+  ],
+  "FragmentOfAnAncientChord": [
+   "Fragment einer archaischen Serenade",
+   2,
+   114049
+  ],
+  "ChapterOfAnAncientChord": [
+   "Bruchstück einer archaischen Serenade",
+   3,
+   114050
+  ],
+  "MovementOfAnAncientChord": [
+   "Satz einer archaischen Serenade",
+   4,
+   114051
+  ],
+  "EchoOfAnAncientChord": [
+   "Echo einer archaischen Serenade",
+   5,
+   114052
+  ],
+  "AxisOfTheSecretSource": [
+   "Geheimquellen-Achse",
+   2,
+   112113
+  ],
+  "SheathOfTheSecretSource": [
+   "Geheimquellen-Gehäuse",
+   3,
+   112114
+  ],
+  "HeartOfTheSecretSource": [
+   "Geheimquellen-Kern",
+   4,
+   112115
+  ],
+  "RuinedHilt": [
+   "Verwitterter Schwertgriff",
+   2,
+   112098
+  ],
+  "SplinteredHilt": [
+   "Zersplitterter Schwertgriff",
+   3,
+   112099
+  ],
+  "StillSmolderingHilt": [
+   "Schwelender Schwertgriff",
+   4,
+   112100
+  ],
+  "AFlowerYetToBloom": [
+   "Ungeblühte Blume unbekannter Herkunft",
+   2,
+   112077
+  ],
+  "TreasuredFlower": [
+   "Jemandes geschätzte Blume",
+   3,
+   112078
+  ],
+  "WanderersBloomingFlower": [
+   "Blühende Blume eines Nomaden",
+   4,
+   112079
+  ],
+  "FracturedLunarIron": [
+   "Zerbrochenes Mond-Eisen",
+   2,
+   112143
+  ],
+  "DepletedLunarIron": [
+   "Erschöpftes Mond-Eisen",
+   3,
+   112144
+  ],
+  "UnblemishedLunarIron": [
+   "Makelloses Mond-Eisen",
+   4,
+   112145
+  ]
+ },
+ "chains": [
+  [
+   "AgnidusAgateSliver",
+   "AgnidusAgateFragment",
+   "AgnidusAgateChunk",
+   "AgnidusAgateGemstone"
+  ],
+  [
+   "BorealWolfsMilkTooth",
+   "BorealWolfsCrackedTooth",
+   "BorealWolfsBrokenFang",
+   "BorealWolfsNostalgia"
+  ],
+  [
+   "BrokenDriveShaft",
+   "ReinforcedDriveShaft",
+   "PrecisionDriveShaft"
+  ],
+  [
+   "ChaosDevice",
+   "ChaosCircuit",
+   "ChaosCore"
+  ],
+  [
+   "ChaosGear",
+   "ChaosAxis",
+   "ChaosOculus"
+  ],
+  [
+   "ColdCrackedShellshard",
+   "WarmBackShell",
+   "BlazingPrismshell"
+  ],
+  [
+   "ConcealedClaw",
+   "ConcealedUnguis",
+   "ConcealedTalon"
+  ],
+  [
+   "CoralBranchOfADistantSea",
+   "JeweledBranchOfADistantSea",
+   "JadeBranchOfADistantSea",
+   "GoldenBranchOfADistantSea"
+  ],
+  [
+   "DamagedMask",
+   "StainedMask",
+   "OminousMask"
+  ],
+  [
+   "DeadLeyLineBranch",
+   "DeadLeyLineLeaves",
+   "LeyLineSprout"
+  ],
+  [
+   "DeliriousDecadenceOfTheSacredLord",
+   "DeliriousDesolationOfTheSacredLord",
+   "DeliriousDemeanorOfTheSacredLord",
+   "DeliriousDivinityOfTheSacredLord"
+  ],
+  [
+   "DesiccatedShell",
+   "SturdyShell",
+   "MarkedShell"
+  ],
+  [
+   "DiviningScroll",
+   "SealedScroll",
+   "ForbiddenCurseScroll"
+  ],
+  [
+   "DropOfTaintedWater",
+   "ScoopOfTaintedWater",
+   "NewbornTaintedHydroPhantasm"
+  ],
+  [
+   "DrossOfPureSacredDewdrop",
+   "SublimationOfPureSacredDewdrop",
+   "SpringOfPureSacredDewdrop",
+   "EssenceOfPureSacredDewdrop"
+  ],
+  [
+   "EmberOfLongNightFlint",
+   "AfterglowOfLongNightFlint",
+   "FlareOfLongNightFlint",
+   "BlazeOfLongNightFlint"
+  ],
+  [
+   "EtherealGlimmershard",
+   "EtherealCrystal",
+   "EtherealCrystalscaleStone"
+  ],
+  [
+   "FadedRedSatin",
+   "TrimmedRedSilk",
+   "RichRedBrocade"
+  ],
+  [
+   "FettersOfTheDandelionGladiator",
+   "ChainsOfTheDandelionGladiator",
+   "ShacklesOfTheDandelionGladiator",
+   "DreamOfTheDandelionGladiator"
+  ],
+  [
+   "FirmArrowhead",
+   "SharpArrowhead",
+   "WeatheredArrowhead"
+  ],
+  [
+   "FracturedEyeOfTheDeepShadow",
+   "AberrantCoreOfTheDeepShadow",
+   "HookedBeakOfTheDeepShadow"
+  ],
+  [
+   "FragileBoneShard",
+   "SturdyBoneShard",
+   "FossilizedBoneShard"
+  ],
+  [
+   "FungalSpores",
+   "LuminescentPollen",
+   "CrystallineCystDust"
+  ],
+  [
+   "GloomyStatuette",
+   "DarkStatuette",
+   "DeathlyStatuette"
+  ],
+  [
+   "GrainOfAerosiderite",
+   "PieceOfAerosiderite",
+   "BitOfAerosiderite",
+   "ChunkOfAerosiderite"
+  ],
+  [
+   "HeavyHorn",
+   "BlackBronzeHorn",
+   "BlackCrystalHorn"
+  ],
+  [
+   "HuntersSacrificialKnife",
+   "AgentsSacrificialKnife",
+   "InspectorsSacrificialKnife"
+  ],
+  [
+   "JuvenileFang",
+   "SeasonedFang",
+   "TyrantsFang"
+  ],
+  [
+   "LightlessBone",
+   "GlowingRemains",
+   "RadiantExoskeleton"
+  ],
+  [
+   "LuminousSandsFromGuyun",
+   "LustrousStoneFromGuyun",
+   "RelicFromGuyun",
+   "DivineBodyFromGuyun"
+  ],
+  [
+   "MaskOfTheWickedLieutenant",
+   "MaskOfTheTigersBite",
+   "MaskOfTheOneHorned",
+   "MaskOfTheKijin"
+  ],
+  [
+   "MeshingGear",
+   "MechanicalSpurGear",
+   "ArtificedDynamicGear"
+  ],
+  [
+   "MistGrassPollen",
+   "MistGrass",
+   "MistGrassWick"
+  ],
+  [
+   "MistVeiledLeadElixir",
+   "MistVeiledMercuryElixir",
+   "MistVeiledGoldElixir",
+   "MistVeiledPrimoElixir"
+  ],
+  [
+   "MistshroudManifestation",
+   "MistshroudPlate",
+   "MistshroudHelmet"
+  ],
+  [
+   "NagadusEmeraldSliver",
+   "NagadusEmeraldFragment",
+   "NagadusEmeraldChunk",
+   "NagadusEmeraldGemstone"
+  ],
+  [
+   "OldHandguard",
+   "KageuchiHandguard",
+   "FamedHandguard"
+  ],
+  [
+   "PrithivaTopazSliver",
+   "PrithivaTopazFragment",
+   "PrithivaTopazChunk",
+   "PrithivaTopazGemstone"
+  ],
+  [
+   "RecruitsInsignia",
+   "SergeantsInsignia",
+   "LieutenantsInsignia"
+  ],
+  [
+   "RefractiveBud",
+   "BewilderingBroadleaf",
+   "IllusoryLeafcoil"
+  ],
+  [
+   "SentrysWoodenWhistle",
+   "WarriorsMetalWhistle",
+   "SaurianCrownedWarriorsGoldenWhistle"
+  ],
+  [
+   "ShivadaJadeSliver",
+   "ShivadaJadeFragment",
+   "ShivadaJadeChunk",
+   "ShivadaJadeGemstone"
+  ],
+  [
+   "SlimeCondensate",
+   "SlimeSecretions",
+   "SlimeConcentrate"
+  ],
+  [
+   "SpectralHusk",
+   "SpectralHeart",
+   "SpectralNucleus"
+  ],
+  [
+   "SunderedGloryOfTheFarNorthScions",
+   "UnyieldingDelusionOfTheFarNorthScions",
+   "OblationOfTheFarNorthScions",
+   "AureateRadianceOfTheFarNorthScions"
+  ],
+  [
+   "TatteredWarrant",
+   "ImmaculateWarrant",
+   "FrostEtchedWarrant"
+  ],
+  [
+   "TeachingsOfAdmonition",
+   "GuideToAdmonition",
+   "PhilosophiesOfAdmonition"
+  ],
+  [
+   "TeachingsOfConflict",
+   "GuideToConflict",
+   "PhilosophiesOfConflict"
+  ],
+  [
+   "TeachingsOfContention",
+   "GuideToContention",
+   "PhilosophiesOfContention"
+  ],
+  [
+   "TeachingsOfDiligence",
+   "GuideToDiligence",
+   "PhilosophiesOfDiligence"
+  ],
+  [
+   "TeachingsOfElegance",
+   "GuideToElegance",
+   "PhilosophiesOfElegance"
+  ],
+  [
+   "TeachingsOfElysium",
+   "GuideToElysium",
+   "PhilosophiesOfElysium"
+  ],
+  [
+   "TeachingsOfFreedom",
+   "GuideToFreedom",
+   "PhilosophiesOfFreedom"
+  ],
+  [
+   "TeachingsOfGlory",
+   "GuideToGlory",
+   "PhilosophiesOfGlory"
+  ],
+  [
+   "TeachingsOfGold",
+   "GuideToGold",
+   "PhilosophiesOfGold"
+  ],
+  [
+   "TeachingsOfIngenuity",
+   "GuideToIngenuity",
+   "PhilosophiesOfIngenuity"
+  ],
+  [
+   "TeachingsOfJustice",
+   "GuideToJustice",
+   "PhilosophiesOfJustice"
+  ],
+  [
+   "TeachingsOfLight",
+   "GuideToLight",
+   "PhilosophiesOfLight"
+  ],
+  [
+   "TeachingsOfMoonlight",
+   "GuideToMoonlight",
+   "PhilosophiesOfMoonlight"
+  ],
+  [
+   "TeachingsOfOrder",
+   "GuideToOrder",
+   "PhilosophiesOfOrder"
+  ],
+  [
+   "TeachingsOfPraxis",
+   "GuideToPraxis",
+   "PhilosophiesOfPraxis"
+  ],
+  [
+   "TeachingsOfProsperity",
+   "GuideToProsperity",
+   "PhilosophiesOfProsperity"
+  ],
+  [
+   "TeachingsOfVagrancy",
+   "GuideToVagrancy",
+   "PhilosophiesOfVagrancy"
+  ],
+  [
+   "TileOfDecarabiansTower",
+   "DebrisOfDecarabiansCity",
+   "FragmentOfDecarabiansEpic",
+   "ScatteredPieceOfDecarabiansDream"
+  ],
+  [
+   "TransoceanicPearl",
+   "TransoceanicChunk",
+   "XenochromaticCrystal"
+  ],
+  [
+   "TreasureHoarderInsignia",
+   "SilverRavenInsignia",
+   "GoldenRavenInsignia"
+  ],
+  [
+   "VajradaAmethystSliver",
+   "VajradaAmethystFragment",
+   "VajradaAmethystChunk",
+   "VajradaAmethystGemstone"
+  ],
+  [
+   "VarunadaLazuriteSliver",
+   "VarunadaLazuriteFragment",
+   "VarunadaLazuriteChunk",
+   "VarunadaLazuriteGemstone"
+  ],
+  [
+   "VayudaTurquoiseSliver",
+   "VayudaTurquoiseFragment",
+   "VayudaTurquoiseChunk",
+   "VayudaTurquoiseGemstone"
+  ],
+  [
+   "WhopperflowerNectar",
+   "ShimmeringNectar",
+   "EnergyNectar"
+  ],
+  [
+   "TeachingsOfBallad",
+   "GuideToBallad",
+   "PhilosophiesOfBallad"
+  ],
+  [
+   "TeachingsOfResistance",
+   "GuideToResistance",
+   "PhilosophiesOfResistance"
+  ],
+  [
+   "TeachingsOfKindling",
+   "GuideToKindling",
+   "PhilosophiesOfKindling"
+  ],
+  [
+   "TeachingsOfTransience",
+   "GuideToTransience",
+   "PhilosophiesOfTransience"
+  ],
+  [
+   "ChimericCore",
+   "SymbioticChimericNucleus",
+   "PrimeChimericNexus"
+  ],
+  [
+   "TeachingsOfFortitude",
+   "GuideToFortitude",
+   "PhilosophiesOfFortitude"
+  ],
+  [
+   "TeachingsOfEquity",
+   "GuideToEquity",
+   "PhilosophiesOfEquity"
+  ],
+  [
+   "TeachingsOfCharity",
+   "GuideToCharity",
+   "PhilosophiesOfCharity"
+  ],
+  [
+   "NightWindsMysticConsideration",
+   "NightWindsMysticPremonition",
+   "NightWindsMysticAugury",
+   "NightWindsMysticRevelation"
+  ],
+  [
+   "FeatheryFin",
+   "LunarFin",
+   "ChasmlightFin"
+  ],
+  [
+   "BlazingSacrificialHeartsTerror",
+   "BlazingSacrificialHeartsHesitance",
+   "BlazingSacrificialHeartsResolve",
+   "BlazingSacrificialHeartsSplendor"
+  ],
+  [
+   "SnowbornHeartshard",
+   "SnowbornMirrorheart",
+   "SnowbornHeartOfIgnorance"
+  ],
+  [
+   "DismalPrism",
+   "CrystalPrism",
+   "PolarizingPrism"
+  ],
+  [
+   "ShardOfAShatteredWill",
+   "LocusOfAClearWill",
+   "SigilOfAStridingWill"
+  ],
+  [
+   "MeasuredPourOfTheCellaredSpiritualNectar",
+   "IntoxicationOfTheCellaredSpiritualNectar",
+   "ExhilarationOfTheCellaredSpiritualNectar",
+   "RevelryOfTheCellaredSpiritualNectar"
+  ],
+  [
+   "HollowRootOfLife",
+   "SproutNodeOfLife",
+   "CoiledCoreOfLife"
+  ],
+  [
+   "TheFrostEmperorsRevival",
+   "TheFrostEmperorsCeremony",
+   "TheFrostEmperorsLament",
+   "TheFrostEmperorsFarewell"
+  ],
+  [
+   "AccretedFragment",
+   "AccretedMass",
+   "AccretedGrowth"
+  ],
+  [
+   "EchoOfScorchingMight",
+   "RemnantGlowOfScorchingMight",
+   "DreamOfScorchingMight",
+   "OldenDaysOfScorchingMight"
+  ],
+  [
+   "InactivatedFungalNucleus",
+   "DormantFungalNucleus",
+   "RobustFungalNucleus"
+  ],
+  [
+   "CopperTalismanOfTheForestDew",
+   "IronTalismanOfTheForestDew",
+   "SilverTalismanOfTheForestDew",
+   "GoldenTalismanOfTheForestDew"
+  ],
+  [
+   "DamagedPrism",
+   "TurbidPrism",
+   "RadiantPrism"
+  ],
+  [
+   "RiseOfThePaleStarArmy",
+   "MusterOfThePaleStarArmy",
+   "ClarionOfThePaleStarArmy",
+   "TriumphOfThePaleStarArmy"
+  ],
+  [
+   "ArtfulDeviceFragment",
+   "ArtfulDeviceReplica",
+   "ArtfulDeviceInheritance",
+   "ArtfulDeviceWish"
+  ],
+  [
+   "FrostnightsGlimmer",
+   "FrostnightsGlow",
+   "FrostnightsGlory"
+  ],
+  [
+   "NarukamisWisdom",
+   "NarukamisJoy",
+   "NarukamisAffection",
+   "NarukamisValor"
+  ],
+  [
+   "FettersOfTheDandelionGladiator",
+   "ChainsOfTheDandelionGladiator",
+   "ShacklesOfTheDandelionGladiator"
+  ],
+  [
+   "ChaosDevice",
+   "ChaosCircuit"
+  ],
+  [
+   "DiviningScroll",
+   "SealedScroll"
+  ],
+  [
+   "OasisGardensReminiscence",
+   "OasisGardensKindness",
+   "OasisGardensMourning",
+   "OasisGardensTruth"
+  ],
+  [
+   "ChaosStorage",
+   "ChaosModule",
+   "ChaosBolt"
+  ],
+  [
+   "IgnitedStone",
+   "IgnitedSeedOfLife",
+   "IgnitedSeeingEye"
+  ],
+  [
+   "OldOperativesPocketWatch",
+   "OperativesStandardPocketWatch",
+   "OperativesConstancy"
+  ],
+  [
+   "BrokenGobletOfThePristineSea",
+   "WineGobletOfThePristineSea",
+   "SilverGobletOfThePristineSea",
+   "GoldenGobletOfThePristineSea"
+  ],
+  [
+   "RiftCore",
+   "ForeignSynapse",
+   "AlienLifeCore"
+  ],
+  [
+   "FadedFlamingHilt",
+   "FracturedFlamingHilt",
+   "JeweledFlamingHilt"
+  ],
+  [
+   "FragmentOfAnAncientChord",
+   "ChapterOfAnAncientChord",
+   "MovementOfAnAncientChord",
+   "EchoOfAnAncientChord"
+  ],
+  [
+   "AxisOfTheSecretSource",
+   "SheathOfTheSecretSource",
+   "HeartOfTheSecretSource"
+  ],
+  [
+   "RuinedHilt",
+   "SplinteredHilt",
+   "StillSmolderingHilt"
+  ],
+  [
+   "TileOfDecarabiansTower",
+   "DebrisOfDecarabiansCity",
+   "FragmentOfDecarabiansEpic"
+  ],
+  [
+   "HeavyHorn",
+   "BlackBronzeHorn"
+  ],
+  [
+   "FirmArrowhead",
+   "SharpArrowhead"
+  ],
+  [
+   "BorealWolfsMilkTooth",
+   "BorealWolfsCrackedTooth",
+   "BorealWolfsBrokenFang"
+  ],
+  [
+   "DeadLeyLineBranch",
+   "DeadLeyLineLeaves"
+  ],
+  [
+   "TreasureHoarderInsignia",
+   "SilverRavenInsignia"
+  ],
+  [
+   "AFlowerYetToBloom",
+   "TreasuredFlower",
+   "WanderersBloomingFlower"
+  ],
+  [
+   "SlimeCondensate",
+   "SlimeSecretions"
+  ],
+  [
+   "DamagedMask",
+   "StainedMask"
+  ],
+  [
+   "FracturedLunarIron",
+   "DepletedLunarIron",
+   "UnblemishedLunarIron"
+  ]
+ ],
+ "weekly": [
+  [
+   "DvalinsPlume",
+   "DvalinsClaw",
+   "DvalinsSigh"
+  ],
+  [
+   "TailOfBoreas",
+   "RingOfBoreas",
+   "SpiritLocketOfBoreas"
+  ],
+  [
+   "TuskOfMonocerosCaeli",
+   "ShardOfAFoulLegacy",
+   "ShadowOfTheWarrior"
+  ],
+  [
+   "DragonLordsCrown",
+   "BloodjadeBranch",
+   "GildedScale"
+  ],
+  [
+   "MoltenMoment",
+   "HellfireButterfly",
+   "AshenHeart"
+  ],
+  [
+   "MudraOfTheMaleficGeneral",
+   "TearsOfTheCalamitousGod",
+   "TheMeaningOfAeons"
+  ],
+  [
+   "PuppetStrings",
+   "MirrorOfMushin",
+   "DakasBell"
+  ],
+  [
+   "LightlessSilkString",
+   "LightlessEyeOfTheMaelstrom",
+   "LightlessMass"
+  ],
+  [
+   "FadingCandle",
+   "SilkenFeather",
+   "DenialAndJudgment"
+  ],
+  [
+   "ErodedHorn",
+   "ErodedSunfire",
+   "ErodedScaleFeather"
+  ],
+  [
+   "AscendedSampleKnight",
+   "AscendedSampleRook",
+   "AscendedSampleQueen"
+  ],
+  [
+   "MaskOfTheVirtuousDoctor",
+   "MadmansRestraint",
+   "ElixirOfTheHeretic"
+  ],
+  [
+   "CounterfeitResin",
+   "TwistedWitheredBranch",
+   "ProfanedSprout"
+  ]
+ ],
+ "herkunft": {
+  "JueyunChili": {
+   "art": "Sammelitem",
+   "text": "Liyue – Im Qingce-Dorf"
+  },
+  "NoctilucousJade": {
+   "art": "Sammelitem",
+   "text": "Liyue – In Höhlen in Liyue"
+  },
+  "SilkFlower": {
+   "art": "Sammelitem",
+   "text": "Liyue – In der Nähe der Yujing-Terrasse in Liyue"
+  },
+  "GlazeLily": {
+   "art": "Sammelitem",
+   "text": "Liyue – An der Yujing-Terrasse in Liyue"
+  },
+  "Qingxin": {
+   "art": "Sammelitem",
+   "text": "Liyue – Im Jueyun-Karst"
+  },
+  "Starconch": {
+   "art": "Sammelitem",
+   "text": "Liyue – An den Stränden in Liyue"
+  },
+  "Violetgrass": {
+   "art": "Sammelitem",
+   "text": "Liyue – An Klippen in Liyue"
+  },
+  "CallaLily": {
+   "art": "Sammelitem",
+   "text": "Mondstadt – An Gewässern"
+  },
+  "SakuraBloom": {
+   "art": "Sammelitem",
+   "text": "Inazuma – Auf Narukami"
+  },
+  "Dendrobium": {
+   "art": "Sammelitem",
+   "text": "Inazuma – Am Nazuchi-Strand"
+  },
+  "AmakumoFruit": {
+   "art": "Sammelitem",
+   "text": "Inazuma – Auf Seirai"
+  },
+  "Padisarah": {
+   "art": "Sammelitem",
+   "text": "Sumeru – In der Nähe der Stadt Sumeru"
+  },
+  "KalpalataLotus": {
+   "art": "Sammelitem",
+   "text": "Sumeru – An Klippen in Sumeru"
+  },
+  "HennaBerry": {
+   "art": "Sammelitem",
+   "text": "Sumeru – In der Wüste Sumerus"
+  },
+  "BerylConch": {
+   "art": "Sammelitem",
+   "text": "Fontaine – Auf der Salacia-Ebene"
+  },
+  "LumidouceBell": {
+   "art": "Sammelitem",
+   "text": "Fontaine – Im Norden des Hofs von Fontaine"
+  },
+  "LakelightLily": {
+   "art": "Sammelitem",
+   "text": "Fontaine – Im Wald von Erinnyes"
+  },
+  "SubdetectionUnit": {
+   "art": "Sammelitem",
+   "text": "Fontaine – Im Gebiet des Forschungsinstituts für kinetische Energie Fontaine"
+  },
+  "GlowingHornshroom": {
+   "art": "Sammelitem",
+   "text": "Natlan – Auf dem Tezcatepetonco"
+  },
+  "SkysplitGembloom": {
+   "art": "Sammelitem",
+   "text": "Natlan – Bei Atocpan"
+  },
+  "PortableBearing": {
+   "art": "Sammelitem",
+   "text": "Nod-Krai – In der Nähe des Blauen Bernsteinsees"
+  },
+  "MoonfallSilver": {
+   "art": "Sammelitem",
+   "text": "Nod-Krai – Auf der Insel Hiisi"
+  },
+  "WinterIcelea": {
+   "art": "Sammelitem",
+   "text": "Nod-Krai – Bei der Embla-Säule"
+  },
+  "PineAmber": {
+   "art": "Sammelitem",
+   "text": "Nod-Krai – Im Schreckschattensumpf"
+  },
+  "EtherwingMoth": {
+   "art": "Sammelitem",
+   "text": "Mondstadt – Auf dem Windruh-Berg und im Tempel des Raums"
+  },
+  "GoldenFern": {
+   "art": "Sammelitem",
+   "text": "Snezhnaya – Im Flammenfedertal"
+  },
+  "HerosWit": {
+   "art": "Sonstiges",
+   "text": "Belohnung für das Auflösen von Ereignissen"
+  },
+  "AgnidusAgateSliver": {
+   "art": "Bossmonster",
+   "text": "Pyro-Hypostase, Lasterhafter Täufer, Tiefenpflanze – Typ 1, Superschwerer Landkreuzer – Mobile Kampffestung …"
+  },
+  "AgnidusAgateFragment": {
+   "art": "Bossmonster",
+   "text": "Pyro-Hypostase, Lasterhafter Täufer, Tiefenpflanze – Typ 1, Superschwerer Landkreuzer – Mobile Kampffestung …"
+  },
+  "AgnidusAgateChunk": {
+   "art": "Bossmonster",
+   "text": "Pyro-Hypostase, Lasterhafter Täufer, Tiefenpflanze – Typ 1, Superschwerer Landkreuzer – Mobile Kampffestung …"
+  },
+  "AgnidusAgateGemstone": {
+   "art": "Bossmonster",
+   "text": "Pyro-Hypostase, Lasterhafter Täufer, Tiefenpflanze – Typ 1, Superschwerer Landkreuzer – Mobile Kampffestung …"
+  },
+  "VarunadaLazuriteSliver": {
+   "art": "Bossmonster",
+   "text": "Hydro-Hypostase, Okeanide, Hydro-Imitator, Himmelswächter der Frostnacht …"
+  },
+  "VarunadaLazuriteFragment": {
+   "art": "Bossmonster",
+   "text": "Hydro-Hypostase, Okeanide, Hydro-Imitator, Himmelswächter der Frostnacht …"
+  },
+  "VarunadaLazuriteChunk": {
+   "art": "Bossmonster",
+   "text": "Hydro-Hypostase, Okeanide, Hydro-Imitator, Himmelswächter der Frostnacht …"
+  },
+  "VarunadaLazuriteGemstone": {
+   "art": "Bossmonster",
+   "text": "Hydro-Hypostase, Okeanide, Hydro-Imitator, Himmelswächter der Frostnacht …"
+  },
+  "NagadusEmeraldSliver": {
+   "art": "Bossmonster",
+   "text": "Dendro-Hypostase, Gefiederte Pilzbestie, Gefräßiger Yumkasaurier-Bergkönig, Glimmermondfalter …"
+  },
+  "NagadusEmeraldFragment": {
+   "art": "Bossmonster",
+   "text": "Dendro-Hypostase, Gefiederte Pilzbestie, Gefräßiger Yumkasaurier-Bergkönig, Glimmermondfalter …"
+  },
+  "NagadusEmeraldChunk": {
+   "art": "Bossmonster",
+   "text": "Dendro-Hypostase, Gefiederte Pilzbestie, Gefräßiger Yumkasaurier-Bergkönig, Glimmermondfalter …"
+  },
+  "NagadusEmeraldGemstone": {
+   "art": "Bossmonster",
+   "text": "Dendro-Hypostase, Gefiederte Pilzbestie, Gefräßiger Yumkasaurier-Bergkönig, Glimmermondfalter …"
+  },
+  "VajradaAmethystSliver": {
+   "art": "Bossmonster",
+   "text": "Elektro-Hypostase, Verkörperung des Donners, Lasterhafter Täufer, Tiefenpflanze – Typ 1 …"
+  },
+  "VajradaAmethystFragment": {
+   "art": "Bossmonster",
+   "text": "Elektro-Hypostase, Verkörperung des Donners, Lasterhafter Täufer, Tiefenpflanze – Typ 1 …"
+  },
+  "VajradaAmethystChunk": {
+   "art": "Bossmonster",
+   "text": "Elektro-Hypostase, Verkörperung des Donners, Lasterhafter Täufer, Tiefenpflanze – Typ 1 …"
+  },
+  "VajradaAmethystGemstone": {
+   "art": "Bossmonster",
+   "text": "Elektro-Hypostase, Verkörperung des Donners, Lasterhafter Täufer, Tiefenpflanze – Typ 1 …"
+  },
+  "VayudaTurquoiseSliver": {
+   "art": "Bossmonster",
+   "text": "Anemo-Hypostase, Tiefenpflanze – Typ 1, Algorithmus der semi-inkonstanten Matrix des Observierer-Netzwerks, Eiswind-Suite …"
+  },
+  "VayudaTurquoiseFragment": {
+   "art": "Bossmonster",
+   "text": "Anemo-Hypostase, Tiefenpflanze – Typ 1, Algorithmus der semi-inkonstanten Matrix des Observierer-Netzwerks, Eiswind-Suite …"
+  },
+  "VayudaTurquoiseChunk": {
+   "art": "Bossmonster",
+   "text": "Anemo-Hypostase, Tiefenpflanze – Typ 1, Algorithmus der semi-inkonstanten Matrix des Observierer-Netzwerks, Eiswind-Suite …"
+  },
+  "VayudaTurquoiseGemstone": {
+   "art": "Bossmonster",
+   "text": "Anemo-Hypostase, Tiefenpflanze – Typ 1, Algorithmus der semi-inkonstanten Matrix des Observierer-Netzwerks, Eiswind-Suite …"
+  },
+  "ShivadaJadeSliver": {
+   "art": "Bossmonster",
+   "text": "Kryo-Hypostase, Himmelswächter der Frostnacht, Lasterhafter Täufer, Superschwerer Landkreuzer – Mobile Kampffestung …"
+  },
+  "ShivadaJadeFragment": {
+   "art": "Bossmonster",
+   "text": "Kryo-Hypostase, Himmelswächter der Frostnacht, Lasterhafter Täufer, Superschwerer Landkreuzer – Mobile Kampffestung …"
+  },
+  "ShivadaJadeChunk": {
+   "art": "Bossmonster",
+   "text": "Kryo-Hypostase, Himmelswächter der Frostnacht, Lasterhafter Täufer, Superschwerer Landkreuzer – Mobile Kampffestung …"
+  },
+  "ShivadaJadeGemstone": {
+   "art": "Bossmonster",
+   "text": "Kryo-Hypostase, Himmelswächter der Frostnacht, Lasterhafter Täufer, Superschwerer Landkreuzer – Mobile Kampffestung …"
+  },
+  "PrithivaTopazSliver": {
+   "art": "Bossmonster",
+   "text": "Geo-Hypostase, Goldener Garmfürst, Ruinenschlange, Anordnung immerwährender Vorrichtungen …"
+  },
+  "PrithivaTopazFragment": {
+   "art": "Bossmonster",
+   "text": "Geo-Hypostase, Goldener Garmfürst, Ruinenschlange, Anordnung immerwährender Vorrichtungen …"
+  },
+  "PrithivaTopazChunk": {
+   "art": "Bossmonster",
+   "text": "Geo-Hypostase, Goldener Garmfürst, Ruinenschlange, Anordnung immerwährender Vorrichtungen …"
+  },
+  "PrithivaTopazGemstone": {
+   "art": "Bossmonster",
+   "text": "Geo-Hypostase, Goldener Garmfürst, Ruinenschlange, Anordnung immerwährender Vorrichtungen …"
+  },
+  "TeachingsOfFreedom": {
+   "art": "Domäne",
+   "text": "Zugefrorener Altar (Mo/Do, So)"
+  },
+  "GuideToFreedom": {
+   "art": "Domäne",
+   "text": "Zugefrorener Altar (Mo/Do, So)"
+  },
+  "PhilosophiesOfFreedom": {
+   "art": "Domäne",
+   "text": "Zugefrorener Altar (Mo/Do, So)"
+  },
+  "TeachingsOfProsperity": {
+   "art": "Domäne",
+   "text": "Altar der Flammen (Mo/Do, So)"
+  },
+  "GuideToProsperity": {
+   "art": "Domäne",
+   "text": "Altar der Flammen (Mo/Do, So)"
+  },
+  "PhilosophiesOfProsperity": {
+   "art": "Domäne",
+   "text": "Altar der Flammen (Mo/Do, So)"
+  },
+  "TeachingsOfDiligence": {
+   "art": "Domäne",
+   "text": "Grund der Flammen (Di/Fr, So)"
+  },
+  "GuideToDiligence": {
+   "art": "Domäne",
+   "text": "Grund der Flammen (Di/Fr, So)"
+  },
+  "PhilosophiesOfDiligence": {
+   "art": "Domäne",
+   "text": "Grund der Flammen (Di/Fr, So)"
+  },
+  "TeachingsOfGold": {
+   "art": "Domäne",
+   "text": "Ring aus glimmender Asche (Mi/Sa, So)"
+  },
+  "GuideToGold": {
+   "art": "Domäne",
+   "text": "Ring aus glimmender Asche (Mi/Sa, So)"
+  },
+  "PhilosophiesOfGold": {
+   "art": "Domäne",
+   "text": "Ring aus glimmender Asche (Mi/Sa, So)"
+  },
+  "CrownOfInsight": {
+   "art": "Sonstiges",
+   "text": "Belohnung zeitlich begrenzter Aktionen"
+  },
+  "TeachingsOfElegance": {
+   "art": "Domäne",
+   "text": "Tal der Blitze (Di/Fr, So)"
+  },
+  "GuideToElegance": {
+   "art": "Domäne",
+   "text": "Tal der Blitze (Di/Fr, So)"
+  },
+  "PhilosophiesOfElegance": {
+   "art": "Domäne",
+   "text": "Tal der Blitze (Di/Fr, So)"
+  },
+  "TeachingsOfLight": {
+   "art": "Domäne",
+   "text": "Verlassene Ruinen (Mi/Sa, So)"
+  },
+  "GuideToLight": {
+   "art": "Domäne",
+   "text": "Verlassene Ruinen (Mi/Sa, So)"
+  },
+  "PhilosophiesOfLight": {
+   "art": "Domäne",
+   "text": "Verlassene Ruinen (Mi/Sa, So)"
+  },
+  "TeachingsOfAdmonition": {
+   "art": "Domäne",
+   "text": "Vollmond (Mo/Do, So)"
+  },
+  "GuideToAdmonition": {
+   "art": "Domäne",
+   "text": "Vollmond (Mo/Do, So)"
+  },
+  "PhilosophiesOfAdmonition": {
+   "art": "Domäne",
+   "text": "Vollmond (Mo/Do, So)"
+  },
+  "TeachingsOfIngenuity": {
+   "art": "Domäne",
+   "text": "Gewitztheit (Di/Fr, So)"
+  },
+  "GuideToIngenuity": {
+   "art": "Domäne",
+   "text": "Gewitztheit (Di/Fr, So)"
+  },
+  "PhilosophiesOfIngenuity": {
+   "art": "Domäne",
+   "text": "Gewitztheit (Di/Fr, So)"
+  },
+  "TeachingsOfPraxis": {
+   "art": "Domäne",
+   "text": "Disziplin (Mi/Sa, So)"
+  },
+  "GuideToPraxis": {
+   "art": "Domäne",
+   "text": "Disziplin (Mi/Sa, So)"
+  },
+  "PhilosophiesOfPraxis": {
+   "art": "Domäne",
+   "text": "Disziplin (Mi/Sa, So)"
+  },
+  "TeachingsOfJustice": {
+   "art": "Domäne",
+   "text": "Mahnende Inschrift (Di/Fr, So)"
+  },
+  "GuideToJustice": {
+   "art": "Domäne",
+   "text": "Mahnende Inschrift (Di/Fr, So)"
+  },
+  "PhilosophiesOfJustice": {
+   "art": "Domäne",
+   "text": "Mahnende Inschrift (Di/Fr, So)"
+  },
+  "TeachingsOfOrder": {
+   "art": "Domäne",
+   "text": "Klingende Rezitation (Mi/Sa, So)"
+  },
+  "GuideToOrder": {
+   "art": "Domäne",
+   "text": "Klingende Rezitation (Mi/Sa, So)"
+  },
+  "PhilosophiesOfOrder": {
+   "art": "Domäne",
+   "text": "Klingende Rezitation (Mi/Sa, So)"
+  },
+  "TeachingsOfContention": {
+   "art": "Domäne",
+   "text": "Unbeständigkeit (Mo/Do, So)"
+  },
+  "GuideToContention": {
+   "art": "Domäne",
+   "text": "Unbeständigkeit (Mo/Do, So)"
+  },
+  "PhilosophiesOfContention": {
+   "art": "Domäne",
+   "text": "Unbeständigkeit (Mo/Do, So)"
+  },
+  "TeachingsOfConflict": {
+   "art": "Domäne",
+   "text": "Veränderung (Mi/Sa, So)"
+  },
+  "GuideToConflict": {
+   "art": "Domäne",
+   "text": "Veränderung (Mi/Sa, So)"
+  },
+  "PhilosophiesOfConflict": {
+   "art": "Domäne",
+   "text": "Veränderung (Mi/Sa, So)"
+  },
+  "TeachingsOfMoonlight": {
+   "art": "Domäne",
+   "text": "Die begrabene Stadt (Mo/Do, So)"
+  },
+  "GuideToMoonlight": {
+   "art": "Domäne",
+   "text": "Die begrabene Stadt (Mo/Do, So)"
+  },
+  "PhilosophiesOfMoonlight": {
+   "art": "Domäne",
+   "text": "Die begrabene Stadt (Mo/Do, So)"
+  },
+  "TeachingsOfElysium": {
+   "art": "Domäne",
+   "text": "Vermächtnis im Schatten (Di/Fr, So)"
+  },
+  "GuideToElysium": {
+   "art": "Domäne",
+   "text": "Vermächtnis im Schatten (Di/Fr, So)"
+  },
+  "PhilosophiesOfElysium": {
+   "art": "Domäne",
+   "text": "Vermächtnis im Schatten (Di/Fr, So)"
+  },
+  "TeachingsOfVagrancy": {
+   "art": "Domäne",
+   "text": "Auf den Kopf gestelltes Nest (Mi/Sa, So)"
+  },
+  "GuideToVagrancy": {
+   "art": "Domäne",
+   "text": "Auf den Kopf gestelltes Nest (Mi/Sa, So)"
+  },
+  "PhilosophiesOfVagrancy": {
+   "art": "Domäne",
+   "text": "Auf den Kopf gestelltes Nest (Mi/Sa, So)"
+  },
+  "TeachingsOfGlory": {
+   "art": "Domäne",
+   "text": "Gemeinsame Betrachtung (Mi/Sa, So)"
+  },
+  "GuideToGlory": {
+   "art": "Domäne",
+   "text": "Gemeinsame Betrachtung (Mi/Sa, So)"
+  },
+  "PhilosophiesOfGlory": {
+   "art": "Domäne",
+   "text": "Gemeinsame Betrachtung (Mi/Sa, So)"
+  },
+  "SlimeCondensate": {
+   "art": "Monster",
+   "text": "Schleimen"
+  },
+  "SlimeSecretions": {
+   "art": "Monster",
+   "text": "Schleimen"
+  },
+  "SlimeConcentrate": {
+   "art": "Monster",
+   "text": "Schleimen"
+  },
+  "DamagedMask": {
+   "art": "Monster",
+   "text": "Hilichurlen"
+  },
+  "StainedMask": {
+   "art": "Monster",
+   "text": "Hilichurlen"
+  },
+  "OminousMask": {
+   "art": "Monster",
+   "text": "Hilichurlen"
+  },
+  "DiviningScroll": {
+   "art": "Monster",
+   "text": "Samachurlen"
+  },
+  "SealedScroll": {
+   "art": "Monster",
+   "text": "Samachurlen"
+  },
+  "ForbiddenCurseScroll": {
+   "art": "Monster",
+   "text": "Samachurlen"
+  },
+  "FirmArrowhead": {
+   "art": "Monster",
+   "text": "Hilichurl-Schützen"
+  },
+  "SharpArrowhead": {
+   "art": "Monster",
+   "text": "Hilichurl-Schützen"
+  },
+  "WeatheredArrowhead": {
+   "art": "Monster",
+   "text": "Hilichurl-Schützen"
+  },
+  "HeavyHorn": {
+   "art": "Monster",
+   "text": "Mitachurlen"
+  },
+  "BlackBronzeHorn": {
+   "art": "Monster",
+   "text": "Mitachurlen"
+  },
+  "BlackCrystalHorn": {
+   "art": "Monster",
+   "text": "Mitachurlen"
+  },
+  "GloomyStatuette": {
+   "art": "Monster",
+   "text": "Schwarzen Schlangen"
+  },
+  "DarkStatuette": {
+   "art": "Monster",
+   "text": "Schwarzen Schlangen"
+  },
+  "DeathlyStatuette": {
+   "art": "Monster",
+   "text": "Schwarzen Schlangen"
+  },
+  "DeadLeyLineBranch": {
+   "art": "Monster",
+   "text": "Abgrundmagiern"
+  },
+  "DeadLeyLineLeaves": {
+   "art": "Monster",
+   "text": "Abgrundmagiern"
+  },
+  "LeyLineSprout": {
+   "art": "Monster",
+   "text": "Abgrundmagiern"
+  },
+  "ChaosDevice": {
+   "art": "Monster",
+   "text": "Ruinenwächtern"
+  },
+  "ChaosCircuit": {
+   "art": "Monster",
+   "text": "Ruinenwächtern"
+  },
+  "ChaosCore": {
+   "art": "Monster",
+   "text": "Ruinenwächtern"
+  },
+  "MistGrassPollen": {
+   "art": "Monster",
+   "text": "Cicin-Zauberinnen der Fatui"
+  },
+  "MistGrass": {
+   "art": "Monster",
+   "text": "Cicin-Zauberinnen der Fatui"
+  },
+  "MistGrassWick": {
+   "art": "Monster",
+   "text": "Cicin-Zauberinnen der Fatui"
+  },
+  "HuntersSacrificialKnife": {
+   "art": "Monster",
+   "text": "Schuldeneintreibern der Fatui"
+  },
+  "AgentsSacrificialKnife": {
+   "art": "Monster",
+   "text": "Schuldeneintreibern der Fatui"
+  },
+  "InspectorsSacrificialKnife": {
+   "art": "Monster",
+   "text": "Schuldeneintreibern der Fatui"
+  },
+  "RecruitsInsignia": {
+   "art": "Monster",
+   "text": "Fatui-Plänklern"
+  },
+  "SergeantsInsignia": {
+   "art": "Monster",
+   "text": "Fatui-Plänklern"
+  },
+  "LieutenantsInsignia": {
+   "art": "Monster",
+   "text": "Fatui-Plänklern"
+  },
+  "TreasureHoarderInsignia": {
+   "art": "Monster",
+   "text": "Schatzräubern"
+  },
+  "SilverRavenInsignia": {
+   "art": "Monster",
+   "text": "Schatzräubern"
+  },
+  "GoldenRavenInsignia": {
+   "art": "Monster",
+   "text": "Schatzräubern"
+  },
+  "WhopperflowerNectar": {
+   "art": "Monster",
+   "text": "Vaniloquen"
+  },
+  "ShimmeringNectar": {
+   "art": "Monster",
+   "text": "Vaniloquen"
+  },
+  "EnergyNectar": {
+   "art": "Monster",
+   "text": "Vaniloquen"
+  },
+  "FragileBoneShard": {
+   "art": "Monster",
+   "text": "jungen Geo-Drachenechsen"
+  },
+  "SturdyBoneShard": {
+   "art": "Monster",
+   "text": "jungen Geo-Drachenechsen"
+  },
+  "FossilizedBoneShard": {
+   "art": "Monster",
+   "text": "jungen Geo-Drachenechsen"
+  },
+  "OldHandguard": {
+   "art": "Monster",
+   "text": "Nobushi"
+  },
+  "KageuchiHandguard": {
+   "art": "Monster",
+   "text": "Nobushi"
+  },
+  "FamedHandguard": {
+   "art": "Monster",
+   "text": "Nobushi"
+  },
+  "ChaosGear": {
+   "art": "Monster",
+   "text": "Ruinensoldaten"
+  },
+  "ChaosAxis": {
+   "art": "Monster",
+   "text": "Ruinensoldaten"
+  },
+  "ChaosOculus": {
+   "art": "Monster",
+   "text": "Ruinensoldaten"
+  },
+  "SpectralHusk": {
+   "art": "Monster",
+   "text": "Gespenstern"
+  },
+  "SpectralHeart": {
+   "art": "Monster",
+   "text": "Gespenstern"
+  },
+  "SpectralNucleus": {
+   "art": "Monster",
+   "text": "Gespenstern"
+  },
+  "ConcealedClaw": {
+   "art": "Monster",
+   "text": "Garmwölfen"
+  },
+  "ConcealedUnguis": {
+   "art": "Monster",
+   "text": "Garmwölfen"
+  },
+  "ConcealedTalon": {
+   "art": "Monster",
+   "text": "Garmwölfen"
+  },
+  "FungalSpores": {
+   "art": "Monster",
+   "text": "Pilzbestien"
+  },
+  "LuminescentPollen": {
+   "art": "Monster",
+   "text": "Pilzbestien"
+  },
+  "CrystallineCystDust": {
+   "art": "Monster",
+   "text": "Pilzbestien"
+  },
+  "FadedRedSatin": {
+   "art": "Monster",
+   "text": "Goldbrigaden"
+  },
+  "TrimmedRedSilk": {
+   "art": "Monster",
+   "text": "Goldbrigaden"
+  },
+  "RichRedBrocade": {
+   "art": "Monster",
+   "text": "Goldbrigaden"
+  },
+  "DesiccatedShell": {
+   "art": "Monster",
+   "text": "Bestien heiliger Knochen"
+  },
+  "SturdyShell": {
+   "art": "Monster",
+   "text": "Bestien heiliger Knochen"
+  },
+  "MarkedShell": {
+   "art": "Monster",
+   "text": "Bestien heiliger Knochen"
+  },
+  "TransoceanicPearl": {
+   "art": "Monster",
+   "text": "Fontemer-Mutanten"
+  },
+  "TransoceanicChunk": {
+   "art": "Monster",
+   "text": "Fontemer-Mutanten"
+  },
+  "XenochromaticCrystal": {
+   "art": "Monster",
+   "text": "Fontemer-Mutanten"
+  },
+  "MeshingGear": {
+   "art": "Monster",
+   "text": "Uhrwerk-Mecha"
+  },
+  "MechanicalSpurGear": {
+   "art": "Monster",
+   "text": "Uhrwerk-Mecha"
+  },
+  "ArtificedDynamicGear": {
+   "art": "Monster",
+   "text": "Uhrwerk-Mecha"
+  },
+  "DropOfTaintedWater": {
+   "art": "Monster",
+   "text": "Okeanospuken"
+  },
+  "ScoopOfTaintedWater": {
+   "art": "Monster",
+   "text": "Okeanospuken"
+  },
+  "NewbornTaintedHydroPhantasm": {
+   "art": "Monster",
+   "text": "Okeanospuken"
+  },
+  "JuvenileFang": {
+   "art": "Monster",
+   "text": "Natlan-Sauriern"
+  },
+  "SeasonedFang": {
+   "art": "Monster",
+   "text": "Natlan-Sauriern"
+  },
+  "TyrantsFang": {
+   "art": "Monster",
+   "text": "Natlan-Sauriern"
+  },
+  "SentrysWoodenWhistle": {
+   "art": "Monster",
+   "text": "saurierförmigen Stammeskriegern"
+  },
+  "WarriorsMetalWhistle": {
+   "art": "Monster",
+   "text": "saurierförmigen Stammeskriegern"
+  },
+  "SaurianCrownedWarriorsGoldenWhistle": {
+   "art": "Monster",
+   "text": "saurierförmigen Stammeskriegern"
+  },
+  "RefractiveBud": {
+   "art": "Monster",
+   "text": "Abgrundimitatoren"
+  },
+  "BewilderingBroadleaf": {
+   "art": "Monster",
+   "text": "Abgrundimitatoren"
+  },
+  "IllusoryLeafcoil": {
+   "art": "Monster",
+   "text": "Abgrundimitatoren"
+  },
+  "ColdCrackedShellshard": {
+   "art": "Monster",
+   "text": "Brennkammer-Bergmardern"
+  },
+  "WarmBackShell": {
+   "art": "Monster",
+   "text": "Brennkammer-Bergmardern"
+  },
+  "BlazingPrismshell": {
+   "art": "Monster",
+   "text": "Brennkammer-Bergmardern"
+  },
+  "BrokenDriveShaft": {
+   "art": "Monster",
+   "text": "Patrouillenbooten"
+  },
+  "ReinforcedDriveShaft": {
+   "art": "Monster",
+   "text": "Patrouillenbooten"
+  },
+  "PrecisionDriveShaft": {
+   "art": "Monster",
+   "text": "Patrouillenbooten"
+  },
+  "TatteredWarrant": {
+   "art": "Monster",
+   "text": "Fatui-Oprichniki"
+  },
+  "ImmaculateWarrant": {
+   "art": "Monster",
+   "text": "Fatui-Oprichniki"
+  },
+  "FrostEtchedWarrant": {
+   "art": "Monster",
+   "text": "Fatui-Oprichniki"
+  },
+  "LightlessBone": {
+   "art": "Monster",
+   "text": "Glimmerbestien"
+  },
+  "GlowingRemains": {
+   "art": "Monster",
+   "text": "Glimmerbestien"
+  },
+  "RadiantExoskeleton": {
+   "art": "Monster",
+   "text": "Glimmerbestien"
+  },
+  "MistshroudManifestation": {
+   "art": "Monster",
+   "text": "Wilde Jagd im Ödland"
+  },
+  "MistshroudPlate": {
+   "art": "Monster",
+   "text": "Wilde Jagd im Ödland"
+  },
+  "MistshroudHelmet": {
+   "art": "Monster",
+   "text": "Wilde Jagd im Ödland"
+  },
+  "FracturedEyeOfTheDeepShadow": {
+   "art": "Monster",
+   "text": "Angler der verborgenen Tiefen"
+  },
+  "AberrantCoreOfTheDeepShadow": {
+   "art": "Monster",
+   "text": "Angler der verborgenen Tiefen"
+  },
+  "HookedBeakOfTheDeepShadow": {
+   "art": "Monster",
+   "text": "Angler der verborgenen Tiefen"
+  },
+  "EtherealGlimmershard": {
+   "art": "Monster",
+   "text": "Feen des kristallinen Leibs"
+  },
+  "EtherealCrystal": {
+   "art": "Monster",
+   "text": "Feen des kristallinen Leibs"
+  },
+  "EtherealCrystalscaleStone": {
+   "art": "Monster",
+   "text": "Feen des kristallinen Leibs"
+  },
+  "LightningPrism": {
+   "art": "Bossmonster",
+   "text": "Elektro-Hypostase"
+  },
+  "DvalinsPlume": {
+   "art": "Gebietssäuberung",
+   "text": "Furchterregender Sturmschrecken"
+  },
+  "DvalinsClaw": {
+   "art": "Gebietssäuberung",
+   "text": "Furchterregender Sturmschrecken"
+  },
+  "DvalinsSigh": {
+   "art": "Gebietssäuberung",
+   "text": "Furchterregender Sturmschrecken"
+  },
+  "TailOfBoreas": {
+   "art": "Gebietssäuberung",
+   "text": "Großer Wolfskönig des Nordens, Herr von Wolfenlauf"
+  },
+  "RingOfBoreas": {
+   "art": "Gebietssäuberung",
+   "text": "Großer Wolfskönig des Nordens, Herr von Wolfenlauf"
+  },
+  "SpiritLocketOfBoreas": {
+   "art": "Gebietssäuberung",
+   "text": "Großer Wolfskönig des Nordens, Herr von Wolfenlauf"
+  },
+  "HoarfrostCore": {
+   "art": "Bossmonster",
+   "text": "Fluxeisbaum"
+  },
+  "EverflameSeed": {
+   "art": "Bossmonster",
+   "text": "Fluxfeuerbaum"
+  },
+  "CleansingHeart": {
+   "art": "Bossmonster",
+   "text": "Okeanide"
+  },
+  "TuskOfMonocerosCaeli": {
+   "art": "Gebietssäuberung",
+   "text": "„Der Graf“"
+  },
+  "ShardOfAFoulLegacy": {
+   "art": "Gebietssäuberung",
+   "text": "„Der Graf“"
+  },
+  "ShadowOfTheWarrior": {
+   "art": "Gebietssäuberung",
+   "text": "„Der Graf“"
+  },
+  "JuvenileJade": {
+   "art": "Bossmonster",
+   "text": "Alte Geo-Drachenechse"
+  },
+  "DragonLordsCrown": {
+   "art": "Gebietssäuberung",
+   "text": "Azhdaha"
+  },
+  "BloodjadeBranch": {
+   "art": "Gebietssäuberung",
+   "text": "Azhdaha"
+  },
+  "GildedScale": {
+   "art": "Gebietssäuberung",
+   "text": "Azhdaha"
+  },
+  "DreamSolvent": {
+   "art": "Gebietssäuberung",
+   "text": "alle Wochenbosse"
+  },
+  "PerpetualHeart": {
+   "art": "Bossmonster",
+   "text": "Anordnung immerwährender Vorrichtungen"
+  },
+  "MoltenMoment": {
+   "art": "Gebietssäuberung",
+   "text": "La Signora"
+  },
+  "HellfireButterfly": {
+   "art": "Gebietssäuberung",
+   "text": "La Signora"
+  },
+  "AshenHeart": {
+   "art": "Gebietssäuberung",
+   "text": "La Signora"
+  },
+  "StormBeads": {
+   "art": "Bossmonster",
+   "text": "Verkörperung des Donners"
+  },
+  "DragonheirsFalseFin": {
+   "art": "Bossmonster",
+   "text": "Tiefsee-Drachenechse – Eisbeißer"
+  },
+  "MudraOfTheMaleficGeneral": {
+   "art": "Gebietssäuberung",
+   "text": "Magatsu Mitake Narukami no Mikoto"
+  },
+  "TearsOfTheCalamitousGod": {
+   "art": "Gebietssäuberung",
+   "text": "Magatsu Mitake Narukami no Mikoto"
+  },
+  "TheMeaningOfAeons": {
+   "art": "Gebietssäuberung",
+   "text": "Magatsu Mitake Narukami no Mikoto"
+  },
+  "RunicFang": {
+   "art": "Bossmonster",
+   "text": "Ruinenschlange"
+  },
+  "PerpetualCaliber": {
+   "art": "Bossmonster",
+   "text": "Omendrache"
+  },
+  "LightGuidingTetrahedron": {
+   "art": "Bossmonster",
+   "text": "Algorithmus der semi-inkonstanten Matrix des Observierer-Netzwerks"
+  },
+  "QuelledCreeper": {
+   "art": "Bossmonster",
+   "text": "Dendro-Hypostase"
+  },
+  "PuppetStrings": {
+   "art": "Gebietssäuberung",
+   "text": "„Shouki no Kami“"
+  },
+  "MirrorOfMushin": {
+   "art": "Gebietssäuberung",
+   "text": "„Shouki no Kami“"
+  },
+  "DakasBell": {
+   "art": "Gebietssäuberung",
+   "text": "„Shouki no Kami“"
+  },
+  "ArtificedSpareClockworkComponentCoppelia": {
+   "art": "Bossmonster",
+   "text": "Eiswind-Suite"
+  },
+  "FontemerUnihorn": {
+   "art": "Bossmonster",
+   "text": "Millenniums-Perlenseepferd"
+  },
+  "LightlessSilkString": {
+   "art": "Gebietssäuberung",
+   "text": "Sternenverschlingender Narwal"
+  },
+  "LightlessEyeOfTheMaelstrom": {
+   "art": "Gebietssäuberung",
+   "text": "Sternenverschlingender Narwal"
+  },
+  "LightlessMass": {
+   "art": "Gebietssäuberung",
+   "text": "Sternenverschlingender Narwal"
+  },
+  "WaterThatFailedToTranscend": {
+   "art": "Bossmonster",
+   "text": "Hydro-Imitator"
+  },
+  "FadingCandle": {
+   "art": "Gebietssäuberung",
+   "text": "„Arlecchino“"
+  },
+  "SilkenFeather": {
+   "art": "Gebietssäuberung",
+   "text": "„Arlecchino“"
+  },
+  "DenialAndJudgment": {
+   "art": "Gebietssäuberung",
+   "text": "„Arlecchino“"
+  },
+  "EnsnaringGaze": {
+   "art": "Bossmonster",
+   "text": "Tiefenpflanze – Typ 1"
+  },
+  "ErodedHorn": {
+   "art": "Gebietssäuberung",
+   "text": "Herr des erodierten Urfeuers"
+  },
+  "ErodedSunfire": {
+   "art": "Gebietssäuberung",
+   "text": "Herr des erodierten Urfeuers"
+  },
+  "ErodedScaleFeather": {
+   "art": "Gebietssäuberung",
+   "text": "Herr des erodierten Urfeuers"
+  },
+  "SparklessStatueCore": {
+   "art": "Bossmonster",
+   "text": "Lavadrachengestalt"
+  },
+  "AscendedSampleKnight": {
+   "art": "Gebietssäuberung",
+   "text": "alle Wochenbosse"
+  },
+  "AscendedSampleRook": {
+   "art": "Gebietssäuberung",
+   "text": "alle Wochenbosse"
+  },
+  "AscendedSampleQueen": {
+   "art": "Gebietssäuberung",
+   "text": "alle Wochenbosse"
+  },
+  "SecretSourceAirflowAccumulator": {
+   "art": "Bossmonster",
+   "text": "Geheimquellen-Automaton – Aufseher"
+  },
+  "PrecisionKuuvahkiStampingDie": {
+   "art": "Bossmonster",
+   "text": "Prügelente"
+  },
+  "LightbearingScaleFeather": {
+   "art": "Bossmonster",
+   "text": "Glimmermondfalter"
+  },
+  "RadiantAntler": {
+   "art": "Bossmonster",
+   "text": "Himmelswächter der Frostnacht"
+  },
+  "MaskOfTheVirtuousDoctor": {
+   "art": "Gebietssäuberung",
+   "text": "Il Dottore"
+  },
+  "MadmansRestraint": {
+   "art": "Gebietssäuberung",
+   "text": "Il Dottore"
+  },
+  "ElixirOfTheHeretic": {
+   "art": "Gebietssäuberung",
+   "text": "Il Dottore"
+  },
+  "RemnantOfTheDreadwing": {
+   "art": "Bossmonster",
+   "text": "Herr der verborgenen Tiefen – Flüsterer der Albträume"
+  },
+  "PlumeOfTheFallenWatcher": {
+   "art": "Bossmonster",
+   "text": "Wächter – Der Gestürzte"
+  },
+  "CounterfeitResin": {
+   "art": "Gebietssäuberung",
+   "text": "Il Dottore"
+  },
+  "TwistedWitheredBranch": {
+   "art": "Gebietssäuberung",
+   "text": "Il Dottore"
+  },
+  "ProfanedSprout": {
+   "art": "Gebietssäuberung",
+   "text": "Il Dottore"
+  },
+  "VagabondsCrackedArmor": {
+   "art": "Bossmonster",
+   "text": "Wandernde Wächterklinge im Schnee"
+  },
+  "TileOfDecarabiansTower": {
+   "art": "Domäne",
+   "text": "Stadt des glänzenden Wassers (Mo/Do, So)"
+  },
+  "DebrisOfDecarabiansCity": {
+   "art": "Domäne",
+   "text": "Stadt des glänzenden Wassers (Mo/Do, So)"
+  },
+  "FragmentOfDecarabiansEpic": {
+   "art": "Domäne",
+   "text": "Stadt des glänzenden Wassers (Mo/Do, So)"
+  },
+  "ScatteredPieceOfDecarabiansDream": {
+   "art": "Domäne",
+   "text": "Stadt des glänzenden Wassers (Mo/Do, So)"
+  },
+  "BorealWolfsMilkTooth": {
+   "art": "Domäne",
+   "text": "Überflutetes Tal (Di/Fr, So)"
+  },
+  "BorealWolfsCrackedTooth": {
+   "art": "Domäne",
+   "text": "Überflutetes Tal (Di/Fr, So)"
+  },
+  "BorealWolfsBrokenFang": {
+   "art": "Domäne",
+   "text": "Überflutetes Tal (Di/Fr, So)"
+  },
+  "BorealWolfsNostalgia": {
+   "art": "Domäne",
+   "text": "Überflutetes Tal (Di/Fr, So)"
+  },
+  "FettersOfTheDandelionGladiator": {
+   "art": "Domäne",
+   "text": "Verdurstete Stadt (Mi/Sa, So)"
+  },
+  "ChainsOfTheDandelionGladiator": {
+   "art": "Domäne",
+   "text": "Verdurstete Stadt (Mi/Sa, So)"
+  },
+  "ShacklesOfTheDandelionGladiator": {
+   "art": "Domäne",
+   "text": "Verdurstete Stadt (Mi/Sa, So)"
+  },
+  "DreamOfTheDandelionGladiator": {
+   "art": "Domäne",
+   "text": "Verdurstete Stadt (Mi/Sa, So)"
+  },
+  "LuminousSandsFromGuyun": {
+   "art": "Domäne",
+   "text": "Altar der Gewitterwolken (Mo/Do, So)"
+  },
+  "LustrousStoneFromGuyun": {
+   "art": "Domäne",
+   "text": "Altar der Gewitterwolken (Mo/Do, So)"
+  },
+  "RelicFromGuyun": {
+   "art": "Domäne",
+   "text": "Altar der Gewitterwolken (Mo/Do, So)"
+  },
+  "DivineBodyFromGuyun": {
+   "art": "Domäne",
+   "text": "Altar der Gewitterwolken (Mo/Do, So)"
+  },
+  "MistVeiledLeadElixir": {
+   "art": "Domäne",
+   "text": "Verfallene Stadt des Donnerklangs (Di/Fr, So)"
+  },
+  "MistVeiledMercuryElixir": {
+   "art": "Domäne",
+   "text": "Verfallene Stadt des Donnerklangs (Di/Fr, So)"
+  },
+  "MistVeiledGoldElixir": {
+   "art": "Domäne",
+   "text": "Verfallene Stadt des Donnerklangs (Di/Fr, So)"
+  },
+  "MistVeiledPrimoElixir": {
+   "art": "Domäne",
+   "text": "Verfallene Stadt des Donnerklangs (Di/Fr, So)"
+  },
+  "GrainOfAerosiderite": {
+   "art": "Domäne",
+   "text": "Prüfungsplatz des alten Donners (Mi/Sa, So)"
+  },
+  "PieceOfAerosiderite": {
+   "art": "Domäne",
+   "text": "Prüfungsplatz des alten Donners (Mi/Sa, So)"
+  },
+  "BitOfAerosiderite": {
+   "art": "Domäne",
+   "text": "Prüfungsplatz des alten Donners (Mi/Sa, So)"
+  },
+  "ChunkOfAerosiderite": {
+   "art": "Domäne",
+   "text": "Prüfungsplatz des alten Donners (Mi/Sa, So)"
+  },
+  "CoralBranchOfADistantSea": {
+   "art": "Domäne",
+   "text": "Spuren aus der Tiefe (Mo/Do, So)"
+  },
+  "JeweledBranchOfADistantSea": {
+   "art": "Domäne",
+   "text": "Spuren aus der Tiefe (Mo/Do, So)"
+  },
+  "JadeBranchOfADistantSea": {
+   "art": "Domäne",
+   "text": "Spuren aus der Tiefe (Mo/Do, So)"
+  },
+  "GoldenBranchOfADistantSea": {
+   "art": "Domäne",
+   "text": "Spuren aus der Tiefe (Mo/Do, So)"
+  },
+  "MaskOfTheWickedLieutenant": {
+   "art": "Domäne",
+   "text": "Treibsand-Grab (Mi/Sa, So)"
+  },
+  "MaskOfTheTigersBite": {
+   "art": "Domäne",
+   "text": "Treibsand-Grab (Mi/Sa, So)"
+  },
+  "MaskOfTheOneHorned": {
+   "art": "Domäne",
+   "text": "Treibsand-Grab (Mi/Sa, So)"
+  },
+  "MaskOfTheKijin": {
+   "art": "Domäne",
+   "text": "Treibsand-Grab (Mi/Sa, So)"
+  },
+  "DrossOfPureSacredDewdrop": {
+   "art": "Domäne",
+   "text": "Handwerkskunst (Di/Fr, So)"
+  },
+  "SublimationOfPureSacredDewdrop": {
+   "art": "Domäne",
+   "text": "Handwerkskunst (Di/Fr, So)"
+  },
+  "SpringOfPureSacredDewdrop": {
+   "art": "Domäne",
+   "text": "Handwerkskunst (Di/Fr, So)"
+  },
+  "EssenceOfPureSacredDewdrop": {
+   "art": "Domäne",
+   "text": "Handwerkskunst (Di/Fr, So)"
+  },
+  "DeliriousDecadenceOfTheSacredLord": {
+   "art": "Domäne",
+   "text": "Beobachtung des Vergangenen (Di/Fr, So)"
+  },
+  "DeliriousDesolationOfTheSacredLord": {
+   "art": "Domäne",
+   "text": "Beobachtung des Vergangenen (Di/Fr, So)"
+  },
+  "DeliriousDemeanorOfTheSacredLord": {
+   "art": "Domäne",
+   "text": "Beobachtung des Vergangenen (Di/Fr, So)"
+  },
+  "DeliriousDivinityOfTheSacredLord": {
+   "art": "Domäne",
+   "text": "Beobachtung des Vergangenen (Di/Fr, So)"
+  },
+  "EmberOfLongNightFlint": {
+   "art": "Domäne",
+   "text": "Gesungene Gebete (Di/Fr, So)"
+  },
+  "AfterglowOfLongNightFlint": {
+   "art": "Domäne",
+   "text": "Gesungene Gebete (Di/Fr, So)"
+  },
+  "FlareOfLongNightFlint": {
+   "art": "Domäne",
+   "text": "Gesungene Gebete (Di/Fr, So)"
+  },
+  "BlazeOfLongNightFlint": {
+   "art": "Domäne",
+   "text": "Gesungene Gebete (Di/Fr, So)"
+  },
+  "SunderedGloryOfTheFarNorthScions": {
+   "art": "Domäne",
+   "text": "Mondopfer (Mi/Sa, So)"
+  },
+  "UnyieldingDelusionOfTheFarNorthScions": {
+   "art": "Domäne",
+   "text": "Mondopfer (Mi/Sa, So)"
+  },
+  "OblationOfTheFarNorthScions": {
+   "art": "Domäne",
+   "text": "Mondopfer (Mi/Sa, So)"
+  },
+  "AureateRadianceOfTheFarNorthScions": {
+   "art": "Domäne",
+   "text": "Mondopfer (Mi/Sa, So)"
+  },
+  "MysticEnhancementOre": {
+   "art": "Sonstiges",
+   "text": "Beim Schmieden zu erhalten"
+  },
+  "FrostlampFlower": {
+   "art": "Sammelitem",
+   "text": "Nod-Krai – Auf dem Friedhof der letzten Nacht"
+  },
+  "Wolfhook": {
+   "art": "Sammelitem",
+   "text": "Mondstadt – In Wolfenlauf"
+  },
+  "PseudoStamens": {
+   "art": "Bossmonster",
+   "text": "Setekh Wenut"
+  },
+  "TeachingsOfBallad": {
+   "art": "Domäne",
+   "text": "Reich des Schlafs (Mi/Sa, So)"
+  },
+  "GuideToBallad": {
+   "art": "Domäne",
+   "text": "Reich des Schlafs (Mi/Sa, So)"
+  },
+  "PhilosophiesOfBallad": {
+   "art": "Domäne",
+   "text": "Reich des Schlafs (Mi/Sa, So)"
+  },
+  "SmallLampGrass": {
+   "art": "Sammelitem",
+   "text": "Mondstadt – In Wolfenlauf"
+  },
+  "DandelionSeed": {
+   "art": "Sammelitem",
+   "text": "Mondstadt – Am Tor zu Mondstadt"
+  },
+  "CrystallineBloom": {
+   "art": "Bossmonster",
+   "text": "Kryo-Hypostase"
+  },
+  "TeachingsOfResistance": {
+   "art": "Domäne",
+   "text": "Abgrund voller Eis (Di/Fr, So)"
+  },
+  "GuideToResistance": {
+   "art": "Domäne",
+   "text": "Abgrund voller Eis (Di/Fr, So)"
+  },
+  "PhilosophiesOfResistance": {
+   "art": "Domäne",
+   "text": "Abgrund voller Eis (Di/Fr, So)"
+  },
+  "MarkOfTheBindingBlessing": {
+   "art": "Bossmonster",
+   "text": "Goldflammen-Qucusauriertyrann"
+  },
+  "TeachingsOfKindling": {
+   "art": "Domäne",
+   "text": "Illusion (Di/Fr, So)"
+  },
+  "GuideToKindling": {
+   "art": "Domäne",
+   "text": "Illusion (Di/Fr, So)"
+  },
+  "PhilosophiesOfKindling": {
+   "art": "Domäne",
+   "text": "Illusion (Di/Fr, So)"
+  },
+  "SeaGanoderma": {
+   "art": "Sammelitem",
+   "text": "Inazuma – An Gewässern in Inazuma"
+  },
+  "MarionetteCore": {
+   "art": "Bossmonster",
+   "text": "Maguu Kenki"
+  },
+  "PhilanemoMushroom": {
+   "art": "Sammelitem",
+   "text": "Mondstadt – Unter der Traufe von Häusern"
+  },
+  "Onikabuto": {
+   "art": "Sammelitem",
+   "text": "Inazuma – Auf Narukami"
+  },
+  "TeachingsOfTransience": {
+   "art": "Domäne",
+   "text": "Violettes Reich (Mo/Do, So)"
+  },
+  "GuideToTransience": {
+   "art": "Domäne",
+   "text": "Violettes Reich (Mo/Do, So)"
+  },
+  "PhilosophiesOfTransience": {
+   "art": "Domäne",
+   "text": "Violettes Reich (Mo/Do, So)"
+  },
+  "NakuWeed": {
+   "art": "Sammelitem",
+   "text": "Inazuma – In Tatarasuna"
+  },
+  "SangoPearl": {
+   "art": "Sammelitem",
+   "text": "Inazuma – Auf Watatsumi"
+  },
+  "DewOfRepudiation": {
+   "art": "Bossmonster",
+   "text": "Hydro-Hypostase"
+  },
+  "RiftbornRegalia": {
+   "art": "Bossmonster",
+   "text": "Goldener Garmfürst"
+  },
+  "PrimordialGreenbloom": {
+   "art": "Gebietssäuberung",
+   "text": "Beschützer von Apeps Oase"
+  },
+  "TourbillonDevice": {
+   "art": "Bossmonster",
+   "text": "Experimenteller Feldgenerator"
+  },
+  "ClearwaterJade": {
+   "art": "Sammelitem",
+   "text": "Liyue – In der freien Natur"
+  },
+  "GoldInscribedSecretSourceCore": {
+   "art": "Bossmonster",
+   "text": "Geheimquellen-Automaton – Konfigurationsgerät"
+  },
+  "Flockingweed": {
+   "art": "Sammelitem",
+   "text": "Snezhnaya – Auf dem Gipfel des Kältetods"
+  },
+  "SeveredTailOfTheSkyRoamer": {
+   "art": "Bossmonster",
+   "text": "Chimärischer Flügellöwe"
+  },
+  "ChimericCore": {
+   "art": "Monster",
+   "text": "aberranten chimärischen Monstern"
+  },
+  "SymbioticChimericNucleus": {
+   "art": "Monster",
+   "text": "aberranten chimärischen Monstern"
+  },
+  "PrimeChimericNexus": {
+   "art": "Monster",
+   "text": "aberranten chimärischen Monstern"
+  },
+  "TeachingsOfFortitude": {
+   "art": "Domäne",
+   "text": "Eremitage (Di/Fr, So)"
+  },
+  "GuideToFortitude": {
+   "art": "Domäne",
+   "text": "Eremitage (Di/Fr, So)"
+  },
+  "PhilosophiesOfFortitude": {
+   "art": "Domäne",
+   "text": "Eremitage (Di/Fr, So)"
+  },
+  "RomaritimeFlower": {
+   "art": "Sammelitem",
+   "text": "Fontaine – Auf der Salacia-Ebene"
+  },
+  "WorldspanFern": {
+   "art": "Gebietssäuberung",
+   "text": "Beschützer von Apeps Oase"
+  },
+  "ArtificedSpareClockworkComponentCoppelius": {
+   "art": "Bossmonster",
+   "text": "Eiswind-Suite"
+  },
+  "RainbowRose": {
+   "art": "Sammelitem",
+   "text": "Fontaine – Im Bezirk Béryl"
+  },
+  "EmperorsResolution": {
+   "art": "Bossmonster",
+   "text": "Kaiser von Feuer und Eisen"
+  },
+  "TeachingsOfEquity": {
+   "art": "Domäne",
+   "text": "Reimender Rhythmus (Mo/Do, So)"
+  },
+  "GuideToEquity": {
+   "art": "Domäne",
+   "text": "Reimender Rhythmus (Mo/Do, So)"
+  },
+  "PhilosophiesOfEquity": {
+   "art": "Domäne",
+   "text": "Reimender Rhythmus (Mo/Do, So)"
+  },
+  "Valberry": {
+   "art": "Sammelitem",
+   "text": "Mondstadt – Auf den Windblickbergen"
+  },
+  "Cecilia": {
+   "art": "Sammelitem",
+   "text": "Mondstadt – An der Sterngreifklippe"
+  },
+  "HurricaneSeed": {
+   "art": "Bossmonster",
+   "text": "Anemo-Hypostase"
+  },
+  "MourningFlower": {
+   "art": "Sammelitem",
+   "text": "Sumeru – In der Wüste Sumerus"
+  },
+  "CorLapis": {
+   "art": "Sammelitem",
+   "text": "Liyue – Am unteren Ende von Klippen bei Liyue"
+  },
+  "BasaltPillar": {
+   "art": "Bossmonster",
+   "text": "Geo-Hypostase"
+  },
+  "Kristallfold": {
+   "art": "Sammelitem",
+   "text": "Snezhnaya – In der Innenstadt von Novokitezhgrad"
+  },
+  "ShatteredStabilityAnchor": {
+   "art": "Bossmonster",
+   "text": "Wellenbinder"
+  },
+  "TeachingsOfCharity": {
+   "art": "Domäne",
+   "text": "Kontemplation (Mo/Do, So)"
+  },
+  "GuideToCharity": {
+   "art": "Domäne",
+   "text": "Kontemplation (Mo/Do, So)"
+  },
+  "PhilosophiesOfCharity": {
+   "art": "Domäne",
+   "text": "Kontemplation (Mo/Do, So)"
+  },
+  "CyclicMilitaryKuuvahkiCore": {
+   "art": "Bossmonster",
+   "text": "Superschwerer Landkreuzer – Mobile Kampffestung"
+  },
+  "SprayfeatherGill": {
+   "art": "Sammelitem",
+   "text": "Natlan – Im Toyac-Quellgebiet"
+  },
+  "SandGreasePupa": {
+   "art": "Sammelitem",
+   "text": "Sumeru – In der Wüste Sumerus"
+  },
+  "PrismaticSeveredTail": {
+   "art": "Bossmonster",
+   "text": "Glimmermondgecko"
+  },
+  "FairyWormwood": {
+   "art": "Sammelitem",
+   "text": "Snezhnaya – In der Teplo-Oase"
+  },
+  "EffulgentIllusionsCrown": {
+   "art": "Gebietssäuberung",
+   "text": "Matrix Ewig Transzendenter Algorithmen"
+  },
+  "Scarab": {
+   "art": "Sammelitem",
+   "text": "Sumeru – In Ruinen der Wüsten Sumerus"
+  },
+  "ThunderclapFruitcore": {
+   "art": "Bossmonster",
+   "text": "Fluxblitzbaum"
+  },
+  "WindwheelAster": {
+   "art": "Sammelitem",
+   "text": "Mondstadt – In der Nähe der Statue der Sieben auf dem Windstieg"
+  },
+  "RukkhashavaMushrooms": {
+   "art": "Sammelitem",
+   "text": "Sumeru – Im Ashavan-Reich"
+  },
+  "MajesticHookedBeak": {
+   "art": "Bossmonster",
+   "text": "Gefiederte Pilzbestie"
+  },
+  "NilotpalaLotus": {
+   "art": "Sammelitem",
+   "text": "Sumeru – In Gewässern von Sumeru"
+  },
+  "SpringOfTheFirstDewdrop": {
+   "art": "Sammelitem",
+   "text": "Fontaine – Unter Wasser im Bezirk Morte"
+  },
+  "DamagedFlint": {
+   "art": "Bossmonster",
+   "text": "Chimärische Seesternbestie"
+  },
+  "Dracolite": {
+   "art": "Sammelitem",
+   "text": "Natlan – Bei Atocpan"
+  },
+  "FluorescentFungus": {
+   "art": "Sammelitem",
+   "text": "Inazuma – Auf der Insel Tsurumi"
+  },
+  "SmolderingPearl": {
+   "art": "Bossmonster",
+   "text": "Pyro-Hypostase"
+  },
+  "CloudseamScale": {
+   "art": "Bossmonster",
+   "text": "Ausgestiegene Suanni"
+  },
+  "FrostfairyFlower": {
+   "art": "Sammelitem",
+   "text": "Snezhnaya – In der Nähe von Snezhnograd"
+  },
+  "UnscorchedBlossomBranch": {
+   "art": "Bossmonster",
+   "text": "Unzerstörbares Werk"
+  },
+  "QuenepaBerry": {
+   "art": "Sammelitem",
+   "text": "Natlan – Auf dem Coatepec-Berg"
+  },
+  "TalismanOfTheEnigmaticLand": {
+   "art": "Bossmonster",
+   "text": "Wandernde eremitische Seelensprecherin"
+  },
+  "EvergloomRing": {
+   "art": "Bossmonster",
+   "text": "Lasterhafter Täufer"
+  },
+  "Lumitoile": {
+   "art": "Sammelitem",
+   "text": "Fontaine – Im Bezirk Liffey"
+  },
+  "Everamber": {
+   "art": "Gebietssäuberung",
+   "text": "Beschützer von Apeps Oase"
+  },
+  "OverripeFlamegranate": {
+   "art": "Bossmonster",
+   "text": "Gefräßiger Yumkasaurier-Bergkönig"
+  },
+  "WitheringPurpurbloom": {
+   "art": "Sammelitem",
+   "text": "Natlan – In Ochkanatlan in Natlan"
+  },
+  "FragmentOfAGoldenMelody": {
+   "art": "Bossmonster",
+   "text": "Golem-Anführer"
+  },
+  "Trishiraite": {
+   "art": "Sammelitem",
+   "text": "Sumeru – In der Wüste Sumerus"
+  },
+  "CrystalMarrow": {
+   "art": "Sammelitem",
+   "text": "Inazuma – Auf Yashiori"
+  },
+  "BrilliantChrysanthemum": {
+   "art": "Sammelitem",
+   "text": "Natlan – Auf dem Huitztli-Hügel"
+  },
+  "SaurianClawSucculent": {
+   "art": "Sammelitem",
+   "text": "Natlan – Bei den Schwefelkristall-Adern"
+  },
+  "NightWindsMysticConsideration": {
+   "art": "Domäne",
+   "text": "Messung des Verblichenen (Mi/Sa, So)"
+  },
+  "NightWindsMysticPremonition": {
+   "art": "Domäne",
+   "text": "Messung des Verblichenen (Mi/Sa, So)"
+  },
+  "NightWindsMysticAugury": {
+   "art": "Domäne",
+   "text": "Messung des Verblichenen (Mi/Sa, So)"
+  },
+  "NightWindsMysticRevelation": {
+   "art": "Domäne",
+   "text": "Messung des Verblichenen (Mi/Sa, So)"
+  },
+  "FeatheryFin": {
+   "art": "Monster",
+   "text": "Xuanwen-Bestien"
+  },
+  "LunarFin": {
+   "art": "Monster",
+   "text": "Xuanwen-Bestien"
+  },
+  "ChasmlightFin": {
+   "art": "Monster",
+   "text": "Xuanwen-Bestien"
+  },
+  "BlazingSacrificialHeartsTerror": {
+   "art": "Domäne",
+   "text": "Zeugnis des Verstorbenen (Mo/Do, So)"
+  },
+  "BlazingSacrificialHeartsHesitance": {
+   "art": "Domäne",
+   "text": "Zeugnis des Verstorbenen (Mo/Do, So)"
+  },
+  "BlazingSacrificialHeartsResolve": {
+   "art": "Domäne",
+   "text": "Zeugnis des Verstorbenen (Mo/Do, So)"
+  },
+  "BlazingSacrificialHeartsSplendor": {
+   "art": "Domäne",
+   "text": "Zeugnis des Verstorbenen (Mo/Do, So)"
+  },
+  "SnowbornHeartshard": {
+   "art": "Monster",
+   "text": "sinnlosen Eisgeborenen"
+  },
+  "SnowbornMirrorheart": {
+   "art": "Monster",
+   "text": "sinnlosen Eisgeborenen"
+  },
+  "SnowbornHeartOfIgnorance": {
+   "art": "Monster",
+   "text": "sinnlosen Eisgeborenen"
+  },
+  "DismalPrism": {
+   "art": "Monster",
+   "text": "Jungfrauen aus Snezhnaya von den Fatui"
+  },
+  "CrystalPrism": {
+   "art": "Monster",
+   "text": "Jungfrauen aus Snezhnaya von den Fatui"
+  },
+  "PolarizingPrism": {
+   "art": "Monster",
+   "text": "Jungfrauen aus Snezhnaya von den Fatui"
+  },
+  "ShardOfAShatteredWill": {
+   "art": "Monster",
+   "text": "Wayob-Verkörperungen"
+  },
+  "LocusOfAClearWill": {
+   "art": "Monster",
+   "text": "Wayob-Verkörperungen"
+  },
+  "SigilOfAStridingWill": {
+   "art": "Monster",
+   "text": "Wayob-Verkörperungen"
+  },
+  "MeasuredPourOfTheCellaredSpiritualNectar": {
+   "art": "Domäne",
+   "text": "Kettengleis (Di/Fr, So)"
+  },
+  "IntoxicationOfTheCellaredSpiritualNectar": {
+   "art": "Domäne",
+   "text": "Kettengleis (Di/Fr, So)"
+  },
+  "ExhilarationOfTheCellaredSpiritualNectar": {
+   "art": "Domäne",
+   "text": "Kettengleis (Di/Fr, So)"
+  },
+  "RevelryOfTheCellaredSpiritualNectar": {
+   "art": "Domäne",
+   "text": "Kettengleis (Di/Fr, So)"
+  },
+  "HollowRootOfLife": {
+   "art": "Monster",
+   "text": "Wildnis-Leschi"
+  },
+  "SproutNodeOfLife": {
+   "art": "Monster",
+   "text": "Wildnis-Leschi"
+  },
+  "CoiledCoreOfLife": {
+   "art": "Monster",
+   "text": "Wildnis-Leschi"
+  },
+  "TheFrostEmperorsRevival": {
+   "art": "Domäne",
+   "text": "Zerbrochener Stahl (Mi/Sa, So)"
+  },
+  "TheFrostEmperorsCeremony": {
+   "art": "Domäne",
+   "text": "Zerbrochener Stahl (Mi/Sa, So)"
+  },
+  "TheFrostEmperorsLament": {
+   "art": "Domäne",
+   "text": "Zerbrochener Stahl (Mi/Sa, So)"
+  },
+  "TheFrostEmperorsFarewell": {
+   "art": "Domäne",
+   "text": "Zerbrochener Stahl (Mi/Sa, So)"
+  },
+  "AccretedFragment": {
+   "art": "Monster",
+   "text": "Volkodlak-Raufbolden"
+  },
+  "AccretedMass": {
+   "art": "Monster",
+   "text": "Volkodlak-Raufbolden"
+  },
+  "AccretedGrowth": {
+   "art": "Monster",
+   "text": "Volkodlak-Raufbolden"
+  },
+  "EchoOfScorchingMight": {
+   "art": "Domäne",
+   "text": "Anleitendes Karma (Mi/Sa, So)"
+  },
+  "RemnantGlowOfScorchingMight": {
+   "art": "Domäne",
+   "text": "Anleitendes Karma (Mi/Sa, So)"
+  },
+  "DreamOfScorchingMight": {
+   "art": "Domäne",
+   "text": "Anleitendes Karma (Mi/Sa, So)"
+  },
+  "OldenDaysOfScorchingMight": {
+   "art": "Domäne",
+   "text": "Anleitendes Karma (Mi/Sa, So)"
+  },
+  "InactivatedFungalNucleus": {
+   "art": "Monster",
+   "text": "Pilzbestien im aktivierten Modus"
+  },
+  "DormantFungalNucleus": {
+   "art": "Monster",
+   "text": "Pilzbestien im aktivierten Modus"
+  },
+  "RobustFungalNucleus": {
+   "art": "Monster",
+   "text": "Pilzbestien im aktivierten Modus"
+  },
+  "CopperTalismanOfTheForestDew": {
+   "art": "Domäne",
+   "text": "Trübe Wolken (Mo/Do, So)"
+  },
+  "IronTalismanOfTheForestDew": {
+   "art": "Domäne",
+   "text": "Trübe Wolken (Mo/Do, So)"
+  },
+  "SilverTalismanOfTheForestDew": {
+   "art": "Domäne",
+   "text": "Trübe Wolken (Mo/Do, So)"
+  },
+  "GoldenTalismanOfTheForestDew": {
+   "art": "Domäne",
+   "text": "Trübe Wolken (Mo/Do, So)"
+  },
+  "DamagedPrism": {
+   "art": "Monster",
+   "text": "Urkonstrukten"
+  },
+  "TurbidPrism": {
+   "art": "Monster",
+   "text": "Urkonstrukten"
+  },
+  "RadiantPrism": {
+   "art": "Monster",
+   "text": "Urkonstrukten"
+  },
+  "RiseOfThePaleStarArmy": {
+   "art": "Domäne",
+   "text": "Schmiedeeisen (Mo/Do, So)"
+  },
+  "MusterOfThePaleStarArmy": {
+   "art": "Domäne",
+   "text": "Schmiedeeisen (Mo/Do, So)"
+  },
+  "ClarionOfThePaleStarArmy": {
+   "art": "Domäne",
+   "text": "Schmiedeeisen (Mo/Do, So)"
+  },
+  "TriumphOfThePaleStarArmy": {
+   "art": "Domäne",
+   "text": "Schmiedeeisen (Mo/Do, So)"
+  },
+  "ArtfulDeviceFragment": {
+   "art": "Domäne",
+   "text": "Strahlende Pracht (Mo/Do, So)"
+  },
+  "ArtfulDeviceReplica": {
+   "art": "Domäne",
+   "text": "Strahlende Pracht (Mo/Do, So)"
+  },
+  "ArtfulDeviceInheritance": {
+   "art": "Domäne",
+   "text": "Strahlende Pracht (Mo/Do, So)"
+  },
+  "ArtfulDeviceWish": {
+   "art": "Domäne",
+   "text": "Strahlende Pracht (Mo/Do, So)"
+  },
+  "FrostnightsGlimmer": {
+   "art": "Monster",
+   "text": "Nachkommen der Frostnacht"
+  },
+  "FrostnightsGlow": {
+   "art": "Monster",
+   "text": "Nachkommen der Frostnacht"
+  },
+  "FrostnightsGlory": {
+   "art": "Monster",
+   "text": "Nachkommen der Frostnacht"
+  },
+  "NarukamisWisdom": {
+   "art": "Domäne",
+   "text": "Altar des Sandes (Di/Fr, So)"
+  },
+  "NarukamisJoy": {
+   "art": "Domäne",
+   "text": "Altar des Sandes (Di/Fr, So)"
+  },
+  "NarukamisAffection": {
+   "art": "Domäne",
+   "text": "Altar des Sandes (Di/Fr, So)"
+  },
+  "NarukamisValor": {
+   "art": "Domäne",
+   "text": "Altar des Sandes (Di/Fr, So)"
+  },
+  "OasisGardensReminiscence": {
+   "art": "Domäne",
+   "text": "Besessenheit (Di/Fr, So)"
+  },
+  "OasisGardensKindness": {
+   "art": "Domäne",
+   "text": "Besessenheit (Di/Fr, So)"
+  },
+  "OasisGardensMourning": {
+   "art": "Domäne",
+   "text": "Besessenheit (Di/Fr, So)"
+  },
+  "OasisGardensTruth": {
+   "art": "Domäne",
+   "text": "Besessenheit (Di/Fr, So)"
+  },
+  "ChaosStorage": {
+   "art": "Monster",
+   "text": "Ruinendrachen"
+  },
+  "ChaosModule": {
+   "art": "Monster",
+   "text": "Ruinendrachen"
+  },
+  "ChaosBolt": {
+   "art": "Monster",
+   "text": "Ruinendrachen"
+  },
+  "IgnitedStone": {
+   "art": "Monster",
+   "text": "Lavagestalt"
+  },
+  "IgnitedSeedOfLife": {
+   "art": "Monster",
+   "text": "Lavagestalt"
+  },
+  "IgnitedSeeingEye": {
+   "art": "Monster",
+   "text": "Lavagestalt"
+  },
+  "OldOperativesPocketWatch": {
+   "art": "Monster",
+   "text": "Fatui – Dienerin"
+  },
+  "OperativesStandardPocketWatch": {
+   "art": "Monster",
+   "text": "Fatui – Dienerin"
+  },
+  "OperativesConstancy": {
+   "art": "Monster",
+   "text": "Fatui – Dienerin"
+  },
+  "BrokenGobletOfThePristineSea": {
+   "art": "Domäne",
+   "text": "Abgefahrene Apparate (Mi/Sa, So)"
+  },
+  "WineGobletOfThePristineSea": {
+   "art": "Domäne",
+   "text": "Abgefahrene Apparate (Mi/Sa, So)"
+  },
+  "SilverGobletOfThePristineSea": {
+   "art": "Domäne",
+   "text": "Abgefahrene Apparate (Mi/Sa, So)"
+  },
+  "GoldenGobletOfThePristineSea": {
+   "art": "Domäne",
+   "text": "Abgefahrene Apparate (Mi/Sa, So)"
+  },
+  "RiftCore": {
+   "art": "Monster",
+   "text": "Rissprimussen"
+  },
+  "ForeignSynapse": {
+   "art": "Monster",
+   "text": "Rissprimussen"
+  },
+  "AlienLifeCore": {
+   "art": "Monster",
+   "text": "Rissprimussen"
+  },
+  "FadedFlamingHilt": {
+   "art": "Monster",
+   "text": "Territorialwächtern"
+  },
+  "FracturedFlamingHilt": {
+   "art": "Monster",
+   "text": "Territorialwächtern"
+  },
+  "JeweledFlamingHilt": {
+   "art": "Monster",
+   "text": "Territorialwächtern"
+  },
+  "FragmentOfAnAncientChord": {
+   "art": "Domäne",
+   "text": "Robotische List (Mo/Do, So)"
+  },
+  "ChapterOfAnAncientChord": {
+   "art": "Domäne",
+   "text": "Robotische List (Mo/Do, So)"
+  },
+  "MovementOfAnAncientChord": {
+   "art": "Domäne",
+   "text": "Robotische List (Mo/Do, So)"
+  },
+  "EchoOfAnAncientChord": {
+   "art": "Domäne",
+   "text": "Robotische List (Mo/Do, So)"
+  },
+  "AxisOfTheSecretSource": {
+   "art": "Monster",
+   "text": "Geheimquellen-Automaton – Jäger-Sucher"
+  },
+  "SheathOfTheSecretSource": {
+   "art": "Monster",
+   "text": "Geheimquellen-Automaton – Jäger-Sucher"
+  },
+  "HeartOfTheSecretSource": {
+   "art": "Monster",
+   "text": "Geheimquellen-Automaton – Jäger-Sucher"
+  },
+  "RuinedHilt": {
+   "art": "Monster",
+   "text": "Golem-Wächtern"
+  },
+  "SplinteredHilt": {
+   "art": "Monster",
+   "text": "Golem-Wächtern"
+  },
+  "StillSmolderingHilt": {
+   "art": "Monster",
+   "text": "Golem-Wächtern"
+  },
+  "AFlowerYetToBloom": {
+   "art": "Monster",
+   "text": "Hilichurl-Läufern"
+  },
+  "TreasuredFlower": {
+   "art": "Monster",
+   "text": "Hilichurl-Läufern"
+  },
+  "WanderersBloomingFlower": {
+   "art": "Monster",
+   "text": "Hilichurl-Läufern"
+  },
+  "FracturedLunarIron": {
+   "art": "Monster",
+   "text": "Geheimquell-Steuerformation der Pioniere"
+  },
+  "DepletedLunarIron": {
+   "art": "Monster",
+   "text": "Geheimquell-Steuerformation der Pioniere"
+  },
+  "UnblemishedLunarIron": {
+   "art": "Monster",
+   "text": "Geheimquell-Steuerformation der Pioniere"
+  }
+ },
+ "_info_herkunft": "herkunft: key -> {art: Monster | Bossmonster | Gebietssäuberung | Domäne | Sammelitem | Sonstiges, text: Name/Ort}. Quelle: gi.yatta.moe /api/v2/de/material/<ID> (source, droppedBy)."
+}

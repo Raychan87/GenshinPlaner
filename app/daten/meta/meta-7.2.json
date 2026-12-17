@@ -1,0 +1,1889 @@
+{
+ "_info": "Meta-Datenbank: Empfehlungen je Charakter. Die KI pflegt diese Datei aus aktuellen Meta-Quellen (z. B. Game8, GameWith, KQM, Mobalytics; nur Seiten zur aktuellen Spielversion). Der Planer markiert die Einträge in den Auswahllisten (rang 1 = Empfehlung, ab 2 = Alternative) und nutzt rang 1 für „Empfehlung als Ziel“ und beim Übernehmen von KI-Teams. Fallback: Fehlt ein Charakter oder ein einzelnes Feld in dieser Datei, nimmt der Planer den Wert aus der nächstälteren Meta-Datei (laut index.json). Eine neue Datei muss also nur geänderte oder neue Charaktere enthalten, darf aber auch komplette Einträge haben.",
+ "schema": {
+  "stand": "Spielversion, auf die sich die Daten beziehen",
+  "quellen": "Liste der genutzten Quellen mit Datum",
+  "chars.<Key>": {
+   "waffen": "[{key, rang, notiz}] — key = GOOD-Waffen-Key aus daten/waffen.json",
+   "sets": "[{key, teile (4 oder 2), rang, notiz}] — key = GOOD-Set-Key aus daten/artefakte.json; 2+2 als zwei Einträge mit teile 2",
+   "hauptwerte": "{sands:[...], goblet:[...], circlet:[...]} — erlaubte Hauptwerte, Keys siehe README-KI.md",
+   "nebenwerte": "[{stat, min?, max?, richtwert?, optional?}] in Priorität. stat = Stat-Key. min = Mindestwert (z. B. Aufladerate 180), max = Obergrenze (z. B. KT 75), richtwert = Wert, ab dem es sich kaum noch lohnt (z. B. EK 800), optional = nur bei Bedarf. Werte als Gesamtwert im Charakterbildschirm.",
+   "talente": "[Normal, Skill, Burst] Zielstufen",
+   "hinweis": "freier Text, wird in der Karte nicht angezeigt, nur in den Auswahllisten",
+   "krit_wert": "Ziel für Krit-Wert (2 × KT + KSCH aus den Nebenwerten der 5 Artefakte), null für Supports",
+   "notiz": "kurzer Text unter den Nebenwerten in der Karte",
+   "gratis": "optional: Text zu einer gratis/schmiedbaren Waffen-Alternative (Detailansicht)",
+   "aufgaben": "optional: Liste {id,title,desc,tag?,show?} mit konkreten Farm-/Bau-Aufgaben (Notiz, derzeit nicht angezeigt)"
+  }
+ },
+ "stand": "7.2",
+ "quellen": [
+  "Meta-Abgleich v7.1/v7.2 vom 13.11.2026 (Meta-Quellen-v7.2.md)"
+ ],
+ "chars": {
+  "Nefer": {
+   "waffen": [
+    {
+     "key": "BlackmarrowLantern",
+     "rang": 1,
+     "notiz": "Meta 7.2: Die Laterne des schwarzen Marks (hast du, Lv 80) steht in allen geprüften 7.1/7.2-Guides direkt hinter den Signaturwaffen (221 EK plus Lunar-Bloom-Bonus). Gebete der Vier Winde taucht in keiner 7.2-Liste mehr auf, ihr Bonus wirkt nicht auf Lunar-Bloom. Guides rechnen meist mit R5, deine Laterne ist R1."
+    },
+    {
+     "key": "LostPrayerToTheSacredWinds",
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "NightOfTheSkysUnveiling",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "eleMas"
+    ],
+    "goblet": [
+     "eleMas"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 65
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "eleMas",
+     "richtwert": 800
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist schmiedbar (Nod-Krai). Weitere Kopien schmieden erhöht die Veredelung.",
+   "krit_wert": 150,
+   "notiz": "Ohne die KT der Gebete muss die Krit-Rate jetzt aus Artefakten kommen: Krone je nach Bedarf KT oder KSCH. EK-Ziel etwa 800 (mit der Laterne leichter). Aufladerate braucht sie nicht. Das 5. Teil darf aus jedem Set sein. Game8/GameWith JP: Team-Buffs liefern viel KT, eigene KT also nicht übertreiben.",
+   "gratis": "Die empfohlene Waffe ist schmiedbar (Nod-Krai). Weitere Kopien schmieden erhöht die Veredelung.",
+   "aufgaben": [
+    {
+     "id": "nefer-circlet",
+     "show": "cv",
+     "title": "Nefer: Krone mit Krit-Nebenwerten",
+     "desc": "Kandidat aus dem Export vom 08.11.: Krone aus Nacht der himmlischen Enthüllung mit Krit-Rate (+0, gesperrt) und Krit-Schaden-Nebenwert."
+    },
+    {
+     "id": "nefer-farm",
+     "title": "Domäne für Nacht der himmlischen Enthüllung farmen",
+     "desc": "Ziel für Nefer: EK-Sanduhr, EK-Kelch, Krit-Krone. Das Set brauchst du in Phase 2 auch für Zibai."
+    }
+   ]
+  },
+  "Lauma": {
+   "waffen": [
+    {
+     "key": "EtherlightSpindlelute",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "DeepwoodMemories",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "GildedDreams",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "FlowerOfParadiseLost",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "WanderersTroupe",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "NightOfTheSkysUnveiling",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "AubadeOfMorningstarAndMoon",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "eleMas",
+     "enerRech_"
+    ],
+    "goblet": [
+     "eleMas"
+    ],
+    "circlet": [
+     "eleMas"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 180
+    },
+    {
+     "stat": "eleMas",
+     "richtwert": 1000
+    },
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Laterne des schwarzen Marks (schmiedbar, viel EK). Die empfohlene Waffe war ein Event-Geschenk.",
+   "krit_wert": null,
+   "notiz": "Aufladerate zuerst (ab 180 %), danach so viel EK wie möglich. Die Serenade trägt in diesem Team Ineffa, deshalb hier Tiefwald oder 2+2 aus EK-Sets.",
+   "gratis": "Laterne des schwarzen Marks (schmiedbar, viel EK). Die empfohlene Waffe war ein Event-Geschenk."
+  },
+  "Columbina": {
+   "waffen": [
+    {
+     "key": "NocturnesCurtainCall",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "AubadeOfMorningstarAndMoon",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "hp_"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 180
+    },
+    {
+     "stat": "critRate_",
+     "max": 60
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "hp_"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Bernstein-Prototyp (schmiedbar, mehr eigener Schaden, aber weniger Team-Energie)",
+   "krit_wert": null,
+   "notiz": "Abgleich 7.1/7.2: Aufladerate eher 180–200 % (Game8, GameWith, KQM), damit der Burst im Nefer-Team jede Rotation bereit ist. LP-Ziel etwa 35.000. Ihr Bonus gibt im Kampf bis zu +15 % KT.",
+   "gratis": "Bernstein-Prototyp (schmiedbar, mehr eigener Schaden, aber weniger Team-Energie)"
+  },
+  "Ineffa": {
+   "waffen": [
+    {
+     "key": "ProspectorsShovel",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "SilkenMoonsSerenade",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "eleMas"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist schmiedbar und ihre beste Gratis-Waffe.",
+   "krit_wert": null,
+   "notiz": "EK ist für sie etwa so gut wie ANG%. Aufladerate braucht sie vor C2 kaum.",
+   "gratis": "Die empfohlene Waffe ist schmiedbar und ihre beste Gratis-Waffe."
+  },
+  "Skirk": {
+   "waffen": [
+    {
+     "key": "FinaleOfTheDeep",
+     "rang": 1,
+     "notiz": "Bestes 4★-Schwert ohne Schild (alle 7.1/7.2-Seiten). Unheil von Eshu (R5, hast du) ist laut KQM und GenshinBuilds nur mit dauerhaftem Schild besser. Kagotsurube Isshin steht in keinem aktuellen Ranking. Hast du schon auf R5 und Level 90."
+    },
+    {
+     "key": "CalamityOfEshu",
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "FinaleOfTheDeepGalleries",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "cryo_dmg_",
+     "atk_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist schmiedbar und ohne Schildgeber ihr bestes 4★-Schwert. Mit Schildgeber: Unheil von Eshu.",
+   "krit_wert": 180,
+   "notiz": "Der normale Angriff muss nicht gelevelt werden, ihr Schaden läuft über die Skill-Stufe. Aufladerate bringt ihr nichts.",
+   "gratis": "Die empfohlene Waffe ist schmiedbar und ohne Schildgeber ihr bestes 4★-Schwert. Mit Schildgeber: Unheil von Eshu.",
+   "aufgaben": [
+    {
+     "id": "skirk-circlet",
+     "show": "cv",
+     "tag": "top",
+     "title": "Skirk: Krone am Artefakt-Transmutator herstellen",
+     "desc": "Set Finale der tiefen Korridore, Hauptwert Krit-Rate oder Krit-Schaden, Wunsch-Nebenwerte: der andere Krit-Wert und ANG%."
+    },
+    {
+     "id": "skirk-elixir",
+     "title": "Skirk: restliche Elixiere für Sanduhr (ANG%), Blume und Feder",
+     "desc": "Wunsch-Nebenwerte jeweils Krit-Rate und Krit-Schaden."
+    },
+    {
+     "id": "skirk-farm",
+     "title": "Domäne für Finale der tiefen Korridore farmen",
+     "desc": "Für alles, was die Elixiere nicht abdecken. Ziel: Krit-Rate zu Krit-Schaden etwa 1 : 2, danach ANG%."
+    }
+   ]
+  },
+  "Escoffier": {
+   "waffen": [
+    {
+     "key": "MissiveWindspear",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "FavoniusLance",
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "GoldenTroupe",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "cryo_dmg_",
+     "atk_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 180
+    },
+    {
+     "stat": "critRate_",
+     "max": 80
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Wächterlied (schmiedbar, Snezhnaya): Stangenwaffe, die bei Reaktionen Energie zurückgibt. Favonius-Lanze bei Energiemangel.",
+   "krit_wert": null,
+   "notiz": "Abgleich 7.1/7.2: Aufladerate-Ziel 180 % (Seiten nennen 150–200 %). KQM hält Support-Sets (Zähigkeit, Altes Hofritual) fürs Team für besser, Game8/GameWith/GenshinBuilds bleiben bei Goldtruppe.",
+   "gratis": "Wächterlied (schmiedbar, Snezhnaya): Stangenwaffe, die bei Reaktionen Energie zurückgibt. Favonius-Lanze bei Energiemangel."
+  },
+  "Furina": {
+   "waffen": [
+    {
+     "key": "FavoniusSword",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "GoldenTroupe",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "hp_"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "hp_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 180
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Schiffer des Fleuve Cendré (Angeln, Fontaine)",
+   "krit_wert": null,
+   "notiz": "Abgleich 7.1/7.2: Aufladerate mindestens 180 %, laut Game8 JP etwa 220 %, wenn sie die einzige Hydro-Figur ist (im Skirk-Team der Fall). 4er Zähigkeit der Millelithen zählt ebenfalls (GenshinBuilds, Icy Veins).",
+   "gratis": "Schiffer des Fleuve Cendré (Angeln, Fontaine)"
+  },
+  "Shenhe": {
+   "waffen": [
+    {
+     "key": "FavoniusLance",
+     "rang": 1,
+     "notiz": "Die Favonius-Lanze deckt ihren hohen Energiebedarf. Du hast eine zweite, unbenutzte Kopie. Schmiedbare Alternative für mehr ANG: Schaufel des Goldgräbers."
+    },
+    {
+     "key": "ProspectorsShovel",
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "GladiatorsFinale",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "ShimenawasReminiscence",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "VermillionHereafter",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "EchoesOfAnOffering",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "ADayCarvedFromRisingWinds",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "LongNightsOath",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "ScarletProof",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "DisenchantmentInDeepShadow",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "HeartOfTheFurnace",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "atk_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 190
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "critRate_",
+     "max": 75
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Schaufel des Goldgräbers (schmiedbar, mehr ANG) oder Wächterlied (schmiedbar, Snezhnaya)",
+   "krit_wert": null,
+   "notiz": "Ihr Kryo-Buff skaliert mit ANG. 2+2 aus ANG-Sets ist fast so gut wie 4er Altes Hofritual. Abgleich 7.1/7.2: Für zwei Skills pro Rotation braucht sie etwa 190–200 % Aufladerate (KQM, GameWith).",
+   "gratis": "Schaufel des Goldgräbers (schmiedbar, mehr ANG) oder Wächterlied (schmiedbar, Snezhnaya)"
+  },
+  "Zibai": {
+   "waffen": [
+    {
+     "key": "LightbearingMoonshard",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "NightOfTheSkysUnveiling",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "def_"
+    ],
+    "goblet": [
+     "def_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 65
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "def_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 110
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Ezpitzal-Flöte (schmiedbar, Natlan), falls die Signaturwaffe woanders gebraucht wird",
+   "krit_wert": 150,
+   "notiz": "Das 4er-Set gibt im Kampf bis zu +30 % KT, deshalb reichen etwa 65 % im Charakterbildschirm.",
+   "gratis": "Ezpitzal-Flöte (schmiedbar, Natlan), falls die Signaturwaffe woanders gebraucht wird",
+   "aufgaben": [
+    {
+     "id": "zibai-goblet",
+     "title": "Zibai: VTD%-Kelch",
+     "desc": "Kandidat aus dem Export vom 08.11.: Kelch aus Verbeugung des Gladiators mit VTD% (+0, gesperrt) und Krit-Rate plus Krit-Schaden."
+    }
+   ]
+  },
+  "Linnea": {
+   "waffen": [
+    {
+     "key": "Slingshot",
+     "rang": 1,
+     "notiz": "Steinschleuder (R5) bringt ihr viel Krit-Rate und mehr Schaden. Netzhaken nur, wenn du ihren Burst für Heilung jede Rotation brauchst."
+    },
+    {
+     "key": "SnareHook",
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "AubadeOfMorningstarAndMoon",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "HuskOfOpulentDreams",
+     "teile": 4,
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "def_"
+    ],
+    "goblet": [
+     "def_"
+    ],
+    "circlet": [
+     "critDMG_",
+     "critRate_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "def_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 160
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Die Steinschleuder (3★) ist die beste leicht erhältliche Waffe. Frostschneeschwur (schmiedbar, Snezhnaya) liegt laut einem 7.1-Guide knapp hinter der Signaturwaffe, andere 7.x-Guides nennen weiter die Steinschleuder.",
+   "krit_wert": null,
+   "notiz": "Steinschleuder und Aufstieg geben schon viel KT, deshalb eher eine Krit-Schaden-Krone. Meta 7.1: Auch 4er Schale der üppigen Träume ist gleichwertig.",
+   "gratis": "Die Steinschleuder (3★) ist die beste leicht erhältliche Waffe. Frostschneeschwur (schmiedbar, Snezhnaya) liegt laut einem 7.1-Guide knapp hinter der Signaturwaffe, andere 7.x-Guides nennen weiter die Steinschleuder."
+  },
+  "Aino": {
+   "waffen": [
+    {
+     "key": "FlameForgedInsight",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "SilkenMoonsSerenade",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "eleMas",
+     "enerRech_"
+    ],
+    "goblet": [
+     "eleMas"
+    ],
+    "circlet": [
+     "eleMas"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 130
+    },
+    {
+     "stat": "eleMas",
+     "richtwert": 600
+    }
+   ],
+   "talente": [
+    1,
+    8,
+    8
+   ],
+   "hinweis": "Gratis/schmiedbar: Universalschlüssel (schmiedbar, Nod-Krai) oder Favonius-Großschwert",
+   "krit_wert": null,
+   "notiz": "Ihr eigener Schaden ist klein, EK verstärkt die Lunar-Reaktion. Talente haben niedrige Priorität.",
+   "gratis": "Universalschlüssel (schmiedbar, Nod-Krai) oder Favonius-Großschwert"
+  },
+  "Chiori": {
+   "waffen": [
+    {
+     "key": "CinnabarSpindle",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "GoldenTroupe",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "HuskOfOpulentDreams",
+     "teile": 4,
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "def_"
+    ],
+    "goblet": [
+     "geo_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "def_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    8
+   ],
+   "hinweis": "Gratis/schmiedbar: Schwert der Dämmerung (3★, braucht LP über 90 %)",
+   "krit_wert": null,
+   "notiz": "Meta 7.1: Das Schwert der Dämmerung (hast du, R5) wäre stärker, braucht aber dauerhaft über 90 % LP. Ohne Schildgeber im Zibai-Team bleibt die Zinnoberspindel. Die Serenade trägt Aino. Game8 (EN und JP) empfiehlt im Lunar-Crystallize-Team 4er Schale der üppigen Träume, das zählt ebenfalls.",
+   "gratis": "Schwert der Dämmerung (3★, braucht LP über 90 %)"
+  },
+  "Vesna": {
+   "waffen": [
+    {
+     "key": "ExaiphanesBlade",
+     "rang": 1,
+     "notiz": "Abgleich 7.1/7.2: Die Exaiphanes-Klinge (Lv 90, R3, trägt sie schon) steht bei 米游社 (Platz 6, „solide Gratis-5★“) und Game8 JP (Kompromiss) vor bzw. gleichauf mit Silberlampe und Flammenquelle. GameWith JP gibt allen drei ★3. Silberlampe R5 ist die Alternative."
+    },
+    {
+     "key": "SilverLight",
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "ScarletProof",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "critDMG_",
+     "critRate_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 68
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "eleMas",
+     "richtwert": 150
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Flammenquelle (schmiedbar, Snezhnaya) und Silberlampe (Event, hast du R5) liegen laut 7.1/7.2-Seiten etwa gleichauf, knapp hinter oder gleich mit der Exaiphanes-Klinge.",
+   "krit_wert": 180,
+   "notiz": "Set (+16 %) und Kryo-Resonanz geben im Kampf KT dazu, deshalb reichen etwa 68 % im Charakterbildschirm, Krone eher Krit-Schaden. Ziel ANG mindestens 2.000. Kein Anemo-Kelch.",
+   "gratis": "Flammenquelle (schmiedbar, Snezhnaya) und Silberlampe (Event, hast du R5) liegen laut 7.1/7.2-Seiten etwa gleichauf, knapp hinter oder gleich mit der Exaiphanes-Klinge.",
+   "aufgaben": [
+    {
+     "id": "vesna-circlet",
+     "show": "cv",
+     "title": "Vesna: Krit-Nebenwerte verbessern",
+     "desc": "Blutroter Beweis farmen."
+    }
+   ]
+  },
+  "Faruzan": {
+   "waffen": [
+    {
+     "key": "FavoniusWarbow",
+     "rang": 1,
+     "notiz": "Senkt ihren sehr hohen Energiebedarf deutlich. Du hast eine Kopie auf R4."
+    },
+    {
+     "key": "SacrificialBow",
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_"
+    ],
+    "goblet": [
+     "anemo_dmg_"
+    ],
+    "circlet": [
+     "critRate_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 240
+    },
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    }
+   ],
+   "talente": [
+    1,
+    6,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Opferbogen als zweite Wahl",
+   "krit_wert": null,
+   "notiz": "Abgleich 7.1/7.2: Grünlicher Schatten bringt Vesna nichts (Icy Veins, GameWith JP, Game8 JP). Vor C6 4er Schriftrolle des Helden der Glutstadt, sonst Altes Hofritual, falls Diona es nicht trägt. Aufladerate 225–250 % ohne C6. Mehrere Seiten empfehlen Faruzan für Vesna erst ab C6.",
+   "gratis": "Opferbogen als zweite Wahl"
+  },
+  "Qiqi": {
+   "waffen": [
+    {
+     "key": "SacrificialSword",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "FavoniusSword",
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "OceanHuedClam",
+     "teile": 4,
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "atk_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 130
+    },
+    {
+     "stat": "atk"
+    }
+   ],
+   "talente": [
+    1,
+    8,
+    8
+   ],
+   "hinweis": "Gratis/schmiedbar: Favonius-Schwert (laut Game8 JP sogar vor dem Opferschwert)",
+   "krit_wert": null,
+   "notiz": "Abgleich 7.1/7.2: Nach der Quest „Offenbarung der Hexe“ verstärkt Qiqi Stellar-Swirl. Game8 und GameWith (JP und EN) empfehlen dafür 4er Zähigkeit der Millelithen mit ANG/ANG/ANG. Meeresmuschel nur noch Übergang.",
+   "gratis": "Favonius-Schwert (laut Game8 JP sogar vor dem Opferschwert)"
+  },
+  "Diona": {
+   "waffen": [
+    {
+     "key": "SacrificialBow",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "hp_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "hp_",
+     "heal_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 160
+    },
+    {
+     "stat": "hp_"
+    },
+    {
+     "stat": "hp"
+    }
+   ],
+   "talente": [
+    1,
+    8,
+    8
+   ],
+   "hinweis": "Gratis/schmiedbar: Favonius-Jagdbogen",
+   "krit_wert": null,
+   "notiz": "Schild und Heilung skalieren mit LP. Abgleich 7.1/7.2: Altes Hofritual (Game8 JP, GenshinBuilds). KQM empfiehlt Zähigkeit, die trägt aber schon Qiqi. Für die Vesna-Buffs braucht sie die Quest „Offenbarung der Hexe“.",
+   "gratis": "Favonius-Jagdbogen"
+  },
+  "KamisatoAyaka": {
+   "waffen": [
+    {
+     "key": "AmenomaKageuchi",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "BlizzardStrayer",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "cryo_dmg_"
+    ],
+    "circlet": [
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "critRate_",
+     "max": 40
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 130
+    }
+   ],
+   "talente": [
+    10,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist schmiedbar. Alternative: Finale in der Tiefe (schmiedbar, braucht Heiler).",
+   "krit_wert": 180,
+   "notiz": "Im Freeze-Team bekommt sie viel Krit-Rate aus dem Set, daher Krit-Schaden-Krone.",
+   "gratis": "Die empfohlene Waffe ist schmiedbar. Alternative: Finale in der Tiefe (schmiedbar, braucht Heiler)."
+  },
+  "Nilou": {
+   "waffen": [
+    {
+     "key": "IronSting",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "VourukashasGlow",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "hp_"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "hp_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "hp_"
+    },
+    {
+     "stat": "hp"
+    },
+    {
+     "stat": "enerRech_",
+     "optional": true
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist schmiedbar.",
+   "krit_wert": null,
+   "notiz": "Ihr Bloom-Buff skaliert nur mit LP. 2+2 aus LP-Sets ist genauso gut wie das 4er-Set.",
+   "gratis": "Die empfohlene Waffe ist schmiedbar."
+  },
+  "Nahida": {
+   "waffen": [
+    {
+     "key": "SacrificialFragments",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "DeepwoodMemories",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "GildedDreams",
+     "teile": 4,
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "eleMas"
+    ],
+    "goblet": [
+     "eleMas"
+    ],
+    "circlet": [
+     "eleMas"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "eleMas",
+     "richtwert": 1000
+    },
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 120
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Illustrationen von Landen und Wassern oder Laterne des schwarzen Marks (beide schmiedbar)",
+   "krit_wert": null,
+   "notiz": "",
+   "gratis": "Illustrationen von Landen und Wassern oder Laterne des schwarzen Marks (beide schmiedbar)"
+  },
+  "HuTao": {
+   "waffen": [
+    {
+     "key": "DragonsBane",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "CrimsonWitchOfFlames",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "hp_"
+    ],
+    "goblet": [
+     "pyro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "eleMas",
+     "richtwert": 150
+    },
+    {
+     "stat": "hp_"
+    }
+   ],
+   "talente": [
+    10,
+    10,
+    8
+   ],
+   "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist ihre beste 4★-Waffe für Verdampfen.",
+   "krit_wert": 180,
+   "notiz": "",
+   "gratis": "Die empfohlene Waffe ist ihre beste 4★-Waffe für Verdampfen."
+  },
+  "Yelan": {
+   "waffen": [
+    {
+     "key": "TheStringless",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "FavoniusWarbow",
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "hp_"
+    ],
+    "goblet": [
+     "hydro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 150
+    },
+    {
+     "stat": "hp_"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Favonius-Jagdbogen bei Energiemangel",
+   "krit_wert": null,
+   "notiz": "",
+   "gratis": "Favonius-Jagdbogen bei Energiemangel"
+  },
+  "Xingqiu": {
+   "waffen": [
+    {
+     "key": "SacrificialSword",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "hydro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 150
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Favonius-Schwert",
+   "krit_wert": null,
+   "notiz": "",
+   "gratis": "Favonius-Schwert"
+  },
+  "Varesa": {
+   "waffen": [
+    {
+     "key": "TheWidsith",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "LongNightsOath",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "electro_dmg_",
+     "atk_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 125
+    },
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    10,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Fließende Reinheit (schmiedbar, Fontaine, braucht Heiler) oder Echo des Herzens (schmiedbar, Snezhnaya)",
+   "krit_wert": 180,
+   "notiz": "Etwa 125 % Aufladerate. Der Obsidiankodex ist als Set fast gleich gut.",
+   "gratis": "Fließende Reinheit (schmiedbar, Fontaine, braucht Heiler) oder Echo des Herzens (schmiedbar, Snezhnaya)"
+  },
+  "RaidenShogun": {
+   "waffen": [
+    {
+     "key": "TheCatch",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_",
+     "atk_"
+    ],
+    "goblet": [
+     "electro_dmg_",
+     "atk_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 250
+    },
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe gibt es gratis beim Angeln (Inazuma).",
+   "krit_wert": null,
+   "notiz": "",
+   "gratis": "Die empfohlene Waffe gibt es gratis beim Angeln (Inazuma)."
+  },
+  "Chevreuse": {
+   "waffen": [
+    {
+     "key": "BlackTassel",
+     "rang": 1,
+     "notiz": "Schwarze Quaste (R5) gibt LP%, darauf skaliert ihr Buff."
+    },
+    {
+     "key": "FavoniusLance",
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "hp_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "hp_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 150
+    },
+    {
+     "stat": "hp_"
+    },
+    {
+     "stat": "hp"
+    }
+   ],
+   "talente": [
+    1,
+    8,
+    8
+   ],
+   "hinweis": "Gratis/schmiedbar: Rechtmäßige Belohnung (schmiedbar, Fontaine)",
+   "krit_wert": null,
+   "notiz": "",
+   "gratis": "Rechtmäßige Belohnung (schmiedbar, Fontaine)"
+  },
+  "Xiangling": {
+   "waffen": [
+    {
+     "key": "FavoniusLance",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_"
+    ],
+    "goblet": [
+     "pyro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 180
+    },
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "eleMas",
+     "richtwert": 200
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: „Der Fang“ (Angeln) oder Kitain-Kreuzlanze (schmiedbar, Inazuma)",
+   "krit_wert": null,
+   "notiz": "",
+   "gratis": "„Der Fang“ (Angeln) oder Kitain-Kreuzlanze (schmiedbar, Inazuma)"
+  },
+  "Sandrone": {
+   "waffen": [
+    {
+     "key": "WolfsGravestone",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "MailedFlower",
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "DisenchantmentInDeepShadow",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 140
+    },
+    {
+     "stat": "critRate_",
+     "max": 65
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    10,
+    8,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Gezeitenschatten (schmiedbar, Fontaine, braucht Heiler wie Qiqi): laut Guides ihre beste Gratis-Waffe. Auch Klinge der Erlösung (schmiedbar, Snezhnaya).",
+   "krit_wert": 180,
+   "notiz": "Aufladerate zuerst (etwa 140 %), ihr Burst macht viel Schaden. Set und Kryo-Resonanz geben im Kampf +31 % KT.",
+   "gratis": "Gezeitenschatten (schmiedbar, Fontaine, braucht Heiler wie Qiqi): laut Guides ihre beste Gratis-Waffe. Auch Klinge der Erlösung (schmiedbar, Snezhnaya)."
+  },
+  "Beidou": {
+   "waffen": [
+    {
+     "key": "FavoniusGreatsword",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 4,
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_",
+     "atk_"
+    ],
+    "goblet": [
+     "electro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 150
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    1,
+    8,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Klinge der Erlösung (schmiedbar, Snezhnaya)",
+   "krit_wert": null,
+   "notiz": "Im Sandrone-Team trägt sonst niemand Altes Hofritual (+20 % ANG für das Team).",
+   "gratis": "Klinge der Erlösung (schmiedbar, Snezhnaya)"
+  },
+  "Nicole": {
+   "waffen": [
+    {
+     "key": "OathswornEye",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "ThrillingTalesOfDragonSlayers",
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "CelestialGift",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "GladiatorsFinale",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "ShimenawasReminiscence",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "NoblesseOblige",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "VermillionHereafter",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "EchoesOfAnOffering",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "ADayCarvedFromRisingWinds",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "LongNightsOath",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "ScarletProof",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "DisenchantmentInDeepShadow",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "HeartOfTheFurnace",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "atk_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "enerRech_",
+     "optional": true
+    },
+    {
+     "stat": "atk"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    8
+   ],
+   "hinweis": "Gratis/schmiedbar: Fließende Reinheit (schmiedbar, Fontaine): laut Guides ihre beste Gratis-Waffe, etwas schwächer als das Auge des Gelöbnisses.",
+   "krit_wert": null,
+   "notiz": "Ihr Team-Buff ist bei 4.000 ANG maximal. Im Sandrone-Team bringt der 4er-Effekt nichts, 2+2 aus ANG-Sets ist dort gleich gut.",
+   "gratis": "Fließende Reinheit (schmiedbar, Fontaine): laut Guides ihre beste Gratis-Waffe, etwas schwächer als das Auge des Gelöbnisses."
+  }
+ },
+ "abgleich": [
+  "Abgleich 13.11. (18 Seiten DE/EN/JP/CN, nur Stand 7.1/7.2): Nefer – Laterne bestätigt auf allen Seiten, Gebete der Vier Winde nirgends empfohlen.",
+  "Abgleich 13.11.: Vesna – zurück auf Exaiphanes-Klinge (米游社, Game8 JP, GameWith JP), Silberlampe Alternative. Aufladerate 120 % mit Faruzan.",
+  "Abgleich 13.11.: Faruzan – Schriftrolle des Helden der Glutstadt bzw. Altes Hofritual statt Grünlicher Schatten; Aufladerate 240 %.",
+  "Abgleich 13.11.: Qiqi – 4er Zähigkeit der Millelithen mit ANG/ANG/ANG statt Meeresmuschel (nach Quest „Offenbarung der Hexe“).",
+  "Abgleich 13.11.: Skirk – Alternative jetzt Unheil von Eshu (nur mit Schild), Kagotsurube steht in keinem aktuellen Ranking.",
+  "Abgleich 13.11.: Aufladerate-Ziele angehoben: Columbina 180, Escoffier 180, Furina 180, Shenhe 190, Linnea 160.",
+  "Abgleich 13.11.: Chiori und Diona – zusätzliche gleichwertige Sets (Schale der üppigen Träume bzw. Zähigkeit).",
+  "Abgleich 13.11. unverändert bestätigt: Lauma, Ineffa (Serenade fürs Team), Zibai, Aino, Linnea-Waffe.",
+  "v7.1/7.2 (12.11.): Nefer – Laterne des schwarzen Marks statt Gebete der Vier Winde. Die Gebete stehen in keinem 7.2-Guide mehr, Krone jetzt KT oder KSCH.",
+  "v7.1/7.2: Vesna – Silberlampe (R5, schon im Inventar) statt Exaiphanes-Klinge. Flammenquelle R5 wäre etwas stärker, kostet aber 5 Schmiedeaufträge.",
+  "v7.1/7.2: Furina – 4er Zähigkeit der Millelithen zählt im Skirk-Team ebenfalls als erfüllt.",
+  "v7.1/7.2: Linnea – 4er Schale der üppigen Träume zählt ebenfalls als erfüllt.",
+  "v7.1/7.2: Diona – Krone darf auch Heilungsbonus sein.",
+  "v7.1/7.2 bestätigt ohne Änderung: Lauma, Columbina, Ineffa, Skirk, Escoffier, Shenhe, Zibai, Aino, Chiori, Faruzan, Qiqi.",
+  "Shenhe: Favonius-Lanze statt Hellebarde (zweite Kopie vorhanden).",
+  "Faruzan: Favonius-Jagdbogen statt Amos’ Bogen, KT-Krone, Skill nur Stufe 6.",
+  "Lauma: 4er Erinnerungen des tiefen Waldes oder 2+2 aus EK-Sets statt Blumen des verlorenen Paradieses, weil Ineffa die Serenade trägt. Aufladerate ab 180 %.",
+  "Beidou: 4er Altes Hofritual statt Wappen (Team-Buff im Sandrone-Team).",
+  "Nicole: 2+2 aus ANG-Sets zählt als erfüllt. Im Sandrone-Team bringt der 4er-Effekt von Gabe des Himmels nichts.",
+  "Talente: Skirk 1/10/10 (normaler Angriff unnötig), Hu Tao 10/10/8, Aino 1/8/8, Nicole 1/10/8, Faruzan 1/6/10.",
+  "Krit-Schaden-Krone bevorzugt bei Vesna und Linnea, weil KT schon von Waffe, Set oder Aufstieg kommt.",
+  "Neue Ziele: Vesna KT 68 %, Nefer EK 800, Escoffier Aufladerate 160 %, Sandrone 140 %, Aino 130 %, Columbina 160 %, Varesa 125 %.",
+  "Nilou: 2+2 aus LP-Sets zählt als erfüllt.",
+  "Online geprüft: Nefer, Lauma, Columbina, Ineffa, Skirk, Escoffier, Zibai, Linnea, Aino, Chiori, Vesna, Faruzan, Varesa, Sandrone, Beidou, Qiqi, Nicole.",
+  "Nicht neu nachgeschlagen, weil seit Langem stabil: Furina, Diona, Ayaka, Nilou, Nahida, Hu Tao, Yelan, Xingqiu, Raiden, Chevreuse, Xiangling.",
+  "Die Ziele für Aufladerate und EK sind Richtwerte aus Guides."
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "_info": "Liste der Meta-Stände. Nach einem Patch: neue Datei meta-<Version>.json anlegen (Kopie der letzten) und hier eintragen; standard = neueste Version.",
+ "standard": "7.3",
+ "versionen": [
+  {
+   "id": "7.3",
+   "datei": "meta-7.3.json",
+   "label": "7.3 (aktuell, Vorab-Stand)"
+  },
+  {
+   "id": "7.2",
+   "datei": "meta-7.2.json",
+   "label": "7.2 (Abgleich vom 13.11.2026)"
+  }
+ ]
+}

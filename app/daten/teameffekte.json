@@ -1,0 +1,1052 @@
+{
+ "_info": "Team-Effekte. resonanz = Elementarresonanz (2 gleiche Elemente, 4 verschiedene). mechaniken = Gruppen-Mechaniken mit Bedingung. chars = je Charakter die Effekte/Reaktionen, an denen er beteiligt ist (aus den Talenttexten in daten/talente/ abgeleitet; art: skill/burst/passiv/kons; kons = erst ab dieser Konstellation).",
+ "resonanz": {
+  "Pyro": {
+   "name": "Pyro-Resonanz",
+   "text": "ANG +25 %."
+  },
+  "Hydro": {
+   "name": "Hydro-Resonanz",
+   "text": "Max. LP +25 %."
+  },
+  "Cryo": {
+   "name": "Kryo-Resonanz",
+   "text": "KT +15 % gegen Gegner, die gefroren oder von Kryo betroffen sind."
+  },
+  "Electro": {
+   "name": "Elektro-Resonanz",
+   "text": "Elektro-Reaktionen (Überladen, Supraleiter, Elektro-Aufladung, Katalyse, Hyperblüte) erzeugen Elementarpartikel (alle 5 s)."
+  },
+  "Anemo": {
+   "name": "Anemo-Resonanz",
+   "text": "Ausdauerverbrauch −15 %, Bewegungstempo +10 %, Abklingzeiten −5 %."
+  },
+  "Geo": {
+   "name": "Geo-Resonanz",
+   "text": "Schildstärke +15 %. Mit Schild +15 % Schaden. Geo-Treffer senken die Geo-RES des Gegners 15 s lang um 20 %."
+  },
+  "Dendro": {
+   "name": "Dendro-Resonanz",
+   "text": "EK +50. Nach Brennen, Katalyse oder Blüte weitere +30 EK, nach Verstärken, Wuchern, Hyperblüte oder Sprießen weitere +20 EK (je 6 s)."
+  },
+  "vier": {
+   "name": "Schutz der Elemente",
+   "text": "4 verschiedene Elemente: Element- und Phys.-RES +15 %."
+  }
+ },
+ "mechaniken": {
+  "Hexerei": {
+   "min": 2,
+   "text": "Hexerei-Figuren (nach der jeweiligen „Aufgabe der Hexe“): Ab 2 Hexerei-Figuren im Team wirkt bei jeder „Hexerei – Geheimes Ritual“, ein eigener Verstärkungseffekt."
+  },
+  "Mondomen": {
+   "min": 2,
+   "text": "Nod-Krai-Figuren mit Mondomen: Das Team hat die Mondomenstufe „Anfänglicher Glanz“, ab 2 Mondomen-Figuren „Reifer Glanz“. Viele Effekte (Mondreaktionen, Buffs) werden bei „Reifer Glanz“ stärker."
+  },
+  "Leuchten": {
+   "min": 1,
+   "text": "Snezhnaya-Figuren mit „Leuchten“: wandeln Reaktionen in Stellar-Reaktionen um (Stellar-Supraleiter, Stellar-Verwirbelung, Stellarfunkeln) und erhalten je nach Team-Elementen Boni."
+  },
+  "Nachtseele": {
+   "min": 1,
+   "text": "Natlan-Figuren mit Nachtseele-Zustand; manche Effekte verstärken sich mit mehreren Natlan-/Nachtseele-Figuren."
+  },
+  "Arkhe": {
+   "min": 1,
+   "text": "Fontaine-Figuren mit Ousia- oder Pneuma-Ausrichtung (Arkhe-Angriffe)."
+  }
+ },
+ "reaktionen": {
+  "Mond unter Strom": {
+   "el": [
+    "Electro",
+    "Hydro"
+   ],
+   "text": "Mondreaktion aus Elektro + Hydro (statt normaler Elektro-Aufladung), braucht eine Figur, die sie auslöst."
+  },
+  "Mondspross": {
+   "el": [
+    "Dendro",
+    "Hydro"
+   ],
+   "text": "Mondreaktion aus Dendro + Hydro (Blüte-Variante), braucht eine Figur, die sie auslöst."
+  },
+  "Mond-Kristallisation": {
+   "el": [
+    "Geo",
+    "Hydro"
+   ],
+   "text": "Mondreaktion aus Geo + Hydro, braucht eine Figur, die sie auslöst."
+  },
+  "Stellar-Supraleiter": {
+   "el": [
+    "Cryo",
+    "Electro"
+   ],
+   "text": "Stellar-Reaktion aus Kryo + Elektro (Supraleiter), über „Leuchten“-Figuren."
+  },
+  "Stellar-Verwirbelung": {
+   "el": [
+    "Cryo",
+    "Anemo"
+   ],
+   "text": "Stellar-Reaktion aus Kryo-Verwirbelung, über „Leuchten“-Figuren."
+  },
+  "Stellarfunkeln": {
+   "el": [
+    "Cryo"
+   ],
+   "text": "Stellar-Reaktion, über „Leuchten“-Figuren."
+  }
+ },
+ "chars": {
+  "Aino": [
+   {
+    "tag": "Mondomen",
+    "quelle": "Modularer Hochleistungsbetrieb",
+    "art": "passiv",
+    "text": "**Mondomen – Reifer Glanz**: Verstärkt die Spezialfähigkeit **Präzises Wasserkühlgerät**: **Sprudelente** feuert häufiger Wassergeschosse und verursacht **Hydro-Flächenschaden** mit größerer Reichweite."
+   },
+   {
+    "tag": "Mond unter Strom",
+    "quelle": "C6 · Die Last des kreativen Genies",
+    "art": "kons",
+    "text": "Erhöht nach Anwenden der Spezialfähigkeit **Präzises Wasserkühlgerät** 15 s lang den Schaden der von den aktuellen Figuren in der Nähe ausgelösten Reaktionen „Unter Strom“, „Sprießen“, „Mond unter Strom“, „Mondspross“ und „Mond-Kristallisation“ um 15 %.\n**Mondomen – Reifer Glanz**: Erhöht den durch obige Reaktionen verursachten Schaden zusätzlich um 20 %."
+   },
+   {
+    "tag": "Mondspross",
+    "quelle": "C6 · Die Last des kreativen Genies",
+    "art": "kons",
+    "text": "Erhöht nach Anwenden der Spezialfähigkeit **Präzises Wasserkühlgerät** 15 s lang den Schaden der von den aktuellen Figuren in der Nähe ausgelösten Reaktionen „Unter Strom“, „Sprießen“, „Mond unter Strom“, „Mondspross“ und „Mond-Kristallisation“ um 15 %.\n**Mondomen – Reifer Glanz**: Erhöht den durch obige Reaktionen verursachten Schaden zusätzlich um 20 %."
+   },
+   {
+    "tag": "Mond-Kristallisation",
+    "quelle": "C6 · Die Last des kreativen Genies",
+    "art": "kons",
+    "text": "Erhöht nach Anwenden der Spezialfähigkeit **Präzises Wasserkühlgerät** 15 s lang den Schaden der von den aktuellen Figuren in der Nähe ausgelösten Reaktionen „Unter Strom“, „Sprießen“, „Mond unter Strom“, „Mondspross“ und „Mond-Kristallisation“ um 15 %.\n**Mondomen – Reifer Glanz**: Erhöht den durch obige Reaktionen verursachten Schaden zusätzlich um 20 %."
+   }
+  ],
+  "Albedo": [
+   {
+    "tag": "Hexerei",
+    "quelle": "Geschenk der Hexennacht – Buch des weißen Strahls",
+    "art": "passiv",
+    "text": "Wandelt Albedo nach dem Abschluss von **Aufgabe der Hexe – Von Fragen über Fragen** in eine **Hexerei**-Figur um. Verleiht, wenn sich in der Truppe mindestens 2 Hexerei-Figuren befinden, den Effekt **Hexerei – Geheimes Ritual**, der Hexerei-Figuren verstärkt."
+   }
+  ],
+  "Alyosha": [
+   {
+    "tag": "Leuchten",
+    "quelle": "Sternenreise ins Gefahrengebiet",
+    "art": "passiv",
+    "text": "Versetzt Alyosha, wenn er sich im **Sternglanzfeld** befindet, in den Zustand **Leuchten – Stellar-Supraleiter**.\n**Leuchten – Stellar-Supraleiter**: Der beim Aktivieren von **Mal der Jäger** erhaltene Effekt **Genauigkeit der Jäger** wird den Schaden der Reaktion Stellar-Supraleiter durch Figuren auf dem Feld um 20 % erhöhen."
+   },
+   {
+    "tag": "Stellar-Supraleiter",
+    "quelle": "Sternenreise ins Gefahrengebiet",
+    "art": "passiv",
+    "text": "Versetzt Alyosha, wenn er sich im **Sternglanzfeld** befindet, in den Zustand **Leuchten – Stellar-Supraleiter**.\n**Leuchten – Stellar-Supraleiter**: Der beim Aktivieren von **Mal der Jäger** erhaltene Effekt **Genauigkeit der Jäger** wird den Schaden der Reaktion Stellar-Supraleiter durch Figuren auf dem Feld um 20 % erhöhen."
+   }
+  ],
+  "Anastasya": [
+   {
+    "tag": "Leuchten",
+    "quelle": "Heilige Vollstreckung des Polarsterns",
+    "art": "skill",
+    "text": "**Drücken**\nGewährt den Schutz durch **Barmherzigkeit** und wirft die vom Königshof überlieferte **Heilige Bleichsternkrone**.\nDie **Heilige Bleichsternkrone** folgt der aktuellen Figur und fügt Gegnern in der Nähe alle 2 s zweimal **Kryo-Flächenschaden** zu.\n**Leuchten – Stellarfunkeln**: Wertet den zweiten Schaden, den die **Heilige Bleichsternkrone** bei jedem Angriff verursacht, als **Kryo-Flächenschaden** der entsprechenden Stellarfunkeln-Reaktion."
+   },
+   {
+    "tag": "Stellar-Supraleiter",
+    "quelle": "Für eine neue Welt",
+    "art": "burst",
+    "text": "**Für eine neue Welt**\nKann angewendet werden, wenn der Schutz durch **Barmherzigkeit** vorhanden ist. Verursacht **Kryo-Flächenschaden** und stoppt den Countdown der „Heiligen Bleichsternkrone“ vorübergehend.\nErhöht währenddessen den Schaden durch die Stellarfunkeln-Reaktionen aller Truppenmitglieder in der Nähe, und verursacht bei Angriffen mit der „Heiligen Bleichsternkrone“ zusätzlich einmal **Kryo-Flächenschaden**, der als Schaden durch die Reaktion Stellar-Supraleiter gewertet wird. **Versiegelt** sich selbst…"
+   },
+   {
+    "tag": "Stellar-Verwirbelung",
+    "quelle": "Klage um die Verlorenen",
+    "art": "passiv",
+    "text": "Verleiht, wenn sich Anastasya in der Truppe befindet, allen von Truppenmitgliedern ausgelösten Stellarfunkeln-Reaktionen jeweils folgenden Effekt:\n· **Reaktion Stellar-Supraleiter**: Verstärkt den Bonuseffekt jedes Mal weiter, wenn das Sternglanzfeld einen verleiht. Lässt das Sternglanzfeld beim Generieren eines Sternenglanz-Prismas zudem sofort einen Bonuseffekt erzeugen.\n· **Reaktion Stellar-Verwirbelung**: Stuft Sternenglanz-Wirbelwind und Fließender Wirbelwind bei deren Erstellung direkt auf Stufe 2 hoch, 1 s A…"
+   },
+   {
+    "tag": "Stellarfunkeln",
+    "quelle": "Heilige Vollstreckung des Polarsterns",
+    "art": "skill",
+    "text": "**Drücken**\nGewährt den Schutz durch **Barmherzigkeit** und wirft die vom Königshof überlieferte **Heilige Bleichsternkrone**.\nDie **Heilige Bleichsternkrone** folgt der aktuellen Figur und fügt Gegnern in der Nähe alle 2 s zweimal **Kryo-Flächenschaden** zu.\n**Leuchten – Stellarfunkeln**: Wertet den zweiten Schaden, den die **Heilige Bleichsternkrone** bei jedem Angriff verursacht, als **Kryo-Flächenschaden** der entsprechenden Stellarfunkeln-Reaktion."
+   }
+  ],
+  "Baizhu": [
+   {
+    "tag": "Mondspross",
+    "quelle": "Aus der Erde geboren",
+    "art": "passiv",
+    "text": "Figuren, die Heilung durch den **makellosen Schild** erhalten, wird der Effekt „Jahr der Gunst des Grüns“ gewährt: Erhöht den Schaden, den die geheilten Figuren durch das Auslösen der Reaktionen „In Flammen“, „Sprießen“, „Supraspross“ sowie „Flammenspross“ verursachen, für je 1.000 LP (bis max. 50.000 LP) von Baizhu um 2 % und den Bonus für den Schaden, der durch die Reaktionen „Suprawuchs“ und „Rankenwuchs“ gewährt wird, für je 1.000 LP (bis max. 50.000 LP) von Baizhu um 0,8 %, und erhöht den Schaden durch die Rea…"
+   }
+  ],
+  "Beidou": [
+   {
+    "tag": "Leuchten",
+    "quelle": "Polarstern",
+    "art": "passiv",
+    "text": "Sammelt beim Gedrückthalten der Elementarfähigkeit **Wellenfänger** alle 0,8 s automatisch, auch ohne erlittene Treffer, eine Stapelung Kraft an und erhöht den beim Loslassen verursachten Schaden.\nVerleiht beim Treffen eines Gegners durchs Gedrückthalten von **Wellenfänger**, abhängig von der gesammelten Kraft, einen zusätzlichen Bonuseffekt: Verkürzt die Abklingzeit der Elementarfähigkeit pro Stapelung Kraft um 4 s und stellt sich selbst zudem 8 Punkte Elementarenergie wieder her, 15 s Abklingzeit.\nVersetzt Beidou…"
+   },
+   {
+    "tag": "Stellar-Supraleiter",
+    "quelle": "Polarstern",
+    "art": "passiv",
+    "text": "Sammelt beim Gedrückthalten der Elementarfähigkeit **Wellenfänger** alle 0,8 s automatisch, auch ohne erlittene Treffer, eine Stapelung Kraft an und erhöht den beim Loslassen verursachten Schaden.\nVerleiht beim Treffen eines Gegners durchs Gedrückthalten von **Wellenfänger**, abhängig von der gesammelten Kraft, einen zusätzlichen Bonuseffekt: Verkürzt die Abklingzeit der Elementarfähigkeit pro Stapelung Kraft um 4 s und stellt sich selbst zudem 8 Punkte Elementarenergie wieder her, 15 s Abklingzeit.\nVersetzt Beidou…"
+   }
+  ],
+  "Charlotte": [
+   {
+    "tag": "Arkhe",
+    "quelle": "Erfassung der kalten Farben",
+    "art": "auto",
+    "text": "**Arkhe: Pneuma**\nErzeugt nach Auslösen des heftigen Schlags von Charlotte in gewissen Zeitabständen einen Geisterstachel, der auf Gegner herabfällt, diese durchbohrt und mit Pneuma versehenen **Kryo-Flächenschaden** verursacht."
+   }
+  ],
+  "Chasca": [
+   {
+    "tag": "Nachtseele",
+    "quelle": "Auf der Jagd nach dem Schatten",
+    "art": "skill",
+    "text": "Chasca und der Wille, der in ihrer Waffe ruht, gehen in Resonanz und verursachen mit Nachtseelen versehenen **Anemo-Flächenschaden**.\nNach dem Auslösen erhält Chasca 80 Nachtseelenpunkte und tritt in den Zustand Nachtseelensegen ein."
+   }
+  ],
+  "Chevreuse": [
+   {
+    "tag": "Arkhe",
+    "quelle": "Schnelles Unterdrückungsfeuer auf kurze Distanz",
+    "art": "skill",
+    "text": "**Arkhe: Ousia**\nBeschwört in regelmäßigen Abständen beim Vollführen von „Schnelles Unterdrückungsfeuer auf kurze Distanz“ eine Wogenklinge, die mit Ousia versehenen **Pyro-Schaden** verursacht."
+   }
+  ],
+  "Citlali": [
+   {
+    "tag": "Nachtseele",
+    "quelle": "Schwarzer Stern am frostigen Tag",
+    "art": "skill",
+    "text": "Im Einklang mit dem geheimen Pakt, den die Meister des Nachtwinds seit Tausenden von Jahren überliefern, entfaltet Citlali den Opal-Schild, beschwört den (Gerüchten zufolge) unvergleichlich furchterregenden „Obsidian-Tzitzimitl“ Itzpapa und verursacht dabei mit Nachtseelen versehenen **Kryo-Flächenschaden**.\nDie Schildstärke des Opal-Schilds basiert auf Citlalis Elementarkunde und hält bei **Kryo-Schaden** 250 % ab. Verleiht Citlali beim Erschaffen des Opal-Schilds für kurze Zeit das **Kryo-Attribut**.\nCitlali erhä…"
+   }
+  ],
+  "Clorinde": [
+   {
+    "tag": "Arkhe",
+    "quelle": "Nächtliche Jagd",
+    "art": "skill",
+    "text": "**Arkhe: Ousia**\nIn regelmäßigen Abständen geht beim Treffen mit Clorindes „Wilde Jagd“ an der getroffenen Stelle eine Wogenklinge nieder, die mit Ousia versehenen **Elektro-Schaden** verursacht."
+   }
+  ],
+  "Collei": [
+   {
+    "tag": "Mondspross",
+    "quelle": "Wiederkehr des fliegenden Laubs",
+    "art": "passiv",
+    "text": "Verleiht der Figur bei der Rückkehr des **fliegenden Laubrads** den Effekt „Jungtrieb“, der 3 s lang den Gegnern in der Nähe fortlaufend **Dendro-Schaden** in Höhe von 40 % von Colleis ANG zufügt, wenn eine eigene Figur in der Truppe vor der Rückkehr des **fliegenden Laubrads** Reaktionen wie „In Flammen“, „Urwuchs“, „Suprawuchs“, „Rankenwuchs“, „Sprießen“, „Supraspross“, „Flammenspross“ oder „Mondspross“ ausgelöst hat.\nWenn während der Dauer des Effekts ein weiterer „Jungtrieb“ erzeugt wird, wird er den bestehende…"
+   }
+  ],
+  "Columbina": [
+   {
+    "tag": "Mondomen",
+    "quelle": "Ewige Gezeiten",
+    "art": "skill",
+    "text": "Ruft Gezeiten des Mondmeeres herbei, verursacht **Hydro-Flächenschaden** und erschafft eine **Gravitationswelle**.\nDie **Gravitationswelle** folgt der aktuellen Figur und fügt Gegnern in der Umgebung fortlaufend **Hydro-Flächenschaden** zu. Während die **Gravitationswelle** existiert und wenn Truppenmitglieder in der Nähe eine Mondleuchten-Reaktion auslösen oder Schaden durch eine Mondleuchten-Reaktion verursachen, wird ein bestimmter Wert von einer besonderen **Gravitation** für Columbina angesammelt. Fügt, wenn d…"
+   },
+   {
+    "tag": "Mond unter Strom",
+    "quelle": "Gesetz des Neumonds",
+    "art": "passiv",
+    "text": "Verleiht Figuren, die sich im **Mondgebiet** befinden und eine Mondleuchten-Reaktion auslösen, jeweils den folgenden Effekt:\n· **Mond unter Strom**: Wenn Ziele, die bestimmte Bedingungen erfüllen, mit Blitzen der Gewitterwolken betroffen sind, besteht eine Wahrscheinlichkeit von 33 %, dass die Gewitterwolken zusätzlich einmal auf die Ziele mit Blitzen einschlagen.\n· **Mondspross**: Verleiht der Truppe beim Auslösen der Reaktion „Mondspross“ 1 Stapelung besonderen **Grünenden Mondtau**. Auf diese Weise können alle 1…"
+   },
+   {
+    "tag": "Mondspross",
+    "quelle": "Mondtau-Kaskade",
+    "art": "auto",
+    "text": "**Heftiger Schlag**\nVerbraucht eine gewisse Menge Ausdauer und verursacht nach kurzer Aufladezeit **Hydro-Flächenschaden**.\nErsetzt, wenn du über mindestens 1 Stapelung **Grünender Tau** verfügst, den von Columbina angewendeten heftigen Schlag durch den besonderen heftigen Schlag **Mondtau-Reinigung**, der keine Ausdauer verbraucht: Verbraucht 1 Stapelung Grünender Tau und fügt den Gegnern vor sich 3-mal **Dendro-Flächenschaden** zu. Hierdurch verursachter Schaden gilt als Schaden durch die Reaktion Mondspross."
+   },
+   {
+    "tag": "Mond-Kristallisation",
+    "quelle": "Gesetz des Neumonds",
+    "art": "passiv",
+    "text": "Verleiht Figuren, die sich im **Mondgebiet** befinden und eine Mondleuchten-Reaktion auslösen, jeweils den folgenden Effekt:\n· **Mond unter Strom**: Wenn Ziele, die bestimmte Bedingungen erfüllen, mit Blitzen der Gewitterwolken betroffen sind, besteht eine Wahrscheinlichkeit von 33 %, dass die Gewitterwolken zusätzlich einmal auf die Ziele mit Blitzen einschlagen.\n· **Mondspross**: Verleiht der Truppe beim Auslösen der Reaktion „Mondspross“ 1 Stapelung besonderen **Grünenden Mondtau**. Auf diese Weise können alle 1…"
+   }
+  ],
+  "Cyno": [
+   {
+    "tag": "Leuchten",
+    "quelle": "Stern des Aufbruchs",
+    "art": "passiv",
+    "text": "Versetzt Cyno, wenn er sich nicht im Modus „Paktverschworener Pfadklärer“ befindet und die Elementarfähigkeit **Geheimer Ritus – Abgründiger Seelenwanderer** anwendet, 6 s lang in den Zustand „Paktverschworener Pfadklärer“.\nVersetzt Cyno zudem, wenn er sich im **Sternglanzfeld** befindet, in den Zustand **Leuchten – Stellar-Supraleiter**."
+   },
+   {
+    "tag": "Mond unter Strom",
+    "quelle": "C4 · Austeritätsritus – Beschützender Verbotswächter",
+    "art": "kons",
+    "text": "Befindet sich Cyno im Zustand „Paktverschworener Pfadklärer“ der Spezialfähigkeit **Heiliger Ritus – Schnelligkeit des Wolfs**, stellt er nach Auslösen der Reaktionen wie „Unter Strom“, „Mond unter Strom“, „Supraleiter“, „Stellar-Supraleiter“, „Überladen“, „Urwuchs“, „Suprawuchs“, „Supraspross“ oder „Elektro-Verwirbelung“ allen Truppenmitgliedern in der Nähe (außer Cyno selbst) 3 Punkte Elementarenergie wieder her.\n5-mal während der Wirkungsdauer der Spezialfähigkeit **Heiliger Ritus – Schnelligkeit des Wolfs** aus…"
+   },
+   {
+    "tag": "Stellar-Supraleiter",
+    "quelle": "Stern des Aufbruchs",
+    "art": "passiv",
+    "text": "Versetzt Cyno, wenn er sich nicht im Modus „Paktverschworener Pfadklärer“ befindet und die Elementarfähigkeit **Geheimer Ritus – Abgründiger Seelenwanderer** anwendet, 6 s lang in den Zustand „Paktverschworener Pfadklärer“.\nVersetzt Cyno zudem, wenn er sich im **Sternglanzfeld** befindet, in den Zustand **Leuchten – Stellar-Supraleiter**."
+   }
+  ],
+  "Danica": [
+   {
+    "tag": "Leuchten",
+    "quelle": "Zeremonie der Weltläuterung",
+    "art": "burst",
+    "text": "**Leuchten – Stellar-Supraleiter**:\n· Der erste und der fünfte Angriff verursachen zusätzlich **Elektro-Flächenschaden**, der als Schaden der Reaktion Stellar-Supraleiter gilt.\n·Verleiht Danica, wenn sie sich innerhalb von 20 s nach dem Anwenden der Spezialfähigkeit im **Dienerzustand** befindet, je nach Zustand entsprechende Verstärkungseffekte:\nZustand **Magd – Leibgarde**: Erhöht basierend auf Danicas ANG den ANG aller Truppenmitglieder.\nZustand **Magd – Reinigerin**: Füllt Danicas **Entschlossenheit zur Reinigu…"
+   },
+   {
+    "tag": "Stellar-Supraleiter",
+    "quelle": "Zeremonie der Weltläuterung",
+    "art": "burst",
+    "text": "**Leuchten – Stellar-Supraleiter**:\n· Der erste und der fünfte Angriff verursachen zusätzlich **Elektro-Flächenschaden**, der als Schaden der Reaktion Stellar-Supraleiter gilt.\n·Verleiht Danica, wenn sie sich innerhalb von 20 s nach dem Anwenden der Spezialfähigkeit im **Dienerzustand** befindet, je nach Zustand entsprechende Verstärkungseffekte:\nZustand **Magd – Leibgarde**: Erhöht basierend auf Danicas ANG den ANG aller Truppenmitglieder.\nZustand **Magd – Reinigerin**: Füllt Danicas **Entschlossenheit zur Reinigu…"
+   }
+  ],
+  "Diona": [
+   {
+    "tag": "Leuchten",
+    "quelle": "Auserwählter Geheimschatz",
+    "art": "passiv",
+    "text": "Innerhalb von 20 s nach dem Anwenden der Elementarfähigkeit **Eistatzen** führt Diona einen abgestimmten Angriff durchs Abschießen von 3 **Eistatzen** aus, wenn ein Truppenmitglied die Reaktion Stellar-Supraleiter, Supraleiter, Kryo-Verwirbelung oder Stellar-Verwirbelung auslöst. Die auf diese Weise abgeschossenen **Eistatzen** erzeugen keine Elementarteilchen und generieren auch keinen Schild, wenn sie Gegner treffen. Dieser Effekt hat eine Abklingzeit von 3,5 s.\nVersetzt Diona zudem, wenn sie sich im **Sternglanz…"
+   },
+   {
+    "tag": "Stellar-Supraleiter",
+    "quelle": "Auserwählter Geheimschatz",
+    "art": "passiv",
+    "text": "Innerhalb von 20 s nach dem Anwenden der Elementarfähigkeit **Eistatzen** führt Diona einen abgestimmten Angriff durchs Abschießen von 3 **Eistatzen** aus, wenn ein Truppenmitglied die Reaktion Stellar-Supraleiter, Supraleiter, Kryo-Verwirbelung oder Stellar-Verwirbelung auslöst. Die auf diese Weise abgeschossenen **Eistatzen** erzeugen keine Elementarteilchen und generieren auch keinen Schild, wenn sie Gegner treffen. Dieser Effekt hat eine Abklingzeit von 3,5 s.\nVersetzt Diona zudem, wenn sie sich im **Sternglanz…"
+   },
+   {
+    "tag": "Stellar-Verwirbelung",
+    "quelle": "Auserwählter Geheimschatz",
+    "art": "passiv",
+    "text": "Innerhalb von 20 s nach dem Anwenden der Elementarfähigkeit **Eistatzen** führt Diona einen abgestimmten Angriff durchs Abschießen von 3 **Eistatzen** aus, wenn ein Truppenmitglied die Reaktion Stellar-Supraleiter, Supraleiter, Kryo-Verwirbelung oder Stellar-Verwirbelung auslöst. Die auf diese Weise abgeschossenen **Eistatzen** erzeugen keine Elementarteilchen und generieren auch keinen Schild, wenn sie Gegner treffen. Dieser Effekt hat eine Abklingzeit von 3,5 s.\nVersetzt Diona zudem, wenn sie sich im **Sternglanz…"
+   }
+  ],
+  "Dori": [
+   {
+    "tag": "Mond unter Strom",
+    "quelle": "Eine Antenne für Gold",
+    "art": "passiv",
+    "text": "Verringert die Abklingzeit von **Lampe des Dschinns – Sorgenbefreiende Kanone** um 1 s, wenn die mit dem **Flaschengeist** verbundene Figur Reaktionen wie „Unter Strom“, „Mond unter Strom“, „Supraleiter“, „Stellar-Supraleiter“, „Überladen“, „Urwuchs“, „Suprawuchs“, „Supraspross“, „Elektro-Verwirbelung“ oder „Elektro-Kristallisation“ ausgelöst hat.\n3 s Abklingzeit."
+   },
+   {
+    "tag": "Stellar-Supraleiter",
+    "quelle": "Eine Antenne für Gold",
+    "art": "passiv",
+    "text": "Verringert die Abklingzeit von **Lampe des Dschinns – Sorgenbefreiende Kanone** um 1 s, wenn die mit dem **Flaschengeist** verbundene Figur Reaktionen wie „Unter Strom“, „Mond unter Strom“, „Supraleiter“, „Stellar-Supraleiter“, „Überladen“, „Urwuchs“, „Suprawuchs“, „Supraspross“, „Elektro-Verwirbelung“ oder „Elektro-Kristallisation“ ausgelöst hat.\n3 s Abklingzeit."
+   }
+  ],
+  "Durin": [
+   {
+    "tag": "Hexerei",
+    "quelle": "Geschenk der Hexennacht – Hymne der Erhabenheit",
+    "art": "passiv",
+    "text": "Wandelt Durin nach dem Abschluss von **Aufgabe der Hexe – Von dieser Welt** in eine **Hexerei**-Figur um. Verleiht, wenn sich in der Truppe mindestens 2 Hexerei-Figuren befinden, den Effekt **Hexerei – Geheimes Ritual**, der Hexerei-Figuren verstärkt."
+   }
+  ],
+  "Emilie": [
+   {
+    "tag": "Arkhe",
+    "quelle": "Essenzsammlung und Duftmischung",
+    "art": "skill",
+    "text": "**Arkhe: Pneuma**\nErzeugt nach Erschaffen der Laterne des sanften Lichts von Émilie auf die oben genannte Weise in gewissen Zeitabständen einen Geisterstachel, der auf Gegner herabfällt, diese durchbohrt und mit Pneuma versehenen **Dendro-Schaden** verursacht."
+   }
+  ],
+  "Escoffier": [
+   {
+    "tag": "Arkhe",
+    "quelle": "Niedrigtemperaturgaren",
+    "art": "skill",
+    "text": "**Arkhe: Ousia**\nErschafft in bestimmten Abständen, wenn Escoffier den Gastro-Mecha im Modus „Kaltlagerung“ aktiviert, eine Wogenklinge, die mit Ousia versehenen **Kryo-Flächenschaden** verursacht."
+   }
+  ],
+  "Fischl": [
+   {
+    "tag": "Hexerei",
+    "quelle": "Geschenk der Hexennacht – Phantomkonzert",
+    "art": "passiv",
+    "text": "Wandelt Fischl nach dem Abschluss von **Aufgabe der Hexe – Vom Unerwarteten** in eine **Hexerei**-Figur um. Verleiht, wenn sich in der Truppe mindestens 2 Hexerei-Figuren befinden, den Effekt **Hexerei – Geheimes Ritual**, der Hexerei-Figuren verstärkt."
+   },
+   {
+    "tag": "Mond unter Strom",
+    "quelle": "Geschenk der Hexennacht – Phantomkonzert",
+    "art": "passiv",
+    "text": "**Hexerei – Geheimes Ritual**\nO, Ozvaldo Hrafnavins, Nachtrabenprinz, Zeuge des Untergangs unzähliger Welten, singe die siebenteilige Nocturne für die Prinzessin, denn dies ist der Moment der tiefsten Sünde, in dem die Seelen, die am Ende von Ursache und Wirkung versammelt sind, das Schicksal auslöschen.\nVerleiht den Figuren in der Truppe außerdem zusätzliche Verstärkungseffekte, wenn Oz sich auf dem Feld befindet:\n· Erhöht den ANG von Fischl und anderen aktuellen Figuren in der Truppe in der Nähe 10 s lang um 22,5…"
+   }
+  ],
+  "Flins": [
+   {
+    "tag": "Mondomen",
+    "quelle": "Antikes Ritual – Nächtlicher Gast",
+    "art": "burst",
+    "text": "Flins entfesselt die wahre Macht seiner Laterne, verursacht **Elektro-Flächenschaden** und nach kurzem Intervall zweimal **Elektro-Flächenschaden** der mittleren Phase sowie einmal **Elektro-Flächenschaden** der Endphase, die als Schaden durch die Reaktion „Mond unter Strom“ gewertet werden.\n**Mondomen – Reifer Glanz**: Die Fähigkeit wird verbessert. Wenn sich in der Nähe eine Gewitterwolke befindet, wird zusätzlich zweimal **Elektro-Flächenschaden** der mittleren Phase verursacht, der als Schaden durch die Reaktio…"
+   },
+   {
+    "tag": "Mond unter Strom",
+    "quelle": "Antikes Ritual – Nächtlicher Gast",
+    "art": "burst",
+    "text": "Flins entfesselt die wahre Macht seiner Laterne, verursacht **Elektro-Flächenschaden** und nach kurzem Intervall zweimal **Elektro-Flächenschaden** der mittleren Phase sowie einmal **Elektro-Flächenschaden** der Endphase, die als Schaden durch die Reaktion „Mond unter Strom“ gewertet werden.\n**Mondomen – Reifer Glanz**: Die Fähigkeit wird verbessert. Wenn sich in der Nähe eine Gewitterwolke befindet, wird zusätzlich zweimal **Elektro-Flächenschaden** der mittleren Phase verursacht, der als Schaden durch die Reaktio…"
+   }
+  ],
+  "Freminet": [
+   {
+    "tag": "Stellar-Supraleiter",
+    "quelle": "C4 · Tanz des frostigen Mondes und der Flöte",
+    "art": "kons",
+    "text": "Erhöht den ANG 6 s lang um 9 %, nachdem Fréminet beim Gegner die Reaktionen Gefroren, Eisbrecher, Supraleiter oder Stellar-Supraleiter ausgelöst hat. 2-fach stapelbar, 0,3 s Abklingzeit."
+   },
+   {
+    "tag": "Arkhe",
+    "quelle": "Treibeis-Druck",
+    "art": "skill",
+    "text": "**Arkhe: Pneuma**\nEin Geisterstachel erscheint in regelmäßigen Abständen nach dem Ausführen eines nach oben gerichteten Angriffs. Dieser ist in der Lage, anzugreifen und mit Pneuma versehenen **Kryo-Schaden** zu verursachen."
+   }
+  ],
+  "Furina": [
+   {
+    "tag": "Arkhe",
+    "quelle": "Einladung der Solistin",
+    "art": "auto",
+    "text": "**Arkhe: Thron der Geistlichkeit und Weltlichkeit**\nErzeugt in gewissen Zeitabständen bei Treffern mit Standardangriffen von Furina an der getroffenen Position basierend auf Furinas aktueller Arkhe-Energiesignatur einen Geisterstachel oder eine Wogenklinge, die auf Gegner herabfällt, diese durchbohrt und mit Pneuma oder Ousia versehenen **Hydro-Schaden** verursacht.\nWenn Furina eingewechselt wird, ist ihre anfängliche Arkhe-Energiesignatur Ousia."
+   }
+  ],
+  "Gorou": [
+   {
+    "tag": "Mond-Kristallisation",
+    "quelle": "C2 · Sitzender Hund – Verlässlich wie eine Uhr",
+    "art": "kons",
+    "text": "Verlängert die Wirkungsdauer von Gorous **Würde des Generals** beim Erhalten von durch Kristallisationsreaktionen entstehenden Splittern oder Auslösen der Reaktion „Mond-Kristallisation“ durch aktuelle Figuren in der Nähe während der Wirkungsdauer von Würde des Generals um 1 s.\n0,1 s Abklingzeit, verlängert die Wirkungsdauer auf diese Weise um bis zu 3 s."
+   }
+  ],
+  "Iansan": [
+   {
+    "tag": "Nachtseele",
+    "quelle": "Beschwerter Stab",
+    "art": "auto",
+    "text": "**Nachtseelensegen – Donnerstampfer**\nWandelt den heftigen Schlag von Iansan im Zustand „Nachtseelensegen“ zu einem mächtigen „Donnerstampfer“ um, bei dem Iansan eine gewisse Menge Ausdauer verbraucht, dabei nach vorn aufstampft und mit Nachtseelen versehenen **Elektro-Flächenschaden** verursacht."
+   }
+  ],
+  "Ifa": [
+   {
+    "tag": "Mond unter Strom",
+    "quelle": "Sichtfeld des Feldarztes",
+    "art": "passiv",
+    "text": "Verleiht Ifa im Zustand Nachtseelensegen für jeden Nachtseelenpunkt aller Truppenmitglieder 1 Punkt **„Rettungsprinzipien“**. Rettungsprinzipien erhöhen den von Truppenmitgliedern in der Nähe mit den Reaktionen „Verwirbelung“, „Stellar-Verwirbelung“, „Unter Strom“ und „Mond unter Strom“ verursachten Schaden."
+   },
+   {
+    "tag": "Stellar-Verwirbelung",
+    "quelle": "Sichtfeld des Feldarztes",
+    "art": "passiv",
+    "text": "Verleiht Ifa im Zustand Nachtseelensegen für jeden Nachtseelenpunkt aller Truppenmitglieder 1 Punkt **„Rettungsprinzipien“**. Rettungsprinzipien erhöhen den von Truppenmitgliedern in der Nähe mit den Reaktionen „Verwirbelung“, „Stellar-Verwirbelung“, „Unter Strom“ und „Mond unter Strom“ verursachten Schaden."
+   },
+   {
+    "tag": "Nachtseele",
+    "quelle": "Prophylaxe aus der Luft",
+    "art": "skill",
+    "text": "Zeit für die echten Kampfbrüder! Ifa fordert Cacucus Unterstützung an.\nNach dem Auslösen erhält Ifa 80 Nachtseelenpunkte und tritt in den Zustand **Nachtseelensegen** ein. Ifa schwebt in diesem Zustand dank Cacucus Unterstützung. Wenn Ifa während des Schwebens einen Standardangriff ausführt, verwendet er je nachdem, ob gedrückt oder gedrückt gehalten wird, unterschiedliche Arten von **„Unterstützungsfeuer“** und schießt dabei Elixierkugeln ab, die allen Truppenmitgliedern LP wiederherstellen können."
+   }
+  ],
+  "Illuga": [
+   {
+    "tag": "Mondomen",
+    "quelle": "Pakt der Fackelmacher",
+    "art": "passiv",
+    "text": "**Mondomen – Reifer Glanz** \nErhöht die Elementarkunde von Figuren, die von „Schwur der Lichthüter“ betroffen sind, um 50 Punkte."
+   },
+   {
+    "tag": "Mond-Kristallisation",
+    "quelle": "Schattenlose Reflektion",
+    "art": "burst",
+    "text": "Entfacht ein Licht, das **Geo-Flächenschaden** verursacht und den Effekt „Lied des nächtlichen Albtraums“ verleiht, hält 20 s: Verleiht Illuga während der Wirkungsdauer 21 Stapelungen **Lied der Nachtigall**. Verbraucht, wenn aktuelle Truppenmitglieder in der Nähe Gegnern mit einem Standardangriff, heftigen Schlag, Angriff aus dem Fall, der Elementarfähigkeit oder Spezialfähigkeit **Geo-SCH** zufügen, 1 Stapelung „Lied der Nachtigall“ und erhöht den verursachten Schaden basierend auf Illugas Elementarkunde. Erhöht …"
+   }
+  ],
+  "Ineffa": [
+   {
+    "tag": "Mond unter Strom",
+    "quelle": "Frequenzüberschreitender Schaltkreis",
+    "art": "passiv",
+    "text": "Lässt **Birgitta**, wenn sich die durch die Reaktion „Mond unter Strom“ hervorgerufenen Gewitterwolken in der Nähe befinden und Birgitta eine Elektro-Entladung auslöst, einen zusätzlichen Angriff starten, der **Elektro-Flächenschaden** in Höhe von 65 % von Ineffas ANG verursacht. Hierdurch verursachter Schaden gilt als Schaden durch die Reaktion „Mond unter Strom“."
+   }
+  ],
+  "Jahoda": [
+   {
+    "tag": "Mondomen",
+    "quelle": "Atemberaubende Kriegslist – Plan zur Reichtumsverteilung",
+    "art": "skill",
+    "text": "**Mondomen – Reifer Glanz**: Wenn die **Hululu-Geheimflasche** voll ist, leert Jahoda diese nicht sofort, sondern verbraucht fortlaufend das gefüllte Element über einen bestimmten Zeitraum und schießt in gewissen Abständen **flauschige Katzenbälle** auf Gegner in der Nähe, die Schaden des entsprechenden Elementartyps der **Hululu-Geheimflasche** verursachen. Stellt, wenn die **flauschigen Katzenbälle** Gegner treffen, Jahoda 2 Punkte Elementarenergie wieder her, 3,5 s Abklingzeit."
+   }
+  ],
+  "Kachina": [
+   {
+    "tag": "Mond-Kristallisation",
+    "quelle": "C1 · Auch Kristallsplitter sind Edelsteine",
+    "art": "kons",
+    "text": "Wenn Kachina auf den **kleinen Wirbelwind** steigt oder von ihm absteigt, sammelt sie die Splitter in der Nähe ein, die durch die Reaktion „Kristallisation“ erzeugt wurden.\nWenn ein Truppenmitglied einen Splitter einsammelt oder die Reaktion „Mond-Kristallisation“ auslöst, werden Kachina außerdem 3 Punkte Elementarenergie wiederhergestellt. Elementarenergie kann auf diese Weise einmal alle 5 s wiederhergestellt werden."
+   },
+   {
+    "tag": "Nachtseele",
+    "quelle": "Los, kleiner Wirbelwind!",
+    "art": "skill",
+    "text": "Kämpft gemeinsam mit dem vertrauenswürdigen kleinen Wirbelwind!\nBeschwört den kleinen Wirbelwind. Beim Auslösen durch Gedrückthalten wird Kachina den kleinen Wirbelwind beschwören und auf ihm reiten.\nNach dem Auslösen erhält Kachina 60 Nachtseelenpunkte und tritt in den Zustand des Nachtseelensegens ein."
+   }
+  ],
+  "KaedeharaKazuha": [
+   {
+    "tag": "Stellar-Verwirbelung",
+    "quelle": "Poesie von Fuubutsu",
+    "art": "passiv",
+    "text": "Erhöht den der Reaktion Verwirbelung oder Stellar-Verwirbelung entsprechenden Elementarschaden aller Truppenmitglieder nach dem Auslösen einer Verwirbelung oder Stellar-Verwirbelung durch Kaedehara Kazuha für jeden Punkt Elementarkunde von Kaedehara Kazuha 8 s lang um 0,04 %. Mehrere auf diese Weise erhaltene Schadensboni unterschiedlicher Elemente können gleichzeitig existieren."
+   }
+  ],
+  "Kaveh": [
+   {
+    "tag": "Mondspross",
+    "quelle": "Dimension der ästhetischen Vermessung",
+    "art": "burst",
+    "text": "Setzt „Mehraks“ gesamte Energie zur Kartierung frei und erzeugt einen dreidimensionalen Scan-Bereich. Dieser fügt Gegnern, die sich innerhalb dieses Bereichs befinden, **Dendro-Flächenschaden** zu, lässt alle Dendro-Kerne in Reichweite explodieren und verstärkt für eine kurze Zeit Kavehs Kampffähigkeiten:\n· Erhöht die Angriffsreichweite von Kavehs Standardangriff, heftigem Schlag und Angriff aus dem Fall. Wandelt außerdem den verursachten Schaden in **Dendro-Schaden** um, der nicht von anderen Elementen überdeckt w…"
+   }
+  ],
+  "Kinich": [
+   {
+    "tag": "Nachtseele",
+    "quelle": "Seiljäger – Hoch hinaus",
+    "art": "skill",
+    "text": "Mit seinen Fähigkeiten zur Jagd auf große Bestien bewegt sich Kinich schnell oder greift seine Gegner an.\nWenn sich in der Nähe Gegner oder Objekte befinden, die man angreifen kann, wird das anvisierte Ziel mit dem Kletterseil verbunden und Kinich wird in den Zustand Nachtseelensegen mit 0 Nachtseelenpunkten versetzt. Ansonsten schießt Kinich ein Kletterseil nach vorn, um durch die Luft zu schwingen, und verringert dabei die Abklingzeit um 60 %.\nKann durch Gedrückthalten eingesetzt werden. Beim Gedrückthalten kann …"
+   }
+  ],
+  "Klee": [
+   {
+    "tag": "Hexerei",
+    "quelle": "Geschenk der Hexennacht – Funkenmagie",
+    "art": "passiv",
+    "text": "Wandelt Klee nach dem Abschluss von **Aufgabe der Hexe – Von funkelnden Blättern** in eine **Hexerei**-Figur um. Verleiht, wenn sich in der Truppe mindestens 2 Hexerei-Figuren befinden, den Effekt **Hexerei – Geheimes Ritual**, der Hexerei-Figuren verstärkt."
+   }
+  ],
+  "Lauma": [
+   {
+    "tag": "Mondomen",
+    "quelle": "Licht für die Frostnacht",
+    "art": "passiv",
+    "text": "**Mondomen – Anfänglicher Glanz**\nBeim Auslösen der Reaktionen „Sprießen“, „Supraspross“ und „Flammenspross“ durch alle Truppenmitglieder in der Nähe können kritische Treffer verursacht werden, wobei die KT auf 15 % und der KSCH auf 100 % festgelegt sind. Die KT-Rate dieses Effekts ist mit der KT-Rate ähnlicher Effekte stapelbar, die den entsprechenden Elementarreaktionen kritische Treffer ermöglichen."
+   },
+   {
+    "tag": "Mondspross",
+    "quelle": "Runo – Ewiger Schlaf am Karsikko",
+    "art": "skill",
+    "text": "**Gedrückt halten**\nKann ausgelöst werden, wenn mindestens 1 Stapelung **Grünender Tau** vorhanden ist. Lauma verbraucht den gesamten Grünenden Tau und psalmodiert einen Bittgesang zum ewigen Schlaf, der 1-mal **Dendro-Flächenschaden** verursacht und 1-mal **Dendro-Flächenschaden**, der als Schaden der Reaktion Mondspross gilt. Verleiht Lauma für jede Stapelung verbrauchten Grünenden Tau eine Stapelung **„Mondgesang“**. Auf diese Weise können bei jeder Anwendung der Elementarfähigkeit durchs Gedrückthalten bis zu 3…"
+   }
+  ],
+  "Linnea": [
+   {
+    "tag": "Mondomen",
+    "quelle": "Notizen der Feldbeobachtung",
+    "art": "passiv",
+    "text": "**Mondomen – Reifer Glanz**: Verstärkt Linneas Elementarfähigkeit **Gegenmaßnahme – Lumis Kampfschrei!** und Spezialfähigkeit **Notiz – Überlebensratgeber für ausweglose Lagen**. Verringert, nachdem Lumi auf das Schlachtfeld gerufen wurde, den **Geo-WDS** von Gegnern in Lumis Nähe zusätzlich um 15 %."
+   },
+   {
+    "tag": "Mond-Kristallisation",
+    "quelle": "Gegenmaßnahme – Lumis Kampfschrei!",
+    "art": "skill",
+    "text": "**Drücken**\nLumi greift im **Super-Modus** an und fügt Gegnern in der Nähe fortlaufend **Geo-Flächenschaden** zu. Lumi fügt, wenn ein Mondkäfig in der Nähe ist, Gegnern in der Nähe zusätzlich **Geo-Flächenschaden** zu, der als Schaden durch die Reaktion Mond-Kristallisation gewertet wird."
+   }
+  ],
+  "Lohen": [
+   {
+    "tag": "Hexerei",
+    "quelle": "Geschenk der Hexennacht – Unheilbarer Stich",
+    "art": "passiv",
+    "text": "Wandelt Lohen nach dem Abschluss von **Aufgabe der Hexe – Von verschiedenen Gegnern** in eine **Hexerei**-Figur um. Verleiht, wenn sich in der Truppe mindestens 2 Hexerei-Figuren befinden, den Effekt **Hexerei – Geheimes Ritual**, der Hexerei-Figuren verstärkt."
+   }
+  ],
+  "Lynette": [
+   {
+    "tag": "Arkhe",
+    "quelle": "Rätselhafte Schattenverhüllung",
+    "art": "skill",
+    "text": "**Arkhe: Ousia**\nLynette wird in regelmäßigen Abständen beim Vollführen ihres Enigma-Stoßes eine Wogenklinge beschwören, die mit Ousia versehenen **Anemo-Schaden** verursacht."
+   }
+  ],
+  "Lyney": [
+   {
+    "tag": "Arkhe",
+    "quelle": "Erzwungene Rochade",
+    "art": "auto",
+    "text": "**Arkhe: Pneuma**\nIn regelmäßigen Abständen wird an der Position, die der Zauberrequisiten-Pfeil trifft, ein Geisterstachel fallengelassen, der mit Pneuma versehenen **Pyro-Schaden** verursacht."
+   }
+  ],
+  "Mavuika": [
+   {
+    "tag": "Nachtseele",
+    "quelle": "Moment des Benennens",
+    "art": "skill",
+    "text": "Unter Berufung auf ihre Autorität über den „Krieg“ beschwört Mavuika die Allfeuerrüstung, die über die menschliche Archon-Linie weitergegeben wurde, und verursacht dabei mit Nachtseelen versehenen **Pyro-Schaden**.\nStellt nach dem Auslösen alle Nachtseelenpunkte von Mavuika wieder her und versetzt sie in den Zustand des „Nachtseelensegens“."
+   }
+  ],
+  "Mitya": [
+   {
+    "tag": "Leuchten",
+    "quelle": "Sternensegnung – Geheimes Protokoll",
+    "art": "passiv",
+    "text": "Wandelt, wenn ein Truppenmitglied die Reaktion Supraleiter auslöst, diese stattdessen in die Reaktion Stellar-Supraleiter um. Generiert beim Auslösen der Reaktion Stellar-Supraleiter kein **Sternenglanz-Prisma**, stattdessen innerhalb von 3 s nach dem Auslösen von Stellar-Supraleiter alle 1,5 s in der Nähe eine **Umwandlungsbake**, die Mitya mittragen kann, und die ein größeres Gebiet in der Nähe in ein **Sternglanzfeld** verwandelt. Beim erneuten Auslösen der Reaktion Stellar-Supraleiter wird die Dauer des oben ge…"
+   },
+   {
+    "tag": "Stellar-Supraleiter",
+    "quelle": "Dominoeffekt",
+    "art": "auto",
+    "text": "**Heftiger Schlag**\nVerbraucht eine bestimmte Menge Ausdauer und verursacht nach kurzem Aufladen **Elektro-Flächenschaden** in dem vorausliegenden Gebiet.\nWenn sich auf dem Feld ein von Mitya generierter **Erkennungskern – Hochspannung** befindet und Mitya über mindestens eine **Umwandlungsbake** verfügt, führt er stattdessen den besonderen schweren Schlag **Umwandlungssprengung** aus, der keine Ausdauer verbraucht: Verursacht einmal **Elektro-Flächenschaden** in dem vorausliegenden Gebiet. Verbraucht zudem beim Ge…"
+   }
+  ],
+  "Mona": [
+   {
+    "tag": "Hexerei",
+    "quelle": "Geschenk der Hexennacht – Ursprung der himmlischen Schritte",
+    "art": "passiv",
+    "text": "Wandelt Mona nach dem Abschluss von **Aufgabe der Hexe – Von unerprobter Einsicht** in eine **Hexerei**-Figur um. Verleiht, wenn sich in der Truppe mindestens 2 Hexerei-Figuren befinden, den Effekt **Hexerei – Geheimes Ritual**, der Hexerei-Figuren verstärkt."
+   },
+   {
+    "tag": "Mond unter Strom",
+    "quelle": "C1 · Prophezeiung des Untergangs",
+    "art": "kons",
+    "text": "Verstärkt den Effekt von **Hydro-Reaktionen**, nachdem eine eigene Figur in der Truppe Gegner im Zustand Omen getroffen hat, 8 s lang:\n· Erhöht den mit der Reaktion „Unter Strom“ verursachten Schaden um 15 %, den mit der Reaktion „Mond unter Strom“ verursachten Schaden um 15 %, den mit der Reaktion „Verdampfen“ verursachten Schaden um 15 %, den mit der Reaktion „Hydro-Verwirbelung“ verursachten Schaden um 15 % und den mit der Reaktion „Mond-Kristallisation“ verursachten Schaden um 15 %.\n· Verlängert die Wirkungsdau…"
+   },
+   {
+    "tag": "Mond-Kristallisation",
+    "quelle": "C1 · Prophezeiung des Untergangs",
+    "art": "kons",
+    "text": "Verstärkt den Effekt von **Hydro-Reaktionen**, nachdem eine eigene Figur in der Truppe Gegner im Zustand Omen getroffen hat, 8 s lang:\n· Erhöht den mit der Reaktion „Unter Strom“ verursachten Schaden um 15 %, den mit der Reaktion „Mond unter Strom“ verursachten Schaden um 15 %, den mit der Reaktion „Verdampfen“ verursachten Schaden um 15 %, den mit der Reaktion „Hydro-Verwirbelung“ verursachten Schaden um 15 % und den mit der Reaktion „Mond-Kristallisation“ verursachten Schaden um 15 %.\n· Verlängert die Wirkungsdau…"
+   }
+  ],
+  "Mualani": [
+   {
+    "tag": "Nachtseele",
+    "quelle": "Haifischreitende Wellenspalterin",
+    "art": "skill",
+    "text": "Durch die Kombination ihrer Kenntnisse über das Beherrschen von Geschwindigkeit und Gezeiten kann Mualani an jedem Ort und zu jeder Zeit Wellen reiten.\nNach dem Einsetzen erhält Mualani 60 Nachtseelenpunkte und tritt in den Zustand Nachtseelensegen ein."
+   }
+  ],
+  "Nahida": [
+   {
+    "tag": "Mondspross",
+    "quelle": "C2 · Wurzel der Erfülltheit",
+    "art": "kons",
+    "text": "Gegner, die Nahida selbst mit **Samen von Skandha** markiert hat, werden von den folgenden Effekten betroffen:\n· Beim Erleiden von „In Flammen“, „Sprießen“, „Supraspross“ und „Flammenspross“ können KT ausgelöst werden, wobei die KT auf 20 % und der KSCH auf 100 % festgelegt sind. Die KT-Rate dieses Effekts ist mit der KT-Rate ähnlicher Effekte stapelbar, die den entsprechenden Elementarreaktionen kritische Treffer ermöglichen.\n· „Urwuchs“, „Suprawuchs“ und „Rankenwuchs“ verringern die VTD 8 s lang um 30 %.\nDie KT v…"
+   }
+  ],
+  "Navia": [
+   {
+    "tag": "Mond-Kristallisation",
+    "quelle": "Zeremonieller Kristallschuss",
+    "art": "skill",
+    "text": "Wenn eine Figur in der Truppe einen Elementarsplitter erhält, der durch die Reaktion „Kristallisation“ oder durch das Auslösen der Reaktion „Mond-Kristallisation“ erzeugt wurde, erhält Navia einen „kristallscharfen Splitter“. Navia kann bis zu 6 Splitter ansammeln. Bei jedem Auslösen wird die Wirkungsdauer der vorhandenen „kristallscharfen Splitter“ aktualisiert. Durch die Reaktion „Mond-Kristallisation“ kann pro Sekunde max. 1 „kristallscharfer Splitter“ für Navia gesammelt werden.\nWenn sie feuert, verbraucht Navi…"
+   },
+   {
+    "tag": "Arkhe",
+    "quelle": "Zeremonieller Kristallschuss",
+    "art": "skill",
+    "text": "**Arkhe: Ousia**\nNavia beschwört in regelmäßigen Abständen beim Schuss mit ihrem Musketenschirm eine Wogenklinge, die mit Ousia versehenen **Geo-Schaden** verursacht."
+   }
+  ],
+  "Nefer": [
+   {
+    "tag": "Mondomen",
+    "quelle": "Glücksspiel im Mondschein",
+    "art": "passiv",
+    "text": "**Mondomen – Reifer Glanz**: Wandelt beim Anwenden der Elementarfähigkeit **Spielstrategie – Tanz der tausend Nächte** die sich aktuell auf dem Feld befindenden „Dendro-Kerne“ in „Kerne der List“ um. Erzeugt beim Auslösen der Reaktion Mondspross durch alle Figuren in der Nähe zudem 15 s lang „Kerne der List“ anstelle von „Dendro-Kernen“ und „Kernen der Fülle“. „Kerne der List“ können weder die Reaktionen Supraspross oder Flammenspross auslösen, noch aufbrechen.\nBei heftigen Schlägen oder **Fantasmaauftritten** kann…"
+   },
+   {
+    "tag": "Mondspross",
+    "quelle": "Glücksspiel im Mondschein",
+    "art": "passiv",
+    "text": "**Mondomen – Reifer Glanz**: Wandelt beim Anwenden der Elementarfähigkeit **Spielstrategie – Tanz der tausend Nächte** die sich aktuell auf dem Feld befindenden „Dendro-Kerne“ in „Kerne der List“ um. Erzeugt beim Auslösen der Reaktion Mondspross durch alle Figuren in der Nähe zudem 15 s lang „Kerne der List“ anstelle von „Dendro-Kernen“ und „Kernen der Fülle“. „Kerne der List“ können weder die Reaktionen Supraspross oder Flammenspross auslösen, noch aufbrechen.\nBei heftigen Schlägen oder **Fantasmaauftritten** kann…"
+   }
+  ],
+  "Neuvillette": [
+   {
+    "tag": "Mond unter Strom",
+    "quelle": "Erbe des Relikts der uralten See",
+    "art": "passiv",
+    "text": "Neuvillette erhält für 30 s den Effekt „Glorie längst vergangener Drachen“, wenn Truppenmitglieder beim Gegner die Reaktionen „Verdampfen“, „Gefroren“, „Unter Strom“, „Mond unter Strom“, „Sprießen“, „Mondspross“, „Hydro-Verwirbelung“, „Hydro-Kristallisation“ oder „Mond-Kristallisation“ auslösen. 3-fach stapelbar. Dieser Effekt erhöht den Schaden von „heftigem Schlag – Gerechter Vorstoß“ bei 1/2/3 Stapelungen auf 110/125/160 % des ursprünglichen Schadens.\nJede „Glorie längst vergangener Drachen“, die durch jede Art …"
+   },
+   {
+    "tag": "Mondspross",
+    "quelle": "Erbe des Relikts der uralten See",
+    "art": "passiv",
+    "text": "Neuvillette erhält für 30 s den Effekt „Glorie längst vergangener Drachen“, wenn Truppenmitglieder beim Gegner die Reaktionen „Verdampfen“, „Gefroren“, „Unter Strom“, „Mond unter Strom“, „Sprießen“, „Mondspross“, „Hydro-Verwirbelung“, „Hydro-Kristallisation“ oder „Mond-Kristallisation“ auslösen. 3-fach stapelbar. Dieser Effekt erhöht den Schaden von „heftigem Schlag – Gerechter Vorstoß“ bei 1/2/3 Stapelungen auf 110/125/160 % des ursprünglichen Schadens.\nJede „Glorie längst vergangener Drachen“, die durch jede Art …"
+   },
+   {
+    "tag": "Mond-Kristallisation",
+    "quelle": "Erbe des Relikts der uralten See",
+    "art": "passiv",
+    "text": "Neuvillette erhält für 30 s den Effekt „Glorie längst vergangener Drachen“, wenn Truppenmitglieder beim Gegner die Reaktionen „Verdampfen“, „Gefroren“, „Unter Strom“, „Mond unter Strom“, „Sprießen“, „Mondspross“, „Hydro-Verwirbelung“, „Hydro-Kristallisation“ oder „Mond-Kristallisation“ auslösen. 3-fach stapelbar. Dieser Effekt erhöht den Schaden von „heftigem Schlag – Gerechter Vorstoß“ bei 1/2/3 Stapelungen auf 110/125/160 % des ursprünglichen Schadens.\nJede „Glorie längst vergangener Drachen“, die durch jede Art …"
+   },
+   {
+    "tag": "Arkhe",
+    "quelle": "O Tränen, ich werd’s vergelten",
+    "art": "skill",
+    "text": "**Arkhe: Pneuma**\nErzeugt nach Herabstürzen des tosenden Wasserfalls in gewissen Zeitabständen einen Geisterstachel, der auf Gegner herabfällt, diese durchbohrt und mit Pneuma versehenen **Hydro-Schaden** verursacht."
+   }
+  ],
+  "Nicole": [
+   {
+    "tag": "Hexerei",
+    "quelle": "Verheißung des Wortes – Reise zum Himmel",
+    "art": "burst",
+    "text": "Darüber hinaus scheinen die „Arkanen Abbilder“ von Hexerei-Figuren optisch etwas anders auszusehen ..."
+   }
+  ],
+  "Nilou": [
+   {
+    "tag": "Mondspross",
+    "quelle": "Hof der wirbelnden Blüten",
+    "art": "passiv",
+    "text": "Ist der Elementartyp aller Truppenmitglieder entweder **Dendro** oder **Hydro** und gibt es mindestens jeweils eine Dendro- und eine Hydro-Figur:\nVerleiht beim dritten abgeschlossenen Tanzschritt von Nilous **Haftkarsvar-Tanz** allen Figuren in der Nähe 30 s lang den Effekt „Überfluss im goldenen Kelch“.\nErhöht 10 s lang die Elementarkunde aller Figuren in der Nähe um 100 Punkte, wenn die Figur unter dem Effekt „Überfluss im goldenen Kelch“ **Dendro-Angriffe** erlitten hat. Außerdem werden durch die Reaktionen „Spr…"
+   }
+  ],
+  "Odette": [
+   {
+    "tag": "Leuchten",
+    "quelle": "Sternensegnung – Tanz der Silberdämmerung",
+    "art": "passiv",
+    "text": "Versetzt Odette, wenn sie sich im **Sternglanzfeld** befindet, in den Zustand **Leuchten – Stellar-Supraleiter** oder versetzt sie, nachdem ein Truppenmitglied in der Nähe die Reaktion Stellar-Verwirbelung ausgelöst hat, 8 s lang in den Zustand **Leuchten – Stellar-Verwirbelung**.\nWandelt, wenn ein Truppenmitglied die Reaktion Supraleiter/Kryo-Verwirbelung auslöst, diese stattdessen in die Reaktion Stellar-Supraleiter/Stellar-Verwirbelung um und erhöht den Basis-Schaden der oben genannten Reaktionen von Truppenmitg…"
+   },
+   {
+    "tag": "Stellar-Supraleiter",
+    "quelle": "Langsamer Tanz – Phantomnacht",
+    "art": "skill",
+    "text": "**Solotanz-Schatten**\nWechselt zwischen den Tanzschritten **Federstreich** und **Flügelwirbel**, greift Gegner in der Nähe in regelmäßigen Abständen elegant und leichtfüßig an, und fügt diesen **Kryo-Flächenschaden** zu.\nErsetzt zudem innerhalb von 6 s nach dem Anwenden von Odettes Elementarfähigkeit **Langsamer Tanz – Phantomnacht** diese durch die besondere Elementarfähigkeit **Langsamer Tanz – Finale bei Tagesanbruch**. Führt einen gemeinsamen Tanz auf, der Gegnern in der Nähe fortlaufend **Kryo-Flächenschaden**…"
+   },
+   {
+    "tag": "Stellar-Verwirbelung",
+    "quelle": "Langsamer Tanz – Phantomnacht",
+    "art": "skill",
+    "text": "**Solotanz-Schatten**\nWechselt zwischen den Tanzschritten **Federstreich** und **Flügelwirbel**, greift Gegner in der Nähe in regelmäßigen Abständen elegant und leichtfüßig an, und fügt diesen **Kryo-Flächenschaden** zu.\nErsetzt zudem innerhalb von 6 s nach dem Anwenden von Odettes Elementarfähigkeit **Langsamer Tanz – Phantomnacht** diese durch die besondere Elementarfähigkeit **Langsamer Tanz – Finale bei Tagesanbruch**. Führt einen gemeinsamen Tanz auf, der Gegnern in der Nähe fortlaufend **Kryo-Flächenschaden**…"
+   },
+   {
+    "tag": "Stellarfunkeln",
+    "quelle": "Schneller Tanz – Federntraum",
+    "art": "burst",
+    "text": "Führt schnelle Tanzschritte aus, verursacht mehrfach **Kryo-Flächenschaden**, beschwört den eigenen **Solotanz-Schatten** herauf und verleiht **Traum der Schneeschwänin**: Erhöht den durch Odettes Stellarfunkeln-Reaktionen verursachten Schaden.\nErsetzt nach dem Anwenden der Spezialfähigkeit **Schneller Tanz – Federntraum** innerhalb von 6 s Odettes Elementarfähigkeit **Langsamer Tanz – Phantomnacht** durch die besondere Elementarfähigkeit **Langsamer Tanz – Finale bei Tagesanbruch**."
+   }
+  ],
+  "Ororon": [
+   {
+    "tag": "Mond unter Strom",
+    "quelle": "Nachtschatten-Synästhesie",
+    "art": "passiv",
+    "text": "Verbraucht außerdem, wenn Ororon mindestens 10 Nachtseelenpunkte hat und ein Gegner in der Nähe Schaden von der Reaktion **„Unter Strom“ oder „Mond unter Strom“** oder mit Nachtseelen versehenen Schaden durch sein Truppenmitglied in der Nähe erleidet, 10 Nachtseelenpunkte und geht in den Zustand des Nachtseelensegens über. Löst dabei den Effekt „Feinfühligkeit“ aus: Fügt bis zu 4 Gegnern in der Umgebung mit Nachtseelen versehenen **Elektro-Schaden** in Höhe von 160 % von Ororons ANG zu, 1,8 s Abklingzeit."
+   },
+   {
+    "tag": "Nachtseele",
+    "quelle": "Kette des Zwielichts",
+    "art": "skill",
+    "text": "Ororon lässt die aus der Ewigkeit ererbte geheime Kunst der Meister des Nachtwinds als eine nachtfarbene **Seelenkugel** erscheinen und wirft sie auf einen Gegner, wobei mit Nachtseelen versehener **Elektro-Schaden** verursacht wird.\nWenn es andere Gegner in der Nähe gibt, hüpft die Seelenkugel zwischen Gegnern in der Nähe hin und her und verursacht dabei mit Nachtseelen versehenen **Elektro-Schaden**. Nach einem einzelnen Einsetzen der „Kette des Zwielichts“ kann jeder Gegner höchstens einmal als Ziel des Herumhüp…"
+   }
+  ],
+  "Prune": [
+   {
+    "tag": "Hexerei",
+    "quelle": "Geschenk der Hexennacht – Schwur der Hexenjäger",
+    "art": "passiv",
+    "text": "Wandelt Prune nach dem Abschluss von **Aufgabe der Hexe – Von Widerlegung** in eine **Hexerei**-Figur um. Verleiht, wenn sich in der Truppe mindestens 2 Hexerei-Figuren befinden, den Effekt **Hexerei – Geheimes Ritual**, der Hexerei-Figuren verstärkt."
+   },
+   {
+    "tag": "Stellar-Verwirbelung",
+    "quelle": "Klingeling! Klang der Hexenjagd",
+    "art": "skill",
+    "text": "Mit der Entschlossenheit, die böse Hexe zu besiegen und Descartes zu retten, entfessle die Kraft des Windes! Prune schlägt mit dem „Hammer des Jagdschwurs“ auf das „Köderglöckchen“ und verursacht **Anemo-SCH**.\nWenn Prune durch diesen Angriff bei einem Gegner eine Verwirbelung oder Stellar-Verwirbelung auslöst, wird innerhalb der nächsten 6 s **Klingeling! Klang der Hexenjagd** durch **Bumm-Bumm! Strafe des Hexenrichters** ersetzt."
+   }
+  ],
+  "Qiqi": [
+   {
+    "tag": "Leuchten",
+    "quelle": "Sieben Heilige Schätze",
+    "art": "passiv",
+    "text": "Verkürzt die Abklingzeit der Elementarfähigkeit **Adeptenkunst – Frostbringer** auf 15 s.\n**Leuchten – Stellarfunkeln**: Erhöht während der Dauer von Frostbringer durch eigene Truppenmitglieder verursachten, entsprechenden Schaden:\n**Leuchten – Stellar-Supraleiter**: Erhöht den durch die Reaktionen Supraleiter und Stellar-Supraleiter verursachten Schaden um 50 %.\n**Leuchten – Stellar-Verwirbelung**: Erhöht den durch die Reaktionen Kryo-Verwirbelung und Stellar-Verwirbelung verursachten Schaden um 50 %.\nVersetzt zud…"
+   },
+   {
+    "tag": "Stellar-Supraleiter",
+    "quelle": "Sieben Heilige Schätze",
+    "art": "passiv",
+    "text": "Verkürzt die Abklingzeit der Elementarfähigkeit **Adeptenkunst – Frostbringer** auf 15 s.\n**Leuchten – Stellarfunkeln**: Erhöht während der Dauer von Frostbringer durch eigene Truppenmitglieder verursachten, entsprechenden Schaden:\n**Leuchten – Stellar-Supraleiter**: Erhöht den durch die Reaktionen Supraleiter und Stellar-Supraleiter verursachten Schaden um 50 %.\n**Leuchten – Stellar-Verwirbelung**: Erhöht den durch die Reaktionen Kryo-Verwirbelung und Stellar-Verwirbelung verursachten Schaden um 50 %.\nVersetzt zud…"
+   },
+   {
+    "tag": "Stellar-Verwirbelung",
+    "quelle": "Sieben Heilige Schätze",
+    "art": "passiv",
+    "text": "Verkürzt die Abklingzeit der Elementarfähigkeit **Adeptenkunst – Frostbringer** auf 15 s.\n**Leuchten – Stellarfunkeln**: Erhöht während der Dauer von Frostbringer durch eigene Truppenmitglieder verursachten, entsprechenden Schaden:\n**Leuchten – Stellar-Supraleiter**: Erhöht den durch die Reaktionen Supraleiter und Stellar-Supraleiter verursachten Schaden um 50 %.\n**Leuchten – Stellar-Verwirbelung**: Erhöht den durch die Reaktionen Kryo-Verwirbelung und Stellar-Verwirbelung verursachten Schaden um 50 %.\nVersetzt zud…"
+   },
+   {
+    "tag": "Stellarfunkeln",
+    "quelle": "Sieben Heilige Schätze",
+    "art": "passiv",
+    "text": "Verkürzt die Abklingzeit der Elementarfähigkeit **Adeptenkunst – Frostbringer** auf 15 s.\n**Leuchten – Stellarfunkeln**: Erhöht während der Dauer von Frostbringer durch eigene Truppenmitglieder verursachten, entsprechenden Schaden:\n**Leuchten – Stellar-Supraleiter**: Erhöht den durch die Reaktionen Supraleiter und Stellar-Supraleiter verursachten Schaden um 50 %.\n**Leuchten – Stellar-Verwirbelung**: Erhöht den durch die Reaktionen Kryo-Verwirbelung und Stellar-Verwirbelung verursachten Schaden um 50 %.\nVersetzt zud…"
+   }
+  ],
+  "Razor": [
+   {
+    "tag": "Hexerei",
+    "quelle": "Geschenk der Hexennacht – Dunkler Donnersturm",
+    "art": "passiv",
+    "text": "Wandelt Razor nach dem Abschluss von **Aufgabe der Hexe – Von den kleinen Wölfen** in eine **Hexerei**-Figur um. Verleiht, wenn sich in der Truppe mindestens 2 Hexerei-Figuren befinden, den Effekt **Hexerei – Geheimes Ritual**, der Hexerei-Figuren verstärkt.\nVerstärkt zudem Razors Spezialfähigkeit **Blitzklauen**: Erhöht den durch **Blitzwolf** verursachten SCH um 70 % von Razors ANG."
+   }
+  ],
+  "Sandrone": [
+   {
+    "tag": "Leuchten",
+    "quelle": "Ereignisformel – Selbstverständlicher Beweis",
+    "art": "auto",
+    "text": "**Heftiger Schlag**\nBeschwört die „Facilitatrice Automatisé Généraliste Interactif et Omnitâche“ **Fagio** herbei und lässt sie in den Modus **Berechnung** wechseln: Führt einen Streuangriff auf Gegner vorne aus und feuert in bestimmten Abständen einen Kondensationsstrahl ab, der **Kryo-Flächenschaden** verursacht.\n**Leuchten – Stellarfunkeln**: Wandelt den Kondensationsstrahl in **Kryo-Flächenschaden** um, der als der Stellarfunkeln-Reaktion entsprechender Schaden gewertet wird.\nErhöht im Modus **Berechnung** Fagi…"
+   },
+   {
+    "tag": "Stellar-Supraleiter",
+    "quelle": "Sternensegnung – Nur die Vernunft sei Licht",
+    "art": "passiv",
+    "text": "Versetzt Sandrone, wenn sie sich im **Sternglanzfeld** befindet, in den Zustand **Leuchten – Stellar-Supraleiter** oder versetzt sie, nachdem ein Truppenmitglied in der Nähe die Reaktion Stellar-Verwirbelung ausgelöst hat, 8 s lang in den Zustand **Leuchten – Stellar-Verwirbelung**.\nWandelt, wenn ein Truppenmitglied die Reaktion Supraleiter/Kryo-Verwirbelung auslöst, diese stattdessen in die Reaktion Stellar-Supraleiter/Stellar-Verwirbelung um und erhöht den Basis-Schaden der oben genannten Reaktionen von Truppenmi…"
+   },
+   {
+    "tag": "Stellar-Verwirbelung",
+    "quelle": "Sternensegnung – Nur die Vernunft sei Licht",
+    "art": "passiv",
+    "text": "Versetzt Sandrone, wenn sie sich im **Sternglanzfeld** befindet, in den Zustand **Leuchten – Stellar-Supraleiter** oder versetzt sie, nachdem ein Truppenmitglied in der Nähe die Reaktion Stellar-Verwirbelung ausgelöst hat, 8 s lang in den Zustand **Leuchten – Stellar-Verwirbelung**.\nWandelt, wenn ein Truppenmitglied die Reaktion Supraleiter/Kryo-Verwirbelung auslöst, diese stattdessen in die Reaktion Stellar-Supraleiter/Stellar-Verwirbelung um und erhöht den Basis-Schaden der oben genannten Reaktionen von Truppenmi…"
+   },
+   {
+    "tag": "Stellarfunkeln",
+    "quelle": "Ereignisformel – Selbstverständlicher Beweis",
+    "art": "auto",
+    "text": "**Heftiger Schlag**\nBeschwört die „Facilitatrice Automatisé Généraliste Interactif et Omnitâche“ **Fagio** herbei und lässt sie in den Modus **Berechnung** wechseln: Führt einen Streuangriff auf Gegner vorne aus und feuert in bestimmten Abständen einen Kondensationsstrahl ab, der **Kryo-Flächenschaden** verursacht.\n**Leuchten – Stellarfunkeln**: Wandelt den Kondensationsstrahl in **Kryo-Flächenschaden** um, der als der Stellarfunkeln-Reaktion entsprechender Schaden gewertet wird.\nErhöht im Modus **Berechnung** Fagi…"
+   }
+  ],
+  "Sayu": [
+   {
+    "tag": "Stellar-Verwirbelung",
+    "quelle": "Bessere Wahl",
+    "art": "passiv",
+    "text": "Stellt den eigenen Figuren in der Truppe sowie befreundeten Figuren in der Nähe 300 LP wieder her, wenn Sayu auf dem Schlachtfeld die Reaktion Verwirbelung oder Stellar-Verwirbelung auslöst. Stellt für jeden Punkt von Sayus Elementarkunde zusätzlich 1,2 LP wieder her.\n2 s Abklingzeit."
+   }
+  ],
+  "Sethos": [
+   {
+    "tag": "Mond unter Strom",
+    "quelle": "Uraltes Ritual – Donnergebrüll des Sandes",
+    "art": "skill",
+    "text": "Bündelt die Kraft des Blitzes, verursacht **Elektro-Flächenschaden** und zieht sich schnell zurück. Stellt Sethos einen Teil seiner Elementarenergie wieder her, wenn dieser Angriff bei Gegnern die Reaktionen „Unter Strom“, „Mond unter Strom“, „Supraleiter“, „Stellar-Supraleiter“, „Überladen“, „Urwuchs“, „Suprawuchs“, „Supraspross“ oder „Elektro-Verwirbelung“ ausgelöst hat."
+   },
+   {
+    "tag": "Stellar-Supraleiter",
+    "quelle": "Uraltes Ritual – Donnergebrüll des Sandes",
+    "art": "skill",
+    "text": "Bündelt die Kraft des Blitzes, verursacht **Elektro-Flächenschaden** und zieht sich schnell zurück. Stellt Sethos einen Teil seiner Elementarenergie wieder her, wenn dieser Angriff bei Gegnern die Reaktionen „Unter Strom“, „Mond unter Strom“, „Supraleiter“, „Stellar-Supraleiter“, „Überladen“, „Urwuchs“, „Suprawuchs“, „Supraspross“ oder „Elektro-Verwirbelung“ ausgelöst hat."
+   }
+  ],
+  "ShikanoinHeizou": [
+   {
+    "tag": "Stellar-Verwirbelung",
+    "quelle": "Unterricht der Ablehnung",
+    "art": "passiv",
+    "text": "Verleiht Shikanoin Heizou beim Auslösen einer Verwirbelung oder Stellar-Verwirbelung auf dem Feld eine Stapelung des Effekts „Deklination“ für die **Faust der Brüderlichkeit**, 0,1 s Abklingzeit."
+   }
+  ],
+  "Sigewinne": [
+   {
+    "tag": "Arkhe",
+    "quelle": "Hüpfende Hydrotherapie",
+    "art": "skill",
+    "text": "**Arkhe: Ousia**\nIn regelmäßigen Abständen lässt der heilende Wasserballon an den Stellen, an denen er auftrifft, eine Wogenklinge niedergehen, die mit Ousia versehenen **Hydro-Schaden** basierend auf Sigewinnes max. LP verursacht."
+   }
+  ],
+  "Skirk": [
+   {
+    "tag": "Stellar-Supraleiter",
+    "quelle": "Vernunft jenseits der Vernunft",
+    "art": "passiv",
+    "text": "Erzeugt, wenn Truppenmitglieder in der Nähe an Gegnern die Reaktionen Gefroren, Supraleiter, Stellar-Supraleiter, Kryo-Verwirbelung, Stellar-Verwirbelung oder Kryo-Kristall auslösen, in der Nähe des Gegners einen Leere-Riss, 2,5 s Abklingzeit. Es können gleichzeitig nur 3 von Skirk selbst erzeugte Leere-Risse auf dem Feld existieren."
+   },
+   {
+    "tag": "Stellar-Verwirbelung",
+    "quelle": "Vernunft jenseits der Vernunft",
+    "art": "passiv",
+    "text": "Erzeugt, wenn Truppenmitglieder in der Nähe an Gegnern die Reaktionen Gefroren, Supraleiter, Stellar-Supraleiter, Kryo-Verwirbelung, Stellar-Verwirbelung oder Kryo-Kristall auslösen, in der Nähe des Gegners einen Leere-Riss, 2,5 s Abklingzeit. Es können gleichzeitig nur 3 von Skirk selbst erzeugte Leere-Risse auf dem Feld existieren."
+   }
+  ],
+  "Sucrose": [
+   {
+    "tag": "Hexerei",
+    "quelle": "Geschenk der Hexennacht – Die sieben Prinzipien",
+    "art": "passiv",
+    "text": "Wandelt Saccharose nach dem Abschluss von **Aufgabe der Hexe – Von den Blumen des Wunderlandes** in eine **Hexerei**-Figur um. Verleiht, wenn sich in der Truppe mindestens 2 Hexerei-Figuren befinden, den Effekt **Hexerei – Geheimes Ritual**, der Hexerei-Figuren verstärkt."
+   },
+   {
+    "tag": "Stellar-Verwirbelung",
+    "quelle": "Katalysatorenkonversion",
+    "art": "passiv",
+    "text": "Erhöht die Elementarkunde aller Figuren in der Truppe des jeweiligen Elements (außer sich selbst) 8 s lang um 50 Punkte, wenn Saccharose die Reaktion Verwirbelung oder Stellar-Verwirbelung auslöst."
+   }
+  ],
+  "Tighnari": [
+   {
+    "tag": "Mondspross",
+    "quelle": "C4 · Blätter bezeugen das Auf und Ab",
+    "art": "kons",
+    "text": "Erhöht die Elementarkunde aller Truppenmitglieder in der Nähe beim Anwenden der Fähigkeit **Des Erschaffers Schlingstängel-Pfeil** 8 s lang um 60 Punkte. Wenn Des Erschaffers Schlingstängel-Pfeil Reaktionen wie „In Flammen“, „Sprießen“, „Mondspross“, „Urwuchs“ oder „Rankenwuchs“ auslöst, wird ihre Elementarkunde um weitere 60 Punkte erhöht. In letzterem Fall wird auch die Dauer dieses Bonus zurückgesetzt."
+   }
+  ],
+  "Valeriy": [
+   {
+    "tag": "Leuchten",
+    "quelle": "Ansturm auf die Verteidigungslücke",
+    "art": "passiv",
+    "text": "Verstärkt **Angriffsbefehl**: Erhöht für jeden Punkt **Impulsenergie**, der beim Ausführen des besonderen heftigen Schlags **Mörserschuss – Schuss aus der Nähe** verbraucht wird, den SCH-Bonus von **Angriffsbefehl** weiter. Wenn Valeriy:\n· sich im Zustand **Leuchten – Stellar-Supraleiter** befindet: Erhöht den SCH-Bonus von **Angriffsbefehl** pro verbrauchtem Punkt **Impulsenergie** um 0,9 % von Valeriys ANG.\n· sich nicht im Zustand **Leuchten – Stellar-Supraleiter** befindet: Erhöht den SCH-Bonus von **Angriffsbef…"
+   },
+   {
+    "tag": "Stellar-Supraleiter",
+    "quelle": "Ansturm auf die Verteidigungslücke",
+    "art": "passiv",
+    "text": "Verstärkt **Angriffsbefehl**: Erhöht für jeden Punkt **Impulsenergie**, der beim Ausführen des besonderen heftigen Schlags **Mörserschuss – Schuss aus der Nähe** verbraucht wird, den SCH-Bonus von **Angriffsbefehl** weiter. Wenn Valeriy:\n· sich im Zustand **Leuchten – Stellar-Supraleiter** befindet: Erhöht den SCH-Bonus von **Angriffsbefehl** pro verbrauchtem Punkt **Impulsenergie** um 0,9 % von Valeriys ANG.\n· sich nicht im Zustand **Leuchten – Stellar-Supraleiter** befindet: Erhöht den SCH-Bonus von **Angriffsbef…"
+   }
+  ],
+  "Varesa": [
+   {
+    "tag": "Nachtseele",
+    "quelle": "An den Hörnern gepackt",
+    "art": "auto",
+    "text": "**Heftiger Schlag**\nVerbraucht eine gewisse Menge Ausdauer, stürzt sich mit dem Kopf nach vorn auf einen Gegner, dem sie mit Nachtseelen versehenen **Elektro-Schaden** zufügt, und springt danach in die Luft."
+   }
+  ],
+  "Varka": [
+   {
+    "tag": "Hexerei",
+    "quelle": "Geschenk der Hexennacht – Morgenlicht der Wiederkehr",
+    "art": "passiv",
+    "text": "Wandelt Varka nach dem Abschluss von **Aufgabe der Hexe – Frage ohne Titel** in eine **Hexerei**-Figur um. Verleiht, wenn sich in der Truppe mindestens 2 Hexerei-Figuren befinden, den Effekt **Hexerei – Geheimes Ritual**, der Hexerei-Figuren verstärkt."
+   },
+   {
+    "tag": "Stellar-Verwirbelung",
+    "quelle": "Vorhut des Windbanners",
+    "art": "passiv",
+    "text": "Verleiht Varka, wenn Truppenmitglieder in der Nähe die Reaktion Verwirbelung oder Stellar-Verwirbelung auslösen, eine Stapelung **Schwur des blauen Reißzahns** und erhöht dadurch von Varka mit Standardangriffen, heftigen Schlägen, dem besonderen heftigen Schlag **Azurbiss** und der besonderen Elementarfähigkeit **Aufkommen der vier Winde** verursachten Schaden um 7,5 %. Dieser Effekt hält 8 s an, ist bis zu 4-fach stapelbar. Jede Figur kann Varka höchstens einmal pro Sekunde eine Stapelung **Schwur des blauen Reißz…"
+   }
+  ],
+  "Venti": [
+   {
+    "tag": "Hexerei",
+    "quelle": "Geschenk der Hexennacht – Ode an die Winde der Zeit",
+    "art": "passiv",
+    "text": "Wandelt Venti nach dem Abschluss von **Aufgabe der Hexe – Vom Erwachen des Windes** in eine **Hexerei**-Figur um. Verleiht, wenn sich in der Truppe mindestens 2 Hexerei-Figuren befinden, den Effekt **Hexerei – Geheimes Ritual**, der Hexerei-Figuren verstärkt."
+   },
+   {
+    "tag": "Stellar-Verwirbelung",
+    "quelle": "Geschenk der Hexennacht – Ode an die Winde der Zeit",
+    "art": "passiv",
+    "text": "**Hexerei – Geheimes Ritual**\nErhöht, während das durch die Spezialfähigkeit **Ode vom Anemo-Archon** hervorgerufene Zentrum des Sturms existiert und innerhalb von 4 s, nachdem die aktuelle Figur in der Nähe die Reaktion Verwirbelung oder Stellar-Verwirbelung ausgelöst hat, den von dieser Figur verursachten Schaden um 50 %. Der von Ventis eigenem Zentrum des Sturms verursachte Schaden liegt zudem bei 135 % des ursprünglichen Schadens."
+   }
+  ],
+  "Vesna": [
+   {
+    "tag": "Leuchten",
+    "quelle": "Kodex – Der Weg zum Sieg",
+    "art": "skill",
+    "text": "**Einsatzbereit**\nWandelt, wenn Vesna Standardangriffe, heftige Schläge oder Angriffe aus dem Fall ausführt, diese in **Anemo-SCH** um, der nicht von anderen Elementen überdeckt werden kann. Ruft zudem eine „Feder im Wind“ herbei, die einen abgestimmten Angriff auf Gegner ausführt und zusätzlichen **Anemo-SCH** verursacht. Stellt Vesna jedes Mal, wenn eine „Feder im Wind“ herbeigerufen wird, eine gewisse Menge **Schwertaura** wieder her.\nVesna kann **Schwertaura** verbrauchen, um die besondere Elementarfähigkeit **…"
+   },
+   {
+    "tag": "Stellar-Verwirbelung",
+    "quelle": "Kodex – Der Weg zum Sieg",
+    "art": "skill",
+    "text": "**Einsatzbereit**\nWandelt, wenn Vesna Standardangriffe, heftige Schläge oder Angriffe aus dem Fall ausführt, diese in **Anemo-SCH** um, der nicht von anderen Elementen überdeckt werden kann. Ruft zudem eine „Feder im Wind“ herbei, die einen abgestimmten Angriff auf Gegner ausführt und zusätzlichen **Anemo-SCH** verursacht. Stellt Vesna jedes Mal, wenn eine „Feder im Wind“ herbeigerufen wird, eine gewisse Menge **Schwertaura** wieder her.\nVesna kann **Schwertaura** verbrauchen, um die besondere Elementarfähigkeit **…"
+   }
+  ],
+  "Vodyanitsa": [
+   {
+    "tag": "Leuchten",
+    "quelle": "Die letzte Djeguako-Sängerin",
+    "art": "passiv",
+    "text": "Wandelt beim Anwenden der Elementarfähigkeit **Rezitierung – Morgenstimmen im Strom** alle aktuell vorhandenen Sternenglanz-Wirbelwinde in „Fließende Wirbelwinde“ um. Truppenmitglieder in der Nähe generieren zudem während der Dauer des Effekts **Lied der Ferne** beim Auslösen einer Stellar-Verwirbelung statt eines Sternenglanz-Wirbelwinds einen fließenden Wirbelwind.\nVerringert zudem, wenn ein fließender Wirbelwind generiert oder zur Explosion gebracht wird, den **Anemo-WDS** von Gegnern in der Nähe 6 s lang um 35 …"
+   },
+   {
+    "tag": "Stellar-Verwirbelung",
+    "quelle": "Die letzte Djeguako-Sängerin",
+    "art": "passiv",
+    "text": "Wandelt beim Anwenden der Elementarfähigkeit **Rezitierung – Morgenstimmen im Strom** alle aktuell vorhandenen Sternenglanz-Wirbelwinde in „Fließende Wirbelwinde“ um. Truppenmitglieder in der Nähe generieren zudem während der Dauer des Effekts **Lied der Ferne** beim Auslösen einer Stellar-Verwirbelung statt eines Sternenglanz-Wirbelwinds einen fließenden Wirbelwind.\nVerringert zudem, wenn ein fließender Wirbelwind generiert oder zur Explosion gebracht wird, den **Anemo-WDS** von Gegnern in der Nähe 6 s lang um 35 …"
+   }
+  ],
+  "Wriothesley": [
+   {
+    "tag": "Leuchten",
+    "quelle": "Alles Unrecht wird ans Licht kommen",
+    "art": "passiv",
+    "text": "**Leuchten – Stellar-Supraleiter**: Ändert den Effekt des Aufstiegstalents „Tag des Plädoyers der Gerechtigkeit“ zu Folgendem:\nVerleiht Wriothesley, wenn seine LP unter 60 % liegen, „Gebot der Gnade – Offenbarung“ und verstärkt seinen ausgeführten heftigen Schlag von **Standardangriff – Flinke Frostfaust** zu „Himmelsglanz – Gefrierende Sprungfaust“: Verbraucht keine Ausdauer und stellt Wriothesley bei Treffern LP in Höhe von 30 % seiner max. LP wieder her. Auf diese Weise können höchstens einmal alle 2 s LP für Wr…"
+   },
+   {
+    "tag": "Stellar-Supraleiter",
+    "quelle": "Alles Unrecht wird ans Licht kommen",
+    "art": "passiv",
+    "text": "**Leuchten – Stellar-Supraleiter**: Ändert den Effekt des Aufstiegstalents „Tag des Plädoyers der Gerechtigkeit“ zu Folgendem:\nVerleiht Wriothesley, wenn seine LP unter 60 % liegen, „Gebot der Gnade – Offenbarung“ und verstärkt seinen ausgeführten heftigen Schlag von **Standardangriff – Flinke Frostfaust** zu „Himmelsglanz – Gefrierende Sprungfaust“: Verbraucht keine Ausdauer und stellt Wriothesley bei Treffern LP in Höhe von 30 % seiner max. LP wieder her. Auf diese Weise können höchstens einmal alle 2 s LP für Wr…"
+   },
+   {
+    "tag": "Arkhe",
+    "quelle": "Schwarzgoldener Wolfsbiss",
+    "art": "burst",
+    "text": "**Arkhe: Ousia**\nNachdem die Eiszapfen-Angriffe beendet wurden, geht eine Wogenklinge auf die Position des Gegners nieder, die mit Ousia versehenen **Kryo-Schaden** verursacht."
+   }
+  ],
+  "Xilonen": [
+   {
+    "tag": "Nachtseele",
+    "quelle": "Ehecatls Gebrüll",
+    "art": "auto",
+    "text": "**Nachtseelensegen – Klingenjägerin**\nIm Zustand „Nachtseelensegen“ wechselt Xilonen in den Modus „Klingenjägerin“, in dem Xilonen mit ihrem Standardangriff bis zu 4 Tritte mittels ihrer Klingen-Rollschuhe ausführen, aber keinen heftigen Schlag einsetzen kann.\nBeim Ausführen von Standardangriffen und Angriffen aus dem Fall in diesem Modus wird auf Basis von Xilonens VTD mit Nachtseelen versehener **Geo-Schaden** verursacht, der nicht von anderen Elementen überdeckt werden kann."
+   }
+  ],
+  "YaeMiko": [
+   {
+    "tag": "Leuchten",
+    "quelle": "Verkündung des Reinigungsortes",
+    "art": "passiv",
+    "text": "Verlängert die Dauer der Sesshou-Sakura um 10 s. Verstärkt, nachdem Truppenmitglieder in der Nähe die Reaktion Supraleiter oder Stellar-Supraleiter ausgelöst haben, den nächsten Blitzschlag der Sesshou-Sakura: Erhöht den verursachten Schaden um 80 % von Yae Mikos ANG, 2,5 s Abklingzeit.\n**Leuchten – Stellar-Supraleiter**: Verursacht, nachdem ein mit obigem Effekt verstärkter Blitzschlag einen Gegner getroffen hat, zusätzlich einmal **Elektro-Schaden** in Höhe von 200 % von Yae Mikos ANG. Dieser Schaden wird als Sch…"
+   },
+   {
+    "tag": "Stellar-Supraleiter",
+    "quelle": "Verkündung des Reinigungsortes",
+    "art": "passiv",
+    "text": "Verlängert die Dauer der Sesshou-Sakura um 10 s. Verstärkt, nachdem Truppenmitglieder in der Nähe die Reaktion Supraleiter oder Stellar-Supraleiter ausgelöst haben, den nächsten Blitzschlag der Sesshou-Sakura: Erhöht den verursachten Schaden um 80 % von Yae Mikos ANG, 2,5 s Abklingzeit.\n**Leuchten – Stellar-Supraleiter**: Verursacht, nachdem ein mit obigem Effekt verstärkter Blitzschlag einen Gegner getroffen hat, zusätzlich einmal **Elektro-Schaden** in Höhe von 200 % von Yae Mikos ANG. Dieser Schaden wird als Sch…"
+   }
+  ],
+  "YumemizukiMizuki": [
+   {
+    "tag": "Leuchten",
+    "quelle": "Ein Traum entsteht",
+    "art": "passiv",
+    "text": "Erhöht, nachdem Yumemizuki Mizuki im Zustand „Träumerisches Treiben“ eine Verwirbelung oder Stellar-Verwirbelung ausgelöst hat, den den Gegnern in der Nähe beim nächsten Mal zugefügten, regelmäßigen **Anemo-Flächenschaden** während der Wirkungsdauer dieses „Träumerischen Treibens“ um 1.000 % von Yumemizuki Mizukis Elementarkunde, 2,5 s Abklingzeit.\n**Leuchten – Stellar-Verwirbelung**: Verursacht, wenn Yumemizuki Mizuki Gegnern den oben genannten, verstärkten **Anemo-Flächenschaden** zufügt, einmal zusätzlich **Anem…"
+   },
+   {
+    "tag": "Stellar-Verwirbelung",
+    "quelle": "Wallfahrt nach Aisa Utamakura",
+    "art": "skill",
+    "text": "**Träumerisches Treiben**\n· Yumemizuki Mizuki bewegt sich, wenn sie im Zustand Träumerisches Treiben ist, fortlaufend nach vorn und fügt Gegnern in der Nähe in gewissen zeitlichen Abständen **Anemo-Flächenschaden** zu.\n· Während dieser Zeit kann Yumemizuki Mizuki die Richtung, in die sie schwebt, steuern. Erhöht währenddessen die Reichweite zum Aufsammeln von **Snacks nach Yumemi-Art** der Spezialfähigkeit **Anraku-Therapie in den geheimen Quellen**.\n· Erhöht den von Truppenmitgliedern in der Nähe beim Auslösen der…"
+   }
+  ],
+  "YunJin": [
+   {
+    "tag": "Mond-Kristallisation",
+    "quelle": "C4 · Auf in die Wolken",
+    "art": "kons",
+    "text": "Erhöht nach dem Auslösen der Reaktion Kristallisation oder Mond-Kristallisation durch Yun Jin ihre VTD 12 s lang um 20 %."
+   }
+  ],
+  "Zibai": [
+   {
+    "tag": "Mondomen",
+    "quelle": "Himmel und Erde in Gestalt",
+    "art": "skill",
+    "text": "**Mondomen – Reifer Glanz**\nWenn Zibai im Modus **Wechsel des Mondabschnitts** Standardangriffe ausführt, verursacht die 4. Angriffsphase zusätzlich einmal **Geo-SCH**. Hierdurch verursachter Schaden gilt als Schaden durch Mond-Kristallisation."
+   },
+   {
+    "tag": "Mond-Kristallisation",
+    "quelle": "Himmel und Erde in Gestalt",
+    "art": "skill",
+    "text": "**Mondomen – Reifer Glanz**\nWenn Zibai im Modus **Wechsel des Mondabschnitts** Standardangriffe ausführt, verursacht die 4. Angriffsphase zusätzlich einmal **Geo-SCH**. Hierdurch verursachter Schaden gilt als Schaden durch Mond-Kristallisation."
+   }
+  ]
+ }
+}

@@ -1,0 +1,44 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Planer debuggen",
+      "type": "go",
+      "request": "launch",
+      "mode": "debug",
+      "program": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": {
+        "PLANER_DATEN": "${workspaceFolder}/spielstand",
+        "PLANER_APP": "${workspaceFolder}/app"
+      }
+    },
+    {
+      "name": "Planer debuggen (ohne Browser)",
+      "type": "go",
+      "request": "launch",
+      "mode": "debug",
+      "program": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": {
+        "PLANER_DATEN": "${workspaceFolder}/spielstand",
+        "PLANER_APP": "${workspaceFolder}/app",
+        "PLANER_NO_BROWSER": "1"
+      }
+    },
+    {
+      "name": "JavaScript im Edge debuggen",
+      "type": "msedge",
+      "request": "launch",
+      "url": "http://localhost:8765/",
+      "webRoot": "${workspaceFolder}/app"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Planer + JavaScript-Debugger (Edge)",
+      "configurations": ["Planer debuggen (ohne Browser)", "JavaScript im Edge debuggen"],
+      "stopAll": true
+    }
+  ]
+}

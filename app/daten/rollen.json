@@ -1,0 +1,891 @@
+{
+ "_info": "Rollen je Charakter und Skalierungswert für den Index. rollen: Haupt-DPS, Sub-DPS, Support, Heiler, Schild (mehrere möglich, wichtigste zuerst). skaliert: atk | hp | def | em = Wert, mit dem der Schaden hauptsächlich skaliert; skaliert2 = zweiter Wert (z. B. EK bei Nahida). geprueft:false = noch nicht aus einer aktuellen Quelle bestätigt (neuere Charaktere), die KI soll das beim nächsten Meta-Abgleich prüfen. Optional talentgewicht:{auto,skill,burst} (Anteil am Schaden, Summe egal) – sonst leitet der Planer es aus den Talent-Zielen der Meta-Datei ab.",
+ "chars": {
+  "Aether": {
+   "rollen": [
+    "Haupt-DPS",
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Lumine": {
+   "rollen": [
+    "Haupt-DPS",
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "TravelerAnemo": {
+   "rollen": [
+    "Sub-DPS",
+    "Support"
+   ],
+   "skaliert": "atk"
+  },
+  "TravelerGeo": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "TravelerElectro": {
+   "rollen": [
+    "Support"
+   ],
+   "skaliert": "atk"
+  },
+  "TravelerDendro": {
+   "rollen": [
+    "Sub-DPS",
+    "Support"
+   ],
+   "skaliert": "atk"
+  },
+  "TravelerHydro": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "TravelerPyro": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "TravelerCryo": {
+   "rollen": [
+    "Sub-DPS",
+    "Support"
+   ],
+   "skaliert": "atk"
+  },
+  "Aino": {
+   "rollen": [
+    "Sub-DPS",
+    "Support"
+   ],
+   "skaliert": "em"
+  },
+  "Albedo": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "def"
+  },
+  "Alhaitham": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "em",
+   "skaliert2": "atk"
+  },
+  "Aloy": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Alyosha": {
+   "rollen": [
+    "Support",
+    "Sub-DPS"
+   ],
+   "skaliert": "atk",
+   "geprueft": false
+  },
+  "Amber": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Anastasya": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "AratakiItto": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "def"
+  },
+  "Arlecchino": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Baizhu": {
+   "rollen": [
+    "Heiler",
+    "Schild",
+    "Support"
+   ],
+   "skaliert": "hp"
+  },
+  "Barbara": {
+   "rollen": [
+    "Heiler"
+   ],
+   "skaliert": "hp"
+  },
+  "Beidou": {
+   "rollen": [
+    "Sub-DPS",
+    "Schild"
+   ],
+   "skaliert": "atk"
+  },
+  "Bennett": {
+   "rollen": [
+    "Heiler",
+    "Support"
+   ],
+   "skaliert": "hp"
+  },
+  "Candace": {
+   "rollen": [
+    "Support",
+    "Schild"
+   ],
+   "skaliert": "hp"
+  },
+  "Charlotte": {
+   "rollen": [
+    "Heiler"
+   ],
+   "skaliert": "atk"
+  },
+  "Chasca": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Chevreuse": {
+   "rollen": [
+    "Support",
+    "Heiler"
+   ],
+   "skaliert": "hp"
+  },
+  "Chiori": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "def"
+  },
+  "Chongyun": {
+   "rollen": [
+    "Sub-DPS",
+    "Support"
+   ],
+   "skaliert": "atk"
+  },
+  "Citlali": {
+   "rollen": [
+    "Support",
+    "Schild"
+   ],
+   "skaliert": "em"
+  },
+  "Clorinde": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Collei": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "em"
+  },
+  "Columbina": {
+   "rollen": [
+    "Sub-DPS",
+    "Support"
+   ],
+   "skaliert": "hp"
+  },
+  "Cyno": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "em",
+   "skaliert2": "atk"
+  },
+  "Dahlia": {
+   "rollen": [
+    "Support",
+    "Schild"
+   ],
+   "skaliert": "hp",
+   "geprueft": false
+  },
+  "Danica": {
+   "rollen": [
+    "Support",
+    "Sub-DPS"
+   ],
+   "skaliert": "atk",
+   "geprueft": false
+  },
+  "Dehya": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "hp"
+  },
+  "Diluc": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Diona": {
+   "rollen": [
+    "Heiler",
+    "Schild"
+   ],
+   "skaliert": "hp"
+  },
+  "Dori": {
+   "rollen": [
+    "Heiler",
+    "Support"
+   ],
+   "skaliert": "hp"
+  },
+  "Durin": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "atk",
+   "geprueft": false
+  },
+  "Emilie": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Escoffier": {
+   "rollen": [
+    "Support",
+    "Heiler",
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Eula": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Faruzan": {
+   "rollen": [
+    "Support"
+   ],
+   "skaliert": "atk"
+  },
+  "Fischl": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Flins": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Freminet": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Furina": {
+   "rollen": [
+    "Support",
+    "Sub-DPS"
+   ],
+   "skaliert": "hp"
+  },
+  "Gaming": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Ganyu": {
+   "rollen": [
+    "Haupt-DPS",
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Gorou": {
+   "rollen": [
+    "Support"
+   ],
+   "skaliert": "def"
+  },
+  "HuTao": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "hp"
+  },
+  "Iansan": {
+   "rollen": [
+    "Support",
+    "Heiler"
+   ],
+   "skaliert": "atk",
+   "geprueft": false
+  },
+  "Ifa": {
+   "rollen": [
+    "Heiler",
+    "Support"
+   ],
+   "skaliert": "em",
+   "geprueft": false
+  },
+  "Illuga": {
+   "rollen": [
+    "Support",
+    "Sub-DPS"
+   ],
+   "skaliert": "em",
+   "geprueft": false
+  },
+  "Ineffa": {
+   "rollen": [
+    "Sub-DPS",
+    "Schild"
+   ],
+   "skaliert": "atk"
+  },
+  "Jahoda": {
+   "rollen": [
+    "Heiler",
+    "Support"
+   ],
+   "skaliert": "atk",
+   "geprueft": false
+  },
+  "Jean": {
+   "rollen": [
+    "Heiler",
+    "Support"
+   ],
+   "skaliert": "atk"
+  },
+  "Kachina": {
+   "rollen": [
+    "Sub-DPS",
+    "Support"
+   ],
+   "skaliert": "def"
+  },
+  "KaedeharaKazuha": {
+   "rollen": [
+    "Support"
+   ],
+   "skaliert": "em"
+  },
+  "Kaeya": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "KamisatoAyaka": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "KamisatoAyato": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "hp"
+  },
+  "Kaveh": {
+   "rollen": [
+    "Sub-DPS",
+    "Heiler"
+   ],
+   "skaliert": "em"
+  },
+  "Keqing": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Kinich": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Kirara": {
+   "rollen": [
+    "Schild",
+    "Support"
+   ],
+   "skaliert": "hp"
+  },
+  "Klee": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "KujouSara": {
+   "rollen": [
+    "Support"
+   ],
+   "skaliert": "atk"
+  },
+  "KukiShinobu": {
+   "rollen": [
+    "Heiler",
+    "Support"
+   ],
+   "skaliert": "hp"
+  },
+  "LanYan": {
+   "rollen": [
+    "Schild",
+    "Support"
+   ],
+   "skaliert": "atk"
+  },
+  "Lauma": {
+   "rollen": [
+    "Support",
+    "Sub-DPS"
+   ],
+   "skaliert": "em"
+  },
+  "Layla": {
+   "rollen": [
+    "Schild"
+   ],
+   "skaliert": "hp"
+  },
+  "Linnea": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "def"
+  },
+  "Lisa": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Lohen": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk",
+   "geprueft": false
+  },
+  "Lynette": {
+   "rollen": [
+    "Support",
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Lyney": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Manekin": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk",
+   "geprueft": false
+  },
+  "Manekina": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk",
+   "geprueft": false
+  },
+  "Mavuika": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Mika": {
+   "rollen": [
+    "Heiler",
+    "Support"
+   ],
+   "skaliert": "hp"
+  },
+  "Mitya": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk",
+   "geprueft": false
+  },
+  "Mona": {
+   "rollen": [
+    "Support",
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Mualani": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "hp"
+  },
+  "Nahida": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "em",
+   "skaliert2": "atk"
+  },
+  "Navia": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Nefer": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "em"
+  },
+  "Neuvillette": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "hp"
+  },
+  "Nicole": {
+   "rollen": [
+    "Support"
+   ],
+   "skaliert": "atk"
+  },
+  "Nilou": {
+   "rollen": [
+    "Support",
+    "Sub-DPS"
+   ],
+   "skaliert": "hp"
+  },
+  "Ningguang": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Noelle": {
+   "rollen": [
+    "Haupt-DPS",
+    "Schild"
+   ],
+   "skaliert": "def"
+  },
+  "Odette": {
+   "rollen": [
+    "Sub-DPS",
+    "Support"
+   ],
+   "skaliert": "atk",
+   "geprueft": false
+  },
+  "Ororon": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Prune": {
+   "rollen": [
+    "Support"
+   ],
+   "skaliert": "atk",
+   "geprueft": false
+  },
+  "Qiqi": {
+   "rollen": [
+    "Heiler"
+   ],
+   "skaliert": "atk"
+  },
+  "RaidenShogun": {
+   "rollen": [
+    "Haupt-DPS",
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Razor": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Rosaria": {
+   "rollen": [
+    "Sub-DPS",
+    "Support"
+   ],
+   "skaliert": "atk"
+  },
+  "Sandrone": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "SangonomiyaKokomi": {
+   "rollen": [
+    "Heiler",
+    "Sub-DPS"
+   ],
+   "skaliert": "hp"
+  },
+  "Sayu": {
+   "rollen": [
+    "Heiler",
+    "Support"
+   ],
+   "skaliert": "em"
+  },
+  "Sethos": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "em"
+  },
+  "Shenhe": {
+   "rollen": [
+    "Support"
+   ],
+   "skaliert": "atk"
+  },
+  "ShikanoinHeizou": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Sigewinne": {
+   "rollen": [
+    "Heiler",
+    "Sub-DPS"
+   ],
+   "skaliert": "hp"
+  },
+  "Skirk": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Sucrose": {
+   "rollen": [
+    "Support"
+   ],
+   "skaliert": "em"
+  },
+  "Tartaglia": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Thoma": {
+   "rollen": [
+    "Schild",
+    "Support"
+   ],
+   "skaliert": "hp"
+  },
+  "Tighnari": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "em",
+   "skaliert2": "atk"
+  },
+  "Valeriy": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "atk",
+   "geprueft": false
+  },
+  "Varesa": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Varka": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk",
+   "geprueft": false
+  },
+  "Venti": {
+   "rollen": [
+    "Support",
+    "Sub-DPS"
+   ],
+   "skaliert": "em"
+  },
+  "Vesna": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Vodyanitsa": {
+   "rollen": [
+    "Support"
+   ],
+   "skaliert": "hp",
+   "geprueft": false
+  },
+  "Wanderer": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Wriothesley": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Xiangling": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Xianyun": {
+   "rollen": [
+    "Support",
+    "Heiler"
+   ],
+   "skaliert": "atk"
+  },
+  "Xiao": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Xilonen": {
+   "rollen": [
+    "Support",
+    "Heiler",
+    "Schild"
+   ],
+   "skaliert": "def"
+  },
+  "Xingqiu": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Xinyan": {
+   "rollen": [
+    "Schild",
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "YaeMiko": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Yanfei": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "Yaoyao": {
+   "rollen": [
+    "Heiler"
+   ],
+   "skaliert": "hp"
+  },
+  "Yelan": {
+   "rollen": [
+    "Sub-DPS"
+   ],
+   "skaliert": "hp"
+  },
+  "Yoimiya": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "atk"
+  },
+  "YumemizukiMizuki": {
+   "rollen": [
+    "Haupt-DPS",
+    "Heiler"
+   ],
+   "skaliert": "em"
+  },
+  "YunJin": {
+   "rollen": [
+    "Support"
+   ],
+   "skaliert": "def"
+  },
+  "Zhongli": {
+   "rollen": [
+    "Schild",
+    "Support"
+   ],
+   "skaliert": "hp"
+  },
+  "Zibai": {
+   "rollen": [
+    "Haupt-DPS"
+   ],
+   "skaliert": "def"
+  }
+ }
+}

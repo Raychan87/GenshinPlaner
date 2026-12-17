@@ -1,0 +1,639 @@
+{
+ "mainv": {
+  "4": {
+   "mx": 16,
+   "critRate_": [
+    4.2,
+    23.2
+   ],
+   "critDMG_": [
+    8.4,
+    46.4
+   ],
+   "enerRech_": [
+    7,
+    38.7
+   ],
+   "eleMas": [
+    25.2,
+    139.3
+   ]
+  },
+  "5": {
+   "mx": 20,
+   "critRate_": [
+    4.7,
+    31.1
+   ],
+   "critDMG_": [
+    9.3,
+    62.2
+   ],
+   "enerRech_": [
+    7.8,
+    51.8
+   ],
+   "eleMas": [
+    28,
+    186.5
+   ]
+  }
+ },
+ "set2": {
+  "EmblemOfSeveredFate": [
+   "enerRech_",
+   20
+  ],
+  "SilkenMoonsSerenade": [
+   "enerRech_",
+   20
+  ],
+  "Scholar": [
+   "enerRech_",
+   20
+  ],
+  "TheExile": [
+   "enerRech_",
+   20
+  ],
+  "GildedDreams": [
+   "eleMas",
+   80
+  ],
+  "WanderersTroupe": [
+   "eleMas",
+   80
+  ],
+  "FlowerOfParadiseLost": [
+   "eleMas",
+   80
+  ],
+  "NightOfTheSkysUnveiling": [
+   "eleMas",
+   80
+  ],
+  "AubadeOfMorningstarAndMoon": [
+   "eleMas",
+   80
+  ],
+  "Berserker": [
+   "critRate_",
+   12
+  ]
+ },
+ "wsub": {
+  "LostPrayerToTheSacredWinds": [
+   "critRate_",
+   33.1
+  ],
+  "BlackmarrowLantern": [
+   "eleMas",
+   221
+  ],
+  "SilverLight": null,
+  "ExaiphanesBlade": [
+   "critRate_",
+   33.1
+  ],
+  "Slingshot": [
+   "critRate_",
+   31.2
+  ],
+  "NocturnesCurtainCall": [
+   "critDMG_",
+   88.2
+  ],
+  "LightbearingMoonshard": [
+   "critDMG_",
+   88.2
+  ],
+  "TheWidsith": [
+   "critDMG_",
+   55.1
+  ],
+  "TheCatch": [
+   "enerRech_",
+   45.9
+  ],
+  "EtherlightSpindlelute": [
+   "enerRech_",
+   45.9
+  ],
+  "FavoniusCodex": [
+   "enerRech_",
+   45.9
+  ],
+  "SnareHook": [
+   "enerRech_",
+   61.3
+  ],
+  "FavoniusSword": [
+   "enerRech_",
+   61.3
+  ],
+  "FavoniusGreatsword": [
+   "enerRech_",
+   61.3
+  ],
+  "FavoniusWarbow": [
+   "enerRech_",
+   61.3
+  ],
+  "SacrificialSword": [
+   "enerRech_",
+   61.3
+  ],
+  "FavoniusLance": [
+   "enerRech_",
+   30.6
+  ],
+  "SacrificialBow": [
+   "enerRech_",
+   30.6
+  ],
+  "SacrificialGreatsword": [
+   "enerRech_",
+   30.6
+  ],
+  "SacrificialFragments": [
+   "eleMas",
+   221
+  ],
+  "DragonsBane": [
+   "eleMas",
+   221
+  ],
+  "IronSting": [
+   "eleMas",
+   165
+  ],
+  "TheStringless": [
+   "eleMas",
+   165
+  ],
+  "FlameForgedInsight": [
+   "eleMas",
+   165
+  ],
+  "MappaMare": [
+   "eleMas",
+   110
+  ],
+  "MailedFlower": [
+   "eleMas",
+   110
+  ],
+  "AmenomaKageuchi": null,
+  "AmosBow": null,
+  "WolfsGravestone": null,
+  "KagotsurubeIsshin": null,
+  "FinaleOfTheDeep": null,
+  "MissiveWindspear": null,
+  "ProspectorsShovel": null,
+  "OathswornEye": null,
+  "EyeOfPerception": null,
+  "TheFlute": null,
+  "Halberd": null,
+  "BlackTassel": null,
+  "CinnabarSpindle": null,
+  "ThrillingTalesOfDragonSlayers": null,
+  "AshGravenDrinkingHorn": null
+ },
+ "asc": {
+  "HuTao": [
+   "critDMG_",
+   38.4
+  ],
+  "KamisatoAyaka": [
+   "critDMG_",
+   38.4
+  ],
+  "Nefer": [
+   "critDMG_",
+   38.4
+  ],
+  "Skirk": [
+   "critDMG_",
+   38.4
+  ],
+  "Zibai": [
+   "critDMG_",
+   38.4
+  ],
+  "Sandrone": [
+   "critDMG_",
+   38.4
+  ],
+  "Columbina": [
+   "critRate_",
+   19.2
+  ],
+  "Ineffa": [
+   "critRate_",
+   19.2
+  ],
+  "Escoffier": [
+   "critRate_",
+   19.2
+  ],
+  "Linnea": [
+   "critRate_",
+   19.2
+  ],
+  "Vesna": [
+   "critRate_",
+   19.2
+  ],
+  "Varesa": [
+   "critRate_",
+   19.2
+  ],
+  "Yelan": [
+   "critRate_",
+   19.2
+  ],
+  "Furina": [
+   "critRate_",
+   19.2
+  ],
+  "Chiori": [
+   "critRate_",
+   19.2
+  ],
+  "RaidenShogun": [
+   "enerRech_",
+   32
+  ],
+  "Mona": [
+   "enerRech_",
+   32
+  ],
+  "Bennett": [
+   "enerRech_",
+   26.7
+  ],
+  "Nahida": [
+   "eleMas",
+   115.2
+  ],
+  "Lauma": [
+   "eleMas",
+   115.2
+  ],
+  "Xiangling": [
+   "eleMas",
+   96
+  ],
+  "Aino": [
+   "eleMas",
+   96
+  ],
+  "Xingqiu": null,
+  "Shenhe": null,
+  "Faruzan": null,
+  "Nilou": null,
+  "Qiqi": null,
+  "Diona": null,
+  "Chevreuse": null,
+  "Beidou": null,
+  "Nicole": null,
+  "KukiShinobu": null,
+  "Yanfei": null
+ },
+ "extra": {
+  "Lauma": {
+   "eleMas": 200
+  },
+  "Nefer": {
+   "eleMas": 100
+  }
+ },
+ "crcap": {
+  "KamisatoAyaka": 40,
+  "Columbina": 60,
+  "Nefer": 65,
+  "Zibai": 65,
+  "Vesna": 68,
+  "Sandrone": 65,
+  "Escoffier": 80
+ },
+ "erz": {
+  "RaidenShogun": 250,
+  "Faruzan": 240,
+  "Lauma": 180,
+  "Xiangling": 180,
+  "Furina": 180,
+  "Escoffier": 180,
+  "Columbina": 180,
+  "Diona": 160,
+  "Shenhe": 190,
+  "Yelan": 150,
+  "Xingqiu": 150,
+  "Beidou": 150,
+  "Chevreuse": 150,
+  "Linnea": 160,
+  "Sandrone": 140,
+  "Aino": 130,
+  "Qiqi": 130,
+  "KamisatoAyaka": 130,
+  "Varesa": 125,
+  "Nahida": 120,
+  "Zibai": 110,
+  "Vesna": 120,
+  "Nicole": 0,
+  "Nilou": 0
+ },
+ "emz": {
+  "Lauma": 1000,
+  "Nahida": 1000,
+  "Nefer": 800,
+  "Aino": 600,
+  "Xiangling": 200,
+  "HuTao": 150,
+  "Vesna": 150
+ },
+ "_info": "Werte-Tabellen für die Gesamtwert-Berechnung: mainv=Hauptwerte 4/5★ (min,max), set2=2er-Set-Bonus, wsub=Waffen-Nebenwert Lv90 (null = irrelevant), asc=Aufstiegswert Lv90 je Charakter (null=irrelevant), extra=feste Boni, crcap=KT-Obergrenze, erz=Aufladerate-Ziel, emz=EK-Richtwert. set2all=2er-Bonus aller Sets (aus genshin-db, nur feste Werte). hauptwerte=Artefakt-Hauptwerte je Seltenheit.",
+ "set2all": {
+  "ADayCarvedFromRisingWinds": [
+   "atk_",
+   18.0
+  ],
+  "ArchaicPetra": [
+   "geo_dmg_",
+   15.0
+  ],
+  "AubadeOfMorningstarAndMoon": [
+   "eleMas",
+   80.0
+  ],
+  "Berserker": [
+   "critRate_",
+   12.0
+  ],
+  "BlizzardStrayer": [
+   "cryo_dmg_",
+   15.0
+  ],
+  "BloodstainedChivalry": [
+   "physical_dmg_",
+   25.0
+  ],
+  "BraveHeart": [
+   "atk_",
+   18.0
+  ],
+  "CelestialGift": [
+   "enerRech_",
+   20.0
+  ],
+  "CrimsonWitchOfFlames": [
+   "pyro_dmg_",
+   15.0
+  ],
+  "DeepwoodMemories": [
+   "dendro_dmg_",
+   15.0
+  ],
+  "DefendersWill": [
+   "def_",
+   30.0
+  ],
+  "DesertPavilionChronicle": [
+   "anemo_dmg_",
+   15.0
+  ],
+  "DisenchantmentInDeepShadow": [
+   "atk_",
+   18.0
+  ],
+  "EchoesOfAnOffering": [
+   "atk_",
+   18.0
+  ],
+  "EmblemOfSeveredFate": [
+   "enerRech_",
+   20.0
+  ],
+  "FinaleOfTheDeepGalleries": [
+   "cryo_dmg_",
+   15.0
+  ],
+  "FlowerOfParadiseLost": [
+   "eleMas",
+   80.0
+  ],
+  "FragmentOfHarmonicWhimsy": [
+   "atk_",
+   18.0
+  ],
+  "GildedDreams": [
+   "eleMas",
+   80.0
+  ],
+  "GladiatorsFinale": [
+   "atk_",
+   18.0
+  ],
+  "HeartOfDepth": [
+   "hydro_dmg_",
+   15.0
+  ],
+  "HeartOfTheFurnace": [
+   "atk_",
+   18.0
+  ],
+  "HuskOfOpulentDreams": [
+   "def_",
+   30.0
+  ],
+  "Instructor": [
+   "eleMas",
+   80.0
+  ],
+  "MaidenBeloved": [
+   "heal_",
+   15.0
+  ],
+  "NightOfTheSkysUnveiling": [
+   "eleMas",
+   80.0
+  ],
+  "NighttimeWhispersInTheEchoingWoods": [
+   "atk_",
+   18.0
+  ],
+  "NymphsDream": [
+   "hydro_dmg_",
+   15.0
+  ],
+  "OceanHuedClam": [
+   "heal_",
+   15.0
+  ],
+  "PaleFlame": [
+   "physical_dmg_",
+   25.0
+  ],
+  "ResolutionOfSojourner": [
+   "atk_",
+   18.0
+  ],
+  "ScarletProof": [
+   "atk_",
+   18.0
+  ],
+  "Scholar": [
+   "enerRech_",
+   20.0
+  ],
+  "ShimenawasReminiscence": [
+   "atk_",
+   18.0
+  ],
+  "SilkenMoonsSerenade": [
+   "enerRech_",
+   20.0
+  ],
+  "SongOfDaysPast": [
+   "heal_",
+   15.0
+  ],
+  "TenacityOfTheMillelith": [
+   "hp_",
+   20.0
+  ],
+  "TheExile": [
+   "enerRech_",
+   20.0
+  ],
+  "ThunderingFury": [
+   "electro_dmg_",
+   15.0
+  ],
+  "UnfinishedReverie": [
+   "atk_",
+   18.0
+  ],
+  "VermillionHereafter": [
+   "atk_",
+   18.0
+  ],
+  "ViridescentVenerer": [
+   "anemo_dmg_",
+   15.0
+  ],
+  "VourukashasGlow": [
+   "hp_",
+   20.0
+  ],
+  "WanderersTroupe": [
+   "eleMas",
+   80.0
+  ]
+ },
+ "hauptwerte": {
+  "_info": "Artefakt-Hauptwerte [Wert auf +0, Wert auf Max-Stufe]; dazwischen linear angenähert",
+  "5": {
+   "mx": 20,
+   "hp": [
+    717,
+    4780
+   ],
+   "atk": [
+    47,
+    311
+   ],
+   "hp_": [
+    7,
+    46.6
+   ],
+   "atk_": [
+    7,
+    46.6
+   ],
+   "def_": [
+    8.7,
+    58.3
+   ],
+   "eleMas": [
+    28,
+    186.5
+   ],
+   "enerRech_": [
+    7.8,
+    51.8
+   ],
+   "critRate_": [
+    4.7,
+    31.1
+   ],
+   "critDMG_": [
+    9.3,
+    62.2
+   ],
+   "heal_": [
+    5.4,
+    35.9
+   ],
+   "physical_dmg_": [
+    8.7,
+    58.3
+   ],
+   "ele_dmg_": [
+    7,
+    46.6
+   ]
+  },
+  "4": {
+   "mx": 16,
+   "hp": [
+    645,
+    3571
+   ],
+   "atk": [
+    42,
+    232
+   ],
+   "hp_": [
+    6.3,
+    34.8
+   ],
+   "atk_": [
+    6.3,
+    34.8
+   ],
+   "def_": [
+    7.9,
+    43.5
+   ],
+   "eleMas": [
+    25.2,
+    139.3
+   ],
+   "enerRech_": [
+    7,
+    38.7
+   ],
+   "critRate_": [
+    4.2,
+    23.2
+   ],
+   "critDMG_": [
+    8.4,
+    46.4
+   ],
+   "heal_": [
+    4.8,
+    26.8
+   ],
+   "physical_dmg_": [
+    7.9,
+    43.5
+   ],
+   "ele_dmg_": [
+    6.3,
+    34.8
+   ]
+  }
+ }
+}

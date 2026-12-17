@@ -1,0 +1,134 @@
+{
+ "_info": "KI-Teams: eigene Datei, nur von der KI beschrieben. Der Planer zeigt sie schreibgeschützt an.",
+ "version": "7.3",
+ "teams": [
+  {
+   "group": "Top-Teams",
+   "name": "Sleeping Knights",
+   "desc": "Lunar-Bloom",
+   "members": [
+    "Nefer",
+    "Lauma",
+    "Columbina",
+    "Ineffa"
+   ]
+  },
+  {
+   "group": "Top-Teams",
+   "name": "Skirk",
+   "desc": "Kryo/Hydro",
+   "members": [
+    "Skirk",
+    "Escoffier",
+    "Furina",
+    "Shenhe"
+   ]
+  },
+  {
+   "group": "Top-Teams",
+   "name": "Zibai",
+   "desc": "Lunar-Crystallize",
+   "members": [
+    "Zibai",
+    "Linnea",
+    "Aino",
+    "Chiori"
+   ]
+  },
+  {
+   "group": "Top-Teams",
+   "name": "Vesna",
+   "desc": "Stellar-Swirl",
+   "members": [
+    "Vesna",
+    "Faruzan",
+    "Qiqi",
+    "Diona"
+   ]
+  },
+  {
+   "group": "Zweite Reihe",
+   "name": "Ayaka Freeze",
+   "desc": "Freeze",
+   "members": [
+    "KamisatoAyaka",
+    "Escoffier",
+    "Furina",
+    "Shenhe"
+   ]
+  },
+  {
+   "group": "Zweite Reihe",
+   "name": "Nilou Lunar-Bloom",
+   "desc": "Lunar-Bloom",
+   "members": [
+    "Nilou",
+    "Columbina",
+    "Nahida",
+    "Lauma"
+   ]
+  },
+  {
+   "group": "Zweite Reihe",
+   "name": "Hu Tao Vape",
+   "desc": "Vaporize",
+   "members": [
+    "HuTao",
+    "Furina",
+    "Yelan",
+    "Xingqiu"
+   ]
+  },
+  {
+   "group": "Zweite Reihe",
+   "name": "Varesa Overload",
+   "desc": "Overload",
+   "members": [
+    "Varesa",
+    "RaidenShogun",
+    "Chevreuse",
+    "Xiangling"
+   ]
+  },
+  {
+   "group": "Zweite Reihe",
+   "name": "Sandrone",
+   "desc": "Stellar-Conduct",
+   "members": [
+    "Sandrone",
+    "Beidou",
+    "Nicole",
+    "Qiqi"
+   ]
+  },
+  {
+   "group": "Neu in 7.3",
+   "name": "Stellar-Conduct (7.3)",
+   "desc": "Zarin Anastasya Haupt-DPS (Vorab-Guide)",
+   "members": [
+    "Anastasya",
+    "Odette",
+    "YaeMiko",
+    "Danica"
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "id": "p1",
+   "title": "Phase 1: Skirk-Team + Sleeping Knights",
+   "teams": [
+    "Skirk",
+    "Sleeping Knights"
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "Phase 2: Zibai-Team + Vesna-Team",
+   "teams": [
+    "Zibai",
+    "Vesna"
+   ]
+  }
+ ]
+}

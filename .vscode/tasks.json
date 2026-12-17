@@ -1,0 +1,104 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "exe bauen",
+      "type": "shell",
+      "command": "go",
+      "args": [
+        "build",
+        "-trimpath",
+        "-ldflags=-s -w -H windowsgui",
+        "-o",
+        "bin/GenshinPlaner.exe",
+        "."
+      ],
+      "options": {
+        "env": {
+          "GOOS": "windows",
+          "GOARCH": "amd64",
+          "CGO_ENABLED": "0"
+        }
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [
+        "$go"
+      ],
+      "presentation": {
+        "reveal": "always",
+        "clear": true
+      }
+    },
+    {
+      "label": "exe bauen (mit Konsolenfenster)",
+      "type": "shell",
+      "command": "go",
+      "args": [
+        "build",
+        "-trimpath",
+        "-ldflags=-s -w",
+        "-o",
+        "bin/GenshinPlaner-Konsole.exe",
+        "."
+      ],
+      "options": {
+        "env": {
+          "GOOS": "windows",
+          "GOARCH": "amd64",
+          "CGO_ENABLED": "0"
+        }
+      },
+      "group": "build",
+      "problemMatcher": [
+        "$go"
+      ]
+    },
+    {
+      "label": "Code prüfen (go vet)",
+      "type": "shell",
+      "command": "go",
+      "args": [
+        "vet",
+        "."
+      ],
+      "problemMatcher": [
+        "$go"
+      ]
+    },
+    {
+      "label": "Fertige exe starten",
+      "type": "shell",
+      "command": "${workspaceFolder}/bin/GenshinPlaner.exe",
+      "dependsOn": "exe bauen",
+      "problemMatcher": []
+    },
+    {
+      "label": "Programm-Icon erzeugen (einmalig)",
+      "type": "shell",
+      "command": "go",
+      "args": [
+        "run",
+        "github.com/tc-hib/go-winres@v0.3.3",
+        "simply",
+        "--arch",
+        "amd64",
+        "--icon",
+        "icon.png",
+        "--manifest",
+        "gui",
+        "--product-name",
+        "Genshin-Planer",
+        "--file-description",
+        "Genshin-Planer",
+        "--file-version",
+        "1.0.0.0",
+        "--product-version",
+        "1.0.0.0"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

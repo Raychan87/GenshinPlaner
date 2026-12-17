@@ -1,0 +1,6110 @@
+{
+ "_info": "Waffen mit Typ, Seltenheit und Farm-Profil.",
+ "weapons": {
+  "CoolSteel": {
+   "de": "Kühle Klinge",
+   "rar": 3,
+   "type": "S",
+   "icon": "Sword_Steel",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "HarbingerOfDawn": {
+   "de": "Schwert der Dämmerung",
+   "rar": 3,
+   "type": "S",
+   "icon": "Sword_Dawn",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "TravelersHandySword": {
+   "de": "Reiseschwert",
+   "rar": 3,
+   "type": "S",
+   "icon": "Sword_Traveler",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
+  },
+  "FilletBlade": {
+   "de": "Filetiermesser",
+   "rar": 3,
+   "type": "S",
+   "icon": "Sword_Sashimi",
+   "prof": {
+    "dom": [
+     "MistVeiledLeadElixir",
+     "MistVeiledMercuryElixir",
+     "MistVeiledGoldElixir",
+     "MistVeiledPrimoElixir"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "SkyriderSword": {
+   "de": "Himmelsflug-Schwert",
+   "rar": 3,
+   "type": "S",
+   "icon": "Sword_Mitsurugi",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "FragileBoneShard",
+     "SturdyBoneShard",
+     "FossilizedBoneShard"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "FavoniusSword": {
+   "de": "Favonius-Schwert",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Zephyrus",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "TheFlute": {
+   "de": "Flöte",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Troupe",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "SacrificialSword": {
+   "de": "Opferschwert",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Fossil",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
+  },
+  "LionsRoar": {
+   "de": "Drachenschrei",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Rockkiller",
+   "prof": {
+    "dom": [
+     "LuminousSandsFromGuyun",
+     "LustrousStoneFromGuyun",
+     "RelicFromGuyun",
+     "DivineBodyFromGuyun"
+    ],
+    "elite": [
+     "HuntersSacrificialKnife",
+     "AgentsSacrificialKnife",
+     "InspectorsSacrificialKnife"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "PrototypeRancour": {
+   "de": "Steinschneider-Prototyp",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Proto",
+   "prof": {
+    "dom": [
+     "MistVeiledLeadElixir",
+     "MistVeiledMercuryElixir",
+     "MistVeiledGoldElixir",
+     "MistVeiledPrimoElixir"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "IronSting": {
+   "de": "Eisenstich",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Exotic",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "FragileBoneShard",
+     "SturdyBoneShard",
+     "FossilizedBoneShard"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ]
+   }
+  },
+  "SwordOfDescension": {
+   "de": "Schwert der Niederkunft",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Psalmus",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "AmenomaKageuchi": {
+   "de": "Amenoma Kageuchi",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Bakufu",
+   "prof": {
+    "dom": [
+     "CoralBranchOfADistantSea",
+     "JeweledBranchOfADistantSea",
+     "JadeBranchOfADistantSea",
+     "GoldenBranchOfADistantSea"
+    ],
+    "elite": [
+     "ChaosGear",
+     "ChaosAxis",
+     "ChaosOculus"
+    ],
+    "com": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ]
+   }
+  },
+  "CinnabarSpindle": {
+   "de": "Zinnoberspindel",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Opus",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ]
+   }
+  },
+  "KagotsurubeIsshin": {
+   "de": "Kagotsurube Isshin",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Youtou",
+   "prof": {
+    "dom": [
+     "MaskOfTheWickedLieutenant",
+     "MaskOfTheTigersBite",
+     "MaskOfTheOneHorned",
+     "MaskOfTheKijin"
+    ],
+    "elite": [
+     "GloomyStatuette",
+     "DarkStatuette",
+     "DeathlyStatuette"
+    ],
+    "com": [
+     "SpectralHusk",
+     "SpectralHeart",
+     "SpectralNucleus"
+    ]
+   }
+  },
+  "ToukabouShigure": {
+   "de": "Toukabou Shigure",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Kasabouzu",
+   "prof": {
+    "dom": [
+     "NarukamisWisdom",
+     "NarukamisJoy",
+     "NarukamisAffection",
+     "NarukamisValor"
+    ],
+    "elite": [
+     "DamagedPrism",
+     "TurbidPrism",
+     "RadiantPrism"
+    ],
+    "com": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ]
+   }
+  },
+  "FinaleOfTheDeep": {
+   "de": "Finale in der Tiefe",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Vorpal",
+   "prof": {
+    "dom": [
+     "DrossOfPureSacredDewdrop",
+     "SublimationOfPureSacredDewdrop",
+     "SpringOfPureSacredDewdrop",
+     "EssenceOfPureSacredDewdrop"
+    ],
+    "elite": [
+     "DropOfTaintedWater",
+     "ScoopOfTaintedWater",
+     "NewbornTaintedHydroPhantasm"
+    ],
+    "com": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ]
+   }
+  },
+  "CalamityOfEshu": {
+   "de": "Unheil von Eshu",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_SacrificialNgombe",
+   "prof": {
+    "dom": [
+     "DeliriousDecadenceOfTheSacredLord",
+     "DeliriousDesolationOfTheSacredLord",
+     "DeliriousDemeanorOfTheSacredLord",
+     "DeliriousDivinityOfTheSacredLord"
+    ],
+    "elite": [
+     "RefractiveBud",
+     "BewilderingBroadleaf",
+     "IllusoryLeafcoil"
+    ],
+    "com": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ]
+   }
+  },
+  "MoonweaversDawn": {
+   "de": "Dämmerlicht des Mondwebers",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Miekka",
+   "prof": {
+    "dom": [
+     "SunderedGloryOfTheFarNorthScions",
+     "UnyieldingDelusionOfTheFarNorthScions",
+     "OblationOfTheFarNorthScions",
+     "AureateRadianceOfTheFarNorthScions"
+    ],
+    "elite": [
+     "LightlessBone",
+     "GlowingRemains",
+     "RadiantExoskeleton"
+    ],
+    "com": [
+     "BrokenDriveShaft",
+     "ReinforcedDriveShaft",
+     "PrecisionDriveShaft"
+    ]
+   }
+  },
+  "SilverLight": {
+   "de": "Silberlampe",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Fajian",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "FragileBoneShard",
+     "SturdyBoneShard",
+     "FossilizedBoneShard"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "LightbearingMoonshard": {
+   "de": "Lichtbringende Mondscherbe",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_SilverwareSaw",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "MistshroudManifestation",
+     "MistshroudPlate",
+     "MistshroudHelmet"
+    ],
+    "com": [
+     "BrokenDriveShaft",
+     "ReinforcedDriveShaft",
+     "PrecisionDriveShaft"
+    ]
+   }
+  },
+  "ExaiphanesBlade": {
+   "de": "Exaiphanes-Klinge",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_WeaponQuestSnezhnaya"
+  },
+  "FerrousShadow": {
+   "de": "Eiserner Schatten",
+   "rar": 3,
+   "type": "C",
+   "icon": "Claymore_Glaive",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ]
+   }
+  },
+  "BloodtaintedGreatsword": {
+   "de": "Drachenblutschwert",
+   "rar": 3,
+   "type": "C",
+   "icon": "Claymore_Siegfry",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "WhiteIronGreatsword": {
+   "de": "Weißes Eisengroßschwert",
+   "rar": 3,
+   "type": "C",
+   "icon": "Claymore_Tin",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "DebateClub": {
+   "de": "Schlagfestes Argument",
+   "rar": 3,
+   "type": "C",
+   "icon": "Claymore_Reasoning",
+   "prof": {
+    "dom": [
+     "MistVeiledLeadElixir",
+     "MistVeiledMercuryElixir",
+     "MistVeiledGoldElixir",
+     "MistVeiledPrimoElixir"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ]
+   }
+  },
+  "SkyriderGreatsword": {
+   "de": "Himmelsflug-Großschwert",
+   "rar": 3,
+   "type": "C",
+   "icon": "Claymore_Mitsurugi",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "FragileBoneShard",
+     "SturdyBoneShard",
+     "FossilizedBoneShard"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "FavoniusGreatsword": {
+   "de": "Favonius-Großschwert",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Zephyrus",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "TheBell": {
+   "de": "Glocke",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Troupe",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ]
+   }
+  },
+  "SacrificialGreatsword": {
+   "de": "Opfergroßschwert",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Fossil",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "Rainslasher": {
+   "de": "Regenschnitter",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Perdue",
+   "prof": {
+    "dom": [
+     "MistVeiledLeadElixir",
+     "MistVeiledMercuryElixir",
+     "MistVeiledGoldElixir",
+     "MistVeiledPrimoElixir"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
+  },
+  "PrototypeArchaic": {
+   "de": "Guhua-Prototyp",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Proto",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "FragileBoneShard",
+     "SturdyBoneShard",
+     "FossilizedBoneShard"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ]
+   }
+  },
+  "LuxuriousSeaLord": {
+   "de": "Luxuriöser Seekönig",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_MillenniaTuna",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "FragileBoneShard",
+     "SturdyBoneShard",
+     "FossilizedBoneShard"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "MailedFlower": {
+   "de": "Eiserne Blume",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Fleurfair",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "DesiccatedShell",
+     "SturdyShell",
+     "MarkedShell"
+    ],
+    "com": [
+     "SpectralHusk",
+     "SpectralHeart",
+     "SpectralNucleus"
+    ]
+   }
+  },
+  "UltimateOverlordsMegaMagicSword": {
+   "de": "„Megamagisches Schwert des ultimativen Oberherrn“",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Champion",
+   "prof": {
+    "dom": [
+     "BrokenGobletOfThePristineSea",
+     "WineGobletOfThePristineSea",
+     "SilverGobletOfThePristineSea",
+     "GoldenGobletOfThePristineSea"
+    ],
+    "elite": [
+     "OldOperativesPocketWatch",
+     "OperativesStandardPocketWatch",
+     "OperativesConstancy"
+    ],
+    "com": [
+     "MeshingGear",
+     "MechanicalSpurGear",
+     "ArtificedDynamicGear"
+    ]
+   }
+  },
+  "FlameForgedInsight": {
+   "de": "Geschmiedete Weisheit",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Polilith",
+   "prof": {
+    "dom": [
+     "DeliriousDecadenceOfTheSacredLord",
+     "DeliriousDesolationOfTheSacredLord",
+     "DeliriousDemeanorOfTheSacredLord",
+     "DeliriousDivinityOfTheSacredLord"
+    ],
+    "elite": [
+     "ColdCrackedShellshard",
+     "WarmBackShell",
+     "BlazingPrismshell"
+    ],
+    "com": [
+     "TransoceanicPearl",
+     "TransoceanicChunk",
+     "XenochromaticCrystal"
+    ]
+   }
+  },
+  "WolfsGravestone": {
+   "de": "Wolfsgrab",
+   "rar": 5,
+   "type": "C",
+   "icon": "Claymore_Wolfmound",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
+  },
+  "WhiteTassel": {
+   "de": "Weiße Quaste",
+   "rar": 3,
+   "type": "P",
+   "icon": "Pole_Ruby",
+   "prof": {
+    "dom": [
+     "LuminousSandsFromGuyun",
+     "LustrousStoneFromGuyun",
+     "RelicFromGuyun",
+     "DivineBodyFromGuyun"
+    ],
+    "elite": [
+     "HuntersSacrificialKnife",
+     "AgentsSacrificialKnife",
+     "InspectorsSacrificialKnife"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "Halberd": {
+   "de": "Hellebarde",
+   "rar": 3,
+   "type": "P",
+   "icon": "Pole_Halberd",
+   "prof": {
+    "dom": [
+     "MistVeiledLeadElixir",
+     "MistVeiledMercuryElixir",
+     "MistVeiledGoldElixir",
+     "MistVeiledPrimoElixir"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ]
+   }
+  },
+  "BlackTassel": {
+   "de": "Schwarze Quaste",
+   "rar": 3,
+   "type": "P",
+   "icon": "Pole_Noire",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "FragileBoneShard",
+     "SturdyBoneShard",
+     "FossilizedBoneShard"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "DragonsBane": {
+   "de": "Drachenschreck",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Stardust",
+   "prof": {
+    "dom": [
+     "MistVeiledLeadElixir",
+     "MistVeiledMercuryElixir",
+     "MistVeiledGoldElixir",
+     "MistVeiledPrimoElixir"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
+  },
+  "FavoniusLance": {
+   "de": "Favonius-Lanze",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Zephyrus",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "DragonspineSpear": {
+   "de": "Drachengratspeer",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Everfrost",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "TheCatch": {
+   "de": "„Der Fang“",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Mori",
+   "prof": {
+    "dom": [
+     "MaskOfTheWickedLieutenant",
+     "MaskOfTheTigersBite",
+     "MaskOfTheOneHorned",
+     "MaskOfTheKijin"
+    ],
+    "elite": [
+     "ChaosGear",
+     "ChaosAxis",
+     "ChaosOculus"
+    ],
+    "com": [
+     "SpectralHusk",
+     "SpectralHeart",
+     "SpectralNucleus"
+    ]
+   }
+  },
+  "MissiveWindspear": {
+   "de": "Spitze der klingenden Winde",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Windvane",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "GloomyStatuette",
+     "DarkStatuette",
+     "DeathlyStatuette"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "DialoguesOfTheDesertSages": {
+   "de": "Dialoge der Weisen der Wüste",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Caduceus",
+   "prof": {
+    "dom": [
+     "CopperTalismanOfTheForestDew",
+     "IronTalismanOfTheForestDew",
+     "SilverTalismanOfTheForestDew",
+     "GoldenTalismanOfTheForestDew"
+    ],
+    "elite": [
+     "FeatheryFin",
+     "LunarFin",
+     "ChasmlightFin"
+    ],
+    "com": [
+     "SpectralHusk",
+     "SpectralHeart",
+     "SpectralNucleus"
+    ]
+   }
+  },
+  "MountainBracingBolt": {
+   "de": "Bergschützer-Bolzen",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Umpakati",
+   "prof": {
+    "dom": [
+     "DeliriousDecadenceOfTheSacredLord",
+     "DeliriousDesolationOfTheSacredLord",
+     "DeliriousDemeanorOfTheSacredLord",
+     "DeliriousDivinityOfTheSacredLord"
+    ],
+    "elite": [
+     "IgnitedStone",
+     "IgnitedSeedOfLife",
+     "IgnitedSeeingEye"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ]
+   }
+  },
+  "ProspectorsShovel": {
+   "de": "Schaufel des Goldgräbers",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Ilmarinen",
+   "prof": {
+    "dom": [
+     "EmberOfLongNightFlint",
+     "AfterglowOfLongNightFlint",
+     "FlareOfLongNightFlint",
+     "BlazeOfLongNightFlint"
+    ],
+    "elite": [
+     "MistshroudManifestation",
+     "MistshroudPlate",
+     "MistshroudHelmet"
+    ],
+    "com": [
+     "BrokenDriveShaft",
+     "ReinforcedDriveShaft",
+     "PrecisionDriveShaft"
+    ]
+   }
+  },
+  "MagicGuide": {
+   "de": "Magieführer",
+   "rar": 3,
+   "type": "K",
+   "icon": "Catalyst_Intro",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "ThrillingTalesOfDragonSlayers": {
+   "de": "Von den Heldentaten der Drachenbezwinger",
+   "rar": 3,
+   "type": "K",
+   "icon": "Catalyst_Pulpfic",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
+  },
+  "OtherworldlyStory": {
+   "de": "Geschichten einer anderen Welt",
+   "rar": 3,
+   "type": "K",
+   "icon": "Catalyst_Lightnov",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ]
+   }
+  },
+  "EmeraldOrb": {
+   "de": "Jadekugel",
+   "rar": 3,
+   "type": "K",
+   "icon": "Catalyst_Jade",
+   "prof": {
+    "dom": [
+     "LuminousSandsFromGuyun",
+     "LustrousStoneFromGuyun",
+     "RelicFromGuyun",
+     "DivineBodyFromGuyun"
+    ],
+    "elite": [
+     "HuntersSacrificialKnife",
+     "AgentsSacrificialKnife",
+     "InspectorsSacrificialKnife"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "TwinNephrite": {
+   "de": "Zwillingsnephrit",
+   "rar": 3,
+   "type": "K",
+   "icon": "Catalyst_Phoney",
+   "prof": {
+    "dom": [
+     "MistVeiledLeadElixir",
+     "MistVeiledMercuryElixir",
+     "MistVeiledGoldElixir",
+     "MistVeiledPrimoElixir"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "FavoniusCodex": {
+   "de": "Favonius-Kodex",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Zephyrus",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
+  },
+  "TheWidsith": {
+   "de": "Landstreichernoten",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Troupe",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ]
+   }
+  },
+  "SacrificialFragments": {
+   "de": "Opferrituale",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Fossil",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "PrototypeAmber": {
+   "de": "Bernstein-Prototyp",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Proto",
+   "prof": {
+    "dom": [
+     "MistVeiledLeadElixir",
+     "MistVeiledMercuryElixir",
+     "MistVeiledGoldElixir",
+     "MistVeiledPrimoElixir"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "MappaMare": {
+   "de": "Illustrationen von Landen und Wassern",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Exotic",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "FragileBoneShard",
+     "SturdyBoneShard",
+     "FossilizedBoneShard"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "EyeOfPerception": {
+   "de": "Herzensblick",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Truelens",
+   "prof": {
+    "dom": [
+     "MistVeiledLeadElixir",
+     "MistVeiledMercuryElixir",
+     "MistVeiledGoldElixir",
+     "MistVeiledPrimoElixir"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ]
+   }
+  },
+  "OathswornEye": {
+   "de": "Auge des Gelöbnisses",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Jyanome",
+   "prof": {
+    "dom": [
+     "CoralBranchOfADistantSea",
+     "JeweledBranchOfADistantSea",
+     "JadeBranchOfADistantSea",
+     "GoldenBranchOfADistantSea"
+    ],
+    "elite": [
+     "ConcealedClaw",
+     "ConcealedUnguis",
+     "ConcealedTalon"
+    ],
+    "com": [
+     "SpectralHusk",
+     "SpectralHeart",
+     "SpectralNucleus"
+    ]
+   }
+  },
+  "BalladOfTheBoundlessBlue": {
+   "de": "Ballade des unendlichen Blaus",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_DandelionPoem",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "FragileBoneShard",
+     "SturdyBoneShard",
+     "FossilizedBoneShard"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "AshGravenDrinkingHorn": {
+   "de": "Aschgraues Trinkhorn",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_ConchSprayer",
+   "prof": {
+    "dom": [
+     "NightWindsMysticConsideration",
+     "NightWindsMysticPremonition",
+     "NightWindsMysticAugury",
+     "NightWindsMysticRevelation"
+    ],
+    "elite": [
+     "AxisOfTheSecretSource",
+     "SheathOfTheSecretSource",
+     "HeartOfTheSecretSource"
+    ],
+    "com": [
+     "JuvenileFang",
+     "SeasonedFang",
+     "TyrantsFang"
+    ]
+   }
+  },
+  "WaveridingWhirl": {
+   "de": "Wellenreitender Wirbel",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Umpakati",
+   "prof": {
+    "dom": [
+     "BlazingSacrificialHeartsTerror",
+     "BlazingSacrificialHeartsHesitance",
+     "BlazingSacrificialHeartsResolve",
+     "BlazingSacrificialHeartsSplendor"
+    ],
+    "elite": [
+     "ShardOfAShatteredWill",
+     "LocusOfAClearWill",
+     "SigilOfAStridingWill"
+    ],
+    "com": [
+     "JuvenileFang",
+     "SeasonedFang",
+     "TyrantsFang"
+    ]
+   }
+  },
+  "EtherlightSpindlelute": {
+   "de": "Laute des Himmelslichts",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_SeeliesLute",
+   "prof": {
+    "dom": [
+     "SunderedGloryOfTheFarNorthScions",
+     "UnyieldingDelusionOfTheFarNorthScions",
+     "OblationOfTheFarNorthScions",
+     "AureateRadianceOfTheFarNorthScions"
+    ],
+    "elite": [
+     "LightlessBone",
+     "GlowingRemains",
+     "RadiantExoskeleton"
+    ],
+    "com": [
+     "TatteredWarrant",
+     "ImmaculateWarrant",
+     "FrostEtchedWarrant"
+    ]
+   }
+  },
+  "BlackmarrowLantern": {
+   "de": "Laterne des schwarzen Marks",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Ilmarinen",
+   "prof": {
+    "dom": [
+     "ArtfulDeviceFragment",
+     "ArtfulDeviceReplica",
+     "ArtfulDeviceInheritance",
+     "ArtfulDeviceWish"
+    ],
+    "elite": [
+     "FrostnightsGlimmer",
+     "FrostnightsGlow",
+     "FrostnightsGlory"
+    ],
+    "com": [
+     "TatteredWarrant",
+     "ImmaculateWarrant",
+     "FrostEtchedWarrant"
+    ]
+   }
+  },
+  "LostPrayerToTheSacredWinds": {
+   "de": "Gebete der Vier Winde",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_Fourwinds",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "NocturnesCurtainCall": {
+   "de": "Nachtmusik im Schleier",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_Brisingamen",
+   "prof": {
+    "dom": [
+     "SunderedGloryOfTheFarNorthScions",
+     "UnyieldingDelusionOfTheFarNorthScions",
+     "OblationOfTheFarNorthScions",
+     "AureateRadianceOfTheFarNorthScions"
+    ],
+    "elite": [
+     "FracturedEyeOfTheDeepShadow",
+     "AberrantCoreOfTheDeepShadow",
+     "HookedBeakOfTheDeepShadow"
+    ],
+    "com": [
+     "TatteredWarrant",
+     "ImmaculateWarrant",
+     "FrostEtchedWarrant"
+    ]
+   }
+  },
+  "RavenBow": {
+   "de": "Rabenbogen",
+   "rar": 3,
+   "type": "B",
+   "icon": "Bow_Crowfeather",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "SharpshootersOath": {
+   "de": "Eid des Scharfschützen",
+   "rar": 3,
+   "type": "B",
+   "icon": "Bow_Arjuna",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "RecurveBow": {
+   "de": "Reflexbogen",
+   "rar": 3,
+   "type": "B",
+   "icon": "Bow_Curve",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
+  },
+  "Slingshot": {
+   "de": "Steinschleuder",
+   "rar": 3,
+   "type": "B",
+   "icon": "Bow_Sling",
+   "prof": {
+    "dom": [
+     "LuminousSandsFromGuyun",
+     "LustrousStoneFromGuyun",
+     "RelicFromGuyun",
+     "DivineBodyFromGuyun"
+    ],
+    "elite": [
+     "HuntersSacrificialKnife",
+     "AgentsSacrificialKnife",
+     "InspectorsSacrificialKnife"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ]
+   }
+  },
+  "Messenger": {
+   "de": "Überbringer",
+   "rar": 3,
+   "type": "B",
+   "icon": "Bow_Msg",
+   "prof": {
+    "dom": [
+     "MistVeiledLeadElixir",
+     "MistVeiledMercuryElixir",
+     "MistVeiledGoldElixir",
+     "MistVeiledPrimoElixir"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "FavoniusWarbow": {
+   "de": "Favonius-Jagdbogen",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Zephyrus",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ]
+   }
+  },
+  "TheStringless": {
+   "de": "Der Sehnenlose",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Troupe",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "SacrificialBow": {
+   "de": "Opferbogen",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Fossil",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "Rust": {
+   "de": "Rostiger Bogen",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Recluse",
+   "prof": {
+    "dom": [
+     "LuminousSandsFromGuyun",
+     "LustrousStoneFromGuyun",
+     "RelicFromGuyun",
+     "DivineBodyFromGuyun"
+    ],
+    "elite": [
+     "HuntersSacrificialKnife",
+     "AgentsSacrificialKnife",
+     "InspectorsSacrificialKnife"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ]
+   }
+  },
+  "MitternachtsWaltz": {
+   "de": "Mitternachtswalzer",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Nachtblind",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "Predator": {
+   "de": "Raubtier",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Predator",
+   "prof": {
+    "dom": [
+     "NarukamisWisdom",
+     "NarukamisJoy",
+     "NarukamisAffection",
+     "NarukamisValor"
+    ],
+    "elite": [
+     "DismalPrism",
+     "CrystalPrism",
+     "PolarizingPrism"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "IbisPiercer": {
+   "de": "Durchdringer der Ibisse",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Ibis",
+   "prof": {
+    "dom": [
+     "CopperTalismanOfTheForestDew",
+     "IronTalismanOfTheForestDew",
+     "SilverTalismanOfTheForestDew",
+     "GoldenTalismanOfTheForestDew"
+    ],
+    "elite": [
+     "AFlowerYetToBloom",
+     "TreasuredFlower",
+     "WanderersBloomingFlower"
+    ],
+    "com": [
+     "FadedRedSatin",
+     "TrimmedRedSilk",
+     "RichRedBrocade"
+    ]
+   }
+  },
+  "SnareHook": {
+   "de": "Netzhaken",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Ilmarinen",
+   "prof": {
+    "dom": [
+     "EmberOfLongNightFlint",
+     "AfterglowOfLongNightFlint",
+     "FlareOfLongNightFlint",
+     "BlazeOfLongNightFlint"
+    ],
+    "elite": [
+     "MistshroudManifestation",
+     "MistshroudPlate",
+     "MistshroudHelmet"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "RainbowSerpentsRainBow": {
+   "de": "Regenakkorde der Regenbogenschlange",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_ElegguaBow",
+   "prof": {
+    "dom": [
+     "NightWindsMysticConsideration",
+     "NightWindsMysticPremonition",
+     "NightWindsMysticAugury",
+     "NightWindsMysticRevelation"
+    ],
+    "elite": [
+     "RefractiveBud",
+     "BewilderingBroadleaf",
+     "IllusoryLeafcoil"
+    ],
+    "com": [
+     "TatteredWarrant",
+     "ImmaculateWarrant",
+     "FrostEtchedWarrant"
+    ]
+   }
+  },
+  "AmosBow": {
+   "de": "Amos’ Bogen",
+   "rar": 5,
+   "type": "B",
+   "icon": "Bow_Amos",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "Absolution": {
+   "de": "Absolution",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_Estoc",
+   "prof": {
+    "dom": [
+     "FragmentOfAnAncientChord",
+     "ChapterOfAnAncientChord",
+     "MovementOfAnAncientChord",
+     "EchoOfAnAncientChord"
+    ],
+    "elite": [
+     "OldOperativesPocketWatch",
+     "OperativesStandardPocketWatch",
+     "OperativesConstancy"
+    ],
+    "com": [
+     "MeshingGear",
+     "MechanicalSpurGear",
+     "ArtificedDynamicGear"
+    ]
+   }
+  },
+  "Akuoumaru": {
+   "de": "Akuoumaru",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Maria",
+   "prof": {
+    "dom": [
+     "CoralBranchOfADistantSea",
+     "JeweledBranchOfADistantSea",
+     "JadeBranchOfADistantSea",
+     "GoldenBranchOfADistantSea"
+    ],
+    "elite": [
+     "ConcealedClaw",
+     "ConcealedUnguis",
+     "ConcealedTalon"
+    ],
+    "com": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ]
+   }
+  },
+  "AlleyHunter": {
+   "de": "Gassenjäger",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Outlaw",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "AngelosHeptades": {
+   "de": "Sieben Gebote von Staub und Licht",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_FairyGarden",
+   "prof": {
+    "dom": [
+     "ArtfulDeviceFragment",
+     "ArtfulDeviceReplica",
+     "ArtfulDeviceInheritance",
+     "ArtfulDeviceWish"
+    ],
+    "elite": [
+     "FadedFlamingHilt",
+     "FracturedFlamingHilt",
+     "JeweledFlamingHilt"
+    ],
+    "com": [
+     "BrokenDriveShaft",
+     "ReinforcedDriveShaft",
+     "PrecisionDriveShaft"
+    ]
+   }
+  },
+  "ApprenticesNotes": {
+   "de": "Aufzeichnungen eines Lehrlings",
+   "rar": 1,
+   "type": "K",
+   "icon": "Catalyst_Apprentice",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask"
+    ]
+   }
+  },
+  "AquaSimulacra": {
+   "de": "Aqua Simulacra",
+   "rar": 5,
+   "type": "B",
+   "icon": "Bow_Kirin",
+   "prof": {
+    "dom": [
+     "LuminousSandsFromGuyun",
+     "LustrousStoneFromGuyun",
+     "RelicFromGuyun",
+     "DivineBodyFromGuyun"
+    ],
+    "elite": [
+     "GloomyStatuette",
+     "DarkStatuette",
+     "DeathlyStatuette"
+    ],
+    "com": [
+     "SpectralHusk",
+     "SpectralHeart",
+     "SpectralNucleus"
+    ]
+   }
+  },
+  "AquilaFavonia": {
+   "de": "Windfalke",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_Falcon",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "AstralVulturesCrimsonPlumage": {
+   "de": "Karmesinrotes Federkleid des Astralgeiers",
+   "rar": 5,
+   "type": "B",
+   "icon": "Bow_Qoyllorsnova",
+   "prof": {
+    "dom": [
+     "NightWindsMysticConsideration",
+     "NightWindsMysticPremonition",
+     "NightWindsMysticAugury",
+     "NightWindsMysticRevelation"
+    ],
+    "elite": [
+     "RefractiveBud",
+     "BewilderingBroadleaf",
+     "IllusoryLeafcoil"
+    ],
+    "com": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ]
+   }
+  },
+  "ATeaspoonOfTranscendence": {
+   "de": "Schlüssel der Überbietung",
+   "rar": 5,
+   "type": "C",
+   "icon": "Claymore_CrystallineSword",
+   "prof": {
+    "dom": [
+     "SunderedGloryOfTheFarNorthScions",
+     "UnyieldingDelusionOfTheFarNorthScions",
+     "OblationOfTheFarNorthScions",
+     "AureateRadianceOfTheFarNorthScions"
+    ],
+    "elite": [
+     "FracturedLunarIron",
+     "DepletedLunarIron",
+     "UnblemishedLunarIron"
+    ],
+    "com": [
+     "TatteredWarrant",
+     "ImmaculateWarrant",
+     "FrostEtchedWarrant"
+    ]
+   }
+  },
+  "AthameArtis": {
+   "de": "Athame Artis",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_Motsognir",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "FrostnightsGlimmer",
+     "FrostnightsGlow",
+     "FrostnightsGlory"
+    ],
+    "com": [
+     "BrokenDriveShaft",
+     "ReinforcedDriveShaft",
+     "PrecisionDriveShaft"
+    ]
+   }
+  },
+  "AThousandBlazingSuns": {
+   "de": "Die tausend flammenden Sonnen",
+   "rar": 5,
+   "type": "C",
+   "icon": "Claymore_RadianceSword",
+   "prof": {
+    "dom": [
+     "BlazingSacrificialHeartsTerror",
+     "BlazingSacrificialHeartsHesitance",
+     "BlazingSacrificialHeartsResolve",
+     "BlazingSacrificialHeartsSplendor"
+    ],
+    "elite": [
+     "AxisOfTheSecretSource",
+     "SheathOfTheSecretSource",
+     "HeartOfTheSecretSource"
+    ],
+    "com": [
+     "JuvenileFang",
+     "SeasonedFang",
+     "TyrantsFang"
+    ]
+   }
+  },
+  "AThousandFloatingDreams": {
+   "de": "Fließende Träume von tausend Nächten",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_Ayus",
+   "prof": {
+    "dom": [
+     "OasisGardensReminiscence",
+     "OasisGardensKindness",
+     "OasisGardensMourning",
+     "OasisGardensTruth"
+    ],
+    "elite": [
+     "DamagedPrism",
+     "TurbidPrism",
+     "RadiantPrism"
+    ],
+    "com": [
+     "FungalSpores",
+     "LuminescentPollen",
+     "CrystallineCystDust"
+    ]
+   }
+  },
+  "Azurelight": {
+   "de": "Azurglanz",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_OuterSword",
+   "prof": {
+    "dom": [
+     "NightWindsMysticConsideration",
+     "NightWindsMysticPremonition",
+     "NightWindsMysticAugury",
+     "NightWindsMysticRevelation"
+    ],
+    "elite": [
+     "RefractiveBud",
+     "BewilderingBroadleaf",
+     "IllusoryLeafcoil"
+    ],
+    "com": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ]
+   }
+  },
+  "BalladOfTheFjords": {
+   "de": "Ballade der Fjorde",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Shanty",
+   "prof": {
+    "dom": [
+     "BrokenGobletOfThePristineSea",
+     "WineGobletOfThePristineSea",
+     "SilverGobletOfThePristineSea",
+     "GoldenGobletOfThePristineSea"
+    ],
+    "elite": [
+     "AFlowerYetToBloom",
+     "TreasuredFlower",
+     "WanderersBloomingFlower"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ]
+   }
+  },
+  "BeaconOfTheReedSea": {
+   "de": "Schilfmeer-Bake",
+   "rar": 5,
+   "type": "C",
+   "icon": "Claymore_Deshret",
+   "prof": {
+    "dom": [
+     "EchoOfScorchingMight",
+     "RemnantGlowOfScorchingMight",
+     "DreamOfScorchingMight",
+     "OldenDaysOfScorchingMight"
+    ],
+    "elite": [
+     "DesiccatedShell",
+     "SturdyShell",
+     "MarkedShell"
+    ],
+    "com": [
+     "FadedRedSatin",
+     "TrimmedRedSilk",
+     "RichRedBrocade"
+    ]
+   }
+  },
+  "BeginnersProtector": {
+   "de": "Anfängerlanze",
+   "rar": 1,
+   "type": "P",
+   "icon": "Pole_Gewalt",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll"
+    ]
+   }
+  },
+  "BeyondTheChrysalis": {
+   "de": "Schmetterlingswandel",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_Samosvist",
+   "prof": {
+    "dom": [
+     "RiseOfThePaleStarArmy",
+     "MusterOfThePaleStarArmy",
+     "ClarionOfThePaleStarArmy",
+     "TriumphOfThePaleStarArmy"
+    ],
+    "elite": [
+     "HollowRootOfLife",
+     "SproutNodeOfLife",
+     "CoiledCoreOfLife"
+    ],
+    "com": [
+     "ChimericCore",
+     "SymbioticChimericNucleus",
+     "PrimeChimericNexus"
+    ]
+   }
+  },
+  "BlackcliffAgate": {
+   "de": "Schwarzstein-Achat",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Blackrock",
+   "prof": {
+    "dom": [
+     "LuminousSandsFromGuyun",
+     "LustrousStoneFromGuyun",
+     "RelicFromGuyun",
+     "DivineBodyFromGuyun"
+    ],
+    "elite": [
+     "HuntersSacrificialKnife",
+     "AgentsSacrificialKnife",
+     "InspectorsSacrificialKnife"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
+  },
+  "BlackcliffLongsword": {
+   "de": "Schwarzstein-Langschwert",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Blackrock",
+   "prof": {
+    "dom": [
+     "LuminousSandsFromGuyun",
+     "LustrousStoneFromGuyun",
+     "RelicFromGuyun",
+     "DivineBodyFromGuyun"
+    ],
+    "elite": [
+     "HuntersSacrificialKnife",
+     "AgentsSacrificialKnife",
+     "InspectorsSacrificialKnife"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "BlackcliffPole": {
+   "de": "Schwarzsteinlanze",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Blackrock",
+   "prof": {
+    "dom": [
+     "MistVeiledLeadElixir",
+     "MistVeiledMercuryElixir",
+     "MistVeiledGoldElixir",
+     "MistVeiledPrimoElixir"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "BlackcliffSlasher": {
+   "de": "Schwarzstein-Schneide",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Blackrock",
+   "prof": {
+    "dom": [
+     "MistVeiledLeadElixir",
+     "MistVeiledMercuryElixir",
+     "MistVeiledGoldElixir",
+     "MistVeiledPrimoElixir"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "BlackcliffWarbow": {
+   "de": "Schwarzstein-Kriegsbogen",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Blackrock",
+   "prof": {
+    "dom": [
+     "LuminousSandsFromGuyun",
+     "LustrousStoneFromGuyun",
+     "RelicFromGuyun",
+     "DivineBodyFromGuyun"
+    ],
+    "elite": [
+     "HuntersSacrificialKnife",
+     "AgentsSacrificialKnife",
+     "InspectorsSacrificialKnife"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ]
+   }
+  },
+  "BladeOfAtonement": {
+   "de": "Klinge der Erlösung",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_GlintstoneClaymore",
+   "prof": {
+    "dom": [
+     "RiseOfThePaleStarArmy",
+     "MusterOfThePaleStarArmy",
+     "ClarionOfThePaleStarArmy",
+     "TriumphOfThePaleStarArmy"
+    ],
+    "elite": [
+     "HollowRootOfLife",
+     "SproutNodeOfLife",
+     "CoiledCoreOfLife"
+    ],
+    "com": [
+     "ChimericCore",
+     "SymbioticChimericNucleus",
+     "PrimeChimericNexus"
+    ]
+   }
+  },
+  "BloodsoakedRuins": {
+   "de": "Blutbefleckte Stadt",
+   "rar": 5,
+   "type": "P",
+   "icon": "Pole_TummaLyhty",
+   "prof": {
+    "dom": [
+     "EmberOfLongNightFlint",
+     "AfterglowOfLongNightFlint",
+     "FlareOfLongNightFlint",
+     "BlazeOfLongNightFlint"
+    ],
+    "elite": [
+     "MistshroudManifestation",
+     "MistshroudPlate",
+     "MistshroudHelmet"
+    ],
+    "com": [
+     "TatteredWarrant",
+     "ImmaculateWarrant",
+     "FrostEtchedWarrant"
+    ]
+   }
+  },
+  "BreezeborneRefrain": {
+   "de": "Lüftchen und Saitenspiel",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Windtalker",
+   "prof": {
+    "dom": [
+     "TheFrostEmperorsRevival",
+     "TheFrostEmperorsCeremony",
+     "TheFrostEmperorsLament",
+     "TheFrostEmperorsFarewell"
+    ],
+    "elite": [
+     "AccretedFragment",
+     "AccretedMass",
+     "AccretedGrowth"
+    ],
+    "com": [
+     "ChimericCore",
+     "SymbioticChimericNucleus",
+     "PrimeChimericNexus"
+    ]
+   }
+  },
+  "CalamityQueller": {
+   "de": "Ende des Unheils",
+   "rar": 5,
+   "type": "P",
+   "icon": "Pole_Santika",
+   "prof": {
+    "dom": [
+     "MistVeiledLeadElixir",
+     "MistVeiledMercuryElixir",
+     "MistVeiledGoldElixir",
+     "MistVeiledPrimoElixir"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ]
+   }
+  },
+  "CashflowSupervision": {
+   "de": "Monetäre Aufsichtseinheit",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_Wheatley",
+   "prof": {
+    "dom": [
+     "BrokenGobletOfThePristineSea",
+     "WineGobletOfThePristineSea",
+     "SilverGobletOfThePristineSea",
+     "GoldenGobletOfThePristineSea"
+    ],
+    "elite": [
+     "OldOperativesPocketWatch",
+     "OperativesStandardPocketWatch",
+     "OperativesConstancy"
+    ],
+    "com": [
+     "TransoceanicPearl",
+     "TransoceanicChunk",
+     "XenochromaticCrystal"
+    ]
+   }
+  },
+  "ChainBreaker": {
+   "de": "Zersprungene Ketten",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Isikhulu",
+   "prof": {
+    "dom": [
+     "NightWindsMysticConsideration",
+     "NightWindsMysticPremonition",
+     "NightWindsMysticAugury",
+     "NightWindsMysticRevelation"
+    ],
+    "elite": [
+     "FeatheryFin",
+     "LunarFin",
+     "ChasmlightFin"
+    ],
+    "com": [
+     "JuvenileFang",
+     "SeasonedFang",
+     "TyrantsFang"
+    ]
+   }
+  },
+  "ClashOfKings": {
+   "de": "Spiel der Könige",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_SandMemoria",
+   "prof": {
+    "dom": [
+     "CopperTalismanOfTheForestDew",
+     "IronTalismanOfTheForestDew",
+     "SilverTalismanOfTheForestDew",
+     "GoldenTalismanOfTheForestDew"
+    ],
+    "elite": [
+     "DamagedPrism",
+     "TurbidPrism",
+     "RadiantPrism"
+    ],
+    "com": [
+     "FadedRedSatin",
+     "TrimmedRedSilk",
+     "RichRedBrocade"
+    ]
+   }
+  },
+  "Cloudforged": {
+   "de": "Wolkenweber",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Ultimatum",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "RuinedHilt",
+     "SplinteredHilt",
+     "StillSmolderingHilt"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "CompoundBow": {
+   "de": "Compoundbogen",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Exotic",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "FragileBoneShard",
+     "SturdyBoneShard",
+     "FossilizedBoneShard"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "CovenantOfFrostAndSnow": {
+   "de": "Frostschneeschwur",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_GlintstoneBow",
+   "prof": {
+    "dom": [
+     "RiseOfThePaleStarArmy",
+     "MusterOfThePaleStarArmy",
+     "ClarionOfThePaleStarArmy",
+     "TriumphOfThePaleStarArmy"
+    ],
+    "elite": [
+     "HollowRootOfLife",
+     "SproutNodeOfLife",
+     "CoiledCoreOfLife"
+    ],
+    "com": [
+     "ChimericCore",
+     "SymbioticChimericNucleus",
+     "PrimeChimericNexus"
+    ]
+   }
+  },
+  "CranesEchoingCall": {
+   "de": "Widerhallender Ruf des Kranichs",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_MountainGale",
+   "prof": {
+    "dom": [
+     "MistVeiledLeadElixir",
+     "MistVeiledMercuryElixir",
+     "MistVeiledGoldElixir",
+     "MistVeiledPrimoElixir"
+    ],
+    "elite": [
+     "FeatheryFin",
+     "LunarFin",
+     "ChasmlightFin"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
+  },
+  "CrescentPike": {
+   "de": "Mondpike",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Exotic",
+   "prof": {
+    "dom": [
+     "LuminousSandsFromGuyun",
+     "LustrousStoneFromGuyun",
+     "RelicFromGuyun",
+     "DivineBodyFromGuyun"
+    ],
+    "elite": [
+     "HuntersSacrificialKnife",
+     "AgentsSacrificialKnife",
+     "InspectorsSacrificialKnife"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "CrimsonMoonsSemblance": {
+   "de": "Form des scharlachroten Mondes",
+   "rar": 5,
+   "type": "P",
+   "icon": "Pole_BloodMoon",
+   "prof": {
+    "dom": [
+     "BrokenGobletOfThePristineSea",
+     "WineGobletOfThePristineSea",
+     "SilverGobletOfThePristineSea",
+     "GoldenGobletOfThePristineSea"
+    ],
+    "elite": [
+     "RuinedHilt",
+     "SplinteredHilt",
+     "StillSmolderingHilt"
+    ],
+    "com": [
+     "MeshingGear",
+     "MechanicalSpurGear",
+     "ArtificedDynamicGear"
+    ]
+   }
+  },
+  "DarkIronSword": {
+   "de": "Dunkles Eisenschwert",
+   "rar": 3,
+   "type": "S",
+   "icon": "Sword_Darker",
+   "prof": {
+    "dom": [
+     "LuminousSandsFromGuyun",
+     "LustrousStoneFromGuyun",
+     "RelicFromGuyun",
+     "DivineBodyFromGuyun"
+    ],
+    "elite": [
+     "HuntersSacrificialKnife",
+     "AgentsSacrificialKnife",
+     "InspectorsSacrificialKnife"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ]
+   }
+  },
+  "DawningFrost": {
+   "de": "Froststern",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Ziedas",
+   "prof": {
+    "dom": [
+     "ArtfulDeviceFragment",
+     "ArtfulDeviceReplica",
+     "ArtfulDeviceInheritance",
+     "ArtfulDeviceWish"
+    ],
+    "elite": [
+     "FrostnightsGlimmer",
+     "FrostnightsGlow",
+     "FrostnightsGlory"
+    ],
+    "com": [
+     "TatteredWarrant",
+     "ImmaculateWarrant",
+     "FrostEtchedWarrant"
+    ]
+   }
+  },
+  "Deathmatch": {
+   "de": "Duelllanze",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Gladiator",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ]
+   }
+  },
+  "DisasterAndRemorse": {
+   "de": "Katastrophe und Reue",
+   "rar": 5,
+   "type": "P",
+   "icon": "Pole_Carbine",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "LightlessBone",
+     "GlowingRemains",
+     "RadiantExoskeleton"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ]
+   }
+  },
+  "DodocoTales": {
+   "de": "Dodoco-Geschichten",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Ludiharpastum",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ]
+   }
+  },
+  "DullBlade": {
+   "de": "Stumpfes Schwert",
+   "rar": 1,
+   "type": "S",
+   "icon": "Sword_Blunt",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead"
+    ]
+   }
+  },
+  "EarthShaker": {
+   "de": "Bebenmacher",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Isikhulu",
+   "prof": {
+    "dom": [
+     "BlazingSacrificialHeartsTerror",
+     "BlazingSacrificialHeartsHesitance",
+     "BlazingSacrificialHeartsResolve",
+     "BlazingSacrificialHeartsSplendor"
+    ],
+    "elite": [
+     "IgnitedStone",
+     "IgnitedSeedOfLife",
+     "IgnitedSeeingEye"
+    ],
+    "com": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ]
+   }
+  },
+  "EchoesOfTheHeart": {
+   "de": "Echo des Herzens",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_GlintstoneCatalyst",
+   "prof": {
+    "dom": [
+     "RiseOfThePaleStarArmy",
+     "MusterOfThePaleStarArmy",
+     "ClarionOfThePaleStarArmy",
+     "TriumphOfThePaleStarArmy"
+    ],
+    "elite": [
+     "AccretedFragment",
+     "AccretedMass",
+     "AccretedGrowth"
+    ],
+    "com": [
+     "EtherealGlimmershard",
+     "EtherealCrystal",
+     "EtherealCrystalscaleStone"
+    ]
+   }
+  },
+  "ElegyForTheEnd": {
+   "de": "Letzter Seufzer",
+   "rar": 5,
+   "type": "B",
+   "icon": "Bow_Widsith",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "Emberwell": {
+   "de": "Flammenquelle",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_GlintstoneSword",
+   "prof": {
+    "dom": [
+     "RiseOfThePaleStarArmy",
+     "MusterOfThePaleStarArmy",
+     "ClarionOfThePaleStarArmy",
+     "TriumphOfThePaleStarArmy"
+    ],
+    "elite": [
+     "AccretedFragment",
+     "AccretedMass",
+     "AccretedGrowth"
+    ],
+    "com": [
+     "EtherealGlimmershard",
+     "EtherealCrystal",
+     "EtherealCrystalscaleStone"
+    ]
+   }
+  },
+  "EndOfTheLine": {
+   "de": "Schwertfischer",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Fin",
+   "prof": {
+    "dom": [
+     "EchoOfScorchingMight",
+     "RemnantGlowOfScorchingMight",
+     "DreamOfScorchingMight",
+     "OldenDaysOfScorchingMight"
+    ],
+    "elite": [
+     "InactivatedFungalNucleus",
+     "DormantFungalNucleus",
+     "RobustFungalNucleus"
+    ],
+    "com": [
+     "FungalSpores",
+     "LuminescentPollen",
+     "CrystallineCystDust"
+    ]
+   }
+  },
+  "EngulfingLightning": {
+   "de": "Grasschnittstrahl",
+   "rar": 5,
+   "type": "P",
+   "icon": "Pole_Narukami",
+   "prof": {
+    "dom": [
+     "MaskOfTheWickedLieutenant",
+     "MaskOfTheTigersBite",
+     "MaskOfTheOneHorned",
+     "MaskOfTheKijin"
+    ],
+    "elite": [
+     "ChaosGear",
+     "ChaosAxis",
+     "ChaosOculus"
+    ],
+    "com": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ]
+   }
+  },
+  "EverlastingMoonglow": {
+   "de": "Ewiger Mondschein",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_Kaleido",
+   "prof": {
+    "dom": [
+     "CoralBranchOfADistantSea",
+     "JeweledBranchOfADistantSea",
+     "JadeBranchOfADistantSea",
+     "GoldenBranchOfADistantSea"
+    ],
+    "elite": [
+     "DismalPrism",
+     "CrystalPrism",
+     "PolarizingPrism"
+    ],
+    "com": [
+     "SpectralHusk",
+     "SpectralHeart",
+     "SpectralNucleus"
+    ]
+   }
+  },
+  "FadingTwilight": {
+   "de": "Ausklingende Dämmerung",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Fallensun",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "HuntersSacrificialKnife",
+     "AgentsSacrificialKnife",
+     "InspectorsSacrificialKnife"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
+  },
+  "FangOfTheMountainKing": {
+   "de": "Zahn des Bergkönigs",
+   "rar": 5,
+   "type": "C",
+   "icon": "Claymore_EmeraldSword",
+   "prof": {
+    "dom": [
+     "DeliriousDecadenceOfTheSacredLord",
+     "DeliriousDesolationOfTheSacredLord",
+     "DeliriousDemeanorOfTheSacredLord",
+     "DeliriousDivinityOfTheSacredLord"
+    ],
+    "elite": [
+     "IgnitedStone",
+     "IgnitedSeedOfLife",
+     "IgnitedSeeingEye"
+    ],
+    "com": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ]
+   }
+  },
+  "FesteringDesire": {
+   "de": "Schwert der Verderbnis",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Magnum",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "FleuveCendreFerryman": {
+   "de": "Schiffer des Fleuve Cendré",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Machination",
+   "prof": {
+    "dom": [
+     "FragmentOfAnAncientChord",
+     "ChapterOfAnAncientChord",
+     "MovementOfAnAncientChord",
+     "EchoOfAnAncientChord"
+    ],
+    "elite": [
+     "DropOfTaintedWater",
+     "ScoopOfTaintedWater",
+     "NewbornTaintedHydroPhantasm"
+    ],
+    "com": [
+     "TransoceanicPearl",
+     "TransoceanicChunk",
+     "XenochromaticCrystal"
+    ]
+   }
+  },
+  "FlowerWreathedFeathers": {
+   "de": "Mit Blumen gebundene Federn",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Umpakati",
+   "prof": {
+    "dom": [
+     "NightWindsMysticConsideration",
+     "NightWindsMysticPremonition",
+     "NightWindsMysticAugury",
+     "NightWindsMysticRevelation"
+    ],
+    "elite": [
+     "IgnitedStone",
+     "IgnitedSeedOfLife",
+     "IgnitedSeeingEye"
+    ],
+    "com": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ]
+   }
+  },
+  "FlowingPurity": {
+   "de": "Fließende Reinheit",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Vorpal",
+   "prof": {
+    "dom": [
+     "DrossOfPureSacredDewdrop",
+     "SublimationOfPureSacredDewdrop",
+     "SpringOfPureSacredDewdrop",
+     "EssenceOfPureSacredDewdrop"
+    ],
+    "elite": [
+     "RiftCore",
+     "ForeignSynapse",
+     "AlienLifeCore"
+    ],
+    "com": [
+     "TransoceanicPearl",
+     "TransoceanicChunk",
+     "XenochromaticCrystal"
+    ]
+   }
+  },
+  "FluteOfEzpitzal": {
+   "de": "Ezpitzal-Flöte",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Isikhulu",
+   "prof": {
+    "dom": [
+     "BlazingSacrificialHeartsTerror",
+     "BlazingSacrificialHeartsHesitance",
+     "BlazingSacrificialHeartsResolve",
+     "BlazingSacrificialHeartsSplendor"
+    ],
+    "elite": [
+     "RuinedHilt",
+     "SplinteredHilt",
+     "StillSmolderingHilt"
+    ],
+    "com": [
+     "JuvenileFang",
+     "SeasonedFang",
+     "TyrantsFang"
+    ]
+   }
+  },
+  "FootprintOfTheRainbow": {
+   "de": "Spuren des Regenbogens",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Isikhulu",
+   "prof": {
+    "dom": [
+     "DeliriousDecadenceOfTheSacredLord",
+     "DeliriousDesolationOfTheSacredLord",
+     "DeliriousDemeanorOfTheSacredLord",
+     "DeliriousDivinityOfTheSacredLord"
+    ],
+    "elite": [
+     "AxisOfTheSecretSource",
+     "SheathOfTheSecretSource",
+     "HeartOfTheSecretSource"
+    ],
+    "com": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ]
+   }
+  },
+  "ForestRegalia": {
+   "de": "Waldkönigsschwert",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Arakalari",
+   "prof": {
+    "dom": [
+     "CopperTalismanOfTheForestDew",
+     "IronTalismanOfTheForestDew",
+     "SilverTalismanOfTheForestDew",
+     "GoldenTalismanOfTheForestDew"
+    ],
+    "elite": [
+     "ChaosStorage",
+     "ChaosModule",
+     "ChaosBolt"
+    ],
+    "com": [
+     "FadedRedSatin",
+     "TrimmedRedSilk",
+     "RichRedBrocade"
+    ]
+   }
+  },
+  "ForgedByTheGoldenMelody": {
+   "de": "Geschmiedet durch das goldene Gesetz",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_EscapeWheel",
+   "prof": {
+    "dom": [
+     "DrossOfPureSacredDewdrop",
+     "SublimationOfPureSacredDewdrop",
+     "SpringOfPureSacredDewdrop",
+     "EssenceOfPureSacredDewdrop"
+    ],
+    "elite": [
+     "RuinedHilt",
+     "SplinteredHilt",
+     "StillSmolderingHilt"
+    ],
+    "com": [
+     "TransoceanicPearl",
+     "TransoceanicChunk",
+     "XenochromaticCrystal"
+    ]
+   }
+  },
+  "FracturedHalo": {
+   "de": "Zerstreutes Licht",
+   "rar": 5,
+   "type": "P",
+   "icon": "Pole_Perdix",
+   "prof": {
+    "dom": [
+     "BlazingSacrificialHeartsTerror",
+     "BlazingSacrificialHeartsHesitance",
+     "BlazingSacrificialHeartsResolve",
+     "BlazingSacrificialHeartsSplendor"
+    ],
+    "elite": [
+     "ColdCrackedShellshard",
+     "WarmBackShell",
+     "BlazingPrismshell"
+    ],
+    "com": [
+     "JuvenileFang",
+     "SeasonedFang",
+     "TyrantsFang"
+    ]
+   }
+  },
+  "FreedomSworn": {
+   "de": "Blasser Schwur der Freiheit",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_Widsith",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
+  },
+  "Frostbearer": {
+   "de": "Permafrostfrucht",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Everfrost",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ]
+   }
+  },
+  "Frostbreath": {
+   "de": "Frostatem",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_FaesCrystalle",
+   "prof": {
+    "dom": [
+     "MeasuredPourOfTheCellaredSpiritualNectar",
+     "IntoxicationOfTheCellaredSpiritualNectar",
+     "ExhilarationOfTheCellaredSpiritualNectar",
+     "RevelryOfTheCellaredSpiritualNectar"
+    ],
+    "elite": [
+     "AccretedFragment",
+     "AccretedMass",
+     "AccretedGrowth"
+    ],
+    "com": [
+     "ChimericCore",
+     "SymbioticChimericNucleus",
+     "PrimeChimericNexus"
+    ]
+   }
+  },
+  "FruitfulHook": {
+   "de": "Fruchtbarer Haken",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Umpakati",
+   "prof": {
+    "dom": [
+     "NightWindsMysticConsideration",
+     "NightWindsMysticPremonition",
+     "NightWindsMysticAugury",
+     "NightWindsMysticRevelation"
+    ],
+    "elite": [
+     "AxisOfTheSecretSource",
+     "SheathOfTheSecretSource",
+     "HeartOfTheSecretSource"
+    ],
+    "com": [
+     "JuvenileFang",
+     "SeasonedFang",
+     "TyrantsFang"
+    ]
+   }
+  },
+  "FruitOfFulfillment": {
+   "de": "Vollmondfrucht",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Arakalari",
+   "prof": {
+    "dom": [
+     "OasisGardensReminiscence",
+     "OasisGardensKindness",
+     "OasisGardensMourning",
+     "OasisGardensTruth"
+    ],
+    "elite": [
+     "GloomyStatuette",
+     "DarkStatuette",
+     "DeathlyStatuette"
+    ],
+    "com": [
+     "FungalSpores",
+     "LuminescentPollen",
+     "CrystallineCystDust"
+    ]
+   }
+  },
+  "GestOfTheMightyWolf": {
+   "de": "Kampflied des Wolfs",
+   "rar": 5,
+   "type": "C",
+   "icon": "Claymore_EnsisAquilonis",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "FracturedEyeOfTheDeepShadow",
+     "AberrantCoreOfTheDeepShadow",
+     "HookedBeakOfTheDeepShadow"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "GoldenFrostboundOath": {
+   "de": "Goldener Frostschwur",
+   "rar": 5,
+   "type": "B",
+   "icon": "Bow_Alkonost",
+   "prof": {
+    "dom": [
+     "EmberOfLongNightFlint",
+     "AfterglowOfLongNightFlint",
+     "FlareOfLongNightFlint",
+     "BlazeOfLongNightFlint"
+    ],
+    "elite": [
+     "FadedFlamingHilt",
+     "FracturedFlamingHilt",
+     "JeweledFlamingHilt"
+    ],
+    "com": [
+     "TatteredWarrant",
+     "ImmaculateWarrant",
+     "FrostEtchedWarrant"
+    ]
+   }
+  },
+  "HakushinRing": {
+   "de": "Hakushin-Ring",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Bakufu",
+   "prof": {
+    "dom": [
+     "CoralBranchOfADistantSea",
+     "JeweledBranchOfADistantSea",
+     "JadeBranchOfADistantSea",
+     "GoldenBranchOfADistantSea"
+    ],
+    "elite": [
+     "DismalPrism",
+     "CrystalPrism",
+     "PolarizingPrism"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
+  },
+  "Hamayumi": {
+   "de": "Hamayumi",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Bakufu",
+   "prof": {
+    "dom": [
+     "NarukamisWisdom",
+     "NarukamisJoy",
+     "NarukamisAffection",
+     "NarukamisValor"
+    ],
+    "elite": [
+     "DismalPrism",
+     "CrystalPrism",
+     "PolarizingPrism"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "HaranGeppakuFutsu": {
+   "de": "Haran Geppaku Futsu",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_Amenoma",
+   "prof": {
+    "dom": [
+     "NarukamisWisdom",
+     "NarukamisJoy",
+     "NarukamisAffection",
+     "NarukamisValor"
+    ],
+    "elite": [
+     "GloomyStatuette",
+     "DarkStatuette",
+     "DeathlyStatuette"
+    ],
+    "com": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ]
+   }
+  },
+  "HereticsMoltenBlade": {
+   "de": "Klinge des Ketzerjägers",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_SerpentTooth",
+   "prof": {
+    "dom": [
+     "BlazingSacrificialHeartsTerror",
+     "BlazingSacrificialHeartsHesitance",
+     "BlazingSacrificialHeartsResolve",
+     "BlazingSacrificialHeartsSplendor"
+    ],
+    "elite": [
+     "ColdCrackedShellshard",
+     "WarmBackShell",
+     "BlazingPrismshell"
+    ],
+    "com": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ]
+   }
+  },
+  "HuntersBow": {
+   "de": "Jagdbogen",
+   "rar": 1,
+   "type": "B",
+   "icon": "Bow_Hunters",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia"
+    ]
+   }
+  },
+  "HuntersPath": {
+   "de": "Pfad des Jägers",
+   "rar": 5,
+   "type": "B",
+   "icon": "Bow_Ayus",
+   "prof": {
+    "dom": [
+     "EchoOfScorchingMight",
+     "RemnantGlowOfScorchingMight",
+     "DreamOfScorchingMight",
+     "OldenDaysOfScorchingMight"
+    ],
+    "elite": [
+     "InactivatedFungalNucleus",
+     "DormantFungalNucleus",
+     "RobustFungalNucleus"
+    ],
+    "com": [
+     "FadedRedSatin",
+     "TrimmedRedSilk",
+     "RichRedBrocade"
+    ]
+   }
+  },
+  "HymnOfTheMaelstrom": {
+   "de": "Loblied des Strudels",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_Bludnye",
+   "prof": {
+    "dom": [
+     "MeasuredPourOfTheCellaredSpiritualNectar",
+     "IntoxicationOfTheCellaredSpiritualNectar",
+     "ExhilarationOfTheCellaredSpiritualNectar",
+     "RevelryOfTheCellaredSpiritualNectar"
+    ],
+    "elite": [
+     "AccretedFragment",
+     "AccretedMass",
+     "AccretedGrowth"
+    ],
+    "com": [
+     "EtherealGlimmershard",
+     "EtherealCrystal",
+     "EtherealCrystalscaleStone"
+    ]
+   }
+  },
+  "IronPoint": {
+   "de": "Eisenlanze",
+   "rar": 2,
+   "type": "P",
+   "icon": "Pole_Rod",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll"
+    ]
+   }
+  },
+  "JadefallsSplendor": {
+   "de": "Jadesturz-Pracht",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_Morax",
+   "prof": {
+    "dom": [
+     "LuminousSandsFromGuyun",
+     "LustrousStoneFromGuyun",
+     "RelicFromGuyun",
+     "DivineBodyFromGuyun"
+    ],
+    "elite": [
+     "AFlowerYetToBloom",
+     "TreasuredFlower",
+     "WanderersBloomingFlower"
+    ],
+    "com": [
+     "FungalSpores",
+     "LuminescentPollen",
+     "CrystallineCystDust"
+    ]
+   }
+  },
+  "JadeVista": {
+   "de": "Urzeitlicher Jadebogen",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_ShatteredMirror",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "FragileBoneShard",
+     "SturdyBoneShard",
+     "FossilizedBoneShard"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "KagurasVerity": {
+   "de": "Kaguras Wahrheit",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_Narukami",
+   "prof": {
+    "dom": [
+     "MaskOfTheWickedLieutenant",
+     "MaskOfTheTigersBite",
+     "MaskOfTheOneHorned",
+     "MaskOfTheKijin"
+    ],
+    "elite": [
+     "ConcealedClaw",
+     "ConcealedUnguis",
+     "ConcealedTalon"
+    ],
+    "com": [
+     "SpectralHusk",
+     "SpectralHeart",
+     "SpectralNucleus"
+    ]
+   }
+  },
+  "KatsuragikiriNagamasa": {
+   "de": "Katsuragikiri Nagamasa",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Bakufu",
+   "prof": {
+    "dom": [
+     "NarukamisWisdom",
+     "NarukamisJoy",
+     "NarukamisAffection",
+     "NarukamisValor"
+    ],
+    "elite": [
+     "ChaosGear",
+     "ChaosAxis",
+     "ChaosOculus"
+    ],
+    "com": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ]
+   }
+  },
+  "KeyOfKhajNisut": {
+   "de": "Khaj-Nisut-Schlüssel",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_Deshret",
+   "prof": {
+    "dom": [
+     "CopperTalismanOfTheForestDew",
+     "IronTalismanOfTheForestDew",
+     "SilverTalismanOfTheForestDew",
+     "GoldenTalismanOfTheForestDew"
+    ],
+    "elite": [
+     "DamagedPrism",
+     "TurbidPrism",
+     "RadiantPrism"
+    ],
+    "com": [
+     "FadedRedSatin",
+     "TrimmedRedSilk",
+     "RichRedBrocade"
+    ]
+   }
+  },
+  "KingsSquire": {
+   "de": "Gefolgsfrau des Königs",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Arakalari",
+   "prof": {
+    "dom": [
+     "EchoOfScorchingMight",
+     "RemnantGlowOfScorchingMight",
+     "DreamOfScorchingMight",
+     "OldenDaysOfScorchingMight"
+    ],
+    "elite": [
+     "InactivatedFungalNucleus",
+     "DormantFungalNucleus",
+     "RobustFungalNucleus"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "KitainCrossSpear": {
+   "de": "Kitain-Kreuzlanze",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Bakufu",
+   "prof": {
+    "dom": [
+     "MaskOfTheWickedLieutenant",
+     "MaskOfTheTigersBite",
+     "MaskOfTheOneHorned",
+     "MaskOfTheKijin"
+    ],
+    "elite": [
+     "ChaosGear",
+     "ChaosAxis",
+     "ChaosOculus"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "LightOfFoliarIncision": {
+   "de": "Licht der schneidenden Blätter",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_Ayus",
+   "prof": {
+    "dom": [
+     "CopperTalismanOfTheForestDew",
+     "IronTalismanOfTheForestDew",
+     "SilverTalismanOfTheForestDew",
+     "GoldenTalismanOfTheForestDew"
+    ],
+    "elite": [
+     "DesiccatedShell",
+     "SturdyShell",
+     "MarkedShell"
+    ],
+    "com": [
+     "FadedRedSatin",
+     "TrimmedRedSilk",
+     "RichRedBrocade"
+    ]
+   }
+  },
+  "LithicBlade": {
+   "de": "Antikes Millelithenschwert",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Lapis",
+   "prof": {
+    "dom": [
+     "LuminousSandsFromGuyun",
+     "LustrousStoneFromGuyun",
+     "RelicFromGuyun",
+     "DivineBodyFromGuyun"
+    ],
+    "elite": [
+     "HuntersSacrificialKnife",
+     "AgentsSacrificialKnife",
+     "InspectorsSacrificialKnife"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "LithicSpear": {
+   "de": "Millelithenlanze",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Lapis",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "FragileBoneShard",
+     "SturdyBoneShard",
+     "FossilizedBoneShard"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "LumidouceElegy": {
+   "de": "Lumidouce-Elegie",
+   "rar": 5,
+   "type": "P",
+   "icon": "Pole_Muguet",
+   "prof": {
+    "dom": [
+     "BrokenGobletOfThePristineSea",
+     "WineGobletOfThePristineSea",
+     "SilverGobletOfThePristineSea",
+     "GoldenGobletOfThePristineSea"
+    ],
+    "elite": [
+     "RuinedHilt",
+     "SplinteredHilt",
+     "StillSmolderingHilt"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ]
+   }
+  },
+  "MakhairaAquamarine": {
+   "de": "Makhaira-Aquamarin",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Pleroma",
+   "prof": {
+    "dom": [
+     "EchoOfScorchingMight",
+     "RemnantGlowOfScorchingMight",
+     "DreamOfScorchingMight",
+     "OldenDaysOfScorchingMight"
+    ],
+    "elite": [
+     "ChaosStorage",
+     "ChaosModule",
+     "ChaosBolt"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "MasterKey": {
+   "de": "Universalschlüssel",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Ilmarinen",
+   "prof": {
+    "dom": [
+     "SunderedGloryOfTheFarNorthScions",
+     "UnyieldingDelusionOfTheFarNorthScions",
+     "OblationOfTheFarNorthScions",
+     "AureateRadianceOfTheFarNorthScions"
+    ],
+    "elite": [
+     "LightlessBone",
+     "GlowingRemains",
+     "RadiantExoskeleton"
+    ],
+    "com": [
+     "BrokenDriveShaft",
+     "ReinforcedDriveShaft",
+     "PrecisionDriveShaft"
+    ]
+   }
+  },
+  "MemoryOfDust": {
+   "de": "Ketten des Diesseits",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_Kunwu",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "FragileBoneShard",
+     "SturdyBoneShard",
+     "FossilizedBoneShard"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ]
+   }
+  },
+  "MistsplitterReforged": {
+   "de": "Widerschein des Nebelsplitters",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_Narukami",
+   "prof": {
+    "dom": [
+     "CoralBranchOfADistantSea",
+     "JeweledBranchOfADistantSea",
+     "JadeBranchOfADistantSea",
+     "GoldenBranchOfADistantSea"
+    ],
+    "elite": [
+     "ChaosGear",
+     "ChaosAxis",
+     "ChaosOculus"
+    ],
+    "com": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ]
+   }
+  },
+  "Moonpiercer": {
+   "de": "Monddurchbohrer",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Arakalari",
+   "prof": {
+    "dom": [
+     "OasisGardensReminiscence",
+     "OasisGardensKindness",
+     "OasisGardensMourning",
+     "OasisGardensTruth"
+    ],
+    "elite": [
+     "ChaosStorage",
+     "ChaosModule",
+     "ChaosBolt"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "MouunsMoon": {
+   "de": "Mouun-Mond",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Maria",
+   "prof": {
+    "dom": [
+     "NarukamisWisdom",
+     "NarukamisJoy",
+     "NarukamisAffection",
+     "NarukamisValor"
+    ],
+    "elite": [
+     "DismalPrism",
+     "CrystalPrism",
+     "PolarizingPrism"
+    ],
+    "com": [
+     "SpectralHusk",
+     "SpectralHeart",
+     "SpectralNucleus"
+    ]
+   }
+  },
+  "NewBough": {
+   "de": "Neuer Zweig",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_SpikedStake",
+   "prof": {
+    "dom": [
+     "MeasuredPourOfTheCellaredSpiritualNectar",
+     "IntoxicationOfTheCellaredSpiritualNectar",
+     "ExhilarationOfTheCellaredSpiritualNectar",
+     "RevelryOfTheCellaredSpiritualNectar"
+    ],
+    "elite": [
+     "HollowRootOfLife",
+     "SproutNodeOfLife",
+     "CoiledCoreOfLife"
+    ],
+    "com": [
+     "ChimericCore",
+     "SymbioticChimericNucleus",
+     "PrimeChimericNexus"
+    ]
+   }
+  },
+  "NightweaversLookingGlass": {
+   "de": "Spiegel des Nachtwebers",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_MenulisRing",
+   "prof": {
+    "dom": [
+     "ArtfulDeviceFragment",
+     "ArtfulDeviceReplica",
+     "ArtfulDeviceInheritance",
+     "ArtfulDeviceWish"
+    ],
+    "elite": [
+     "FrostnightsGlimmer",
+     "FrostnightsGlow",
+     "FrostnightsGlory"
+    ],
+    "com": [
+     "BrokenDriveShaft",
+     "ReinforcedDriveShaft",
+     "PrecisionDriveShaft"
+    ]
+   }
+  },
+  "OldMercsPal": {
+   "de": "Söldnerzweihänder",
+   "rar": 2,
+   "type": "C",
+   "icon": "Claymore_Oyaji",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions"
+    ]
+   }
+  },
+  "PeakPatrolSong": {
+   "de": "Lied der Gipfelpatrouille",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_XochitlsTube",
+   "prof": {
+    "dom": [
+     "NightWindsMysticConsideration",
+     "NightWindsMysticPremonition",
+     "NightWindsMysticAugury",
+     "NightWindsMysticRevelation"
+    ],
+    "elite": [
+     "AxisOfTheSecretSource",
+     "SheathOfTheSecretSource",
+     "HeartOfTheSecretSource"
+    ],
+    "com": [
+     "JuvenileFang",
+     "SeasonedFang",
+     "TyrantsFang"
+    ]
+   }
+  },
+  "PocketGrimoire": {
+   "de": "Taschenzauberbuch",
+   "rar": 2,
+   "type": "K",
+   "icon": "Catalyst_Pocket",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask"
+    ]
+   }
+  },
+  "PolarStar": {
+   "de": "Polarstern",
+   "rar": 5,
+   "type": "B",
+   "icon": "Bow_Worldbane",
+   "prof": {
+    "dom": [
+     "MaskOfTheWickedLieutenant",
+     "MaskOfTheTigersBite",
+     "MaskOfTheOneHorned",
+     "MaskOfTheKijin"
+    ],
+    "elite": [
+     "ConcealedClaw",
+     "ConcealedUnguis",
+     "ConcealedTalon"
+    ],
+    "com": [
+     "SpectralHusk",
+     "SpectralHeart",
+     "SpectralNucleus"
+    ]
+   }
+  },
+  "PortablePowerSaw": {
+   "de": "Tragbare motorisierte Säge",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Mechanic",
+   "prof": {
+    "dom": [
+     "BrokenGobletOfThePristineSea",
+     "WineGobletOfThePristineSea",
+     "SilverGobletOfThePristineSea",
+     "GoldenGobletOfThePristineSea"
+    ],
+    "elite": [
+     "RiftCore",
+     "ForeignSynapse",
+     "AlienLifeCore"
+    ],
+    "com": [
+     "MeshingGear",
+     "MechanicalSpurGear",
+     "ArtificedDynamicGear"
+    ]
+   }
+  },
+  "PrimordialJadeCutter": {
+   "de": "Moosgrüner Fels",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_Morax",
+   "prof": {
+    "dom": [
+     "MistVeiledLeadElixir",
+     "MistVeiledMercuryElixir",
+     "MistVeiledGoldElixir",
+     "MistVeiledPrimoElixir"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "PrimordialJadeWingedSpear": {
+   "de": "Urzeitlicher Jadespeer",
+   "rar": 5,
+   "type": "P",
+   "icon": "Pole_Morax",
+   "prof": {
+    "dom": [
+     "LuminousSandsFromGuyun",
+     "LustrousStoneFromGuyun",
+     "RelicFromGuyun",
+     "DivineBodyFromGuyun"
+    ],
+    "elite": [
+     "HuntersSacrificialKnife",
+     "AgentsSacrificialKnife",
+     "InspectorsSacrificialKnife"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "PrizedIsshinBlade": {
+   "de": "Berühmtes Schwert der „Isshin-Schule“",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_YoutouEnchanted"
+  },
+  "ProspectorsDrill": {
+   "de": "Erkundungsbohrer",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Mechanic",
+   "prof": {
+    "dom": [
+     "FragmentOfAnAncientChord",
+     "ChapterOfAnAncientChord",
+     "MovementOfAnAncientChord",
+     "EchoOfAnAncientChord"
+    ],
+    "elite": [
+     "OldOperativesPocketWatch",
+     "OperativesStandardPocketWatch",
+     "OperativesConstancy"
+    ],
+    "com": [
+     "MeshingGear",
+     "MechanicalSpurGear",
+     "ArtificedDynamicGear"
+    ]
+   }
+  },
+  "PrototypeCrescent": {
+   "de": "Mondschein-Prototyp",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Proto",
+   "prof": {
+    "dom": [
+     "MistVeiledLeadElixir",
+     "MistVeiledMercuryElixir",
+     "MistVeiledGoldElixir",
+     "MistVeiledPrimoElixir"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "PrototypeStarglitter": {
+   "de": "Sternsichel-Prototyp",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Proto",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "FragileBoneShard",
+     "SturdyBoneShard",
+     "FossilizedBoneShard"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ]
+   }
+  },
+  "RangeGauge": {
+   "de": "Entfernungsmesser",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Mechanic",
+   "prof": {
+    "dom": [
+     "FragmentOfAnAncientChord",
+     "ChapterOfAnAncientChord",
+     "MovementOfAnAncientChord",
+     "EchoOfAnAncientChord"
+    ],
+    "elite": [
+     "DropOfTaintedWater",
+     "ScoopOfTaintedWater",
+     "NewbornTaintedHydroPhantasm"
+    ],
+    "com": [
+     "TransoceanicPearl",
+     "TransoceanicChunk",
+     "XenochromaticCrystal"
+    ]
+   }
+  },
+  "RedhornStonethresher": {
+   "de": "Rothorn-Steinbrecher",
+   "rar": 5,
+   "type": "C",
+   "icon": "Claymore_Itadorimaru",
+   "prof": {
+    "dom": [
+     "NarukamisWisdom",
+     "NarukamisJoy",
+     "NarukamisAffection",
+     "NarukamisValor"
+    ],
+    "elite": [
+     "ConcealedClaw",
+     "ConcealedUnguis",
+     "ConcealedTalon"
+    ],
+    "com": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ]
+   }
+  },
+  "ReliquaryOfTruth": {
+   "de": "Kästchen der Wahrheit",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_Sistrum",
+   "prof": {
+    "dom": [
+     "OasisGardensReminiscence",
+     "OasisGardensKindness",
+     "OasisGardensMourning",
+     "OasisGardensTruth"
+    ],
+    "elite": [
+     "LightlessBone",
+     "GlowingRemains",
+     "RadiantExoskeleton"
+    ],
+    "com": [
+     "FungalSpores",
+     "LuminescentPollen",
+     "CrystallineCystDust"
+    ]
+   }
+  },
+  "RightfulReward": {
+   "de": "Rechtmäßige Belohnung",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Vorpal",
+   "prof": {
+    "dom": [
+     "BrokenGobletOfThePristineSea",
+     "WineGobletOfThePristineSea",
+     "SilverGobletOfThePristineSea",
+     "GoldenGobletOfThePristineSea"
+    ],
+    "elite": [
+     "RiftCore",
+     "ForeignSynapse",
+     "AlienLifeCore"
+    ],
+    "com": [
+     "MeshingGear",
+     "MechanicalSpurGear",
+     "ArtificedDynamicGear"
+    ]
+   }
+  },
+  "RingOfYaxche": {
+   "de": "Yaxche-Ring",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Isikhulu",
+   "prof": {
+    "dom": [
+     "DeliriousDecadenceOfTheSacredLord",
+     "DeliriousDesolationOfTheSacredLord",
+     "DeliriousDemeanorOfTheSacredLord",
+     "DeliriousDivinityOfTheSacredLord"
+    ],
+    "elite": [
+     "ShardOfAShatteredWill",
+     "LocusOfAClearWill",
+     "SigilOfAStridingWill"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ]
+   }
+  },
+  "RoyalBow": {
+   "de": "Königlicher Langbogen",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Theocrat",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
+  },
+  "RoyalGreatsword": {
+   "de": "Königliches Großschwert",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Theocrat",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "RoyalGrimoire": {
+   "de": "Königliches Zauberbuch",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Theocrat",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "RoyalLongsword": {
+   "de": "Königliches Langschwert",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Theocrat",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ]
+   }
+  },
+  "RoyalSpear": {
+   "de": "Königlicher Jagdspeer",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Theocrat",
+   "prof": {
+    "dom": [
+     "MistVeiledLeadElixir",
+     "MistVeiledMercuryElixir",
+     "MistVeiledGoldElixir",
+     "MistVeiledPrimoElixir"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ]
+   }
+  },
+  "SacrificersStaff": {
+   "de": "Leuchtstab des Geistlichen",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Krivule",
+   "prof": {
+    "dom": [
+     "EmberOfLongNightFlint",
+     "AfterglowOfLongNightFlint",
+     "FlareOfLongNightFlint",
+     "BlazeOfLongNightFlint"
+    ],
+    "elite": [
+     "MistshroudManifestation",
+     "MistshroudPlate",
+     "MistshroudHelmet"
+    ],
+    "com": [
+     "BrokenDriveShaft",
+     "ReinforcedDriveShaft",
+     "PrecisionDriveShaft"
+    ]
+   }
+  },
+  "SacrificialJade": {
+   "de": "Zeremonielle Jade",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Yue",
+   "prof": {
+    "dom": [
+     "LuminousSandsFromGuyun",
+     "LustrousStoneFromGuyun",
+     "RelicFromGuyun",
+     "DivineBodyFromGuyun"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
+  },
+  "SapwoodBlade": {
+   "de": "Stammklinge",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Arakalari",
+   "prof": {
+    "dom": [
+     "CopperTalismanOfTheForestDew",
+     "IronTalismanOfTheForestDew",
+     "SilverTalismanOfTheForestDew",
+     "GoldenTalismanOfTheForestDew"
+    ],
+    "elite": [
+     "ChaosStorage",
+     "ChaosModule",
+     "ChaosBolt"
+    ],
+    "com": [
+     "FadedRedSatin",
+     "TrimmedRedSilk",
+     "RichRedBrocade"
+    ]
+   }
+  },
+  "ScionOfTheBlazingSun": {
+   "de": "Spross der flammenden Sonne",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Gurabad",
+   "prof": {
+    "dom": [
+     "EchoOfScorchingMight",
+     "RemnantGlowOfScorchingMight",
+     "DreamOfScorchingMight",
+     "OldenDaysOfScorchingMight"
+    ],
+    "elite": [
+     "AFlowerYetToBloom",
+     "TreasuredFlower",
+     "WanderersBloomingFlower"
+    ],
+    "com": [
+     "FungalSpores",
+     "LuminescentPollen",
+     "CrystallineCystDust"
+    ]
+   }
+  },
+  "SeasonedHuntersBow": {
+   "de": "Alter Jagdbogen",
+   "rar": 2,
+   "type": "B",
+   "icon": "Bow_Old",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia"
+    ]
+   }
+  },
+  "SequenceOfSolitude": {
+   "de": "Tonfolge der Einsamkeit",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Stinger",
+   "prof": {
+    "dom": [
+     "FragmentOfAnAncientChord",
+     "ChapterOfAnAncientChord",
+     "MovementOfAnAncientChord",
+     "EchoOfAnAncientChord"
+    ],
+    "elite": [
+     "ColdCrackedShellshard",
+     "WarmBackShell",
+     "BlazingPrismshell"
+    ],
+    "com": [
+     "MeshingGear",
+     "MechanicalSpurGear",
+     "ArtificedDynamicGear"
+    ]
+   }
+  },
+  "SerenitysCall": {
+   "de": "Leises Pfeifen der Stille",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Ilmarinen",
+   "prof": {
+    "dom": [
+     "ArtfulDeviceFragment",
+     "ArtfulDeviceReplica",
+     "ArtfulDeviceInheritance",
+     "ArtfulDeviceWish"
+    ],
+    "elite": [
+     "FrostnightsGlimmer",
+     "FrostnightsGlow",
+     "FrostnightsGlory"
+    ],
+    "com": [
+     "TatteredWarrant",
+     "ImmaculateWarrant",
+     "FrostEtchedWarrant"
+    ]
+   }
+  },
+  "SerpentSpine": {
+   "de": "Knochenschwert",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Kione",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "FragileBoneShard",
+     "SturdyBoneShard",
+     "FossilizedBoneShard"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ]
+   }
+  },
+  "SilvershowerHeartstrings": {
+   "de": "Tröpfelnde Herzsaiten",
+   "rar": 5,
+   "type": "B",
+   "icon": "Bow_Arcdange",
+   "prof": {
+    "dom": [
+     "DrossOfPureSacredDewdrop",
+     "SublimationOfPureSacredDewdrop",
+     "SpringOfPureSacredDewdrop",
+     "EssenceOfPureSacredDewdrop"
+    ],
+    "elite": [
+     "FeatheryFin",
+     "LunarFin",
+     "ChasmlightFin"
+    ],
+    "com": [
+     "TransoceanicPearl",
+     "TransoceanicChunk",
+     "XenochromaticCrystal"
+    ]
+   }
+  },
+  "SilverSword": {
+   "de": "Silberschwert",
+   "rar": 2,
+   "type": "S",
+   "icon": "Sword_Silver",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead"
+    ]
+   }
+  },
+  "SkywardAtlas": {
+   "de": "Himmelsatlas",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_Dvalin",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "SkywardBlade": {
+   "de": "Himmelsklinge",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_Dvalin",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "SkywardHarp": {
+   "de": "Himmelsflügel",
+   "rar": 5,
+   "type": "B",
+   "icon": "Bow_Dvalin",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "SkywardPride": {
+   "de": "Stolz des Himmels",
+   "rar": 5,
+   "type": "C",
+   "icon": "Claymore_Dvalin",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "SkywardSpine": {
+   "de": "Himmelsgrat",
+   "rar": 5,
+   "type": "P",
+   "icon": "Pole_Dvalin",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
+  },
+  "SnowTombedStarsilver": {
+   "de": "Unter Schnee begrabenes Sternsilber",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Dragonfell",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "SolarPearl": {
+   "de": "Sonne und Mond",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Resurrection",
+   "prof": {
+    "dom": [
+     "LuminousSandsFromGuyun",
+     "LustrousStoneFromGuyun",
+     "RelicFromGuyun",
+     "DivineBodyFromGuyun"
+    ],
+    "elite": [
+     "HuntersSacrificialKnife",
+     "AgentsSacrificialKnife",
+     "InspectorsSacrificialKnife"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ]
+   }
+  },
+  "SongOfBrokenPines": {
+   "de": "Kiefernklang",
+   "rar": 5,
+   "type": "C",
+   "icon": "Claymore_Widsith",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ]
+   }
+  },
+  "SongOfStillness": {
+   "de": "Gesang der Stille",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Vorpal",
+   "prof": {
+    "dom": [
+     "FragmentOfAnAncientChord",
+     "ChapterOfAnAncientChord",
+     "MovementOfAnAncientChord",
+     "EchoOfAnAncientChord"
+    ],
+    "elite": [
+     "DropOfTaintedWater",
+     "ScoopOfTaintedWater",
+     "NewbornTaintedHydroPhantasm"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "SongOfTheVigil": {
+   "de": "Wächterlied",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_GlintstonePolearm",
+   "prof": {
+    "dom": [
+     "TheFrostEmperorsRevival",
+     "TheFrostEmperorsCeremony",
+     "TheFrostEmperorsLament",
+     "TheFrostEmperorsFarewell"
+    ],
+    "elite": [
+     "HollowRootOfLife",
+     "SproutNodeOfLife",
+     "CoiledCoreOfLife"
+    ],
+    "com": [
+     "EtherealGlimmershard",
+     "EtherealCrystal",
+     "EtherealCrystalscaleStone"
+    ]
+   }
+  },
+  "SplendorOfTranquilWaters": {
+   "de": "Pracht des stillen Wassers",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_Regalis",
+   "prof": {
+    "dom": [
+     "DrossOfPureSacredDewdrop",
+     "SublimationOfPureSacredDewdrop",
+     "SpringOfPureSacredDewdrop",
+     "EssenceOfPureSacredDewdrop"
+    ],
+    "elite": [
+     "DropOfTaintedWater",
+     "ScoopOfTaintedWater",
+     "NewbornTaintedHydroPhantasm"
+    ],
+    "com": [
+     "TransoceanicPearl",
+     "TransoceanicChunk",
+     "XenochromaticCrystal"
+    ]
+   }
+  },
+  "StaffOfHoma": {
+   "de": "Homa-Stab",
+   "rar": 5,
+   "type": "P",
+   "icon": "Pole_Homa",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "StaffOfTheScarletSands": {
+   "de": "Stab der roten Sande",
+   "rar": 5,
+   "type": "P",
+   "icon": "Pole_Deshret",
+   "prof": {
+    "dom": [
+     "OasisGardensReminiscence",
+     "OasisGardensKindness",
+     "OasisGardensMourning",
+     "OasisGardensTruth"
+    ],
+    "elite": [
+     "ChaosStorage",
+     "ChaosModule",
+     "ChaosBolt"
+    ],
+    "com": [
+     "FungalSpores",
+     "LuminescentPollen",
+     "CrystallineCystDust"
+    ]
+   }
+  },
+  "StarcallersWatch": {
+   "de": "Wacht des Sternenopfers",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_Figurines",
+   "prof": {
+    "dom": [
+     "DeliriousDecadenceOfTheSacredLord",
+     "DeliriousDesolationOfTheSacredLord",
+     "DeliriousDemeanorOfTheSacredLord",
+     "DeliriousDivinityOfTheSacredLord"
+    ],
+    "elite": [
+     "ShardOfAShatteredWill",
+     "LocusOfAClearWill",
+     "SigilOfAStridingWill"
+    ],
+    "com": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ]
+   }
+  },
+  "StarsealedEdict": {
+   "de": "Geheimes Sternorakel",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_Chernaya",
+   "prof": {
+    "dom": [
+     "TheFrostEmperorsRevival",
+     "TheFrostEmperorsCeremony",
+     "TheFrostEmperorsLament",
+     "TheFrostEmperorsFarewell"
+    ],
+    "elite": [
+     "SnowbornHeartshard",
+     "SnowbornMirrorheart",
+     "SnowbornHeartOfIgnorance"
+    ],
+    "com": [
+     "EtherealGlimmershard",
+     "EtherealCrystal",
+     "EtherealCrystalscaleStone"
+    ]
+   }
+  },
+  "SturdyBone": {
+   "de": "Robuster Knochen",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Umpakati",
+   "prof": {
+    "dom": [
+     "BlazingSacrificialHeartsTerror",
+     "BlazingSacrificialHeartsHesitance",
+     "BlazingSacrificialHeartsResolve",
+     "BlazingSacrificialHeartsSplendor"
+    ],
+    "elite": [
+     "ShardOfAShatteredWill",
+     "LocusOfAClearWill",
+     "SigilOfAStridingWill"
+    ],
+    "com": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ]
+   }
+  },
+  "SummitShaper": {
+   "de": "Gipfelbrecher",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_Kunwu",
+   "prof": {
+    "dom": [
+     "LuminousSandsFromGuyun",
+     "LustrousStoneFromGuyun",
+     "RelicFromGuyun",
+     "DivineBodyFromGuyun"
+    ],
+    "elite": [
+     "HuntersSacrificialKnife",
+     "AgentsSacrificialKnife",
+     "InspectorsSacrificialKnife"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ]
+   }
+  },
+  "SunnyMorningSleepIn": {
+   "de": "Frühjahrsschlaf",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_SakuraFan",
+   "prof": {
+    "dom": [
+     "NarukamisWisdom",
+     "NarukamisJoy",
+     "NarukamisAffection",
+     "NarukamisValor"
+    ],
+    "elite": [
+     "IgnitedStone",
+     "IgnitedSeedOfLife",
+     "IgnitedSeeingEye"
+    ],
+    "com": [
+     "SpectralHusk",
+     "SpectralHeart",
+     "SpectralNucleus"
+    ]
+   }
+  },
+  "SurfsUp": {
+   "de": "Zeit fürs Wellenreiten",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_MechaPufferfish",
+   "prof": {
+    "dom": [
+     "BlazingSacrificialHeartsTerror",
+     "BlazingSacrificialHeartsHesitance",
+     "BlazingSacrificialHeartsResolve",
+     "BlazingSacrificialHeartsSplendor"
+    ],
+    "elite": [
+     "ShardOfAShatteredWill",
+     "LocusOfAClearWill",
+     "SigilOfAStridingWill"
+    ],
+    "com": [
+     "JuvenileFang",
+     "SeasonedFang",
+     "TyrantsFang"
+    ]
+   }
+  },
+  "SwordOfNarzissenkreuz": {
+   "de": "Schwert des Narzissenkreuzes",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Purewill",
+   "prof": {
+    "dom": [
+     "FragmentOfAnAncientChord",
+     "ChapterOfAnAncientChord",
+     "MovementOfAnAncientChord",
+     "EchoOfAnAncientChord"
+    ],
+    "elite": [
+     "OldOperativesPocketWatch",
+     "OperativesStandardPocketWatch",
+     "OperativesConstancy"
+    ],
+    "com": [
+     "TransoceanicPearl",
+     "TransoceanicChunk",
+     "XenochromaticCrystal"
+    ]
+   }
+  },
+  "SymphonistOfScents": {
+   "de": "Sinfoniker der Düfte",
+   "rar": 5,
+   "type": "P",
+   "icon": "Pole_Trident",
+   "prof": {
+    "dom": [
+     "DrossOfPureSacredDewdrop",
+     "SublimationOfPureSacredDewdrop",
+     "SpringOfPureSacredDewdrop",
+     "EssenceOfPureSacredDewdrop"
+    ],
+    "elite": [
+     "DropOfTaintedWater",
+     "ScoopOfTaintedWater",
+     "NewbornTaintedHydroPhantasm"
+    ],
+    "com": [
+     "TransoceanicPearl",
+     "TransoceanicChunk",
+     "XenochromaticCrystal"
+    ]
+   }
+  },
+  "TalkingStick": {
+   "de": "Lass uns reden",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_BeastTamer",
+   "prof": {
+    "dom": [
+     "OasisGardensReminiscence",
+     "OasisGardensKindness",
+     "OasisGardensMourning",
+     "OasisGardensTruth"
+    ],
+    "elite": [
+     "DesiccatedShell",
+     "SturdyShell",
+     "MarkedShell"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "TamayurateiNoOhanashi": {
+   "de": "Tamayuratei no Ohanashi",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Aoandon",
+   "prof": {
+    "dom": [
+     "MaskOfTheWickedLieutenant",
+     "MaskOfTheTigersBite",
+     "MaskOfTheOneHorned",
+     "MaskOfTheKijin"
+    ],
+    "elite": [
+     "RefractiveBud",
+     "BewilderingBroadleaf",
+     "IllusoryLeafcoil"
+    ],
+    "com": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ]
+   }
+  },
+  "TheAlleyFlash": {
+   "de": "Gassenleuchte",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Outlaw",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
+  },
+  "TheBlackSword": {
+   "de": "Schwarzes Schwert",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Bloodstained",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ]
+   }
+  },
+  "TheDaybreakChronicles": {
+   "de": "Chroniken der Morgendämmerung",
+   "rar": 5,
+   "type": "B",
+   "icon": "Bow_Arianna",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "TheDockhandsAssistant": {
+   "de": "Werftklinge",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Mechanic",
+   "prof": {
+    "dom": [
+     "DrossOfPureSacredDewdrop",
+     "SublimationOfPureSacredDewdrop",
+     "SpringOfPureSacredDewdrop",
+     "EssenceOfPureSacredDewdrop"
+    ],
+    "elite": [
+     "OldOperativesPocketWatch",
+     "OperativesStandardPocketWatch",
+     "OperativesConstancy"
+    ],
+    "com": [
+     "TransoceanicPearl",
+     "TransoceanicChunk",
+     "XenochromaticCrystal"
+    ]
+   }
+  },
+  "TheFirstGreatMagic": {
+   "de": "Erste große Magie",
+   "rar": 5,
+   "type": "B",
+   "icon": "Bow_Pledge",
+   "prof": {
+    "dom": [
+     "FragmentOfAnAncientChord",
+     "ChapterOfAnAncientChord",
+     "MovementOfAnAncientChord",
+     "EchoOfAnAncientChord"
+    ],
+    "elite": [
+     "DropOfTaintedWater",
+     "ScoopOfTaintedWater",
+     "NewbornTaintedHydroPhantasm"
+    ],
+    "com": [
+     "TransoceanicPearl",
+     "TransoceanicChunk",
+     "XenochromaticCrystal"
+    ]
+   }
+  },
+  "TheUnforged": {
+   "de": "Grobes Schwert",
+   "rar": 5,
+   "type": "C",
+   "icon": "Claymore_Kunwu",
+   "prof": {
+    "dom": [
+     "MistVeiledLeadElixir",
+     "MistVeiledMercuryElixir",
+     "MistVeiledGoldElixir",
+     "MistVeiledPrimoElixir"
+    ],
+    "elite": [
+     "MistGrassPollen",
+     "MistGrass",
+     "MistGrassWick"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "TheViridescentHunt": {
+   "de": "Grasgrüner Jagdbogen",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Viridescent",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "HeavyHorn",
+     "BlackBronzeHorn",
+     "BlackCrystalHorn"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "ThunderingPulse": {
+   "de": "Donnerpuls",
+   "rar": 5,
+   "type": "B",
+   "icon": "Bow_Narukami",
+   "prof": {
+    "dom": [
+     "NarukamisWisdom",
+     "NarukamisJoy",
+     "NarukamisAffection",
+     "NarukamisValor"
+    ],
+    "elite": [
+     "DismalPrism",
+     "CrystalPrism",
+     "PolarizingPrism"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ]
+   }
+  },
+  "TidalShadow": {
+   "de": "Gezeitenschatten",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Vorpal",
+   "prof": {
+    "dom": [
+     "BrokenGobletOfThePristineSea",
+     "WineGobletOfThePristineSea",
+     "SilverGobletOfThePristineSea",
+     "GoldenGobletOfThePristineSea"
+    ],
+    "elite": [
+     "RiftCore",
+     "ForeignSynapse",
+     "AlienLifeCore"
+    ],
+    "com": [
+     "MeshingGear",
+     "MechanicalSpurGear",
+     "ArtificedDynamicGear"
+    ]
+   }
+  },
+  "TomeOfTheEternalFlow": {
+   "de": "Lehre des ewigen Flusses",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_Iudex",
+   "prof": {
+    "dom": [
+     "DrossOfPureSacredDewdrop",
+     "SublimationOfPureSacredDewdrop",
+     "SpringOfPureSacredDewdrop",
+     "EssenceOfPureSacredDewdrop"
+    ],
+    "elite": [
+     "RiftCore",
+     "ForeignSynapse",
+     "AlienLifeCore"
+    ],
+    "com": [
+     "MeshingGear",
+     "MechanicalSpurGear",
+     "ArtificedDynamicGear"
+    ]
+   }
+  },
+  "TulaytullahsRemembrance": {
+   "de": "Tulaytullahs Erinnerung",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_Alaya",
+   "prof": {
+    "dom": [
+     "EchoOfScorchingMight",
+     "RemnantGlowOfScorchingMight",
+     "DreamOfScorchingMight",
+     "OldenDaysOfScorchingMight"
+    ],
+    "elite": [
+     "InactivatedFungalNucleus",
+     "DormantFungalNucleus",
+     "RobustFungalNucleus"
+    ],
+    "com": [
+     "FungalSpores",
+     "LuminescentPollen",
+     "CrystallineCystDust"
+    ]
+   }
+  },
+  "UrakuMisugiri": {
+   "de": "Uraku Misugiri",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_Needle",
+   "prof": {
+    "dom": [
+     "CoralBranchOfADistantSea",
+     "JeweledBranchOfADistantSea",
+     "JadeBranchOfADistantSea",
+     "GoldenBranchOfADistantSea"
+    ],
+    "elite": [
+     "ChaosGear",
+     "ChaosAxis",
+     "ChaosOculus"
+    ],
+    "com": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ]
+   }
+  },
+  "Verdict": {
+   "de": "Urteilsspruch",
+   "rar": 5,
+   "type": "C",
+   "icon": "Claymore_GoldenVerdict",
+   "prof": {
+    "dom": [
+     "FragmentOfAnAncientChord",
+     "ChapterOfAnAncientChord",
+     "MovementOfAnAncientChord",
+     "EchoOfAnAncientChord"
+    ],
+    "elite": [
+     "RiftCore",
+     "ForeignSynapse",
+     "AlienLifeCore"
+    ],
+    "com": [
+     "MeshingGear",
+     "MechanicalSpurGear",
+     "ArtificedDynamicGear"
+    ]
+   }
+  },
+  "VividNotions": {
+   "de": "Farbenfrohe Gedanken",
+   "rar": 5,
+   "type": "K",
+   "icon": "Catalyst_VaresaTransformer",
+   "prof": {
+    "dom": [
+     "DeliriousDecadenceOfTheSacredLord",
+     "DeliriousDesolationOfTheSacredLord",
+     "DeliriousDemeanorOfTheSacredLord",
+     "DeliriousDivinityOfTheSacredLord"
+    ],
+    "elite": [
+     "ColdCrackedShellshard",
+     "WarmBackShell",
+     "BlazingPrismshell"
+    ],
+    "com": [
+     "JuvenileFang",
+     "SeasonedFang",
+     "TyrantsFang"
+    ]
+   }
+  },
+  "VortexVanquisher": {
+   "de": "Regenbogenstecher",
+   "rar": 5,
+   "type": "P",
+   "icon": "Pole_Kunwu",
+   "prof": {
+    "dom": [
+     "GrainOfAerosiderite",
+     "PieceOfAerosiderite",
+     "BitOfAerosiderite",
+     "ChunkOfAerosiderite"
+    ],
+    "elite": [
+     "FragileBoneShard",
+     "SturdyBoneShard",
+     "FossilizedBoneShard"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "WanderingEvenstar": {
+   "de": "Wandernder Abendstern",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Pleroma",
+   "prof": {
+    "dom": [
+     "OasisGardensReminiscence",
+     "OasisGardensKindness",
+     "OasisGardensMourning",
+     "OasisGardensTruth"
+    ],
+    "elite": [
+     "InactivatedFungalNucleus",
+     "DormantFungalNucleus",
+     "RobustFungalNucleus"
+    ],
+    "com": [
+     "FungalSpores",
+     "LuminescentPollen",
+     "CrystallineCystDust"
+    ]
+   }
+  },
+  "WasterGreatsword": {
+   "de": "Übungsgroßschwert",
+   "rar": 1,
+   "type": "C",
+   "icon": "Claymore_Aniki",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions"
+    ]
+   }
+  },
+  "WavebreakersFin": {
+   "de": "Wellenbrecherflosse",
+   "rar": 4,
+   "type": "P",
+   "icon": "Pole_Maria",
+   "prof": {
+    "dom": [
+     "MaskOfTheWickedLieutenant",
+     "MaskOfTheTigersBite",
+     "MaskOfTheOneHorned",
+     "MaskOfTheKijin"
+    ],
+    "elite": [
+     "ConcealedClaw",
+     "ConcealedUnguis",
+     "ConcealedTalon"
+    ],
+    "com": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ]
+   }
+  },
+  "Whiteblind": {
+   "de": "Weißer Schatten",
+   "rar": 4,
+   "type": "C",
+   "icon": "Claymore_Exotic",
+   "prof": {
+    "dom": [
+     "LuminousSandsFromGuyun",
+     "LustrousStoneFromGuyun",
+     "RelicFromGuyun",
+     "DivineBodyFromGuyun"
+    ],
+    "elite": [
+     "HuntersSacrificialKnife",
+     "AgentsSacrificialKnife",
+     "InspectorsSacrificialKnife"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "WhitelakeFrostfeather": {
+   "de": "Winterfeder des weißen Sees",
+   "rar": 5,
+   "type": "S",
+   "icon": "Sword_Swanlake",
+   "prof": {
+    "dom": [
+     "MeasuredPourOfTheCellaredSpiritualNectar",
+     "IntoxicationOfTheCellaredSpiritualNectar",
+     "ExhilarationOfTheCellaredSpiritualNectar",
+     "RevelryOfTheCellaredSpiritualNectar"
+    ],
+    "elite": [
+     "HollowRootOfLife",
+     "SproutNodeOfLife",
+     "CoiledCoreOfLife"
+    ],
+    "com": [
+     "ChimericCore",
+     "SymbioticChimericNucleus",
+     "PrimeChimericNexus"
+    ]
+   }
+  },
+  "WindblumeOde": {
+   "de": "Windblumenode",
+   "rar": 4,
+   "type": "B",
+   "icon": "Bow_Fleurfair",
+   "prof": {
+    "dom": [
+     "FettersOfTheDandelionGladiator",
+     "ChainsOfTheDandelionGladiator",
+     "ShacklesOfTheDandelionGladiator",
+     "DreamOfTheDandelionGladiator"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ]
+   }
+  },
+  "WineAndSong": {
+   "de": "Wein und Gesang in den Gassen",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_Outlaw",
+   "prof": {
+    "dom": [
+     "BorealWolfsMilkTooth",
+     "BorealWolfsCrackedTooth",
+     "BorealWolfsBrokenFang",
+     "BorealWolfsNostalgia"
+    ],
+    "elite": [
+     "DeadLeyLineBranch",
+     "DeadLeyLineLeaves",
+     "LeyLineSprout"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ]
+   }
+  },
+  "WintersHeavyHeart": {
+   "de": "Schweres Herz des Winters",
+   "rar": 4,
+   "type": "K",
+   "icon": "Catalyst_FrostScepter",
+   "prof": {
+    "dom": [
+     "TheFrostEmperorsRevival",
+     "TheFrostEmperorsCeremony",
+     "TheFrostEmperorsLament",
+     "TheFrostEmperorsFarewell"
+    ],
+    "elite": [
+     "HollowRootOfLife",
+     "SproutNodeOfLife",
+     "CoiledCoreOfLife"
+    ],
+    "com": [
+     "EtherealGlimmershard",
+     "EtherealCrystal",
+     "EtherealCrystalscaleStone"
+    ]
+   }
+  },
+  "WolfFang": {
+   "de": "Wolfszahn",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Boreas",
+   "prof": {
+    "dom": [
+     "TileOfDecarabiansTower",
+     "DebrisOfDecarabiansCity",
+     "FragmentOfDecarabiansEpic",
+     "ScatteredPieceOfDecarabiansDream"
+    ],
+    "elite": [
+     "ChaosDevice",
+     "ChaosCircuit",
+     "ChaosCore"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ]
+   }
+  },
+  "XiphosMoonlight": {
+   "de": "Mondlicht von Xiphos",
+   "rar": 4,
+   "type": "S",
+   "icon": "Sword_Pleroma",
+   "prof": {
+    "dom": [
+     "CopperTalismanOfTheForestDew",
+     "IronTalismanOfTheForestDew",
+     "SilverTalismanOfTheForestDew",
+     "GoldenTalismanOfTheForestDew"
+    ],
+    "elite": [
+     "DamagedPrism",
+     "TurbidPrism",
+     "RadiantPrism"
+    ],
+    "com": [
+     "FadedRedSatin",
+     "TrimmedRedSilk",
+     "RichRedBrocade"
+    ]
+   }
+  },
+  "Silverdawn": {
+   "de": "Silberlicht",
+   "rar": 5,
+   "type": "B",
+   "neu": "7.3",
+   "icon": "Bow_Ullr",
+   "prof": {
+    "dom": [
+     "TheFrostEmperorsRevival",
+     "TheFrostEmperorsCeremony",
+     "TheFrostEmperorsLament",
+     "TheFrostEmperorsFarewell"
+    ],
+    "elite": [
+     "SnowbornHeartshard",
+     "SnowbornMirrorheart",
+     "SnowbornHeartOfIgnorance"
+    ],
+    "com": [
+     "EtherealGlimmershard",
+     "EtherealCrystal",
+     "EtherealCrystalscaleStone"
+    ]
+   }
+  },
+  "TorrentsOfSpring": {
+   "de": "Frühlingsflut",
+   "rar": 5,
+   "type": "C",
+   "neu": "7.3",
+   "icon": "Claymore_Anchor",
+   "prof": {
+    "dom": [
+     "RiseOfThePaleStarArmy",
+     "MusterOfThePaleStarArmy",
+     "ClarionOfThePaleStarArmy",
+     "TriumphOfThePaleStarArmy"
+    ],
+    "elite": [
+     "AccretedFragment",
+     "AccretedMass",
+     "AccretedGrowth"
+    ],
+    "com": [
+     "ChimericCore",
+     "SymbioticChimericNucleus",
+     "PrimeChimericNexus"
+    ]
+   }
+  },
+  "BlazingLionfang": {
+   "de": "Flammender Löwenzahn",
+   "rar": 4,
+   "type": "C",
+   "neu": "7.3",
+   "icon": "Claymore_NatlanEventVennessa",
+   "prof": {
+    "dom": [
+     "BlazingSacrificialHeartsTerror",
+     "BlazingSacrificialHeartsHesitance",
+     "BlazingSacrificialHeartsResolve",
+     "BlazingSacrificialHeartsSplendor"
+    ],
+    "elite": [
+     "SnowbornHeartshard",
+     "SnowbornMirrorheart",
+     "SnowbornHeartOfIgnorance"
+    ],
+    "com": [
+     "ChimericCore",
+     "SymbioticChimericNucleus",
+     "PrimeChimericNexus"
+    ]
+   }
+  }
+ }
+}

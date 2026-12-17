@@ -1,0 +1,4 @@
+{
+  "files.exclude": { "**/__debug_bin*": true },
+  "search.exclude": { "app/daten/bilder": true }
+}

@@ -1,0 +1,3839 @@
+{
+ "_info": "Spielbare Charaktere mit Element, Icon und Farm-Profil (prof). wt = Waffentyp (S Schwert, C Zweihänder, P Stangenwaffe, B Bogen, K Katalysator), rar = Seltenheit.",
+ "chars": {
+  "Nefer": {
+   "de": "Nefer",
+   "el": "Dendro",
+   "icon": "UI_AvatarIcon_Nefer",
+   "prof": {
+    "spec": "MoonfallSilver",
+    "weekly": "AscendedSampleRook",
+    "boss": "RadiantAntler",
+    "gem": [
+     "NagadusEmeraldSliver",
+     "NagadusEmeraldFragment",
+     "NagadusEmeraldChunk",
+     "NagadusEmeraldGemstone"
+    ],
+    "com": [
+     "TatteredWarrant",
+     "ImmaculateWarrant",
+     "FrostEtchedWarrant"
+    ],
+    "book": [
+     "TeachingsOfElysium",
+     "GuideToElysium",
+     "PhilosophiesOfElysium"
+    ]
+   },
+   "wt": "K",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst"
+  },
+  "Lauma": {
+   "de": "Lauma",
+   "el": "Dendro",
+   "icon": "UI_AvatarIcon_Lauma",
+   "prof": {
+    "spec": "MoonfallSilver",
+    "weekly": "ErodedScaleFeather",
+    "boss": "LightbearingScaleFeather",
+    "gem": [
+     "NagadusEmeraldSliver",
+     "NagadusEmeraldFragment",
+     "NagadusEmeraldChunk",
+     "NagadusEmeraldGemstone"
+    ],
+    "com": [
+     "TatteredWarrant",
+     "ImmaculateWarrant",
+     "FrostEtchedWarrant"
+    ],
+    "book": [
+     "TeachingsOfMoonlight",
+     "GuideToMoonlight",
+     "PhilosophiesOfMoonlight"
+    ]
+   },
+   "wt": "K",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill"
+  },
+  "Columbina": {
+   "de": "Columbina",
+   "el": "Hydro",
+   "icon": "UI_AvatarIcon_Columbina",
+   "prof": {
+    "spec": "WinterIcelea",
+    "boss": "RadiantAntler",
+    "weekly": "MaskOfTheVirtuousDoctor",
+    "gem": [
+     "VarunadaLazuriteSliver",
+     "VarunadaLazuriteFragment",
+     "VarunadaLazuriteChunk",
+     "VarunadaLazuriteGemstone"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ],
+    "book": [
+     "TeachingsOfMoonlight",
+     "GuideToMoonlight",
+     "PhilosophiesOfMoonlight"
+    ]
+   },
+   "wt": "K",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst"
+  },
+  "Ineffa": {
+   "de": "Ineffa",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Ineffa",
+   "prof": {
+    "spec": "GlowingHornshroom",
+    "weekly": "ErodedSunfire",
+    "boss": "SecretSourceAirflowAccumulator",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ],
+    "book": [
+     "TeachingsOfConflict",
+     "GuideToConflict",
+     "PhilosophiesOfConflict"
+    ]
+   },
+   "wt": "P",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst"
+  },
+  "Skirk": {
+   "de": "Skirk",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_SkirkNew",
+   "prof": {
+    "spec": "SkysplitGembloom",
+    "boss": "EnsnaringGaze",
+    "weekly": "AscendedSampleKnight",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "MeshingGear",
+     "MechanicalSpurGear",
+     "ArtificedDynamicGear"
+    ],
+    "book": [
+     "TeachingsOfContention",
+     "GuideToContention",
+     "PhilosophiesOfContention"
+    ]
+   },
+   "wt": "S",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill"
+  },
+  "Escoffier": {
+   "de": "Escoffier",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Escoffier",
+   "prof": {
+    "spec": "BerylConch",
+    "weekly": "ErodedHorn",
+    "boss": "SecretSourceAirflowAccumulator",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "MeshingGear",
+     "MechanicalSpurGear",
+     "ArtificedDynamicGear"
+    ],
+    "book": [
+     "TeachingsOfJustice",
+     "GuideToJustice",
+     "PhilosophiesOfJustice"
+    ]
+   },
+   "wt": "P",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst"
+  },
+  "Furina": {
+   "de": "Furina",
+   "el": "Hydro",
+   "icon": "UI_AvatarIcon_Furina",
+   "prof": {
+    "spec": "LakelightLily",
+    "weekly": "LightlessMass",
+    "boss": "WaterThatFailedToTranscend",
+    "gem": [
+     "VarunadaLazuriteSliver",
+     "VarunadaLazuriteFragment",
+     "VarunadaLazuriteChunk",
+     "VarunadaLazuriteGemstone"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ],
+    "book": [
+     "TeachingsOfJustice",
+     "GuideToJustice",
+     "PhilosophiesOfJustice"
+    ]
+   },
+   "wt": "S",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill"
+  },
+  "Shenhe": {
+   "de": "Shenhe",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Shenhe",
+   "prof": {
+    "spec": "Qingxin",
+    "weekly": "HellfireButterfly",
+    "boss": "DragonheirsFalseFin",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ],
+    "book": [
+     "TeachingsOfProsperity",
+     "GuideToProsperity",
+     "PhilosophiesOfProsperity"
+    ]
+   },
+   "wt": "P",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst"
+  },
+  "Zibai": {
+   "de": "Zibai",
+   "el": "Geo",
+   "icon": "UI_AvatarIcon_Zibai",
+   "prof": {
+    "spec": "GlazeLily",
+    "weekly": "AscendedSampleQueen",
+    "boss": "RemnantOfTheDreadwing",
+    "gem": [
+     "PrithivaTopazSliver",
+     "PrithivaTopazFragment",
+     "PrithivaTopazChunk",
+     "PrithivaTopazGemstone"
+    ],
+    "com": [
+     "TatteredWarrant",
+     "ImmaculateWarrant",
+     "FrostEtchedWarrant"
+    ],
+    "book": [
+     "TeachingsOfGold",
+     "GuideToGold",
+     "PhilosophiesOfGold"
+    ]
+   },
+   "wt": "S",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst"
+  },
+  "Linnea": {
+   "de": "Linnea",
+   "el": "Geo",
+   "icon": "UI_AvatarIcon_Linnea",
+   "prof": {
+    "spec": "EtherwingMoth",
+    "weekly": "ElixirOfTheHeretic",
+    "boss": "PlumeOfTheFallenWatcher",
+    "gem": [
+     "PrithivaTopazSliver",
+     "PrithivaTopazFragment",
+     "PrithivaTopazChunk",
+     "PrithivaTopazGemstone"
+    ],
+    "com": [
+     "TatteredWarrant",
+     "ImmaculateWarrant",
+     "FrostEtchedWarrant"
+    ],
+    "book": [
+     "TeachingsOfVagrancy",
+     "GuideToVagrancy",
+     "PhilosophiesOfVagrancy"
+    ]
+   },
+   "wt": "B",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst"
+  },
+  "Aino": {
+   "de": "Aino",
+   "el": "Hydro",
+   "icon": "UI_AvatarIcon_Aino",
+   "prof": {
+    "spec": "PortableBearing",
+    "weekly": "SilkenFeather",
+    "boss": "PrecisionKuuvahkiStampingDie",
+    "gem": [
+     "VarunadaLazuriteSliver",
+     "VarunadaLazuriteFragment",
+     "VarunadaLazuriteChunk",
+     "VarunadaLazuriteGemstone"
+    ],
+    "com": [
+     "BrokenDriveShaft",
+     "ReinforcedDriveShaft",
+     "PrecisionDriveShaft"
+    ],
+    "book": [
+     "TeachingsOfElysium",
+     "GuideToElysium",
+     "PhilosophiesOfElysium"
+    ]
+   },
+   "wt": "C",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill"
+  },
+  "Chiori": {
+   "de": "Chiori",
+   "el": "Geo",
+   "icon": "UI_AvatarIcon_Chiori",
+   "prof": {
+    "spec": "Dendrobium",
+    "boss": "ArtificedSpareClockworkComponentCoppelia",
+    "weekly": "LightlessSilkString",
+    "gem": [
+     "PrithivaTopazSliver",
+     "PrithivaTopazFragment",
+     "PrithivaTopazChunk",
+     "PrithivaTopazGemstone"
+    ],
+    "com": [
+     "SpectralHusk",
+     "SpectralHeart",
+     "SpectralNucleus"
+    ],
+    "book": [
+     "TeachingsOfLight",
+     "GuideToLight",
+     "PhilosophiesOfLight"
+    ]
+   },
+   "wt": "S",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst"
+  },
+  "Vesna": {
+   "de": "Vesna",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Vesna",
+   "prof": {
+    "spec": "GoldenFern",
+    "weekly": "ProfanedSprout",
+    "boss": "VagabondsCrackedArmor",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "EtherealGlimmershard",
+     "EtherealCrystal",
+     "EtherealCrystalscaleStone"
+    ],
+    "book": [
+     "TeachingsOfGlory",
+     "GuideToGlory",
+     "PhilosophiesOfGlory"
+    ]
+   },
+   "wt": "S",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst"
+  },
+  "Faruzan": {
+   "de": "Faruzan",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Faruzan",
+   "prof": {
+    "spec": "HennaBerry",
+    "boss": "LightGuidingTetrahedron",
+    "weekly": "PuppetStrings",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "FadedRedSatin",
+     "TrimmedRedSilk",
+     "RichRedBrocade"
+    ],
+    "book": [
+     "TeachingsOfAdmonition",
+     "GuideToAdmonition",
+     "PhilosophiesOfAdmonition"
+    ]
+   },
+   "wt": "B",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst"
+  },
+  "Qiqi": {
+   "de": "Qiqi",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Qiqi",
+   "prof": {
+    "spec": "Violetgrass",
+    "weekly": "TailOfBoreas",
+    "boss": "HoarfrostCore",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ],
+    "book": [
+     "TeachingsOfProsperity",
+     "GuideToProsperity",
+     "PhilosophiesOfProsperity"
+    ]
+   },
+   "wt": "S",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill"
+  },
+  "Diona": {
+   "de": "Diona",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Diona",
+   "prof": {
+    "spec": "CallaLily",
+    "boss": "HoarfrostCore",
+    "weekly": "ShardOfAFoulLegacy",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ],
+    "book": [
+     "TeachingsOfFreedom",
+     "GuideToFreedom",
+     "PhilosophiesOfFreedom"
+    ]
+   },
+   "wt": "B",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill"
+  },
+  "KamisatoAyaka": {
+   "de": "Kamisato Ayaka",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Ayaka",
+   "prof": {
+    "spec": "SakuraBloom",
+    "weekly": "BloodjadeBranch",
+    "boss": "PerpetualHeart",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ],
+    "book": [
+     "TeachingsOfElegance",
+     "GuideToElegance",
+     "PhilosophiesOfElegance"
+    ]
+   },
+   "wt": "S",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill"
+  },
+  "Nilou": {
+   "de": "Nilou",
+   "el": "Hydro",
+   "icon": "UI_AvatarIcon_Nilou",
+   "prof": {
+    "spec": "Padisarah",
+    "weekly": "TearsOfTheCalamitousGod",
+    "boss": "PerpetualCaliber",
+    "gem": [
+     "VarunadaLazuriteSliver",
+     "VarunadaLazuriteFragment",
+     "VarunadaLazuriteChunk",
+     "VarunadaLazuriteGemstone"
+    ],
+    "com": [
+     "FungalSpores",
+     "LuminescentPollen",
+     "CrystallineCystDust"
+    ],
+    "book": [
+     "TeachingsOfPraxis",
+     "GuideToPraxis",
+     "PhilosophiesOfPraxis"
+    ]
+   },
+   "wt": "S",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill"
+  },
+  "Nahida": {
+   "de": "Nahida",
+   "el": "Dendro",
+   "icon": "UI_AvatarIcon_Nahida",
+   "prof": {
+    "spec": "KalpalataLotus",
+    "boss": "QuelledCreeper",
+    "weekly": "PuppetStrings",
+    "gem": [
+     "NagadusEmeraldSliver",
+     "NagadusEmeraldFragment",
+     "NagadusEmeraldChunk",
+     "NagadusEmeraldGemstone"
+    ],
+    "com": [
+     "FungalSpores",
+     "LuminescentPollen",
+     "CrystallineCystDust"
+    ],
+    "book": [
+     "TeachingsOfIngenuity",
+     "GuideToIngenuity",
+     "PhilosophiesOfIngenuity"
+    ]
+   },
+   "wt": "K",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst"
+  },
+  "HuTao": {
+   "de": "Hu Tao",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_Hutao",
+   "prof": {
+    "spec": "SilkFlower",
+    "weekly": "ShardOfAFoulLegacy",
+    "boss": "JuvenileJade",
+    "gem": [
+     "AgnidusAgateSliver",
+     "AgnidusAgateFragment",
+     "AgnidusAgateChunk",
+     "AgnidusAgateGemstone"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ],
+    "book": [
+     "TeachingsOfDiligence",
+     "GuideToDiligence",
+     "PhilosophiesOfDiligence"
+    ]
+   },
+   "wt": "P",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst"
+  },
+  "Yelan": {
+   "de": "Yelan",
+   "el": "Hydro",
+   "icon": "UI_AvatarIcon_Yelan",
+   "prof": {
+    "spec": "Starconch",
+    "weekly": "GildedScale",
+    "boss": "RunicFang",
+    "gem": [
+     "VarunadaLazuriteSliver",
+     "VarunadaLazuriteFragment",
+     "VarunadaLazuriteChunk",
+     "VarunadaLazuriteGemstone"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ],
+    "book": [
+     "TeachingsOfProsperity",
+     "GuideToProsperity",
+     "PhilosophiesOfProsperity"
+    ]
+   },
+   "wt": "B",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill"
+  },
+  "Xingqiu": {
+   "de": "Xingqiu",
+   "el": "Hydro",
+   "icon": "UI_AvatarIcon_Xingqiu",
+   "prof": {
+    "spec": "SilkFlower",
+    "weekly": "TailOfBoreas",
+    "boss": "CleansingHeart",
+    "gem": [
+     "VarunadaLazuriteSliver",
+     "VarunadaLazuriteFragment",
+     "VarunadaLazuriteChunk",
+     "VarunadaLazuriteGemstone"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ],
+    "book": [
+     "TeachingsOfGold",
+     "GuideToGold",
+     "PhilosophiesOfGold"
+    ]
+   },
+   "wt": "S",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill"
+  },
+  "Varesa": {
+   "de": "Varesa",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Varesa",
+   "prof": {
+    "spec": "SkysplitGembloom",
+    "weekly": "ErodedScaleFeather",
+    "boss": "SparklessStatueCore",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "JuvenileFang",
+     "SeasonedFang",
+     "TyrantsFang"
+    ],
+    "book": [
+     "TeachingsOfConflict",
+     "GuideToConflict",
+     "PhilosophiesOfConflict"
+    ]
+   },
+   "wt": "K",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "auto"
+  },
+  "RaidenShogun": {
+   "de": "Shougun Raiden",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Shougun",
+   "prof": {
+    "spec": "AmakumoFruit",
+    "weekly": "MoltenMoment",
+    "boss": "StormBeads",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ],
+    "book": [
+     "TeachingsOfLight",
+     "GuideToLight",
+     "PhilosophiesOfLight"
+    ]
+   },
+   "wt": "P",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill"
+  },
+  "Chevreuse": {
+   "de": "Chevreuse",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_Chevreuse",
+   "prof": {
+    "spec": "LumidouceBell",
+    "boss": "FontemerUnihorn",
+    "weekly": "LightlessEyeOfTheMaelstrom",
+    "gem": [
+     "AgnidusAgateSliver",
+     "AgnidusAgateFragment",
+     "AgnidusAgateChunk",
+     "AgnidusAgateGemstone"
+    ],
+    "com": [
+     "MeshingGear",
+     "MechanicalSpurGear",
+     "ArtificedDynamicGear"
+    ],
+    "book": [
+     "TeachingsOfOrder",
+     "GuideToOrder",
+     "PhilosophiesOfOrder"
+    ]
+   },
+   "wt": "P",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst"
+  },
+  "Xiangling": {
+   "de": "Xiangling",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_Xiangling",
+   "prof": {
+    "spec": "JueyunChili",
+    "weekly": "DvalinsClaw",
+    "boss": "EverflameSeed",
+    "gem": [
+     "AgnidusAgateSliver",
+     "AgnidusAgateFragment",
+     "AgnidusAgateChunk",
+     "AgnidusAgateGemstone"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ],
+    "book": [
+     "TeachingsOfDiligence",
+     "GuideToDiligence",
+     "PhilosophiesOfDiligence"
+    ]
+   },
+   "wt": "P",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill"
+  },
+  "Sandrone": {
+   "de": "Sandrone",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_MarionetteNew",
+   "prof": {
+    "spec": "SubdetectionUnit",
+    "weekly": "MadmansRestraint",
+    "boss": "PlumeOfTheFallenWatcher",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "BrokenDriveShaft",
+     "ReinforcedDriveShaft",
+     "PrecisionDriveShaft"
+    ],
+    "book": [
+     "TeachingsOfVagrancy",
+     "GuideToVagrancy",
+     "PhilosophiesOfVagrancy"
+    ]
+   },
+   "wt": "C",
+   "rar": 5,
+   "k3": "auto",
+   "k5": "burst"
+  },
+  "Beidou": {
+   "de": "Beidou",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Beidou",
+   "prof": {
+    "spec": "NoctilucousJade",
+    "boss": "LightningPrism",
+    "weekly": "DvalinsSigh",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ],
+    "book": [
+     "TeachingsOfGold",
+     "GuideToGold",
+     "PhilosophiesOfGold"
+    ]
+   },
+   "wt": "C",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst"
+  },
+  "Nicole": {
+   "de": "Nicole",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_Nicole",
+   "prof": {
+    "spec": "PineAmber",
+    "boss": "RemnantOfTheDreadwing",
+    "weekly": "CounterfeitResin",
+    "gem": [
+     "AgnidusAgateSliver",
+     "AgnidusAgateFragment",
+     "AgnidusAgateChunk",
+     "AgnidusAgateGemstone"
+    ],
+    "com": [
+     "TatteredWarrant",
+     "ImmaculateWarrant",
+     "FrostEtchedWarrant"
+    ],
+    "book": [
+     "TeachingsOfElysium",
+     "GuideToElysium",
+     "PhilosophiesOfElysium"
+    ]
+   },
+   "wt": "K",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst"
+  },
+  "Aether": {
+   "de": "Leer",
+   "el": "None",
+   "icon": "UI_AvatarIcon_PlayerBoy",
+   "wt": "S",
+   "rar": 5
+  },
+  "Albedo": {
+   "de": "Albedo",
+   "el": "Geo",
+   "icon": "UI_AvatarIcon_Albedo",
+   "wt": "S",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "Cecilia",
+    "boss": "BasaltPillar",
+    "weekly": "TuskOfMonocerosCaeli",
+    "gem": [
+     "PrithivaTopazSliver",
+     "PrithivaTopazFragment",
+     "PrithivaTopazChunk",
+     "PrithivaTopazGemstone"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ],
+    "book": [
+     "TeachingsOfBallad",
+     "GuideToBallad",
+     "PhilosophiesOfBallad"
+    ]
+   }
+  },
+  "Alhaitham": {
+   "de": "Alhaitham",
+   "el": "Dendro",
+   "icon": "UI_AvatarIcon_Alhatham",
+   "wt": "S",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "SandGreasePupa",
+    "weekly": "MirrorOfMushin",
+    "boss": "PseudoStamens",
+    "gem": [
+     "NagadusEmeraldSliver",
+     "NagadusEmeraldFragment",
+     "NagadusEmeraldChunk",
+     "NagadusEmeraldGemstone"
+    ],
+    "com": [
+     "FadedRedSatin",
+     "TrimmedRedSilk",
+     "RichRedBrocade"
+    ],
+    "book": [
+     "TeachingsOfIngenuity",
+     "GuideToIngenuity",
+     "PhilosophiesOfIngenuity"
+    ]
+   }
+  },
+  "Aloy": {
+   "de": "Aloy",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Aloy",
+   "wt": "B",
+   "rar": 5,
+   "prof": {
+    "spec": "CrystalMarrow",
+    "boss": "CrystallineBloom",
+    "weekly": "MoltenMoment",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "SpectralHusk",
+     "SpectralHeart",
+     "SpectralNucleus"
+    ],
+    "book": [
+     "TeachingsOfFreedom",
+     "GuideToFreedom",
+     "PhilosophiesOfFreedom"
+    ]
+   }
+  },
+  "Alyosha": {
+   "de": "Alyosha",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Alyosha",
+   "wt": "P",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "Flockingweed",
+    "weekly": "ElixirOfTheHeretic",
+    "boss": "SeveredTailOfTheSkyRoamer",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "ChimericCore",
+     "SymbioticChimericNucleus",
+     "PrimeChimericNexus"
+    ],
+    "book": [
+     "TeachingsOfFortitude",
+     "GuideToFortitude",
+     "PhilosophiesOfFortitude"
+    ]
+   }
+  },
+  "Amber": {
+   "de": "Amber",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_Ambor",
+   "wt": "B",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "SmallLampGrass",
+    "weekly": "DvalinsSigh",
+    "boss": "EverflameSeed",
+    "gem": [
+     "AgnidusAgateSliver",
+     "AgnidusAgateFragment",
+     "AgnidusAgateChunk",
+     "AgnidusAgateGemstone"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ],
+    "book": [
+     "TeachingsOfFreedom",
+     "GuideToFreedom",
+     "PhilosophiesOfFreedom"
+    ]
+   }
+  },
+  "AratakiItto": {
+   "de": "Arataki Itto",
+   "el": "Geo",
+   "icon": "UI_AvatarIcon_Itto",
+   "wt": "C",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "Onikabuto",
+    "weekly": "AshenHeart",
+    "boss": "RiftbornRegalia",
+    "gem": [
+     "PrithivaTopazSliver",
+     "PrithivaTopazFragment",
+     "PrithivaTopazChunk",
+     "PrithivaTopazGemstone"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ],
+    "book": [
+     "TeachingsOfElegance",
+     "GuideToElegance",
+     "PhilosophiesOfElegance"
+    ]
+   }
+  },
+  "Arlecchino": {
+   "de": "Arlecchino",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_Arlecchino",
+   "wt": "P",
+   "rar": 5,
+   "k3": "auto",
+   "k5": "burst",
+   "prof": {
+    "spec": "RainbowRose",
+    "boss": "FragmentOfAGoldenMelody",
+    "weekly": "FadingCandle",
+    "gem": [
+     "AgnidusAgateSliver",
+     "AgnidusAgateFragment",
+     "AgnidusAgateChunk",
+     "AgnidusAgateGemstone"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ],
+    "book": [
+     "TeachingsOfOrder",
+     "GuideToOrder",
+     "PhilosophiesOfOrder"
+    ]
+   }
+  },
+  "Baizhu": {
+   "de": "Baizhu",
+   "el": "Dendro",
+   "icon": "UI_AvatarIcon_Baizhuer",
+   "wt": "K",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "Violetgrass",
+    "boss": "EvergloomRing",
+    "weekly": "WorldspanFern",
+    "gem": [
+     "NagadusEmeraldSliver",
+     "NagadusEmeraldFragment",
+     "NagadusEmeraldChunk",
+     "NagadusEmeraldGemstone"
+    ],
+    "com": [
+     "FungalSpores",
+     "LuminescentPollen",
+     "CrystallineCystDust"
+    ],
+    "book": [
+     "TeachingsOfGold",
+     "GuideToGold",
+     "PhilosophiesOfGold"
+    ]
+   }
+  },
+  "Barbara": {
+   "de": "Barbara",
+   "el": "Hydro",
+   "icon": "UI_AvatarIcon_Barbara",
+   "wt": "K",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "PhilanemoMushroom",
+    "weekly": "RingOfBoreas",
+    "boss": "CleansingHeart",
+    "gem": [
+     "VarunadaLazuriteSliver",
+     "VarunadaLazuriteFragment",
+     "VarunadaLazuriteChunk",
+     "VarunadaLazuriteGemstone"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ],
+    "book": [
+     "TeachingsOfFreedom",
+     "GuideToFreedom",
+     "PhilosophiesOfFreedom"
+    ]
+   }
+  },
+  "Bennett": {
+   "de": "Bennett",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_Bennett",
+   "wt": "S",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "WindwheelAster",
+    "weekly": "DvalinsPlume",
+    "boss": "EverflameSeed",
+    "gem": [
+     "AgnidusAgateSliver",
+     "AgnidusAgateFragment",
+     "AgnidusAgateChunk",
+     "AgnidusAgateGemstone"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ],
+    "book": [
+     "TeachingsOfResistance",
+     "GuideToResistance",
+     "PhilosophiesOfResistance"
+    ]
+   }
+  },
+  "Candace": {
+   "de": "Candace",
+   "el": "Hydro",
+   "icon": "UI_AvatarIcon_Candace",
+   "wt": "P",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "HennaBerry",
+    "weekly": "TearsOfTheCalamitousGod",
+    "boss": "LightGuidingTetrahedron",
+    "gem": [
+     "VarunadaLazuriteSliver",
+     "VarunadaLazuriteFragment",
+     "VarunadaLazuriteChunk",
+     "VarunadaLazuriteGemstone"
+    ],
+    "com": [
+     "FadedRedSatin",
+     "TrimmedRedSilk",
+     "RichRedBrocade"
+    ],
+    "book": [
+     "TeachingsOfAdmonition",
+     "GuideToAdmonition",
+     "PhilosophiesOfAdmonition"
+    ]
+   }
+  },
+  "Charlotte": {
+   "de": "Charlotte",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Charlotte",
+   "wt": "K",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "BerylConch",
+    "boss": "TourbillonDevice",
+    "weekly": "LightlessSilkString",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "MeshingGear",
+     "MechanicalSpurGear",
+     "ArtificedDynamicGear"
+    ],
+    "book": [
+     "TeachingsOfJustice",
+     "GuideToJustice",
+     "PhilosophiesOfJustice"
+    ]
+   }
+  },
+  "Chasca": {
+   "de": "Chasca",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Chasca",
+   "wt": "B",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "WitheringPurpurbloom",
+    "weekly": "SilkenFeather",
+    "boss": "EnsnaringGaze",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "JuvenileFang",
+     "SeasonedFang",
+     "TyrantsFang"
+    ],
+    "book": [
+     "TeachingsOfConflict",
+     "GuideToConflict",
+     "PhilosophiesOfConflict"
+    ]
+   }
+  },
+  "Chongyun": {
+   "de": "Chongyun",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Chongyun",
+   "wt": "C",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "CorLapis",
+    "weekly": "DvalinsSigh",
+    "boss": "HoarfrostCore",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ],
+    "book": [
+     "TeachingsOfDiligence",
+     "GuideToDiligence",
+     "PhilosophiesOfDiligence"
+    ]
+   }
+  },
+  "Citlali": {
+   "de": "Citlali",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Citlali",
+   "wt": "K",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "QuenepaBerry",
+    "weekly": "DenialAndJudgment",
+    "boss": "TalismanOfTheEnigmaticLand",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "JuvenileFang",
+     "SeasonedFang",
+     "TyrantsFang"
+    ],
+    "book": [
+     "TeachingsOfKindling",
+     "GuideToKindling",
+     "PhilosophiesOfKindling"
+    ]
+   }
+  },
+  "Clorinde": {
+   "de": "Clorinde",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Clorinde",
+   "wt": "S",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "Lumitoile",
+    "weekly": "Everamber",
+    "boss": "FontemerUnihorn",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "TransoceanicPearl",
+     "TransoceanicChunk",
+     "XenochromaticCrystal"
+    ],
+    "book": [
+     "TeachingsOfJustice",
+     "GuideToJustice",
+     "PhilosophiesOfJustice"
+    ]
+   }
+  },
+  "Collei": {
+   "de": "Collei",
+   "el": "Dendro",
+   "icon": "UI_AvatarIcon_Collei",
+   "wt": "B",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "RukkhashavaMushrooms",
+    "weekly": "TearsOfTheCalamitousGod",
+    "boss": "MajesticHookedBeak",
+    "gem": [
+     "NagadusEmeraldSliver",
+     "NagadusEmeraldFragment",
+     "NagadusEmeraldChunk",
+     "NagadusEmeraldGemstone"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ],
+    "book": [
+     "TeachingsOfPraxis",
+     "GuideToPraxis",
+     "PhilosophiesOfPraxis"
+    ]
+   }
+  },
+  "Cyno": {
+   "de": "Cyno",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Cyno",
+   "wt": "P",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "Scarab",
+    "weekly": "MudraOfTheMaleficGeneral",
+    "boss": "ThunderclapFruitcore",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ],
+    "book": [
+     "TeachingsOfAdmonition",
+     "GuideToAdmonition",
+     "PhilosophiesOfAdmonition"
+    ]
+   }
+  },
+  "Dahlia": {
+   "de": "Dahlia",
+   "el": "Hydro",
+   "icon": "UI_AvatarIcon_Dahlia",
+   "wt": "S",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "CallaLily",
+    "weekly": "ErodedScaleFeather",
+    "boss": "SecretSourceAirflowAccumulator",
+    "gem": [
+     "VarunadaLazuriteSliver",
+     "VarunadaLazuriteFragment",
+     "VarunadaLazuriteChunk",
+     "VarunadaLazuriteGemstone"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ],
+    "book": [
+     "TeachingsOfBallad",
+     "GuideToBallad",
+     "PhilosophiesOfBallad"
+    ]
+   }
+  },
+  "Dehya": {
+   "de": "Dehya",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_Dehya",
+   "wt": "C",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "SandGreasePupa",
+    "boss": "LightGuidingTetrahedron",
+    "weekly": "PuppetStrings",
+    "gem": [
+     "AgnidusAgateSliver",
+     "AgnidusAgateFragment",
+     "AgnidusAgateChunk",
+     "AgnidusAgateGemstone"
+    ],
+    "com": [
+     "FadedRedSatin",
+     "TrimmedRedSilk",
+     "RichRedBrocade"
+    ],
+    "book": [
+     "TeachingsOfPraxis",
+     "GuideToPraxis",
+     "PhilosophiesOfPraxis"
+    ]
+   }
+  },
+  "Diluc": {
+   "de": "Diluc",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_Diluc",
+   "wt": "C",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "SmallLampGrass",
+    "weekly": "DvalinsPlume",
+    "boss": "EverflameSeed",
+    "gem": [
+     "AgnidusAgateSliver",
+     "AgnidusAgateFragment",
+     "AgnidusAgateChunk",
+     "AgnidusAgateGemstone"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ],
+    "book": [
+     "TeachingsOfResistance",
+     "GuideToResistance",
+     "PhilosophiesOfResistance"
+    ]
+   }
+  },
+  "Dori": {
+   "de": "Dori",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Dori",
+   "wt": "C",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "KalpalataLotus",
+    "weekly": "BloodjadeBranch",
+    "boss": "ThunderclapFruitcore",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "FadedRedSatin",
+     "TrimmedRedSilk",
+     "RichRedBrocade"
+    ],
+    "book": [
+     "TeachingsOfIngenuity",
+     "GuideToIngenuity",
+     "PhilosophiesOfIngenuity"
+    ]
+   }
+  },
+  "Durin": {
+   "de": "Durin",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_Durin",
+   "wt": "S",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "FrostlampFlower",
+    "weekly": "ErodedSunfire",
+    "boss": "CyclicMilitaryKuuvahkiCore",
+    "gem": [
+     "AgnidusAgateSliver",
+     "AgnidusAgateFragment",
+     "AgnidusAgateChunk",
+     "AgnidusAgateGemstone"
+    ],
+    "com": [
+     "TatteredWarrant",
+     "ImmaculateWarrant",
+     "FrostEtchedWarrant"
+    ],
+    "book": [
+     "TeachingsOfBallad",
+     "GuideToBallad",
+     "PhilosophiesOfBallad"
+    ]
+   }
+  },
+  "Emilie": {
+   "de": "Émilie",
+   "el": "Dendro",
+   "icon": "UI_AvatarIcon_Emilie",
+   "wt": "P",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "LakelightLily",
+    "boss": "FragmentOfAGoldenMelody",
+    "weekly": "SilkenFeather",
+    "gem": [
+     "NagadusEmeraldSliver",
+     "NagadusEmeraldFragment",
+     "NagadusEmeraldChunk",
+     "NagadusEmeraldGemstone"
+    ],
+    "com": [
+     "MeshingGear",
+     "MechanicalSpurGear",
+     "ArtificedDynamicGear"
+    ],
+    "book": [
+     "TeachingsOfOrder",
+     "GuideToOrder",
+     "PhilosophiesOfOrder"
+    ]
+   }
+  },
+  "Eula": {
+   "de": "Eula",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Eula",
+   "wt": "C",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "DandelionSeed",
+    "weekly": "DragonLordsCrown",
+    "boss": "CrystallineBloom",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ],
+    "book": [
+     "TeachingsOfResistance",
+     "GuideToResistance",
+     "PhilosophiesOfResistance"
+    ]
+   }
+  },
+  "Fischl": {
+   "de": "Fischl",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Fischl",
+   "wt": "B",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "SmallLampGrass",
+    "boss": "LightningPrism",
+    "weekly": "SpiritLocketOfBoreas",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ],
+    "book": [
+     "TeachingsOfBallad",
+     "GuideToBallad",
+     "PhilosophiesOfBallad"
+    ]
+   }
+  },
+  "Flins": {
+   "de": "Flins",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Flins",
+   "wt": "P",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "FrostlampFlower",
+    "weekly": "AscendedSampleQueen",
+    "boss": "PrecisionKuuvahkiStampingDie",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "BrokenDriveShaft",
+     "ReinforcedDriveShaft",
+     "PrecisionDriveShaft"
+    ],
+    "book": [
+     "TeachingsOfVagrancy",
+     "GuideToVagrancy",
+     "PhilosophiesOfVagrancy"
+    ]
+   }
+  },
+  "Freminet": {
+   "de": "Fréminet",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Freminet",
+   "wt": "C",
+   "rar": 4,
+   "k3": "auto",
+   "k5": "skill",
+   "prof": {
+    "spec": "RomaritimeFlower",
+    "weekly": "WorldspanFern",
+    "boss": "ArtificedSpareClockworkComponentCoppelius",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "TransoceanicPearl",
+     "TransoceanicChunk",
+     "XenochromaticCrystal"
+    ],
+    "book": [
+     "TeachingsOfJustice",
+     "GuideToJustice",
+     "PhilosophiesOfJustice"
+    ]
+   }
+  },
+  "Gaming": {
+   "de": "Gaming",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_Gaming",
+   "wt": "C",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "Starconch",
+    "boss": "EmperorsResolution",
+    "weekly": "LightlessMass",
+    "gem": [
+     "AgnidusAgateSliver",
+     "AgnidusAgateFragment",
+     "AgnidusAgateChunk",
+     "AgnidusAgateGemstone"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ],
+    "book": [
+     "TeachingsOfProsperity",
+     "GuideToProsperity",
+     "PhilosophiesOfProsperity"
+    ]
+   }
+  },
+  "Ganyu": {
+   "de": "Ganyu",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Ganyu",
+   "wt": "B",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "Qingxin",
+    "boss": "HoarfrostCore",
+    "weekly": "ShadowOfTheWarrior",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ],
+    "book": [
+     "TeachingsOfDiligence",
+     "GuideToDiligence",
+     "PhilosophiesOfDiligence"
+    ]
+   }
+  },
+  "Gorou": {
+   "de": "Gorou",
+   "el": "Geo",
+   "icon": "UI_AvatarIcon_Gorou",
+   "wt": "B",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "SangoPearl",
+    "boss": "PerpetualHeart",
+    "weekly": "MoltenMoment",
+    "gem": [
+     "PrithivaTopazSliver",
+     "PrithivaTopazFragment",
+     "PrithivaTopazChunk",
+     "PrithivaTopazGemstone"
+    ],
+    "com": [
+     "SpectralHusk",
+     "SpectralHeart",
+     "SpectralNucleus"
+    ],
+    "book": [
+     "TeachingsOfLight",
+     "GuideToLight",
+     "PhilosophiesOfLight"
+    ]
+   }
+  },
+  "Iansan": {
+   "de": "Iansan",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Iansan",
+   "wt": "P",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "Dracolite",
+    "weekly": "DenialAndJudgment",
+    "boss": "EnsnaringGaze",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ],
+    "book": [
+     "TeachingsOfContention",
+     "GuideToContention",
+     "PhilosophiesOfContention"
+    ]
+   }
+  },
+  "Ifa": {
+   "de": "Ifa",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Ifa",
+   "wt": "K",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "SaurianClawSucculent",
+    "boss": "SparklessStatueCore",
+    "weekly": "AscendedSampleRook",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "JuvenileFang",
+     "SeasonedFang",
+     "TyrantsFang"
+    ],
+    "book": [
+     "TeachingsOfConflict",
+     "GuideToConflict",
+     "PhilosophiesOfConflict"
+    ]
+   }
+  },
+  "Illuga": {
+   "de": "Illuga",
+   "el": "Geo",
+   "icon": "UI_AvatarIcon_Illuga",
+   "wt": "P",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "PineAmber",
+    "weekly": "ErodedHorn",
+    "boss": "CyclicMilitaryKuuvahkiCore",
+    "gem": [
+     "PrithivaTopazSliver",
+     "PrithivaTopazFragment",
+     "PrithivaTopazChunk",
+     "PrithivaTopazGemstone"
+    ],
+    "com": [
+     "BrokenDriveShaft",
+     "ReinforcedDriveShaft",
+     "PrecisionDriveShaft"
+    ],
+    "book": [
+     "TeachingsOfElysium",
+     "GuideToElysium",
+     "PhilosophiesOfElysium"
+    ]
+   }
+  },
+  "Jahoda": {
+   "de": "Jahoda",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Jahoda",
+   "wt": "B",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "PortableBearing",
+    "weekly": "AscendedSampleKnight",
+    "boss": "LightbearingScaleFeather",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "BrokenDriveShaft",
+     "ReinforcedDriveShaft",
+     "PrecisionDriveShaft"
+    ],
+    "book": [
+     "TeachingsOfVagrancy",
+     "GuideToVagrancy",
+     "PhilosophiesOfVagrancy"
+    ]
+   }
+  },
+  "Jean": {
+   "de": "Jean",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Qin",
+   "wt": "S",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "DandelionSeed",
+    "boss": "HurricaneSeed",
+    "weekly": "DvalinsPlume",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ],
+    "book": [
+     "TeachingsOfResistance",
+     "GuideToResistance",
+     "PhilosophiesOfResistance"
+    ]
+   }
+  },
+  "Kachina": {
+   "de": "Kachina",
+   "el": "Geo",
+   "icon": "UI_AvatarIcon_Kachina",
+   "wt": "P",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "QuenepaBerry",
+    "weekly": "FadingCandle",
+    "boss": "OverripeFlamegranate",
+    "gem": [
+     "PrithivaTopazSliver",
+     "PrithivaTopazFragment",
+     "PrithivaTopazChunk",
+     "PrithivaTopazGemstone"
+    ],
+    "com": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ],
+    "book": [
+     "TeachingsOfConflict",
+     "GuideToConflict",
+     "PhilosophiesOfConflict"
+    ]
+   }
+  },
+  "KaedeharaKazuha": {
+   "de": "Kaedehara Kazuha",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Kazuha",
+   "wt": "S",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "SeaGanoderma",
+    "weekly": "GildedScale",
+    "boss": "MarionetteCore",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ],
+    "book": [
+     "TeachingsOfDiligence",
+     "GuideToDiligence",
+     "PhilosophiesOfDiligence"
+    ]
+   }
+  },
+  "Kaeya": {
+   "de": "Kaeya",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Kaeya",
+   "wt": "S",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "CallaLily",
+    "weekly": "SpiritLocketOfBoreas",
+    "boss": "HoarfrostCore",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ],
+    "book": [
+     "TeachingsOfBallad",
+     "GuideToBallad",
+     "PhilosophiesOfBallad"
+    ]
+   }
+  },
+  "KamisatoAyato": {
+   "de": "Kamisato Ayato",
+   "el": "Hydro",
+   "icon": "UI_AvatarIcon_Ayato",
+   "wt": "S",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "SakuraBloom",
+    "boss": "DewOfRepudiation",
+    "weekly": "MudraOfTheMaleficGeneral",
+    "gem": [
+     "VarunadaLazuriteSliver",
+     "VarunadaLazuriteFragment",
+     "VarunadaLazuriteChunk",
+     "VarunadaLazuriteGemstone"
+    ],
+    "com": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ],
+    "book": [
+     "TeachingsOfElegance",
+     "GuideToElegance",
+     "PhilosophiesOfElegance"
+    ]
+   }
+  },
+  "Kaveh": {
+   "de": "Kaveh",
+   "el": "Dendro",
+   "icon": "UI_AvatarIcon_Kaveh",
+   "wt": "C",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "MourningFlower",
+    "boss": "QuelledCreeper",
+    "weekly": "PrimordialGreenbloom",
+    "gem": [
+     "NagadusEmeraldSliver",
+     "NagadusEmeraldFragment",
+     "NagadusEmeraldChunk",
+     "NagadusEmeraldGemstone"
+    ],
+    "com": [
+     "FungalSpores",
+     "LuminescentPollen",
+     "CrystallineCystDust"
+    ],
+    "book": [
+     "TeachingsOfIngenuity",
+     "GuideToIngenuity",
+     "PhilosophiesOfIngenuity"
+    ]
+   }
+  },
+  "Keqing": {
+   "de": "Keqing",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Keqing",
+   "wt": "S",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "CorLapis",
+    "boss": "LightningPrism",
+    "weekly": "RingOfBoreas",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ],
+    "book": [
+     "TeachingsOfProsperity",
+     "GuideToProsperity",
+     "PhilosophiesOfProsperity"
+    ]
+   }
+  },
+  "Kinich": {
+   "de": "Kinich",
+   "el": "Dendro",
+   "icon": "UI_AvatarIcon_Kinich",
+   "wt": "C",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "SaurianClawSucculent",
+    "weekly": "DenialAndJudgment",
+    "boss": "OverripeFlamegranate",
+    "gem": [
+     "NagadusEmeraldSliver",
+     "NagadusEmeraldFragment",
+     "NagadusEmeraldChunk",
+     "NagadusEmeraldGemstone"
+    ],
+    "com": [
+     "JuvenileFang",
+     "SeasonedFang",
+     "TyrantsFang"
+    ],
+    "book": [
+     "TeachingsOfKindling",
+     "GuideToKindling",
+     "PhilosophiesOfKindling"
+    ]
+   }
+  },
+  "Kirara": {
+   "de": "Kirara",
+   "el": "Dendro",
+   "icon": "UI_AvatarIcon_Momoka",
+   "wt": "S",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "AmakumoFruit",
+    "boss": "EvergloomRing",
+    "weekly": "Everamber",
+    "gem": [
+     "NagadusEmeraldSliver",
+     "NagadusEmeraldFragment",
+     "NagadusEmeraldChunk",
+     "NagadusEmeraldGemstone"
+    ],
+    "com": [
+     "SpectralHusk",
+     "SpectralHeart",
+     "SpectralNucleus"
+    ],
+    "book": [
+     "TeachingsOfTransience",
+     "GuideToTransience",
+     "PhilosophiesOfTransience"
+    ]
+   }
+  },
+  "Klee": {
+   "de": "Klee",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_Klee",
+   "wt": "K",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "PhilanemoMushroom",
+    "weekly": "RingOfBoreas",
+    "boss": "EverflameSeed",
+    "gem": [
+     "AgnidusAgateSliver",
+     "AgnidusAgateFragment",
+     "AgnidusAgateChunk",
+     "AgnidusAgateGemstone"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ],
+    "book": [
+     "TeachingsOfFreedom",
+     "GuideToFreedom",
+     "PhilosophiesOfFreedom"
+    ]
+   }
+  },
+  "KujouSara": {
+   "de": "Kujou Sara",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Sara",
+   "wt": "B",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "Dendrobium",
+    "weekly": "AshenHeart",
+    "boss": "StormBeads",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ],
+    "book": [
+     "TeachingsOfElegance",
+     "GuideToElegance",
+     "PhilosophiesOfElegance"
+    ]
+   }
+  },
+  "KukiShinobu": {
+   "de": "Kuki Shinobu",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Shinobu",
+   "wt": "S",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "NakuWeed",
+    "weekly": "TearsOfTheCalamitousGod",
+    "boss": "RunicFang",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "SpectralHusk",
+     "SpectralHeart",
+     "SpectralNucleus"
+    ],
+    "book": [
+     "TeachingsOfElegance",
+     "GuideToElegance",
+     "PhilosophiesOfElegance"
+    ]
+   }
+  },
+  "LanYan": {
+   "de": "Lan Yan",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Lanyan",
+   "wt": "K",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "ClearwaterJade",
+    "boss": "GoldInscribedSecretSourceCore",
+    "weekly": "ErodedSunfire",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ],
+    "book": [
+     "TeachingsOfDiligence",
+     "GuideToDiligence",
+     "PhilosophiesOfDiligence"
+    ]
+   }
+  },
+  "Layla": {
+   "de": "Layla",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Layla",
+   "wt": "S",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "NilotpalaLotus",
+    "boss": "PerpetualCaliber",
+    "weekly": "MirrorOfMushin",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ],
+    "book": [
+     "TeachingsOfIngenuity",
+     "GuideToIngenuity",
+     "PhilosophiesOfIngenuity"
+    ]
+   }
+  },
+  "Lisa": {
+   "de": "Lisa",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Lisa",
+   "wt": "K",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "Valberry",
+    "boss": "LightningPrism",
+    "weekly": "DvalinsClaw",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ],
+    "book": [
+     "TeachingsOfBallad",
+     "GuideToBallad",
+     "PhilosophiesOfBallad"
+    ]
+   }
+  },
+  "Lohen": {
+   "de": "Lohen",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Lohen",
+   "wt": "P",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "EtherwingMoth",
+    "weekly": "AscendedSampleKnight",
+    "boss": "PrismaticSeveredTail",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "FirmArrowhead",
+     "SharpArrowhead",
+     "WeatheredArrowhead"
+    ],
+    "book": [
+     "TeachingsOfResistance",
+     "GuideToResistance",
+     "PhilosophiesOfResistance"
+    ]
+   }
+  },
+  "Lumine": {
+   "de": "Lumine",
+   "el": "None",
+   "icon": "UI_AvatarIcon_PlayerGirl",
+   "wt": "S",
+   "rar": 5
+  },
+  "Lynette": {
+   "de": "Lynette",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Linette",
+   "wt": "S",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "LumidouceBell",
+    "weekly": "Everamber",
+    "boss": "ArtificedSpareClockworkComponentCoppelia",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "MeshingGear",
+     "MechanicalSpurGear",
+     "ArtificedDynamicGear"
+    ],
+    "book": [
+     "TeachingsOfOrder",
+     "GuideToOrder",
+     "PhilosophiesOfOrder"
+    ]
+   }
+  },
+  "Lyney": {
+   "de": "Lyney",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_Liney",
+   "wt": "B",
+   "rar": 5,
+   "k3": "auto",
+   "k5": "burst",
+   "prof": {
+    "spec": "RainbowRose",
+    "weekly": "PrimordialGreenbloom",
+    "boss": "EmperorsResolution",
+    "gem": [
+     "AgnidusAgateSliver",
+     "AgnidusAgateFragment",
+     "AgnidusAgateChunk",
+     "AgnidusAgateGemstone"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ],
+    "book": [
+     "TeachingsOfEquity",
+     "GuideToEquity",
+     "PhilosophiesOfEquity"
+    ]
+   }
+  },
+  "Manekin": {
+   "de": "Mannekin",
+   "el": "None",
+   "icon": "UI_AvatarIcon_MannequinBoy",
+   "wt": "S",
+   "rar": 5,
+   "prof": {
+    "weekly": "ErodedSunfire",
+    "com": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ],
+    "book": [
+     "TeachingsOfConflict",
+     "GuideToConflict",
+     "PhilosophiesOfConflict"
+    ]
+   }
+  },
+  "Manekina": {
+   "de": "Mannekina",
+   "el": "None",
+   "icon": "UI_AvatarIcon_MannequinGirl",
+   "wt": "S",
+   "rar": 5,
+   "prof": {
+    "weekly": "ErodedSunfire",
+    "com": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ],
+    "book": [
+     "TeachingsOfConflict",
+     "GuideToConflict",
+     "PhilosophiesOfConflict"
+    ]
+   }
+  },
+  "Mavuika": {
+   "de": "Mavuika",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_Mavuika",
+   "wt": "C",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "WitheringPurpurbloom",
+    "boss": "GoldInscribedSecretSourceCore",
+    "weekly": "ErodedHorn",
+    "gem": [
+     "AgnidusAgateSliver",
+     "AgnidusAgateFragment",
+     "AgnidusAgateChunk",
+     "AgnidusAgateGemstone"
+    ],
+    "com": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ],
+    "book": [
+     "TeachingsOfContention",
+     "GuideToContention",
+     "PhilosophiesOfContention"
+    ]
+   }
+  },
+  "Mika": {
+   "de": "Mika",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Mika",
+   "wt": "P",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "Wolfhook",
+    "weekly": "MirrorOfMushin",
+    "boss": "PseudoStamens",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ],
+    "book": [
+     "TeachingsOfBallad",
+     "GuideToBallad",
+     "PhilosophiesOfBallad"
+    ]
+   }
+  },
+  "Mitya": {
+   "de": "Mitya",
+   "el": "Electro",
+   "wt": "K",
+   "rar": 5,
+   "icon": "UI_AvatarIcon_Mitya",
+   "k3": "skill",
+   "k5": "auto",
+   "prof": {
+    "spec": "Kristallfold",
+    "weekly": "MaskOfTheVirtuousDoctor",
+    "boss": "ShatteredStabilityAnchor",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "ChimericCore",
+     "SymbioticChimericNucleus",
+     "PrimeChimericNexus"
+    ],
+    "book": [
+     "TeachingsOfCharity",
+     "GuideToCharity",
+     "PhilosophiesOfCharity"
+    ]
+   }
+  },
+  "Mona": {
+   "de": "Mona",
+   "el": "Hydro",
+   "icon": "UI_AvatarIcon_Mona",
+   "wt": "K",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "PhilanemoMushroom",
+    "weekly": "RingOfBoreas",
+    "boss": "CleansingHeart",
+    "gem": [
+     "VarunadaLazuriteSliver",
+     "VarunadaLazuriteFragment",
+     "VarunadaLazuriteChunk",
+     "VarunadaLazuriteGemstone"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ],
+    "book": [
+     "TeachingsOfResistance",
+     "GuideToResistance",
+     "PhilosophiesOfResistance"
+    ]
+   }
+  },
+  "Mualani": {
+   "de": "Mualani",
+   "el": "Hydro",
+   "icon": "UI_AvatarIcon_Mualani",
+   "wt": "K",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "SprayfeatherGill",
+    "weekly": "LightlessMass",
+    "boss": "MarkOfTheBindingBlessing",
+    "gem": [
+     "VarunadaLazuriteSliver",
+     "VarunadaLazuriteFragment",
+     "VarunadaLazuriteChunk",
+     "VarunadaLazuriteGemstone"
+    ],
+    "com": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ],
+    "book": [
+     "TeachingsOfContention",
+     "GuideToContention",
+     "PhilosophiesOfContention"
+    ]
+   }
+  },
+  "Navia": {
+   "de": "Navia",
+   "el": "Geo",
+   "icon": "UI_AvatarIcon_Navia",
+   "wt": "C",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "SpringOfTheFirstDewdrop",
+    "boss": "ArtificedSpareClockworkComponentCoppelius",
+    "weekly": "LightlessSilkString",
+    "gem": [
+     "PrithivaTopazSliver",
+     "PrithivaTopazFragment",
+     "PrithivaTopazChunk",
+     "PrithivaTopazGemstone"
+    ],
+    "com": [
+     "TransoceanicPearl",
+     "TransoceanicChunk",
+     "XenochromaticCrystal"
+    ],
+    "book": [
+     "TeachingsOfEquity",
+     "GuideToEquity",
+     "PhilosophiesOfEquity"
+    ]
+   }
+  },
+  "Neuvillette": {
+   "de": "Neuvillette",
+   "el": "Hydro",
+   "icon": "UI_AvatarIcon_Neuvillette",
+   "wt": "K",
+   "rar": 5,
+   "k3": "auto",
+   "k5": "burst",
+   "prof": {
+    "spec": "Lumitoile",
+    "weekly": "Everamber",
+    "boss": "FontemerUnihorn",
+    "gem": [
+     "VarunadaLazuriteSliver",
+     "VarunadaLazuriteFragment",
+     "VarunadaLazuriteChunk",
+     "VarunadaLazuriteGemstone"
+    ],
+    "com": [
+     "TransoceanicPearl",
+     "TransoceanicChunk",
+     "XenochromaticCrystal"
+    ],
+    "book": [
+     "TeachingsOfEquity",
+     "GuideToEquity",
+     "PhilosophiesOfEquity"
+    ]
+   }
+  },
+  "Ningguang": {
+   "de": "Ningguang",
+   "el": "Geo",
+   "icon": "UI_AvatarIcon_Ningguang",
+   "wt": "K",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "GlazeLily",
+    "weekly": "SpiritLocketOfBoreas",
+    "boss": "BasaltPillar",
+    "gem": [
+     "PrithivaTopazSliver",
+     "PrithivaTopazFragment",
+     "PrithivaTopazChunk",
+     "PrithivaTopazGemstone"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ],
+    "book": [
+     "TeachingsOfProsperity",
+     "GuideToProsperity",
+     "PhilosophiesOfProsperity"
+    ]
+   }
+  },
+  "Noelle": {
+   "de": "Noelle",
+   "el": "Geo",
+   "icon": "UI_AvatarIcon_Noel",
+   "wt": "C",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "Valberry",
+    "weekly": "DvalinsClaw",
+    "boss": "BasaltPillar",
+    "gem": [
+     "PrithivaTopazSliver",
+     "PrithivaTopazFragment",
+     "PrithivaTopazChunk",
+     "PrithivaTopazGemstone"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ],
+    "book": [
+     "TeachingsOfResistance",
+     "GuideToResistance",
+     "PhilosophiesOfResistance"
+    ]
+   }
+  },
+  "Odette": {
+   "de": "Odette",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Odette",
+   "wt": "S",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "FrostfairyFlower",
+    "weekly": "TwistedWitheredBranch",
+    "boss": "UnscorchedBlossomBranch",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "EtherealGlimmershard",
+     "EtherealCrystal",
+     "EtherealCrystalscaleStone"
+    ],
+    "book": [
+     "TeachingsOfCharity",
+     "GuideToCharity",
+     "PhilosophiesOfCharity"
+    ]
+   }
+  },
+  "Ororon": {
+   "de": "Ororon",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Olorun",
+   "wt": "B",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "GlowingHornshroom",
+    "weekly": "LightlessSilkString",
+    "boss": "MarkOfTheBindingBlessing",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "JuvenileFang",
+     "SeasonedFang",
+     "TyrantsFang"
+    ],
+    "book": [
+     "TeachingsOfKindling",
+     "GuideToKindling",
+     "PhilosophiesOfKindling"
+    ]
+   }
+  },
+  "Prune": {
+   "de": "Prune",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Prune",
+   "wt": "K",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "WinterIcelea",
+    "boss": "RadiantAntler",
+    "weekly": "MaskOfTheVirtuousDoctor",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ],
+    "book": [
+     "TeachingsOfResistance",
+     "GuideToResistance",
+     "PhilosophiesOfResistance"
+    ]
+   }
+  },
+  "Razor": {
+   "de": "Razor",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Razor",
+   "wt": "C",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "Wolfhook",
+    "boss": "LightningPrism",
+    "weekly": "DvalinsClaw",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ],
+    "book": [
+     "TeachingsOfResistance",
+     "GuideToResistance",
+     "PhilosophiesOfResistance"
+    ]
+   }
+  },
+  "Rosaria": {
+   "de": "Rosaria",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Rosaria",
+   "wt": "P",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "Valberry",
+    "boss": "HoarfrostCore",
+    "weekly": "ShadowOfTheWarrior",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ],
+    "book": [
+     "TeachingsOfBallad",
+     "GuideToBallad",
+     "PhilosophiesOfBallad"
+    ]
+   }
+  },
+  "SangonomiyaKokomi": {
+   "de": "Sangonomiya Kokomi",
+   "el": "Hydro",
+   "icon": "UI_AvatarIcon_Kokomi",
+   "wt": "K",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "SangoPearl",
+    "weekly": "HellfireButterfly",
+    "boss": "DewOfRepudiation",
+    "gem": [
+     "VarunadaLazuriteSliver",
+     "VarunadaLazuriteFragment",
+     "VarunadaLazuriteChunk",
+     "VarunadaLazuriteGemstone"
+    ],
+    "com": [
+     "SpectralHusk",
+     "SpectralHeart",
+     "SpectralNucleus"
+    ],
+    "book": [
+     "TeachingsOfTransience",
+     "GuideToTransience",
+     "PhilosophiesOfTransience"
+    ]
+   }
+  },
+  "Sayu": {
+   "de": "Sayu",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Sayu",
+   "wt": "C",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "CrystalMarrow",
+    "weekly": "GildedScale",
+    "boss": "MarionetteCore",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ],
+    "book": [
+     "TeachingsOfLight",
+     "GuideToLight",
+     "PhilosophiesOfLight"
+    ]
+   }
+  },
+  "Sethos": {
+   "de": "Sethos",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Sethos",
+   "wt": "B",
+   "rar": 4,
+   "k3": "auto",
+   "k5": "burst",
+   "prof": {
+    "spec": "Trishiraite",
+    "weekly": "DakasBell",
+    "boss": "CloudseamScale",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "FadedRedSatin",
+     "TrimmedRedSilk",
+     "RichRedBrocade"
+    ],
+    "book": [
+     "TeachingsOfPraxis",
+     "GuideToPraxis",
+     "PhilosophiesOfPraxis"
+    ]
+   }
+  },
+  "ShikanoinHeizou": {
+   "de": "Shikanoin Heizou",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Heizo",
+   "wt": "K",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "Onikabuto",
+    "weekly": "TheMeaningOfAeons",
+    "boss": "RunicFang",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ],
+    "book": [
+     "TeachingsOfTransience",
+     "GuideToTransience",
+     "PhilosophiesOfTransience"
+    ]
+   }
+  },
+  "Sigewinne": {
+   "de": "Sigewinne",
+   "el": "Hydro",
+   "icon": "UI_AvatarIcon_Sigewinne",
+   "wt": "B",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "RomaritimeFlower",
+    "weekly": "LightlessEyeOfTheMaelstrom",
+    "boss": "WaterThatFailedToTranscend",
+    "gem": [
+     "VarunadaLazuriteSliver",
+     "VarunadaLazuriteFragment",
+     "VarunadaLazuriteChunk",
+     "VarunadaLazuriteGemstone"
+    ],
+    "com": [
+     "TransoceanicPearl",
+     "TransoceanicChunk",
+     "XenochromaticCrystal"
+    ],
+    "book": [
+     "TeachingsOfEquity",
+     "GuideToEquity",
+     "PhilosophiesOfEquity"
+    ]
+   }
+  },
+  "Sucrose": {
+   "de": "Saccharose",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Sucrose",
+   "wt": "K",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "WindwheelAster",
+    "boss": "HurricaneSeed",
+    "weekly": "SpiritLocketOfBoreas",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "WhopperflowerNectar",
+     "ShimmeringNectar",
+     "EnergyNectar"
+    ],
+    "book": [
+     "TeachingsOfFreedom",
+     "GuideToFreedom",
+     "PhilosophiesOfFreedom"
+    ]
+   }
+  },
+  "Tartaglia": {
+   "de": "Tartaglia",
+   "el": "Hydro",
+   "icon": "UI_AvatarIcon_Tartaglia",
+   "wt": "B",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "Starconch",
+    "boss": "CleansingHeart",
+    "weekly": "ShardOfAFoulLegacy",
+    "gem": [
+     "VarunadaLazuriteSliver",
+     "VarunadaLazuriteFragment",
+     "VarunadaLazuriteChunk",
+     "VarunadaLazuriteGemstone"
+    ],
+    "com": [
+     "RecruitsInsignia",
+     "SergeantsInsignia",
+     "LieutenantsInsignia"
+    ],
+    "book": [
+     "TeachingsOfFreedom",
+     "GuideToFreedom",
+     "PhilosophiesOfFreedom"
+    ]
+   }
+  },
+  "Thoma": {
+   "de": "Thoma",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_Tohma",
+   "wt": "P",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "FluorescentFungus",
+    "boss": "SmolderingPearl",
+    "weekly": "HellfireButterfly",
+    "gem": [
+     "AgnidusAgateSliver",
+     "AgnidusAgateFragment",
+     "AgnidusAgateChunk",
+     "AgnidusAgateGemstone"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ],
+    "book": [
+     "TeachingsOfTransience",
+     "GuideToTransience",
+     "PhilosophiesOfTransience"
+    ]
+   }
+  },
+  "Tighnari": {
+   "de": "Tighnari",
+   "el": "Dendro",
+   "icon": "UI_AvatarIcon_Tighnari",
+   "wt": "B",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "NilotpalaLotus",
+    "weekly": "TheMeaningOfAeons",
+    "boss": "MajesticHookedBeak",
+    "gem": [
+     "NagadusEmeraldSliver",
+     "NagadusEmeraldFragment",
+     "NagadusEmeraldChunk",
+     "NagadusEmeraldGemstone"
+    ],
+    "com": [
+     "FungalSpores",
+     "LuminescentPollen",
+     "CrystallineCystDust"
+    ],
+    "book": [
+     "TeachingsOfAdmonition",
+     "GuideToAdmonition",
+     "PhilosophiesOfAdmonition"
+    ]
+   }
+  },
+  "Valeriy": {
+   "de": "Valeriy",
+   "el": "Electro",
+   "wt": "S",
+   "rar": 4,
+   "icon": "UI_AvatarIcon_Valeriy",
+   "k3": "auto",
+   "k5": "skill",
+   "prof": {
+    "spec": "FairyWormwood",
+    "weekly": "CounterfeitResin",
+    "boss": "SeveredTailOfTheSkyRoamer",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "EtherealGlimmershard",
+     "EtherealCrystal",
+     "EtherealCrystalscaleStone"
+    ],
+    "book": [
+     "TeachingsOfGlory",
+     "GuideToGlory",
+     "PhilosophiesOfGlory"
+    ]
+   }
+  },
+  "Varka": {
+   "de": "Varka",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Varka",
+   "wt": "C",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "Wolfhook",
+    "weekly": "AscendedSampleRook",
+    "boss": "PrismaticSeveredTail",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "BrokenDriveShaft",
+     "ReinforcedDriveShaft",
+     "PrecisionDriveShaft"
+    ],
+    "book": [
+     "TeachingsOfFreedom",
+     "GuideToFreedom",
+     "PhilosophiesOfFreedom"
+    ]
+   }
+  },
+  "Venti": {
+   "de": "Venti",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Venti",
+   "wt": "B",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "Cecilia",
+    "boss": "HurricaneSeed",
+    "weekly": "TailOfBoreas",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ],
+    "book": [
+     "TeachingsOfBallad",
+     "GuideToBallad",
+     "PhilosophiesOfBallad"
+    ]
+   }
+  },
+  "Vodyanitsa": {
+   "de": "Vodyanitsa",
+   "el": "Hydro",
+   "icon": "UI_AvatarIcon_Vodyanitsa",
+   "wt": "K",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "FrostfairyFlower",
+    "weekly": "MadmansRestraint",
+    "boss": "UnscorchedBlossomBranch",
+    "gem": [
+     "VarunadaLazuriteSliver",
+     "VarunadaLazuriteFragment",
+     "VarunadaLazuriteChunk",
+     "VarunadaLazuriteGemstone"
+    ],
+    "com": [
+     "ChimericCore",
+     "SymbioticChimericNucleus",
+     "PrimeChimericNexus"
+    ],
+    "book": [
+     "TeachingsOfFortitude",
+     "GuideToFortitude",
+     "PhilosophiesOfFortitude"
+    ]
+   }
+  },
+  "Wanderer": {
+   "de": "Wanderer",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Wanderer",
+   "wt": "K",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "RukkhashavaMushrooms",
+    "boss": "PerpetualCaliber",
+    "weekly": "DakasBell",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ],
+    "book": [
+     "TeachingsOfPraxis",
+     "GuideToPraxis",
+     "PhilosophiesOfPraxis"
+    ]
+   }
+  },
+  "Wriothesley": {
+   "de": "Wriothesley",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_Wriothesley",
+   "wt": "K",
+   "rar": 5,
+   "k3": "auto",
+   "k5": "burst",
+   "prof": {
+    "spec": "SubdetectionUnit",
+    "weekly": "PrimordialGreenbloom",
+    "boss": "TourbillonDevice",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "MeshingGear",
+     "MechanicalSpurGear",
+     "ArtificedDynamicGear"
+    ],
+    "book": [
+     "TeachingsOfOrder",
+     "GuideToOrder",
+     "PhilosophiesOfOrder"
+    ]
+   }
+  },
+  "Xianyun": {
+   "de": "Xianyun",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Liuyun",
+   "wt": "K",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "ClearwaterJade",
+    "weekly": "LightlessEyeOfTheMaelstrom",
+    "boss": "CloudseamScale",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ],
+    "book": [
+     "TeachingsOfGold",
+     "GuideToGold",
+     "PhilosophiesOfGold"
+    ]
+   }
+  },
+  "Xiao": {
+   "de": "Xiao",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Xiao",
+   "wt": "P",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "Qingxin",
+    "weekly": "ShadowOfTheWarrior",
+    "boss": "JuvenileJade",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ],
+    "book": [
+     "TeachingsOfProsperity",
+     "GuideToProsperity",
+     "PhilosophiesOfProsperity"
+    ]
+   }
+  },
+  "Xilonen": {
+   "de": "Xilonen",
+   "el": "Geo",
+   "icon": "UI_AvatarIcon_Xilonen",
+   "wt": "S",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "BrilliantChrysanthemum",
+    "weekly": "MirrorOfMushin",
+    "boss": "GoldInscribedSecretSourceCore",
+    "gem": [
+     "PrithivaTopazSliver",
+     "PrithivaTopazFragment",
+     "PrithivaTopazChunk",
+     "PrithivaTopazGemstone"
+    ],
+    "com": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ],
+    "book": [
+     "TeachingsOfKindling",
+     "GuideToKindling",
+     "PhilosophiesOfKindling"
+    ]
+   }
+  },
+  "Xinyan": {
+   "de": "Xinyan",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_Xinyan",
+   "wt": "C",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "Violetgrass",
+    "boss": "EverflameSeed",
+    "weekly": "TuskOfMonocerosCaeli",
+    "gem": [
+     "AgnidusAgateSliver",
+     "AgnidusAgateFragment",
+     "AgnidusAgateChunk",
+     "AgnidusAgateGemstone"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ],
+    "book": [
+     "TeachingsOfGold",
+     "GuideToGold",
+     "PhilosophiesOfGold"
+    ]
+   }
+  },
+  "YaeMiko": {
+   "de": "Yae Miko",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_Yae",
+   "wt": "K",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "SeaGanoderma",
+    "boss": "DragonheirsFalseFin",
+    "weekly": "TheMeaningOfAeons",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ],
+    "book": [
+     "TeachingsOfLight",
+     "GuideToLight",
+     "PhilosophiesOfLight"
+    ]
+   }
+  },
+  "Yanfei": {
+   "de": "Yanfei",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_Feiyan",
+   "wt": "K",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "NoctilucousJade",
+    "boss": "JuvenileJade",
+    "weekly": "BloodjadeBranch",
+    "gem": [
+     "AgnidusAgateSliver",
+     "AgnidusAgateFragment",
+     "AgnidusAgateChunk",
+     "AgnidusAgateGemstone"
+    ],
+    "com": [
+     "TreasureHoarderInsignia",
+     "SilverRavenInsignia",
+     "GoldenRavenInsignia"
+    ],
+    "book": [
+     "TeachingsOfGold",
+     "GuideToGold",
+     "PhilosophiesOfGold"
+    ]
+   }
+  },
+  "Yaoyao": {
+   "de": "Yaoyao",
+   "el": "Dendro",
+   "icon": "UI_AvatarIcon_Yaoyao",
+   "wt": "P",
+   "rar": 4,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "JueyunChili",
+    "boss": "QuelledCreeper",
+    "weekly": "DakasBell",
+    "gem": [
+     "NagadusEmeraldSliver",
+     "NagadusEmeraldFragment",
+     "NagadusEmeraldChunk",
+     "NagadusEmeraldGemstone"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ],
+    "book": [
+     "TeachingsOfDiligence",
+     "GuideToDiligence",
+     "PhilosophiesOfDiligence"
+    ]
+   }
+  },
+  "Yoimiya": {
+   "de": "Yoimiya",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_Yoimiya",
+   "wt": "B",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "NakuWeed",
+    "weekly": "DragonLordsCrown",
+    "boss": "SmolderingPearl",
+    "gem": [
+     "AgnidusAgateSliver",
+     "AgnidusAgateFragment",
+     "AgnidusAgateChunk",
+     "AgnidusAgateGemstone"
+    ],
+    "com": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ],
+    "book": [
+     "TeachingsOfTransience",
+     "GuideToTransience",
+     "PhilosophiesOfTransience"
+    ]
+   }
+  },
+  "YumemizukiMizuki": {
+   "de": "Yumemizuki Mizuki",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_Mizuki",
+   "wt": "K",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "SeaGanoderma",
+    "weekly": "FadingCandle",
+    "boss": "TalismanOfTheEnigmaticLand",
+    "gem": [
+     "VayudaTurquoiseSliver",
+     "VayudaTurquoiseFragment",
+     "VayudaTurquoiseChunk",
+     "VayudaTurquoiseGemstone"
+    ],
+    "com": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ],
+    "book": [
+     "TeachingsOfTransience",
+     "GuideToTransience",
+     "PhilosophiesOfTransience"
+    ]
+   }
+  },
+  "YunJin": {
+   "de": "Yun Jin",
+   "el": "Geo",
+   "icon": "UI_AvatarIcon_Yunjin",
+   "wt": "P",
+   "rar": 4,
+   "k3": "burst",
+   "k5": "skill",
+   "prof": {
+    "spec": "GlazeLily",
+    "weekly": "AshenHeart",
+    "boss": "RiftbornRegalia",
+    "gem": [
+     "PrithivaTopazSliver",
+     "PrithivaTopazFragment",
+     "PrithivaTopazChunk",
+     "PrithivaTopazGemstone"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ],
+    "book": [
+     "TeachingsOfDiligence",
+     "GuideToDiligence",
+     "PhilosophiesOfDiligence"
+    ]
+   }
+  },
+  "Zhongli": {
+   "de": "Zhongli",
+   "el": "Geo",
+   "icon": "UI_AvatarIcon_Zhongli",
+   "wt": "P",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst",
+   "prof": {
+    "spec": "CorLapis",
+    "boss": "BasaltPillar",
+    "weekly": "TuskOfMonocerosCaeli",
+    "gem": [
+     "PrithivaTopazSliver",
+     "PrithivaTopazFragment",
+     "PrithivaTopazChunk",
+     "PrithivaTopazGemstone"
+    ],
+    "com": [
+     "SlimeCondensate",
+     "SlimeSecretions",
+     "SlimeConcentrate"
+    ],
+    "book": [
+     "TeachingsOfGold",
+     "GuideToGold",
+     "PhilosophiesOfGold"
+    ]
+   }
+  },
+  "TravelerAnemo": {
+   "de": "Reisende/r (Anemo)",
+   "el": "Anemo",
+   "icon": "UI_AvatarIcon_PlayerGirl",
+   "wt": "S",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill"
+  },
+  "TravelerGeo": {
+   "de": "Reisende/r (Geo)",
+   "el": "Geo",
+   "icon": "UI_AvatarIcon_PlayerGirl",
+   "wt": "S",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill"
+  },
+  "TravelerElectro": {
+   "de": "Reisende/r (Elektro)",
+   "el": "Electro",
+   "icon": "UI_AvatarIcon_PlayerGirl",
+   "wt": "S",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill"
+  },
+  "TravelerDendro": {
+   "de": "Reisende/r (Dendro)",
+   "el": "Dendro",
+   "icon": "UI_AvatarIcon_PlayerGirl",
+   "wt": "S",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst"
+  },
+  "TravelerHydro": {
+   "de": "Reisende/r (Hydro)",
+   "el": "Hydro",
+   "icon": "UI_AvatarIcon_PlayerGirl",
+   "wt": "S",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst"
+  },
+  "TravelerPyro": {
+   "de": "Reisende/r (Pyro)",
+   "el": "Pyro",
+   "icon": "UI_AvatarIcon_PlayerGirl",
+   "wt": "S",
+   "rar": 5,
+   "k3": "skill",
+   "k5": "burst"
+  },
+  "TravelerCryo": {
+   "de": "Reisende/r (Kryo)",
+   "el": "Cryo",
+   "icon": "UI_AvatarIcon_PlayerGirl",
+   "wt": "S",
+   "rar": 5,
+   "k3": "burst",
+   "k5": "skill"
+  },
+  "Danica": {
+   "de": "Danica",
+   "el": "Electro",
+   "wt": "C",
+   "rar": 5,
+   "neu": "7.3",
+   "icon": "UI_AvatarIcon_Danica",
+   "prof": {
+    "spec": "Flockingweed",
+    "weekly": "TwistedWitheredBranch",
+    "boss": "DamagedFlint",
+    "gem": [
+     "VajradaAmethystSliver",
+     "VajradaAmethystFragment",
+     "VajradaAmethystChunk",
+     "VajradaAmethystGemstone"
+    ],
+    "com": [
+     "EtherealGlimmershard",
+     "EtherealCrystal",
+     "EtherealCrystalscaleStone"
+    ],
+    "book": [
+     "TeachingsOfGlory",
+     "GuideToGlory",
+     "PhilosophiesOfGlory"
+    ]
+   }
+  },
+  "Anastasya": {
+   "de": "Zarin Anastasya",
+   "el": "Cryo",
+   "wt": "B",
+   "rar": 5,
+   "neu": "7.3",
+   "hinweis": "Key im Export noch unbestätigt (evtl. 'Tsaritsa'); nach dem ersten Export mit ihr prüfen.",
+   "icon": "UI_AvatarIcon_Anastasya",
+   "prof": {
+    "spec": "FairyWormwood",
+    "boss": "ShatteredStabilityAnchor",
+    "weekly": "EffulgentIllusionsCrown",
+    "gem": [
+     "ShivadaJadeSliver",
+     "ShivadaJadeFragment",
+     "ShivadaJadeChunk",
+     "ShivadaJadeGemstone"
+    ],
+    "com": [
+     "ChimericCore",
+     "SymbioticChimericNucleus",
+     "PrimeChimericNexus"
+    ],
+    "book": [
+     "TeachingsOfCharity",
+     "GuideToCharity",
+     "PhilosophiesOfCharity"
+    ]
+   }
+  }
+ }
+}
