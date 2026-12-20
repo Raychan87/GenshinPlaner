@@ -1,0 +1,132 @@
+{
+ "waffen": [
+  {
+   "key": "StaffOfTheScarletSands",
+   "rang": 1,
+   "notiz": "KT-Rate-Substat plus Elementar-Meisterschaft-zu-ATK-Konversion – so steigen die EK-Skalierung von Melt und der rohe Trefferschaden gemeinsam"
+  },
+  {
+   "key": "CrimsonMoonsSemblance",
+   "rang": 2,
+   "notiz": "Enorme KT-SCH-Substat mit Selbst-Buff, der auch in der Off-field-Zeit weiterläuft – kein Schild oder Setup nötig"
+  },
+  {
+   "key": "StaffOfHoma",
+   "rang": 3,
+   "notiz": "HP-zu-ATK-Konversion mit Schadensschub bei niedrigen HP; die KT-SCH-Substat allein macht sie zu einer sicheren Statstange bei jeder Investition"
+  },
+  {
+   "key": "LumidouceElegy",
+   "rang": 4,
+   "notiz": "KT-Rate plus stapelnder SCH-Bonus – flickt den Stat, von dem am wenigsten auf den Artefakten zu haben ist"
+  },
+  {
+   "key": "PrimordialJadeWingedSpear",
+   "rang": 5,
+   "notiz": "Beginnt bei KT-Rate und stapelt ATK und Schaden on-field – belohnt ein etwas längeres Feldfenster; im Freeze-Build mit 2 Stacks gerechnet"
+  },
+  {
+   "key": "CalamityQueller",
+   "rang": 6,
+   "notiz": "ATK-Substat mit SCH-Bonus, der jede Sekunde on-field steigt – einen Takt länger bleiben, bevor ausgewechselt wird. Voll gestapelt gerechnet; der Passiv wird nicht verdoppelt"
+  },
+  {
+   "key": "VortexVanquisher",
+   "rang": 7,
+   "notiz": "ATK-Substat und stapelnde ATK mit Schild – einen Schildträger mitbringen, damit der verdoppelte Bonus aktiv bleibt. Im Reverse-Melt-Build ohne Schild leicht besser als Deathmatch R1"
+  },
+  {
+   "key": "Deathmatch",
+   "rang": 8,
+   "notiz": "Billigste KT-Rate-Lösung der Liste – voller Wert gegen zwei oder mehr Gegner, im Einzelziel weiterhin ordentlich. Mit Gilded Dreams 4 kann sie alle 4★-Optionen und selbst Primordial Jade Winged-Spear im Einzelziel schlagen"
+  },
+  {
+   "key": "MissiveWindspear",
+   "rang": 9,
+   "notiz": "ATK-Substat und gratis SCH-Buff nach jeder Reaktion: mehr ATK und Elementar-Meisterschaft, von Melt selbst erneuert"
+  },
+  {
+   "key": "EngulfingLightning",
+   "rang": 10,
+   "notiz": "Aufladerate, die in ATK konvertiert wird – nehmen, wenn der Burst ohne ER-Sands nicht zurückkommt"
+  },
+  {
+   "key": "DragonsBane",
+   "rang": 11,
+   "notiz": "EK-Substat und +20 % SCH gegen pyro-affizierte Ziele – die Melt-Uptime hält den Passiv permanent aktiv. Bei R4-R5 leicht besser als Calamity Queller"
+  },
+  {
+   "key": "WavebreakersFin",
+   "rang": 12,
+   "notiz": "ATK-Substat mit Burst-SCH nach den gesamten Teamenergiekosten – ideal in teuren Doppel-Pyro-Aufstellungen"
+  },
+  {
+   "key": "SkywardSpine",
+   "rang": 13,
+   "notiz": "Aufladerate und KT-Rate-Buff auf Normal-Attacken – reine Energie-Komfortwahl, wenn die Burst-Uptime der Engpass ist"
+  },
+  {
+   "key": "TheCatch",
+   "rang": 14,
+   "notiz": "Gratis und rotations-perfekt: Burst-SCH und Burst-KT-Rate für ein Kit, dessen Schaden im Burst lebt"
+  }
+ ],
+ "sets": [
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Der 4er macht Off-Element-Teammitglieder zu Elementar-Meisterschaft und gleich-elementige zu ATK – so speist selbst ein Pyro-Partner melt-relevante Stats"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Aufladerate konvertiert in Burst-SCH – eine ER-Waffe oder ER-Sands lohnt sich also selbst; der Standard, wenn der Burst die ganze Rotation ist. Bei 130 %+ ER-Bedarf kann sie Gilded Dreams 4 übertrumpfen"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "2er Cryo-SCH stärkt Skill und Burst; den 4er weglassen – seine Freeze-abhängige KT-Rate hält in einem Melt-Team nie. Im Freeze-Kontext nur für Quickswap/Support, nicht für Perma-Freeze-DPS, und nur ohne brauchbares Blizzard Strayer 4 und ohne Träger im Team"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "atk_"
+  ],
+  "goblet": [
+   "cryo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  10
+ ],
+ "krit_wert": 180,
+ "notiz": "Cryo-Speer als Reverse-Melt-Sub-DPS und Treiber: ICD-freier Skill und Burst lassen jeden Proc zu Melt werden (1,5×), und der Burst snapshottet Buffs – das ist ihr stärkster Eigenschaden-Build. Mit einem weiteren Pyro-Antraggeber lassen Skill und Burst Reverse Melt auslösen. Skill vor dem Burst wirken: die KT-Rate aus A1 zählt auch in den A4-Bonus. A1: Treffer von hinten geben +12 % KT-Rate für 5 s. A4: Rites of Termination gibt nahestehenden Party-Mitgliedern KT-Rate in Höhe von 15 % ihrer KT-Rate (max. +15 %). Alternativen: Freeze (Quickswap/Sub-DPS oder Perma-Freeze, meist sekundärer DPS neben Ayaka, Ganyu, Wriothesley) oder reiner Support für Buffs, Energie und Cryo-Antragung.",
+ "hinweis": "Sands EK oder ATK%, Goblet Cryo-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte Aufladerate > KT-Rate > KT-SCH > EK > ATK%. Dragon's Bane bei R4-R5 leicht besser als Calamity Queller; Wavebreaker's Fin bei R4-R5 knapp darunter. Freeze-Variante: 120 % Aufladerate-Anforderung, einige Waffen brauchen gar keine KT-Rate-Würfel. Support: Favonius Lance, wenn die Teamenergie nicht reicht, sonst eine KT-Rate-Waffe für den A4-Buff; Instructor 4 für Teams mit EK vor ATK wie Hu-Tao-VapeMelt (opfert aber den KT-Rate-Buff); Archaic Petra 4 nur bei zuverlässigem Splitter-Aufsammeln; Scroll of the Hero of Cinder City 4 gibt bedingungslos 12 % SCH."
+}

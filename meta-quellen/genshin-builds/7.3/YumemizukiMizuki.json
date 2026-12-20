@@ -1,0 +1,88 @@
+{
+ "waffen": [
+  {
+   "key": "SunnyMorningSleepIn",
+   "rang": 1,
+   "notiz": "Katalysator mit Elementar-Meisterschaft und reaktionsstärkendem Passiv; erhöht den Swirl-SCH und hält dauerhaft Offensiv-Stats für Reaktionsketten aufrecht"
+  },
+  {
+   "key": "StarcallersWatch",
+   "rang": 2,
+   "notiz": "Gibt KT-Rate und stärkt den Elementar-Burst, damit er hart trifft, während er den Viridescent-Venerer-Shred auslöst"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 3,
+   "notiz": "Teilt Elementar-Meisterschaft über das Team und stärkt die eigene EK – skaliert Swirl- und Reaktions-SCH direkt; Top-Wahl für Reaktions-DPS"
+  },
+  {
+   "key": "SacrificialFragments",
+   "rang": 4,
+   "notiz": "EK-Substat plus Chance auf Skill-Cooldown-Reset – ermöglicht häufigere Swirl-Anwendungen und zusätzliche Venerer-Procs für konstante Debuffs"
+  },
+  {
+   "key": "FavoniusCodex",
+   "rang": 5,
+   "notiz": "Hohe Aufladerate und Partikelgenerierung halten den Burst nach Bedarf bereit – sorgt für konstanten RES-Shred und Anemo-Uptime; für Solo-Anemo oder hohe-ER-Teams"
+  },
+  {
+   "key": "FruitOfFulfillment",
+   "rang": 6,
+   "notiz": "Erhöht Elementar-Meisterschaft und wandelt sie in ATK – gibt stärkere Swirls und besseren rohen Anemo-SCH für einen hybriden Ansatz"
+  },
+  {
+   "key": "HakushinRing",
+   "rang": 7,
+   "notiz": "Stärkt nach einer Reaktion den Team-Elementar-SCH des geswirbelten Elements; stapelt sauber mit dem Viridescent-Venerer-Debuff – nur mit Elektro-DPS"
+  },
+  {
+   "key": "WanderingEvenstar",
+   "rang": 8,
+   "notiz": "EK-Substat mit ATK-Bonus auf EK-Basis; unterstützt die Reaktions-SCH und verbessert auch direkte Treffer und Swirl-Skalierung. Hohe Veredelungen schlagen Sacrificial Fragments, wenn das Team den ATK-Buff nutzt"
+  },
+  {
+   "key": "MagicGuide",
+   "rang": 9,
+   "notiz": "Budget-EK-Waffe; der Passiv macht Bonus-SCH gegen hydro- oder elektro-affizierte Gegner – typische Paarungen für Anemo-Swirl-Setups"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "2er stärkt Anemo- und Swirl-SCH; 4er senkt den RES des geswirbelten Elements und verstärkt den Team-Reaktions-SCH massiv – das Kern-Set für diesen Reaktions-DPS-Stil"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  6,
+  10,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Anemo-Katalysator, der den Swirl treibt. Elementar-Meisterschaft stapeln für stärkere Swirl-Buffs/-Schäden und Aufladerate, um den Burst jede Rotation zu wirken (Heilung + zusätzlicher Swirl). Der Skill geht in den Dreamdrifter-Zustand; der Burst zieht Gegner an und lässt Snacks Platz regnen, die heilen oder explodieren. A1: Swirl im Dreamdrifter-Zustand verlängert ihn um 2,5 s (max. 2× pro Zustand). A4: solange der Dreamdrifter-Zustand aktiv ist, bekommen Schläge von Verbündeten in der Nähe mit Pyro, Hydro, Cryo oder Elektro +100 EK für 4 s.",
+ "hinweis": "Sands EK oder Aufladerate, Goblet EK, Circlet EK. Nebenwerte Aufladerate > EK > KT-Rate. Favonius Codex für Solo-Anemo oder Teams mit hohem ER-Bedarf; Hakushin Ring nur mit Elektro-DPS; Wandering Evenstar, wenn das Team den ATK-Buff nutzt – hohe Veredelungen schlagen dann Sacrificial Fragments."
+}

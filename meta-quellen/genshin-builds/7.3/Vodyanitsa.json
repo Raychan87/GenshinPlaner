@@ -1,0 +1,90 @@
+{
+ "waffen": [
+  {
+   "key": "HymnOfTheMaelstrom",
+   "rang": 1,
+   "notiz": "Signature und Best-in-slot: 66,2 % HP, zusätzlicher Heilungsbonus und ein Max-HP-plus-ATK-Buff, der bei Frozen oder Stellar Swirl um weitere 75 % wächst"
+  },
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 2,
+   "notiz": "Billig und wirksam: HP-Substat plus 24 % ATK-Buff für den als Nächstes antretenden Charakter; als 3★ leicht zu besorgen und zu veredeln"
+  },
+  {
+   "key": "JadefallsSplendor",
+   "rang": 3,
+   "notiz": "HP-Stange, die außerdem Energie wiederherstellt und Max HP in bis 12 % Hydro-SCH-Bonus wandelt – passt alles zu einem HP-gestapelten Build"
+  },
+  {
+   "key": "EverlastingMoonglow",
+   "rang": 4,
+   "notiz": "49,6 % HP plus Heilungsbonus; wandelt Max HP in Normal-Attacken-SCH für etwas extra Eigenschaden"
+  },
+  {
+   "key": "PrototypeAmber",
+   "rang": 5,
+   "notiz": "Schmiedbare F2P-Wahl: 41,3 % HP und teamweite Heilung nach dem Burst; die Energie-Rückerstattung ist überflüssig, da ihr Burst optional ist"
+  },
+  {
+   "key": "AshGravenDrinkingHorn",
+   "rang": 6,
+   "notiz": "Event-Option mit HP-Stat und einem AoE-Treffer, der 40 % Max HP entspricht – gewählt, wenn mehr Eigenschaden statt Team-Nutzen gewünscht ist"
+  }
+ ],
+ "sets": [
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Beste Option: HP 2er plus 20 % Team-ATK-Buff bei Skill-Treffer; der Buff zündet auch off-field, was zu ihren Stellar-Swirl-Teams passt"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "HP 2er-Split mit Vourukasha's Glow 2er – zulässig, wenn ein Teammitglied schon ein volles Tenacity-Set trägt"
+  },
+  {
+   "key": "VourukashasGlow",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "HP 2er-Beilage für den HP-Split"
+  },
+  {
+   "key": "SongOfDaysPast",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Sustain-lastige Alternative: 15 % Heilungsbonus und einen Schadensbuff für den aktiven DPS auf Basis der von diesem Set aufgezeichneten Heilung"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "hp_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "hp"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  10,
+  8,
+  6
+ ],
+ "krit_wert": null,
+ "notiz": "Hydro-Support, Heilerin und RES-Shredderin: Ihr ganzes Support-Kit steckt im Skill – Heilung, Unterbrechungsfestigkeit on-field, Hydro-/Cryo-/Anemo-RES-Shred, Schadensskalierung plus ATK-, KT-SCH- und SCH-Boni. A1 verwandelt Stellar Vortex bei Skill-Nutzung in Wandering Vortex (−35 % Anemo-RES für 6 s) und verlängert den Radiance: Stellar Swirl-Zustand verbündeter in der Nähe um 4 s. A4 gibt beim Skill 25 Lead-Vocal- und 10 Chorus-Stacks für 30 s. Einfacher, verzeihender Spielstil mit hoher Mobilität in der Open World; Konstellationen erweitern ihre Team-Tauglichkeit.",
+ "hinweis": "Sands, Goblet und Circlet alle HP% – Default, weil alles in ihrem Kit von Max HP skaliert. HP/HP/Heilungsbonus ist tragfähig, wenn das Sustain im Vordergrund stehen soll, aber spitz; volles HP ist meist besser. Aufladerate ist optional – nur bauen, wenn der Burst in die Rotation eingewebt werden soll, da ihr Burst von den Teams nicht gebraucht wird. HP Richtung 65.000 stapeln, um ihren A4-Buff maximal auszureizen. Nebenwerte HP% > HP > Aufladerate."
+}

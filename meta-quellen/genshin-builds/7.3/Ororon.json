@@ -1,0 +1,131 @@
+{
+ "waffen": [
+  {
+   "key": "PolarStar",
+   "rang": 1,
+   "notiz": "Der Passiv stärkt direkt Skill- und Burst-SCH, und die ATK%-Stacks bauen sich aus Oz' Angriffen auf – erste Offensivoption für Off-field-Spiel"
+  },
+  {
+   "key": "TheFirstGreatMagic",
+   "rang": 2,
+   "notiz": "Starke KT-SCH-Stange mit ATK%-Bonus, aber der Verwüstungs-Passiv ist bei Oz verschwendet; nur wählen, wenn andere 5★ keine Abdeckung haben. Ranking setzt 2 Stacks an, bei 1 Stack läuft sie auf Hunter's Path"
+  },
+  {
+   "key": "ThunderingPulse",
+   "rang": 3,
+   "notiz": "Hoher KT-SCH und ATK%, aber die Normal-Attacken-Stackmechanik ist off-field unzuverlässig – funktioniert trotzdem als reine Stat-Bogen"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 4,
+   "notiz": "KT-SCH und ein Passiv, der den Schaden bei nahen Gegnern erhöht, ohne Feldzeit-Anforderung – voll nutzbar, wenn Oz die einzige Schadensquelle ist"
+  },
+  {
+   "key": "HuntersPath",
+   "rang": 5,
+   "notiz": "KT-Rate und EK können Reaktions-Teams stützen, aber der Verwüstungs-Passiv tut für Oz nichts – situationsabhängiger Stat-Bogen"
+  },
+  {
+   "key": "SkywardHarp",
+   "rang": 6,
+   "notiz": "Ausgewogene KT-Stats und ein Vacuum-Shard-Proc, der auch aus Oz' Angriffen auslösen kann – flexible, konsistente Option ohne Bedingungs-Boni"
+  },
+  {
+   "key": "AstralVulturesCrimsonPlumage",
+   "rang": 7,
+   "notiz": "KT-SCH-Secundärwert und Skill-SCH-stärkender Passiv passen eng zu Oz' anhaltendem Output – solide 5★-Alternative"
+  },
+  {
+   "key": "ChainBreaker",
+   "rang": 8,
+   "notiz": "ATK% und ein Passiv für mehr Schaden nach dem Skill, was zu Oz' langer Uptime passt – gute schmiedbare Wahl; Ranking setzt 3 Stacks an"
+  },
+  {
+   "key": "AlleyHunter",
+   "rang": 9,
+   "notiz": "Der Passiv stärkt den Schaden, solange der Träger off-field ist – maßgeschneiderter 4★ für dieses Spiel; leicht aktiv zu halten, solange er ausgewechselt bleibt"
+  },
+  {
+   "key": "RangeGauge",
+   "rang": 10,
+   "notiz": "ATK% oder KT als Sekundärwert mit Passiv, der auf gezielte Schüsse setzt; nur sinnvoll, wenn das Team die Bedingung dauerhaft hält, sonst unterlegen. Ohne richtigen Heiler für 3 Stacks deutlich schwächer, bei R5 auf Thundering Pulse-Niveau"
+  },
+  {
+   "key": "SongOfStillness",
+   "rang": 11,
+   "notiz": "ATK% und Extra-SCH nach Heilung; funktioniert mit Heiler im Team, aber die Bedingung ist unzuverlässiger. Ranking nimmt Heiler und aktiven Passiv an, Überheilung zählt"
+  },
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 12,
+   "notiz": "Fokussiert Team-Support: gibt EK und ATK% über den Passiv; Eigenschaden sinkt, aber Reaktions-Teams gewinnen stark"
+  },
+  {
+   "key": "FadingTwilight",
+   "rang": 13,
+   "notiz": "Event-Bogen mit ATK% und rotierendem Schadensbuff, der auch off-field wirkt – brauchbare Gratis-Option, um Oz' Schaden zu tragen"
+  },
+  {
+   "key": "FavoniusWarbow",
+   "rang": 14,
+   "notiz": "Reine Energie-Batterie: opfert Eigenschaden für Team-Burst-Uptime, nützlich in Aufstellungen mit häufigen Bursts"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Gibt nach einer Reaktion Team-Elementarschaden – passt als Off-field-Enabler und stützt den Team-Schaden ohne Feldzeit; auch bei Fokus auf Off-field-DPS fantastische Synergie"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Stärkt den ganzen Team-ATK nach einem Burst – starker Support-Support, wenn der Build aufs Buffen der Teammitglieder neben Oz zielt"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Erhöht Aufladerate und skaliert Burst-SCH daraus; gut für Burst-Uptime, der Bonus betrifft aber eher den Burst als Oz' Skill-Schaden"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Elektro-Bogen, der off-field Schaden macht, hauptsächlich über seinen Burst. A1 löst Off-field-Schaden aus, wenn ein Gegner Elektro-Charged-SCH oder Nightsoul-aligned Schaden vom aktiven Charakter nimmt (1,8 s Abklingzeit). A4 gibt nach dem Skill bis zu 9 flache Energie pro Rotation, sobald der aktive Charakter Normal-, Verwüstungs- oder Sturz-Angriffe nutzt – auch wenn er off-field ist.",
+ "hinweis": "Sands EK oder Aufladerate, Goblet EK, Circlet EK. Nebenwerte Aufladerate > KT-Rate > KT-SCH > ATK% > EK. Elegy for the End und Favonius Warbow geben mehr Team-Nutzen auf Kosten des Eigenschadens. Scroll of the Hero of Cinder City 4 ist auch bei Off-field-Fokus die beste Wahl, weil sie das Team bufft."
+}

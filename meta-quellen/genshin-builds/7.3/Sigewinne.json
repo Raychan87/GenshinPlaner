@@ -1,0 +1,103 @@
+{
+ "waffen": [
+  {
+   "key": "SilvershowerHeartstrings",
+   "rang": 1,
+   "notiz": "Signature-Bogen und Standard-Wahl: HP%-Substat nährt direkt die Heilungsskalierung, der Passiv macht aus Heilung extra Team-Support – nichts anderes erreicht dieselbe Obergrenze"
+  },
+  {
+   "key": "SequenceOfSolitude",
+   "rang": 2,
+   "notiz": "HP% auf einem Bogen plus Passiv, der auf Off-field-Bleiben zwischen den Würfen baut – die Heilung skaliert, ohne um Substats anderswo zu konkurrieren"
+  },
+  {
+   "key": "RecurveBow",
+   "rang": 3,
+   "notiz": "Budget-HP%-Statstick; kein Passiv, um den man bauen kann, aber gratis und hält die Heilungsskalierung in der frühen Progression anständig"
+  },
+  {
+   "key": "FavoniusWarbow",
+   "rang": 4,
+   "notiz": "Aufladerate-Substat plus Partikel bei KT-Treffern – fixed die Burst-Uptime bei einer Einheit, die allein sehr wenig Energie erzeugt. Höher gerankt, wenn das Team die Energie braucht; etwas KT-Rate für den Proc. Nicht weiter leveln, wenn ihr Burst ungenutzt bleibt"
+  },
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 5,
+   "notiz": "Hohe Aufladerate mit Team-weitem EK- und ATK-Buff bei Skill- oder Burst-Treffern; macht den Sustain-Slot zum Hyperbloom- und Vaporize-Enabler. Die ER ist hier zwar unnötig, aber der Passiv verdient sich in manchen Teams den Slot. Nicht leveln, wenn der Burst ignoriert wird"
+  },
+  {
+   "key": "SacrificialBow",
+   "rang": 6,
+   "notiz": "Aufladerate-Substat und Chance auf Skill-Reset – verdoppelt Heil-Uptime und Partikel-Erzeugung in einer Rotation. Bei R5 kürzere Rotationen und bessere Convalescence-Uptime; zweimaliges Werfen in Folge verdoppelt die Stacks nicht. Nicht leveln, wenn der Burst ignoriert wird"
+  }
+ ],
+ "sets": [
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Heilung wird zu Blasen-SCH, Überheilung ist also nicht verschwendet – am besten, wenn das Team Sustain und extra Off-field-Chip-Schaden aus einem Slot braucht"
+  },
+  {
+   "key": "SongOfDaysPast",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Zeichnet Heilung auf und wandelt sie in flachen Schadensbonus für die nächsten Treffer der Partei – am stärksten in kurzen, burst-lastigen Rotationen, in denen das Buff-Fenster die Kombo eines Carries überlappt"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Eine ausgelöste Pyro-Klasse-Reaktion gibt der Partei Elementar-SCH-Bonus – lässt den Heiler-Slot zum Buffer werden, wenn das Team die Bedingung zuverlässig erfüllt"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "2er HP% skaliert die Heilung, 4er buffert Team-ATK und Schildstärke bei Skill-Treffer – trivial hohe Uptime als Off-field-Support; in Teams mit relevantem ATK-skalierendem Schaden in der Regel besser als 2er-Mischungen"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er-Beilage HP% skaliert die Heilung"
+  },
+  {
+   "key": "VourukashasGlow",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er-Beilage HP%, mit Tenacity zu einer HP-Mischung"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "hp_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "hp"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  10,
+  8,
+  6
+ ],
+ "krit_wert": null,
+ "notiz": "Hydro-Heilerin und Support, zentriert auf teamweiter Heilung über den Skill. Sie beschwört Sourcewater-Tropfen; deren Aufsammeln gibt einen Bond of Life, dessen Abbauen ihr Energie erstattet. A1 gibt beim Skill-Wurf 10 Convalescence-Stacks, die den Off-field-Skill-SCH der Teammitglieder stärken (geconsumte Stacks buffen ihren eigenen Schaden nicht; bei C1 stattdessen 18 Stacks). Am besten in Furina-zentrierten Teams. A4 erhöht die ausgehende Heilung bis 30 % nach der Summe der Bonds of Life.",
+ "hinweis": "Sands HP%, Goblet HP%, Circlet HP% oder KT-Rate. Nebenwerte HP% > HP > KT-Rate. Tenacity of the Millelith 4 in Teams mit relevantem ATK-skalierendem Schaden nutzen – dort schlägt sie in der Regel die 2er-Mischungen. Favonius Warbow und Elegy for the End nur leveln, wenn ihr Burst tatsächlich genutzt wird."
+}

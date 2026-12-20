@@ -1,0 +1,131 @@
+{
+ "waffen": [
+  {
+   "key": "GestOfTheMightyWolf",
+   "rang": 1,
+   "notiz": "Hohe Basis-ATK und KT-SCH-Substat; der Passiv gibt ATK nach Skill-Treffern und stärkt anemo-infundierte Kleiner-Schwünge – am besten, wenn der Burst für Burst-Fenster oben ist"
+  },
+  {
+   "key": "BeaconOfTheReedSea",
+   "rang": 2,
+   "notiz": "Gibt KT-Rate und ATK-Buff nach Skill-Treffern; durch Varikas kurze Abklingzeiten leicht aufrechtzuerhalten – konstante Stange für On-Field-DPS"
+  },
+  {
+   "key": "AThousandBlazingSuns",
+   "rang": 3,
+   "notiz": "Bietet KT-SCH und hohe Basis-ATK; der Pyro-SCH-Bonus ist verschwendet, aber die rohen Stats machen sie zu einer starken generischen Kleiner für Schaden"
+  },
+  {
+   "key": "RedhornStonethresher",
+   "rang": 4,
+   "notiz": "Erhöht VER und Normal-/Verwüstungs-SCH; wenn er auf Verwüstungs-Angriffe setzt, skaliert das seinen Schaden gut, hat aber keine KT-Rate"
+  },
+  {
+   "key": "Verdict",
+   "rang": 5,
+   "notiz": "KT-Rate-Substat und ATK-Buff nach Crystallize; ohne Geo-Teammitglied ist der Passiv tot, aber die KT-Stat hält sie tragfähig"
+  },
+  {
+   "key": "SongOfBrokenPines",
+   "rang": 6,
+   "notiz": "Gibt ATK und erhöht das Normal-Attacken-Tempo; der Physis-SCH-Bonus ist nutzlos, aber Tempo- und ATK-Buff nutzen anemo-infundierten Angriffen"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 7,
+   "notiz": "KT-Rate und stapelnder SCH-Bonus on-field; bei vollen Stacks konkurrenzfähig zu 5★-Optionen, braucht aber einen Schild, um den erhöhten Schaden auszugleichen"
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 8,
+   "notiz": "Massive ATK und Team-ATK-Buff gegen Gegner mit niedriger HP – gut für Burst-Fenster und Multiziel, hat aber keine KT-Stats"
+  },
+  {
+   "key": "FangOfTheMountainKing",
+   "rang": 9,
+   "notiz": "Erhöht Elementar-Meisterschaft und Swirl-SCH; nur sinnvoll, wenn er Reaktionen auslöst – sein Haupt-Schaden ist roher Anemo, also spitz"
+  },
+  {
+   "key": "TheUnforged",
+   "rang": 10,
+   "notiz": "Hohe ATK und schildabhängiger ATK-Buff; mit Schildträger kombinieren, damit der Passiv aktiv bleibt – sonst nur Statstick"
+  },
+  {
+   "key": "TidalShadow",
+   "rang": 11,
+   "notiz": "ATK-Buff nach Heilung; braucht einen Heiler zum Auslösen, gibt mit ihm aber soliden Schadensboost für On-Field-Angriffe"
+  },
+  {
+   "key": "TalkingStick",
+   "rang": 12,
+   "notiz": "Gibt ATK und eine Markierung für Bonus-SCH; die Markierung skaliert mit den Stats des Trägers und fügt in Varikas Kombos Extra-Treffer hinzu"
+  },
+  {
+   "key": "BlackcliffSlasher",
+   "rang": 13,
+   "notiz": "KT-SCH und stapelnde ATK nach Kills – ausgezeichnet in Multigegner-Inhalten wie dem Abgrund, fällt gegen Einzelbosse ab"
+  },
+  {
+   "key": "UltimateOverlordsMegaMagicSword",
+   "rang": 14,
+   "notiz": "Hohe Basis-ATK und großer ATK-Buff nach dem Skill; kostenlose Event-Waffe, die bei hohen Veredelungen für DPS gut abschneidet"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ADayCarvedFromRisingWinds",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Vermutlich Varikas Signature-Set: 2er Anemo-SCH +15 %; 4er stärkt Normal-/Verwüstungs-SCH nach dem Skill und synchronisiert sich mit seinem On-Field-Stil"
+  },
+  {
+   "key": "ShimenawasReminiscence",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Erhöht Normal-/Verwüstungs-/Sturz-SCH um 50 % nach dem Skill, auf Kosten von 15 Energie – am besten, wenn der Burst nicht unverzichtbar ist oder die Energie gemanagt wird"
+  },
+  {
+   "key": "DesertPavilionChronicle",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "2er Anemo-SCH-Bonus; 4er erhöht Normal-Attacken-Tempo und -SCH nach Skill-Treffern – ideal für On-Field-Anemo-DPS"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Erhöht Normal-Attacken-SCH um 35 % für Kleiner-Nutzer – zuverlässige, resin-effiziente Option, wenn die neueren Sets fehlen"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  8
+ ],
+ "krit_wert": 180,
+ "notiz": "Anemo-Kleiner als On-Field-DPS: Nach dem Skill geht er in den gemischten Schadensmodus – eine Waffe macht Anemo-SCH, die andere wird zum Element des Teammitglieds konvertiert; der Burst macht AoE-Anemo-/Swirl-SCH, ist aber schwach. A1: pro 1000 ATK 10 % Anemo-SCH plus Elementar-SCH-Bonus (nur ein Element, max. 25 %); bei mindestens 2 Anemo oder 2 gleichelementigen unter Pyro/Hydro/Elektro/Cryo wird der Schaden in Sturm-und-Drang-Modus auf 140 % (bzw. 220 % bei beidem) gehoben. A4: Swirl oder Stellar Swirl gibt einen Azure-Fangs-Eid-Stack für +7,5 % Schaden, max. 4.",
+ "hinweis": "Sands ATK%, Goblet ATK%, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > ATK%. Er braucht einen zweiten Hex- und einen Anemo-Verbündeten sowie zwei, die eines von Pyro/Hydro/Elektro/Cryo teilen – fehlt einer davon, sinkt sein Schaden drastisch. Serpent Spine verlangt einen Schild gegen den erhöhten Schaden; Verdict ohne Geo-Verbündeten tot; The Unforged nur mit Schildträger; Tidal Shadow nur mit Heiler."
+}

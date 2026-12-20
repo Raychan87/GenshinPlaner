@@ -1,55 +1,105 @@
 {
  "waffen": [
   {
-   "key": "TheCatch",
+   "key": "DragonsBane",
    "rang": 1,
-   "notiz": ""
+   "notiz": "Elementar-Meisterschafts-Substat ist genau der Stat, an dem Hyperbloom skaliert, und der Passiv stärkt den Schaden gegen Hydro- oder Pyro-affizierte Gegner – was fast jedes Kern-Setup-Ziel beschreibt"
+  },
+  {
+   "key": "Moonpiercer",
+   "rang": 2,
+   "notiz": "EK-Substat plus ein Blatt, das nach jeder Reaktion einem Teammitglied flache ATK gibt – ein kleiner Gratis-Buff für den Driver. Schmiedbar, daher der einfachste Einstieg"
+  },
+  {
+   "key": "KitainCrossSpear",
+   "rang": 3,
+   "notiz": "EK-Substat mit Aufladeraterstattung bei Skill – erlaubt, auch den Burst für zusätzliche Elektro-Antragung zu feuern, ohne EK auf den Artefakten zu bauen"
+  },
+  {
+   "key": "StaffOfTheScarletSands",
+   "rang": 4,
+   "notiz": "Für die DPS-Rolle: Elementar-Meisterschaft überspringen – ihre anderen Offensiv-Stats überstrahlen sie"
+  },
+  {
+   "key": "Deathmatch",
+   "rang": 5,
+   "notiz": "Einzelziel-Annahme; bei R5 kann sie Staff of Homa schlagen"
+  },
+  {
+   "key": "SkywardSpine",
+   "rang": 6,
+   "notiz": "Mit dem ATK-Tempo-Kombo zieht sie leicht an The Catch R5 vorbei"
+  },
+  {
+   "key": "WavebreakersFin",
+   "rang": 7,
+   "notiz": "Bei R5 gleichauf mit Deathmatch"
+  },
+  {
+   "key": "LithicSpear",
+   "rang": 8,
+   "notiz": "Mit 2 Stacks bewertet; R5 gleichauf mit Deathmatch, fällt aber unter 2 Stacks ab"
+  },
+  {
+   "key": "FavoniusLance",
+   "rang": 9,
+   "notiz": "Schlechter Eigenschaden, übertrifft aber die meisten 4★-Optionen, wenn sie einen hochschädlichen Verbündeten wie Xiangling battert"
   }
  ],
  "sets": [
   {
-   "key": "EmblemOfSeveredFate",
+   "key": "FlowerOfParadiseLost",
    "teile": 4,
    "rang": 1,
-   "notiz": ""
+   "notiz": "2er gibt +80 Elementar-Meisterschaft; 4er gewährt bis +160 % Bloom-/Hyperbloom-/Burgeon-SCH aus Stackungen über 4 s, solange die Kerne weiter explodieren – höchste Obergrenze für diese Reaktion"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2er +80 EK; 4er gibt ATK pro gleich-elementigem Teammitglied und 50 EK pro anders-elementigem Teammitglied an die ganze Partie – belohnt einen Regenbogen-Hyperbloom-Kern"
+  },
+  {
+   "key": "WanderersTroupe",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "Beliebige zwei EK +80 2er-Sets (Wanderer's Troupe, Gilded Dreams, Paradise Lost) ergeben flache +160 EK – der schnellste Weg zu einem funktionierenden Hyperbloom-Trigger, solange die 4er-Würfel noch schwach sind. Mit zweiter Elektro-Einheit nur ~1 Substat-Wurf hinter Gilded Dreams 4 (ohne 3–4)"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "In den Community- und Team-Aufstellungen das mit Abstand häufigste Set für sie"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Kostet Eigenschaden, aber Team-Buffs können sie nach vorn bringen"
   }
  ],
  "hauptwerte": {
   "sands": [
-   "enerRech_",
-   "atk_"
+   "eleMas"
   ],
   "goblet": [
-   "electro_dmg_",
-   "atk_"
+   "eleMas"
   ],
   "circlet": [
-   "critRate_",
-   "critDMG_"
+   "eleMas"
   ]
  },
  "nebenwerte": [
   {
-   "stat": "enerRech_",
-   "min": 250
-  },
-  {
-   "stat": "critRate_",
-   "max": 75
-  },
-  {
-   "stat": "critDMG_"
-  },
-  {
-   "stat": "atk_"
+   "stat": "eleMas"
   }
  ],
  "talente": [
   1,
   10,
-  10
+  9
  ],
- "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe gibt es gratis beim Angeln (Inazuma).",
  "krit_wert": null,
- "notiz": ""
+ "notiz": "Elektro-Speer als Hyperbloom-Trigger in Dendro-Teams – eine der besten Einheiten in dieser Rolle. Tauscht Flexibilität (gegenüber Kuki Shinobu) ein gegen mehr Partikel, schnellere Kern-Zündung und einen Team-Burst-Buff. Typischerweise Skill wirken und sofort auswechseln; den Skill dauerhaft aktiv halten, damit Hyperbloom zuverlässig zündet. Als DPS-Rolle: Schaden und Energie kommen beide aus dem Burst, also den Skill aktiv halten. Die Resolve-Mechanik plus On-Field-Zeit und starke Energiegenerierung begünstigen Off-field-Verbündete mit hohen Burst-Kosten.",
+ "hinweis": "Sands, Goblet und Circlet alle EK (Hyperbloom-Build). Zwei EK +80 2er-Sets: mit zweiter Elektro-Einheit nur ~1 Substat-Wurf hinter Gilded Dreams 4 (ohne 3–4) – einfach das mit mehr EK-Würfeln nehmen. Flower of Paradise Lost 4 hat die höchste Obergrenze. Für die DPS-Rolle hängen Sands und Goblet an Substats, externen Buffs und Waffenwahl – der Optimizer gibt die echte Antwort. Community-Statistik: Engulfing Lightning und The Catch die meistgetragenen Waffen, Emblem of Severed Fate 4 das meistgetragene Set."
 }

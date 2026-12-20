@@ -1,0 +1,83 @@
+{
+ "waffen": [
+  {
+   "key": "BlackTassel",
+   "rang": 1,
+   "notiz": "Gibt eine HP%-Substat, die direkt die Schildstärke erhöht; der Passiv ist irrelevant, aber die rohe HP macht sie zur besten Gratis-Option für robustere Schilde"
+  },
+  {
+   "key": "FavoniusLance",
+   "rang": 2,
+   "notiz": "Erzeugt mit dem Passiv Teamenergie und hält so den Burst oben; die KT-Rate-Substat erleichtert den Proc, kostet aber etwas HP am Schild. Vor Black Tassel, wenn das Team Energie braucht"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ArchaicPetra",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Wenn der Träger ein Crystallize-Splitter auf sammelt, bekommt die ganze Partie einen Geo-SCH-Bonus – nützlich in Geo-/Duo-Teams, verlangt aber eine Geo-Quelle für die Kristalle; für reinen Schild-Support weniger ideal. Besser als Tenacity, wenn dem Team ATK-Skalierung fehlt oder Tenacity schon einen Träger hat; sperrig, weil Zhongli den Splitter selbst Aufsammeln muss"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Support-Set, das nach einer Nightsoul-Reaktion Pyro-, Hydro-, Cryo- oder Elektro-SCH buffert; bevorzugt gegenüber Archaic Petra bei mehreren Crystallize-kompatiblen Elementen oder Geo-Charakteren, die SCH% wollen"
+  },
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "−30 % Dendro-RES an Gegnern, die Skill oder Burst treffen – auch off-field; am besten in Dendro-Reaktions-Teams (Bloom/Burgeon/Hyperbloom/Spread), damit Verbündete Gilded Dreams oder Flower of Paradise Lost tragen können. Gegner nahe den Säulen halten für die Uptime"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Gibt dem Team nach einer Reaktion 120 Elementar-Meisterschaft – für stark reaktionsfokussierte Teams wie Ganyu Melt oder Hu-Tao-Vaporize, auf Kosten eines schwächeren Schilds; verlangt, dass sie eine Reaktion prozzen"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "2er gibt HP% für stärkere Schilde; 4er boostet Team-ATK um 20 %, wenn der Skill Gegner trifft – das Standard-Schild-Support-Set. Am besten für Schild-HP, aber inkonsistent gegen Bosse und braucht gute Platzierung des Constructs"
+  },
+  {
+   "key": "VourukashasGlow",
+   "teile": 2,
+   "rang": 6,
+   "notiz": "+20 % HP zur Schild-Skalierung, kombiniert mit Tenacity 2er – der 4er-Effekt ist für die Support-Rolle selten relevant, deshalb nur als HP-2er im Mischset"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "hp_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "hp"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  8
+ ],
+ "krit_wert": null,
+ "notiz": "Geo-Speer als Schild-Support: HP stapeln, HP-skalierende Speere wie Black Tassel und Tenacity of the Millelith 4 priorisieren, um den Schild zu maximieren. Im HP-Fokus-Build ist der Burst-Wurf wegen der Cast-Zeit meist ein DPS-Verlust – nur zur Gegnerkontrolle nutzen, nicht für Schaden. Mit Xingqiu-Rainklingen und/oder Beidos Schild stapelt sich Schadensminderung auf Zhonglis Schild, fast unzerstörbar. A1: Nimmt der Jade-Schild Schaden, gewinnt er 5 % Schildstärke pro Stapel, max. 5. Als Burst-Support trägt er Geo-SCH: 12 s Abklingzeit, 40 Energie, A4 skaliert den Burst mit 33 % Max HP.",
+ "hinweis": "Sands HP%, Goblet HP%, Circlet HP% (KT-Rate nur bei Favonius Lance für deren Passiv). Nebenwerte HP% > HP > Aufladerate. Burst-Support-Variante: ATK%-Sands machen mehr Schaden, HP%-Sands mehr Schild-HP; Noblesse 2 + Archaic 2 schlägt Emblem 4 bei niedrigem ER-Bedarf, Noblesse 4 gibt Team-Nutzen. In Dendro-Teams ist Deepwood 4 die beste Wahl."
+}

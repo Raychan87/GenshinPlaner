@@ -1,0 +1,111 @@
+{
+ "waffen": [
+  {
+   "key": "KeyOfKhajNisut",
+   "rang": 1,
+   "notiz": "HP aus dem Passiv skaliert die Schildstärke direkt; gibt dem Team nach dem Skill zusätzlich EK und damit Reaktions-Support"
+  },
+  {
+   "key": "TheDockhandsAssistant",
+   "rang": 2,
+   "notiz": "HP-Secondary erhöht den Schildwert, der Passiv gibt Träger und Team Extra-Energie – solide Nutzwahl"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 3,
+   "notiz": "Gibt KT-Rate und einen bemerkenswerten HP-Bonus, damit der Schild-Support Schaden beisteuert, ohne die Schild-Skalierung zu opfern; lohnt nur bei Investition in ihren Schaden"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 4,
+   "notiz": "Erzeugt Partikel bei KT, senkt den Team-Energiebedarf und hält den Burst für zuverlässige Schild-Erneuerung bereit; KT-Rate stapeln für sichere Procs"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 5,
+   "notiz": "Erhöht Team-ATK% und gibt Buffs bei Swirl oder ähnlichen Reaktionen – Wahl, wenn der Schild ohne zusätzliches HP auskommt"
+  },
+  {
+   "key": "SkyriderSword",
+   "rang": 6,
+   "notiz": "Budget-Option für den frühen Fortschritt; kein HP auf der Statline, aber Aufladerate für die Burst-Uptime, bis bessere Klingen auftauchen"
+  },
+  {
+   "key": "HarbingerOfDawn",
+   "rang": 7,
+   "notiz": "Schadens-Variante bei R5 und über 90 % HP; Off-field-Uptime meist unkritisch, kann aber bei Korrosion fallen"
+  },
+  {
+   "key": "WolfFang",
+   "rang": 8,
+   "notiz": "Bei R5 ähnlich wie Harbinger of Dawn R5 in der Schadens-Variante"
+  }
+ ],
+ "sets": [
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Best-in-slot: HP% für den Schild plus Team-weites ATK% und Schildstärke; auch oft das beste Set für Team-Schaden"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Neues Support-Set: erhöht Team-Pyro-/Hydro-SCH nach einer Elementar-Reaktion – gut für reaktionsorientierte Teams"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "4er erhöht Burst-SCH und Team-ATK% nach dem Burst – Wahl, wenn der Burst Eckstein der Schild-Pflege ist"
+  },
+  {
+   "key": "VourukashasGlow",
+   "teile": 2,
+   "rang": 4,
+   "notiz": "Gibt HP% und erhöht Skill-SCH – reine Schildstärke-Alternative mit weniger Team-Nutzen als Tenacity"
+  },
+  {
+   "key": "BlizzardStrayer",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Bestes Set für Eigenschaden, wenn Gegner cryo-affiziert oder frozen sind"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "hp_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "hp"
+  }
+ ],
+ "talente": [
+  10,
+  8,
+  6
+ ],
+ "krit_wert": null,
+ "notiz": "Cryo-Schild-Support: Priorität ist Schild-Dauerhaftigkeit statt Eigenschaden. In der Support-Rolle bleibt sie meist off-field; in der Support- und Schadens-Variante skaliert ihr Eigenschaden stark mit den Konstellationen, besonders C5 und C6, opfert aber etwas Schildstärke für Schaden.",
+ "hinweis": "Sands HP% oder Aufladerate, Goblet HP%, Circlet HP% oder KT-Rate. Nebenwerte Aufladerate > HP% > KT-Rate > HP. Für Schaden sind HP%/Cryo-SCH/KT-Rate oder KT-SCH ideal; zusätzliche HP%-Hauptwerte geben mehr Schildstärke bei nur geringem Schadenverlust, weil ein Teil ihres Schadens von HP skaliert. Tenacity 4 ist Best-in-slot für Schild und Team-Schaden. Favonius Sword will KT-Rate für zuverlässige Procs."
+}

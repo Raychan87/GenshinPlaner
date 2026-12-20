@@ -3,32 +3,37 @@
   {
    "key": "SacrificialSword",
    "rang": 1,
-   "notiz": ""
+   "notiz": "Setzt den Skill gelegentlich zurück, für mehr Heilungs-Instanzen und Extra-Energie; bei Proc auf das Verschwinden des Frost-Herolds warten, bevor neu gewirkt wird"
   },
   {
    "key": "FavoniusSword",
    "rang": 2,
-   "notiz": ""
+   "notiz": "Erzeugt Partikel bei KT-Rate-Procs, dadurch burstet das ganze Team schneller; dafür etwas KT-Rate mitbringen"
   },
   {
    "key": "PeakPatrolSong",
    "rang": 3,
-   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+   "notiz": "5★-Nutzwaffe: erhöht die Elementar-SCH naher Teammitglieder auf Basis der VER – der Heiler stärkt auch den Team-Offen; zwei Normal-Attacken lösen den Passiv aus"
   },
   {
    "key": "SkywardBlade",
    "rang": 4,
-   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+   "notiz": "Hohe Basis-ATK und Aufladerate plus Vakuumklingen für etwas Schaden – hält die Burst-Rotation für ATK-skalierende Heilung glatt"
   },
   {
    "key": "SapwoodBlade",
    "rang": 5,
-   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+   "notiz": "Schmiedbare Aufladerate-Klinge; das Blatt aus Dendro-Reaktionen gibt EK – gut für reaktionslastige Teams"
   },
   {
    "key": "FleuveCendreFerryman",
    "rang": 6,
-   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+   "notiz": "Starke Aufladerate für die Burst-Uptime; der Skill-KT-Bonus hilft, wenn Favonius getragen wird und zuverlässigere Partikel gebraucht werden"
+  },
+  {
+   "key": "AmenomaKageuchi",
+   "rang": 7,
+   "notiz": "Skill-Nutzung erstattet Energie und erhöht die Burst-Verfügbarkeit – macht wiederholte Heil-Rotationen konsistenter"
   }
  ],
  "sets": [
@@ -36,25 +41,43 @@
    "key": "TenacityOfTheMillelith",
    "teile": 4,
    "rang": 1,
-   "notiz": ""
-  },
-  {
-   "key": "OceanHuedClam",
-   "teile": 4,
-   "rang": 2,
-   "notiz": ""
+   "notiz": "2er HP für stärkere Heilung, 4er Team-ATK% bei Skill-Treffer – der Skill-Heiler wird zum Buffer; nur mit Opferschwert, um den ATK%-Buff oben zu halten"
   },
   {
    "key": "ScrollOfTheHeroOfCinderCity",
    "teile": 4,
+   "rang": 2,
+   "notiz": "Gibt dem Team nach Reaktionen massiven Elementar-SCH-Bonus – macht den reinen Heiler zum Reaktions-Verstärker; gut mit einem Natlan-Teammitglied"
+  },
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
    "rang": 3,
-   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+   "notiz": "2er Heilungsbonus, 4er Blasen-Schaden wandelt Überheilung in physischen DPS – setzt niedrige Burst-Uptime und Skill-Heilung voraus; mit aufgefangener Energie oder als On-Field-DPS stärker als Tenacity"
   },
   {
    "key": "SongOfDaysPast",
    "teile": 4,
    "rang": 4,
-   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+   "notiz": "2er Heilungsbonus, 4er wandelt Heilung in einen temporären Team-SCH-Buff – perfekt für proactive Heiler"
+  },
+  {
+   "key": "MaidenBeloved",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er Heilungsbonus als Basis für gemischte Sets"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er-Beilage +18 % ATK"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er-Beilage +20 % Aufladerate"
   }
  ],
  "hauptwerte": {
@@ -66,8 +89,8 @@
    "atk_"
   ],
   "circlet": [
-   "atk_",
-   "heal_"
+   "heal_",
+   "atk_"
   ]
  },
  "nebenwerte": [
@@ -80,6 +103,12 @@
   },
   {
    "stat": "atk"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "def_"
   }
  ],
  "talente": [
@@ -87,7 +116,7 @@
   8,
   8
  ],
- "hinweis": "Gratis/schmiedbar: Favonius-Schwert (laut Game8 JP sogar vor dem Opferschwert)",
+ "hinweis": "Sands ATK% oder Aufladerate, Goblet ATK%, Circlet Heilungsbonus oder ATK%. Nebenwerte ATK% > Aufladerate > ATK > KT-Rate > VER%. Qiqi heilt stark, kann sich vor C1 aber nicht selbst batteryen und bietet keine weitere Team-Nutzen. A4 trägt das Talisman über Normal-Attacken (30 s CD) und skaliert mit der Burst-Stufe. Aufladerate stapeln ist Pflicht, jede Rotation zu bursten ist nicht nötig. ATK%-Waffen erhöhen die Heilung, liegen aber unter den ER-Optionen.",
  "krit_wert": null,
- "notiz": "Abgleich 7.1/7.2: Nach der Quest „Offenbarung der Hexe“ verstärkt Qiqi Stellar-Swirl. Game8 und GameWith (JP und EN) empfehlen dafür 4er Zähigkeit der Millelithen mit ANG/ANG/ANG. Meeresmuschel nur noch Übergang."
+ "notiz": "Cryo-Heiler: Heilung skaliert mit ATK. Der Frost-Herold heilt den aktiven Charakter und feuert koordinierte Cryo-Treffer, was Supraleitung oben hält; das Talisman der bewahrenden Fülle heilt, wen auch immer den markierten Gegner schadet. Gegner in Reichweite des Herolds halten. Tenacity 4 nur mit Opferschwert, um den ATK%-Buff zu halten; Ocean-Hued Clam 4 setzt niedrige Burst-Uptime und Skill-Heilung voraus."
 }

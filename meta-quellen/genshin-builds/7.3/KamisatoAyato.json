@@ -3,32 +3,77 @@
   {
    "key": "HaranGeppakuFutsu",
    "rang": 1,
-   "notiz": "Signature-tier: Elementar-DMG-Bonus plus Wavespike-Stapel"
+   "notiz": "Signature-Niveau: Elementar-SCH-Bonus plus Wavespike-Stapel, die Skill-Würfe der Alliierten in +40 % Normal-Attacken-SCH wandeln – Teammitglieder brauchen Skill-Takt"
   },
   {
    "key": "PrimordialJadeCutter",
    "rang": 2,
-   "notiz": "Grosse CRIT Rate-Substat und HP-zu-ATK-Konvertierung"
+   "notiz": "Große KT-Rate-Substat flickt jedes Verhältnisproblem, HP-zu-ATK-Konvertierung gibt rund 200 ATK ohne Rotationskosten"
   },
   {
    "key": "MistsplitterReforged",
    "rang": 3,
-   "notiz": "Hoechste Basis-ATK mit CRIT DMG und Elementar-DMG-Bonus"
+   "notiz": "Höchste Basis-ATK mit KT-SCH und 12 % Elementar-SCH; die Emblem-Stacks bleiben über infundierte Normal-Attacken und Burst oben"
   },
   {
    "key": "LightOfFoliarIncision",
    "rang": 4,
-   "notiz": "DMG-Bonus-Stapel und EM-Skalierung"
+   "notiz": "Baut 4 SCH-Bonus-Stapel aus Normal-Attacken und skaliert mit EK – am stärksten in EK-getriebenen Electro-Charged- oder Hyperbloom-Schalen"
   },
   {
    "key": "SkywardBlade",
    "rang": 5,
-   "notiz": "Energy Recharge deckt Solo-Anforderung 160%+"
+   "notiz": "Aufladerate-Substat deckt den Solo-Bedarf von 160 %+, das Passiv gibt 4 % KT-Rate und Angriffstempo für schnellere Infusions-Fenster"
+  },
+  {
+   "key": "SplendorOfTranquilWaters",
+   "rang": 6,
+   "notiz": "HP-skalierende Klinge mit KT-SCH; nach dem Burst wird ein Teil max HP in bis 48 % Extra-Normal-Attacken-SCH gewandelt – erst sinnvoll, wenn die Energiefrage gelöst ist"
+  },
+  {
+   "key": "LightbearingMoonshard",
+   "rang": 7,
+   "notiz": "Hohe Basis-ATK mit KT-Werten und Passiv für on-field infundierte Angriffe – sauberes Upgrade über den meisten 4★-Klingen"
+  },
+  {
+   "key": "SummitShaper",
+   "rang": 8,
+   "notiz": "ATK%-Substat plus stapelnde ATK, die unter Schild doppelt wirkt: 40 % gesamt mit Schildträger wie Zhongli oder Layla"
+  },
+  {
+   "key": "FinaleOfTheDeep",
+   "rang": 9,
+   "notiz": "ATK%-Stange, deren Passiv wiederholte Skill-Treffer belohnt – brauchbarer Budget-Slot für eine On-Field-Rotation; bei zuverlässigem Bond-of-Life-Abbauen stärker"
   },
   {
    "key": "TheBlackSword",
-   "rang": 6,
-   "notiz": "CRIT Rate plus 20% Normal-Attack-DMG"
+   "rang": 10,
+   "notiz": "Günstige KT-Rate plus flache +20 % Normal-Attacken-SCH ohne Setup – zuverlässigster 4★ für angriffsbezogenen Schaden; bei R5 etwa gleichwertig zu Summit Shaper"
+  },
+  {
+   "key": "KagotsurubeIsshin",
+   "rang": 11,
+   "notiz": "Gratis aus der Kazuha-Story-Quest: ATK%-Substat, ATK-Stapel bei Skill-Nutzung und ein zusätzlicher AoE-Treffer"
+  },
+  {
+   "key": "LionsRoar",
+   "rang": 12,
+   "notiz": "ATK% plus 20 % SCH gegen pyro- oder elektro-affizierte Gegner – nur in Vaporize-Teams mit gehaltener Aura; in Electro-Charged etwa gleichwertig zu Summit Shaper"
+  },
+  {
+   "key": "HarbingerOfDawn",
+   "rang": 13,
+   "notiz": "3★ mit 14 % KT-Rate bei R5, solange HP über 90 % bleibt; mit Schildträger stärker als Finale of the Deep und nahe an Splendor of Tranquil Waters"
+  },
+  {
+   "key": "TheFlute",
+   "rang": 14,
+   "notiz": "ATK%-Substat und stapelnder Passiv mit AoE-Schaden bei jedem fünften Normal-Attacken-Treffer – reiner Füller"
+  },
+  {
+   "key": "SwordOfNarzissenkreuz",
+   "rang": 15,
+   "notiz": "Wandelt max HP in ATK und heilt bei Skill-Nutzung – mehr Standhaftigkeit und Schaden, wenn das Kit ohnehin von HP skaliert"
   }
  ],
  "sets": [
@@ -36,25 +81,49 @@
    "key": "HeartOfDepth",
    "teile": 4,
    "rang": 1,
-   "notiz": "30% Normal-Attack-DMG nach Skill – passt zur Infusions-Fenster"
+   "notiz": "+30 % Normal-Attacken-SCH nach dem Skill – deckt sich genau mit dem Infusions-Fenster; Standard-4er, wenn nichts anderes passt"
   },
   {
    "key": "GladiatorsFinale",
    "teile": 4,
    "rang": 2,
-   "notiz": "35% Normal-Attack-DMG ohne Bedingung"
+   "notiz": "+35 % Normal-Attacken-SCH für Klingen-Nutzer ohne Bedingung oder Rampe – die bedingungslose Wahl, wenn die Skill-Uptime unzuverlässig ist"
   },
   {
    "key": "NymphsDream",
    "teile": 4,
    "rang": 3,
-   "notiz": "Hydro-DMG plus ATK- und Hydro-DMG-Stapel"
+   "notiz": "2er Hydro-SCH plus 4er mit ATK- und Hydro-SCH-Stapeln bei wiederholten Treffern – höchstes Ziel, wenn drei Trigger-Instanzen laufen; ohne dritten Stack nur gleichwertig mit 2er Hydro + 2er ATK"
   },
   {
    "key": "MarechausseeHunter",
    "teile": 4,
    "rang": 4,
-   "notiz": "CRIT Rate pro HP-Aenderung, bis zu 36%"
+   "notiz": "12 % KT-Rate pro HP-Änderung bis 36 % – leicht mit Heiler oder Selbst-Abzug zu halten, erlaubt ein KT-SCH-Circlet; bestes Set in Burgeon-Teams oder mit Furina"
+  },
+  {
+   "key": "BlizzardStrayer",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Bis 40 % KT-Rate gegen frozen oder cryo-affizierte Ziele – nur in Freeze-Schalen mit gehaltener Aura; nicht eigens für ihn farmen"
+  },
+  {
+   "key": "ThunderingFury",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "Senkt Skill-CD und stärkt Electro-Charged und Hyperbloom – bestes Set in Electro-Charged-Teams, weil die Rotation kürzer wird; nicht eigens farmen"
+  },
+  {
+   "key": "EchoesOfAnOffering",
+   "teile": 4,
+   "rang": 7,
+   "notiz": "36 % Chance, 70 % der ATK auf Normal-Attacken-Schaden zu legen – nur bei stabil unter 100 Ping, sonst sinkt der Durchschnitt"
+  },
+  {
+   "key": "HeartOfDepth",
+   "teile": 2,
+   "rang": 8,
+   "notiz": "2er-Beilage +15 % Hydro-SCH, kombiniert mit einer ATK-2er, wenn ein voller 4er keine tauglichen Substats hat"
   }
  ],
  "hauptwerte": {
@@ -95,6 +164,6 @@
   9
  ],
  "krit_wert": 160,
- "notiz": "Ayato ist Hydro-On-Field-DPS. Skill und Burst applizieren Hydro kontextlich.",
- "hinweis": "Burst vor Skill casten fuer mehr Normal-Attack-DMG. Energy Recharge variiert je nach Team. Quelle: genshin-builds Seite steht noch auf v7.2 (geprueft 20.12.2026), Reihenfolge der Waffen und Sets stimmt mit der Seite ueberein."
+ "notiz": "Hydro-On-Field-DPS: erzeugt Druck über Skill und Burst. Burst vor dem Skill casten, um Normal-Attacken-SCH zu erhöhen. Die Anzahl der Schnitte während des Skills hängt von der Bildrate ab; die lange Wirkdauer rechtfertigt Snapshotten von Buffs möglicherweise nicht.",
+ "hinweis": "Sands ATK%, Goblet Hydro-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > ATK% > Aufladerate > HP% > EK. Der Aufladerate-Bedarf schwankt je nach Team; Skyward Blades Ranking setzt 135 % Aufladerate für einen Burst pro Rotation voraus. Summit Shaper ist gleichwertig zu The Black Sword, wenn Team-ATK-Buffs knapp sind. Echoes of an Offering 4 nur bei konstant unter 100 Ping. Nymph's Dream braucht Water-Illusion-Treffer für den dritten Stack."
 }

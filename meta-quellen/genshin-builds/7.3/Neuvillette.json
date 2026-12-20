@@ -1,0 +1,148 @@
+{
+ "waffen": [
+  {
+   "key": "TomeOfTheEternalFlow",
+   "rang": 1,
+   "notiz": "Best-in-slot für Verwüstungs-Angriffs-DPS: erhöht Verwüstungs-KT-SCH wirkt mit HP-Schwankungs-Mechaniken – belohnt eine Verwüstungs-Rotation"
+  },
+  {
+   "key": "SacrificialJade",
+   "rang": 2,
+   "notiz": "Gibt KT-Rate und HP-Bonus und liefert soliden anhaltenden DPS ohne Downtime – gut für lange On-Field-Fenster"
+  },
+  {
+   "key": "SurfsUp",
+   "rang": 3,
+   "notiz": "Bietet HP und Normal-/Verwüstungs-Boni; stark für On-Field-Hydro-Driver und glatter DPS bei niedriger Investition"
+  },
+  {
+   "key": "ReliquaryOfTruth",
+   "rang": 4,
+   "notiz": "Hohe Basis-ATK und KT-SCH machen sie zu einer zuverlässigen Stange, leicht um Burst-Nuke oder Dauer-Schaden herum gebaut"
+  },
+  {
+   "key": "JadefallsSplendor",
+   "rang": 5,
+   "notiz": "Erhöht HP und Aufladerate; hält den Burst oben und verstärkt HP-skalierende Skills, ohne Nutzwert zu opfern"
+  },
+  {
+   "key": "PrototypeAmber",
+   "rang": 6,
+   "notiz": "Heilt und erstattet nach dem Burst Energie – komfortabel für Solo-Sustain, verliert aber deutlich Schaden gegenüber anderen Optionen. Für ihn allein nicht ziehen oder veredeln"
+  },
+  {
+   "key": "CashflowSupervision",
+   "rang": 7,
+   "notiz": "Erhöht ATK und Normal-/Verwüstungs-SCH; bei ATK-Skalierung oder Hybrid-Builds eine solide Wahl"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 8,
+   "notiz": "Zufällige Buff-Fenster (ATK, Elementar-SCH, EK) können den Schaden hart spike lassen – stark für Speedruns, in Dauerkämpfen inkonsistent"
+  },
+  {
+   "key": "KagurasVerity",
+   "rang": 9,
+   "notiz": "Erhöht Skill-SCH und gibt KT-SCH – ideal, wenn die Rotation stark aus dem Skill besteht"
+  },
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 10,
+   "notiz": "Gibt mit der Zeit Elementar-SCH und belohnt lange On-Field-Präsenz – passt zu einem anhaltenden DPS-Stil"
+  },
+  {
+   "key": "AshGravenDrinkingHorn",
+   "rang": 11,
+   "notiz": "HP-basierte Buffs unter Bedingungen – Nischenoption, funktioniert aber, wenn der Effekt zuverlässig ausgelöst wird. Bei niedriger Aufladerate leicht besser als Prototype Amber, aber ohne Team-Heilung"
+  }
+ ],
+ "sets": [
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "2er verstärkt Normal-/Verwüstungs-Angriffe, 4er erhöht die KT-Rate bei HP-Änderung – die perfekte Passung zum HP-Abfluss-/Sustain-Loop"
+  },
+  {
+   "key": "HeartOfDepth",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2er gibt Hydro-SCH, 4er verstärkt Normal-/Verwüstungs-Angriffe nach dem Skill – klassische Basis ohne Gimmicks"
+  },
+  {
+   "key": "HeartOfDepth",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-Beilage +15 % Hydro-SCH"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-Beilage HP +20 %"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "Schnelle 2er-Kombination mit Hydro-SCH – als Überbrückung oder Hybrid mit HP-Sets"
+  },
+  {
+   "key": "RetracingBolide",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Mit Schild gibt der 4er 40 % auf Normal-/Verwüstungs-Angriffe – situationsabhängig, aber stark in schildzentrierten Teams"
+  },
+  {
+   "key": "WanderersTroupe",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Verstärkt EK und Verwüstungs-SCH – gut für reaktionsfokussierte Builds mit Vaporize oder anderen transformierenden Reaktionen"
+  },
+  {
+   "key": "NymphsDream",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "Normal-/Verwüstungs-Angriffe stapeln Hydro-SCH und ATK – großartig für On-Field-Hydro-Driver, die häufig angreifen"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_"
+  ],
+  "goblet": [
+   "hydro_dmg_",
+   "hp_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_",
+   "hp_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "hp"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  8
+ ],
+ "krit_wert": 200,
+ "notiz": "Hydro-DPS, der Schaden über Verwüstungs-Angriffe macht. A1 gibt bei Vaporize, Frozen, Electro-Charged, Lunar-Charged, Bloom, Lunar-Bloom, Hydro-Swirl, Hydro-Crystallize oder Lunar-Crystallize einen Stack Past Draconic Glories (max. 3, je Reaktionsart getrennt), der Equitable Judgment um 110/125/160 % verstärkt. A4 gibt pro 1 % aktuelle HP über 30 % max HP 0,6 % Hydro-SCH, maximal 30 %.",
+ "hinweis": "Sands HP%, Goblet Hydro-SCH oder HP%, Circlet KT-Rate/KT-SCH oder HP%. Nebenwerte Aufladerate > KT-Rate > KT-SCH > HP% > HP. Waffen wie Prototype Amber sind bei anderen besser – nicht nur für ihn ziehen oder veredeln. Ash-Graven Drinking Horn schlägt bei niedriger Aufladerate leicht Prototype Amber, hat aber keine Team-Heilung."
+}

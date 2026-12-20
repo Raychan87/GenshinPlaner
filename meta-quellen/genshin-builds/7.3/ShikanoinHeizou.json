@@ -1,0 +1,154 @@
+{
+ "waffen": [
+  {
+   "key": "KagurasVerity",
+   "rang": 1,
+   "notiz": "Hoher KT-SCH und eine Skill-Wurf-SCH-Rampe machen sie zum Standard für skill-lastige Rotationen – jeder Skill-Wurf stapelt zusätzliches SCH%"
+  },
+  {
+   "key": "SkywardAtlas",
+   "rang": 2,
+   "notiz": "Gibt hohe Basis-ATK und ATK%, dazu einen periodischen Klingenangriff, der mit ATK skaliert – ausgewogene Wahl für reinen Anemo-Schaden"
+  },
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 3,
+   "notiz": "Gibt KT-Rate und einen stapelnden Anemo-SCH-Bonus, der lange Feldzeit belohnt; das Bewegungstempo hilft bei der Positionierung. Schlägt mit Bennett Skyward Atlas"
+  },
+  {
+   "key": "CashflowSupervision",
+   "rang": 4,
+   "notiz": "Stärkt ATK und Normal-/Verwüstungs-SCH über eine Bond-of-Life-Mechanik – stark, sobald der Passiv aktiv ist, braucht aber Heil-Support"
+  },
+  {
+   "key": "TomeOfTheEternalFlow",
+   "rang": 5,
+   "notiz": "Erhöht KT-Rate und Normal-/Verwüstungs-SCH bei HP-Änderung – stark für anhaltenden On-Field-Schaden an der Seite eines Heilers"
+  },
+  {
+   "key": "TulaytullahsRemembrance",
+   "rang": 6,
+   "notiz": "Hoher KT-SCH plus Normal-Attacken-Tempo und -SCH% – großartig für einen Driver-Build, der zwischen Skill-Würgen Normal-Attacken spammt"
+  },
+  {
+   "key": "SolarPearl",
+   "rang": 7,
+   "notiz": "Battle-Pass-Option, die Skill-, Burst- und Normal-Attacken-SCH nach Treffern stärkt – solider Allrounder mit KT-Rate-Mainstat"
+  },
+  {
+   "key": "MemoryOfDust",
+   "rang": 8,
+   "notiz": "Gibt ATK% und einen stapelnden ATK-Buff bei Treffern, solange ein Schild schützt – braucht einen Schildträger, kann aber große Zahlen liefern"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 9,
+   "notiz": "Gibt beim Wechseln einen zufälligen ATK%, Anemo-SCH% oder EK-Buff – ausgezeichnet für kurze Burst-Fenster, unzuverlässiger für Dauerkämpfe. Höchster KT-Einzeltreffer, aber die Abklingzeit drückt die Konsistenz; der EK-Buff ist für Anemo-DPS nutzlos"
+  },
+  {
+   "key": "MappaMare",
+   "rang": 10,
+   "notiz": "Veredelungen geben EK und stärken Elementar-SCH nach einer Reaktion – gut für Swirl-lastige Teams"
+  },
+  {
+   "key": "FlowingPurity",
+   "rang": 11,
+   "notiz": "Erhöht ATK% und Elementar-SCH auf Basis von HP-Schwankungen – schmiedbare Option, die einen reaktiven Spielstil belohnt"
+  },
+  {
+   "key": "FavoniusCodex",
+   "rang": 12,
+   "notiz": "Erzeugt bei KT Elementar-Partikel und hilft der Burst-Uptime – am besten für Support- oder Hybrid-Rolle, nicht für reinen Schaden; senkt den Energiebedarf des Teams und ihren eigenen"
+  },
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 13,
+   "notiz": "Nach einem anderen Charakter wechseln gibt bis 48 % ATK – tragfähig für eine Quickswap-Burst-Rotation, nicht für lange Feldzeit; opfert seinen eigenen Schaden"
+  },
+  {
+   "key": "HakushinRing",
+   "rang": 14,
+   "notiz": "Nach einer elektrobezogenen Reaktion stärkt sie Anemo-SCH und stellt Energie wieder her – spitz, aber nützlich in Electro-Charged- oder Overload-Teams; skaliert mit Veredelungen"
+  },
+  {
+   "key": "PrototypeAmber",
+   "rang": 15,
+   "notiz": "Stellt beim Burst Energie wieder her und heilt – verbessert die Überlebensfähigkeit, brauchbare defensive Wahl, wenn die Aufladerate der Engpass ist"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "2er gibt 15 % Anemo-SCH, 4er senkt den Elementar-RES der Gegner durch Swirl – unverzichtbar für reaktionsfokussierte DPS-Builds, außer ein Teammitglied trägt ihn schon"
+  },
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2er stärkt Skill-SCH um 20 %, 4er erhöht Skill-SCH zusätzlich off-field – gut gepaart, wenn der Skill die Haupt-Schadensquelle ist"
+  },
+  {
+   "key": "GoldenTroupe",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-Beilage +15 % Anemo-SCH"
+  },
+  {
+   "key": "DesertPavilionChronicle",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "2er gibt 15 % Anemo-SCH, 4er stärkt Normal- und Verwüstungs-SCH nach einer Reaktion – gut für eine Verwüstungs-Angriffs-Kombination"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "Generischer 2er-Bonus mit 15 % Anemo-SCH – einfacher Vorteil ohne Bedingung, skaliert alle Anemo-Treffer"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "Reaktions-DPS: nur, wenn schon ein Viridescent-Venerer-4er-Träger im Team ist"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "anemo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  10,
+  8,
+  8
+ ],
+ "krit_wert": 180,
+ "notiz": "Anemo-Katalysator als On-Field-DPS: A1 gibt bei Swirl oder Stellar Swirl on-field einen Declension-Stack für Heartstopper Strike (alle 0,1 s), A4 erhöht nach dessen Treffer die EK aller anderen Teammitglieder um 80 für 10 s. C6 gibt pro Stack 4 % KT-Rate und bei Conviction 32 % KT-SCH. Als Anemo-DPS etwa gleichwertig zum EK-Build, außer bei Electro-Charged; sehr niedrige Aufladerate, bei C4 100 % ER. Der EK-Build profitiert weniger als andere Anemo, braucht aber trotzdem Talent-Level und ATK-/KT-Investment.",
+ "hinweis": "Sands ATK%, Goblet Anemo-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > ATK% > Aufladerate > EK. Lost Prayer to the Sacred Winds schlägt mit Bennett Skyward Atlas. The Widsith gibt den höchsten KT-Einzeltreffer, aber die Abklingzeit drückt die Konsistenz. Viridescent Venerer 4 außer ein Teammitglied trägt es schon. Hakushin Ring bufft in Electro-Charged Anemo-, Hydro- und Elektro-SCH; dann Anemo-SCH-Artefakte nutzen."
+}

@@ -1,0 +1,160 @@
+{
+ "waffen": [
+  {
+   "key": "HuntersPath",
+   "rang": 1,
+   "notiz": "Top-Wahl: KT-SCH-Substat plus EK-skalierter Verwüstungs-Angriffs-Bonus nach dem ersten Treffer – passt zu einer CA-lastigen Rotation"
+  },
+  {
+   "key": "AstralVulturesCrimsonPlumage",
+   "rang": 2,
+   "notiz": "KT-Rate-Substat; Reaktions-Trigger stapeln ATK und Verwüstungs-SCH, also auf Höhepunkt in Quicken-/Spread-Teams"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 3,
+   "notiz": "KT-SCH-Stange mit flachem 20 % SCH-Bonus, solange Gegner nahe sind – zuverlässig in jedem Swap-Fenster"
+  },
+  {
+   "key": "PolarStar",
+   "rang": 4,
+   "notiz": "KT-Rate plus stapelnde ATK und SCH aus Skill-, Burst- und Verwüstungs-Treffern – alle drei erscheinen jede Rotation"
+  },
+  {
+   "key": "TheFirstGreatMagic",
+   "rang": 5,
+   "notiz": "KT-SCH-Substat mit ATK, die von Teammitgliedern gleichen Elements skaliert – am einfachsten auf Maximum in Mono-Dendro- oder Duo-Aufstellungen; nimmt zwei Gimmick-Stacks an"
+  },
+  {
+   "key": "SkywardHarp",
+   "rang": 6,
+   "notiz": "Einfach einsetzbar: KT-Rate, 20 % KT-SCH und ein kleiner AoE-Proc, der beim Räumen groupter Adds hilft"
+  },
+  {
+   "key": "ThunderingPulse",
+   "rang": 7,
+   "notiz": "KT-SCH und 20 % ATK, aber die Normal-Attacken-Klausel bleibt ungenutzt – gewinnt allein über die rohen Stats"
+  },
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 8,
+   "notiz": "Aufladerate und Elementar-Meisterschaft; der Burst-getriggerte Team-EK- und ATK-Buff macht sie zur support-lastigen Swap-Option. Wenn die Aufladerate nicht gebraucht wird, liegt sie beim Eigenschaden hinter Scion of the Blazing Sun"
+  },
+  {
+   "key": "AmosBow",
+   "rang": 9,
+   "notiz": "ATK-Substat und Verwüstungs-SCH, die mit der Pfeilflugzeit wachsen – am besten bei Schüssen aus maximaler Distanz"
+  },
+  {
+   "key": "FadingTwilight",
+   "rang": 10,
+   "notiz": "Aufladerate plus ansteigender SCH-Bonus, der zum Burst-jede-Rotation-Takt passt. Wenn die Aufladerate nicht gebraucht wird, Schaden etwa auf Prototype-Crescent-Niveau"
+  },
+  {
+   "key": "ScionOfTheBlazingSun",
+   "rang": 11,
+   "notiz": "KT-Rate; ein Verwüstungs-Angriff markiert das Ziel und gibt einen erheblichen SCH-Bonus – belohnt einen CA-first-Opener. Bei R5 leicht hinter Thundering Pulse"
+  },
+  {
+   "key": "TheViridescentHunt",
+   "rang": 12,
+   "notiz": "KT-Rate und ein Zyklon, der Müll für AoE-Verwüstungs-Angriffe sammelt – niedrigerer Basisschaden, höherer Komfort"
+  },
+  {
+   "key": "Slingshot",
+   "rang": 13,
+   "notiz": "3★-Budget: KT-Rate und 60 % SCH auf schnellen Verwüstungs-Angriffen in Nahdistanz – für ihre Seltenheit stark, fällt auf Distanz aber hart ab"
+  },
+  {
+   "key": "RangeGauge",
+   "rang": 14,
+   "notiz": "ATK-Stange mit kleinem heilungsabhängigem Passiv – Füller, bis ein KT- oder EK-Bogen dazukommt. Stark mit drei Passiv-Stacks; R5 plus 3 Stacks etwa auf Thundering Pulse-Niveau"
+  },
+  {
+   "key": "WindblumeOde",
+   "rang": 15,
+   "notiz": "Elementar-Meisterschafts-Substat; der Skill-Wurf gibt 32 % ATK, was eine Skill-first-Rotation fast permanent hält"
+  },
+  {
+   "key": "SongOfStillness",
+   "rang": 16,
+   "notiz": "ATK-Substat mit 16 % SCH-Bonus, der einen Heiler zum Auslösen braucht – sonst nur Stange. Nimmt aktiven Passiv an; R5 etwa auf Range-Gauge-Niveau"
+  },
+  {
+   "key": "PrototypeCrescent",
+   "rang": 17,
+   "notiz": "Schmiedbare ATK-Option; Schwachstellen-Verwüstungs-Angriffe geben 36 % ATK und Bewegungstempo – auf großen Zielen leicht zu halten. Bei R5 stärker als Slingshot, hängt aber von Gegner-Schwachstellen ab"
+  }
+ ],
+ "sets": [
+  {
+   "key": "WanderersTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "2er gibt 80 Elementar-Meisterschaft; 4er gibt für Bogen-Nutzer 35 % Verwüstungs-SCH und skaliert die Haupt-Schadensquelle direkt"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2er Elementar-Meisterschaft; 4er gibt bis 150 EK und 28 % ATK aus den Team-Elementen – am besten in gemischten Quicken-Teams und knapp vor Wanderer's Troupe, wenn der Burst zu jedem Skill genutzt wird"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "20 % Aufladerate plus Burst-SCH aus der Aufladerate skaliert – nehmen, wenn die Rotation auf Burst-Uptime setzt"
+  },
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Skill- und Burst-Treffer reden 30 % Dendro-RES hinunter; laufen, wenn niemand sonst es tut – bei weitem das beste Set, da es jeden Spread-Tick hebt"
+  },
+  {
+   "key": "DeepwoodMemories",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er-Beilage mit RES-Shred-Anteil, wenn nur halbe Teile verfügbar sind"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "dendro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  8
+ ],
+ "krit_wert": 180,
+ "notiz": "Dendro-Bogen als Quickswap-DPS. Rotation: Skill → drei Clusterbloom-Pfeile → Burst → auswechseln. Kombo-Varianten: 1) Skill→CA→Burst→CA×2 am schwersten, der Burst bekommt A1 und Skill-Partikel fließen zum nächsten Burst; 2) Skill→CA×3→Burst, der Burst bekommt A1, kein Funneling; 3) Skill→Burst→CA×3 am einfachsten und schwächsten, prefunnelt, Burst ohne A1, am besten bei C4 und EK. A1 gibt nach einem Kranz-Pfeil +50 EK für 4 s; A4 erhöht Verwüstungs-Angriffs- und Burst-SCH um 0,06 % pro EK-Punkt, maximal 60 %.",
+ "hinweis": "Sands ATK%, EK oder Aufladerate, Goblet Dendro-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > EK > ATK% > Aufladerate. Burst zu jedem Skill zu werfen ist ein großer DPS-Gewinn, wenn die Anforderung erreichbar ist – der Bedarf schwankt stark. Waffen-Rankings setzen aktive Passivs voraus; Gilded Dreams knapp vor Wanderer's Troupe bei Burst-zu-jedem-Skill, Deepwood Memories 4 bei weitem das beste Set ohne Team-Träger."
+}

@@ -1,0 +1,153 @@
+{
+ "waffen": [
+  {
+   "key": "KagurasVerity",
+   "rang": 1,
+   "notiz": "KT-SCH plus 12 % Skill-SCH pro Stack; Skill abklingfrei wirken hält 3 Stacks, die in 12 % Elementar-SCH übergehen"
+  },
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 2,
+   "notiz": "33 % KT-Rate und 8 % Elementar-SCH alle 4 s bis 32 % – die Rampe belohnt volle Rotationen on-field"
+  },
+  {
+   "key": "SurfsUp",
+   "rang": 3,
+   "notiz": "Enormer KT-SCH-Substat und Normal-/Verwüstungs-SCH-Bonus, zahlt am meisten, wenn sie die ganze Rotation on-field bleibt"
+  },
+  {
+   "key": "TomeOfTheEternalFlow",
+   "rang": 4,
+   "notiz": "HP% und HP-skalierte Verwüstungs-Buffs – nur sinnvoll, wenn ihre Multiplikatoren von HP abhängen"
+  },
+  {
+   "key": "CashflowSupervision",
+   "rang": 5,
+   "notiz": "KT-Rate plus ATK, Verwüstungs-SCH und ANG-Tempo bei HP-Änderung; HP-senkender oder heilender Teammitglied nötig für 3 Stacks"
+  },
+  {
+   "key": "SkywardAtlas",
+   "rang": 6,
+   "notiz": "33 % ATK und +12 % Elementar-SCH als saubere Stange; die Wolke gibt Chip-Schaden und leichte Gruppierung"
+  },
+  {
+   "key": "MemoryOfDust",
+   "rang": 7,
+   "notiz": "ATK% und Schildstärke plus ATK-Buff, der unter Schild doppelt wirkt – natürliche Wahl im Mono-Geo mit Schildträger"
+  },
+  {
+   "key": "TulaytullahsRemembrance",
+   "rang": 8,
+   "notiz": "KT-SCH, 10 % ANG-Tempo und bis 40 % Normal-Attacken-SCH nach Skill – gut, wenn der Schaden aus Normal-Attacken kommt"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 9,
+   "notiz": "KT-SCH-Stange mit zufälligem 10s-Buff nach Skill: 48 % Elementar-SCH ideal, ATK okay, EK ein Totwurf"
+  },
+  {
+   "key": "SolarPearl",
+   "rang": 10,
+   "notiz": "Schmiedbar: Normal-Attacken geben +20 % Skill-/Burst-SCH, Verwüstungs-Treffer ATK – Angriffsarten abwechseln"
+  },
+  {
+   "key": "CranesEchoingCall",
+   "rang": 11,
+   "notiz": "ATK-Option, wenn die 5★-KT-Katalysatoren belegt sind; ohne Veredelungsinvestment respektabel"
+  },
+  {
+   "key": "FlowingPurity",
+   "rang": 12,
+   "notiz": "Gratis schmiedbar mit ATK% und Elementar-SCH nach Skill – passt zum Skill-into-Burst-Opener"
+  },
+  {
+   "key": "DodocoTales",
+   "rang": 13,
+   "notiz": "Normal-Attacken buffen Verwüstungs-SCH und umgekehrt – gut für verwüstungslastige Rotationen"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NighttimeWhispersInTheEchoingWoods",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "2er ATK plus 20 % Geo-SCH nach Skill, unter Schild 50 % – die Obergrenze für einen geschilderten Geo-DPS"
+  },
+  {
+   "key": "ArchaicPetra",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2er gibt 15 % Geo-SCH, 4er 35 % des Shards-Elements beim Kristallisation-Einsammeln – am einfachsten in Kristallisations-Geo-Teams zu halten"
+  },
+  {
+   "key": "HuskOfOpulentDreams",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "2er +30 % VER mit stapelndem +6 % VER und +6 % Geo-SCH; nur wenn ihr Schaden von VER skaliert, Stacks begünstigen Quickswap"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Bis 75 % Burst-SCH aus Aufladerate – wenn der Burst einen großen Teil ihres Schadens trägt und die 6s-Partikel-Kühlzeit sie hungern lässt"
+  },
+  {
+   "key": "ArchaicPetra",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er-Beilage: +15 % Geo-SCH"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er-Beilage: +18 % ATK"
+  },
+  {
+   "key": "Thundersoother",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "35 % SCH gegen elektro-affizierte Gegner – nur mit dauerhaft halrender Elektro-Aura"
+  },
+  {
+   "key": "Lavawalker",
+   "teile": 4,
+   "rang": 7,
+   "notiz": "35 % SCH gegen pyro-affizierte Gegner – nur wenn ein Pyro-Applier die Aura über das ganze Schadensfenster hält"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "geo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  9,
+  6,
+  10
+ ],
+ "krit_wert": 180,
+ "notiz": "Geo-Katalysator-DPS: Der Skill hat einen 6s-internen Abklingzeitraum für die Partikelgenerierung – wenn Partikel gebraucht werden, 6 s warten, bevor der Skill erneut gewirkt wird, um die Burst-Uptime zu halten. Auf eine bestehende Geo-Struktur gewirkt, zerbricht sie den Bildschirm, sie kann eine Struktur also gezielt abbauen.",
+ "hinweis": "Sands ATK%, Goblet Geo-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > ATK% > Aufladerate. Ranking setzt Bennett-Buffs und 40 % Geo-SCH-Bonus voraus. Memory of Dust ist ohne Schildträger oder konstante Kristallisation etwas schwächer; The Widsith und Solar Pearl schlagen Skyward Atlas bei R5; Nighttime Whispers 4 setzt einen zuverlässigen Kristallisations-Schild voraus."
+}

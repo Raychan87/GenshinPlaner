@@ -1,0 +1,107 @@
+{
+ "waffen": [
+  {
+   "key": "KeyOfKhajNisut",
+   "rang": 1,
+   "notiz": "HP%-Substat und Passiv gibt dem Team nach einem Skill-Treffer EK – erhöht sowohl Schildstärke als auch Reaktionsschaden"
+  },
+  {
+   "key": "SapwoodBlade",
+   "rang": 2,
+   "notiz": "Gibt Aufladerate und EK; das erzeugte Blatt gibt dem aktiven Charakter ATK – schwächerer Schild, aber der Buff gewinnt insgesamt"
+  },
+  {
+   "key": "TheDockhandsAssistant",
+   "rang": 3,
+   "notiz": "HP%-Substat plus Energieerzeugung bei Skill-Treffern – der Schild wird dicker, während der Burst bereit bleibt"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 4,
+   "notiz": "Erzeugt zusätzliche weiße Partikel für das Team und löst Energieprobleme, solange sie einige KT-Treffer landen kann; KT-Rate-Substats oder -Circlet dafür"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 5,
+   "notiz": "Bufft bei Reaktionen Team-ATK und Normal-/Verwüstungs-/Sturz-SCH – macht die defensive Rolle zum Schaden-Enabler; nur für Teams, die den Buff schätzen"
+  },
+  {
+   "key": "SacrificialSword",
+   "rang": 6,
+   "notiz": "Gibt einen zweiten Skill-Wurf, erneuert den Schild häufiger und erzeugt zusätzliche Partikel"
+  }
+ ],
+ "sets": [
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Gibt dem ganzen Team nach einer Reaktion 120 EK – Top-Wahl in Aggravate-Teams, dafür etwas schwächerer Schild"
+  },
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Skill-Treffer reden Dendro-RES um 30 % – beste Wahl in Dendro-Teams, lässt aber einen schildorientierten Stat-Build zu"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Burst erhöht Team-ATK um 20 % – einfache, universelle Support-Option für jede Teamzusammensetzung"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "2er HP +20 % erhöht die Schild-Absorption direkt, 4er buffert Team-ATK bei Skill-Treffer – On-Field-Option"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er-Beilage HP +20 % für mehr Schild-Absorption"
+  },
+  {
+   "key": "VourukashasGlow",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er-Beilage HP +20 % und Skill-SCH – reine Schildstärke-Alternative mit weniger Team-Nutzen als Tenacity"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "hp_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "hp"
+  }
+ ],
+ "talente": [
+  10,
+  8,
+  6
+ ],
+ "krit_wert": null,
+ "notiz": "Schild-Support: Der Skill schirmt das Team. Sie kann die meisten Rotationen off-field bleiben oder on-field bleiben, um zu treiben und Dendro aufzutragen. C6 gibt Skill oder Burst 12 % aller Elementar-SCH für nahe Alliierte.",
+ "hinweis": "Sands HP% oder Aufladerate, Goblet HP%, Circlet HP% oder KT-Rate. Nebenwerte Aufladerate > HP% > KT-Rate > HP. KT-Rate-Circlet oder -Substats nur bei Favonius Sword. Instructor 4 gibt einen schwächeren Schild, ist aber Top-Wahl in Aggravate-Teams. Deepwood Memories 4, wenn Dendro-Schaden zählt und niemand sonst es trägt. Tenacity 4 als On-Field-Option."
+}

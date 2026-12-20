@@ -1,0 +1,87 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusLance",
+   "rang": 1,
+   "notiz": "Hohe ER-Substat und Partikel bei KT-Treffern als zuverlässige Teamenergie-Quelle – hält den Burst abklingzeitfrei ohne heavy KT-Investment; KT-Rate bauen, damit der Passiv zuverlässig zündet"
+  },
+  {
+   "key": "EngulfingLightning",
+   "rang": 2,
+   "notiz": "Wandelt Aufladerate in ATK – ER für die Burst-Uptime zu stapeln stärkt also auch den Eigenschaden und hält die Team-Energieökonomie stark"
+  },
+  {
+   "key": "TheCatch",
+   "rang": 3,
+   "notiz": "ER-Sekundärwert plus 32 % Burst-SCH und 12 % Burst-KT-Rate – verstärkt den Burst-SCH direkt und hält die Uptime; starke F2P-Option"
+  },
+  {
+   "key": "PrototypeStarglitter",
+   "rang": 4,
+   "notiz": "Gibt ER, um den Burst-Zyklus zu verlängern, auch wenn der Passiv schwächer ist – nutzbarer Rückfall, wenn keine anderen ER-Speere verfügbar sind"
+  },
+  {
+   "key": "KitainCrossSpear",
+   "rang": 5,
+   "notiz": "Stellt nach dem Skill Energie zurück und gibt ER als Sekundärwert – stützt den Burst-Rhythmus und den Energiefluss der Partie. Der EK-Hauptwert ist nutzlos, aber der Passiv senkt den ER-Bedarf stark, besonders bei hoher Veredelung"
+  }
+ ],
+ "sets": [
+  {
+   "key": "HuskOfOpulentDreams",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Wenn ihre Support-Fähigkeiten von DEF skalieren, stärkt der 2er mit 30 % DEF direkt ihre Buff-Leistung; der 4er verstärkt zusätzlich den persönlichen Geo-SCH beim Sub-DPS-Einsatz, ist für reinen Support aber situationsabhängig"
+  },
+  {
+   "key": "HuskOfOpulentDreams",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "2er-Beilage mit Emblem of Severed Fate 2er – DEF-Buff halten, gleichzeitig ER für den Burst mitnehmen"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "2er gibt 20 % Burst-SCH, 4er der ganzen Partie +20 % ATK für 12 s nach dem Burst – das quintessentielle Team-Support-Set"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Löst nach ihrer Beteiligung an einer Reaktion einen teamweiten Elementar-SCH-Bonus aus – synergisiert mit ihrer Rolle als Reaction-Enabler; 2er stärkt zusätzlich ihren eigenen Elementar-SCH"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "def_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "def_"
+  ],
+  "circlet": [
+   "def_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "def_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  1,
+  8,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Geo-Speer als Support für Normal-Attacken-fokussierte Charaktere; macht Off-field-Schaden über den Burst. Der Burst gibt nahestehenden Party-Mitgliedern 30 Stacks eines flachen SCH-Bonus für Normal-Attacken, skaliert mit ihrer aktuellen DEF. Externe DEF-Buffs (z. B. Gorou) helfen kaum – sie betreffen nur den aktiven Charakter, nicht Off-field-Yun Jin. A4: der Bonus wächst zusätzlich um 2,5/5/7,5/11,5 % ihrer DEF je nach 1–4 Elementar-Typen im Team. C6: +12 % Normal-Attacken-Tempo unter Flying Cloud Flag Formation.",
+ "hinweis": "Sands DEF% oder Aufladerate, Goblet DEF%, Circlet DEF% oder KT-Rate. Nebenwerte DEF% > Aufladerate > DEF > KT-Rate. KT-Rate zählt nur, wenn Favonius Lance getragen wird, damit dessen Passiv proczt. Kitain Cross Spear: Burst vor dem Skill wirken, da der Passiv zunächst 3 Energie zieht; darf auf Level 1 bleiben und behält das volle Passiv. The Catch und Engulfing Lightning stärken neben der Uptime auch den Burst-SCH."
+}

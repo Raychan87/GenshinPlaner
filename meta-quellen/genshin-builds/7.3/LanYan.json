@@ -1,0 +1,82 @@
+{
+ "waffen": [
+  {
+   "key": "AngelosHeptades",
+   "rang": 1,
+   "notiz": "Top-Statline für einen Support-Slot; der skill-getriggerte Passiv läuft zum Schild-Wurf – Schutz und Team-Buff kommen mit demselben Knopfdruck"
+  },
+  {
+   "key": "StarcallersWatch",
+   "rang": 2,
+   "notiz": "Höhere rohe Stats als jede 4★-Option, aber erst sinnvoll, wenn der Rest des Teams die Aufladerate für einen zuverlässigen Burst-Zyklus schon finanziert"
+  },
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 3,
+   "notiz": "Billigster Team-Buff überhaupt: direkt nach dem Skill auswechseln, um dem nächsten Charakter 10 s lang 48 % ATK zu geben; auf R5 veredeln und mit Viridescent Venerer shreden kombinieren"
+  },
+  {
+   "key": "FavoniusCodex",
+   "rang": 4,
+   "notiz": "KT-Rate-Treffer erzeugen Partikel, die den Burst für die ganze Partei finanzieren – löst Energie bei Teams mit niedrigen Aufladerate-Carries"
+  },
+  {
+   "key": "CranesEchoingCall",
+   "rang": 5,
+   "notiz": "ATK-lastige Statline mit Sturz-SCH-Bonus – verdient den Slot nur, wenn ein Sturz-Carry das Schild und die Buffs bekommt"
+  },
+  {
+   "key": "HakushinRing",
+   "rang": 6,
+   "notiz": "Ideal, wenn der Schild Elektro aufnimmt: der Passiv gibt dem Team nach einer Elektro-Reaktion 6 s lang 20 % Elektro-SCH"
+  },
+  {
+   "key": "PrototypeAmber",
+   "rang": 7,
+   "notiz": "Schmiedbare Standhaftigkeitsoption – heilt die Partei und erstattet 18 Energie beim Burst, lässt die Schildrolle als Budget-Heilerin dienen"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Redet nach Swirl 10 s lang 40 % Elementar-RES, 2er gibt 15 % Anemo-SCH; der Schild-Wurf löst Swirl aus, also überlappen Shred und Absorption – EK und Aufladerate stapeln"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "atk_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  10,
+  8,
+  6
+ ],
+ "krit_wert": null,
+ "notiz": "Schild- und Buff-Support: schirmt das Team und sammelt Gegner mit Anemo. Ihr Schild kann Elementar-Absorption durchlaufen – Pyro, Hydro, Elektro oder Cryo; absorbiert der Schild diesen Schaden mit 250 % Effizienz. Absorption ausgelöst nur, wenn sie beim Skill-Wurf einen Gegner berührt. Als Driver treibt sie EK-skalierten Schaden und opfert Schildstärke.",
+ "hinweis": "Sands ATK% oder Aufladerate, Goblet ATK%, Circlet ATK% oder KT-Rate. Nebenwerte Aufladerate > ATK% > EK > KT-Rate. Hakushin Ring sticht in Elektro-Teams hervor. Thrilling Tales of Dragon Slayers ist der günstigste Team-Buff und mit Viridescent Venerer gut kombinierbar. Starcaller's Watch erst, wenn der Rest des Teams die Aufladerate schon deckt."
+}

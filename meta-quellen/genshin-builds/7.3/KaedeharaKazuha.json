@@ -3,37 +3,47 @@
   {
    "key": "FreedomSworn",
    "rang": 1,
-   "notiz": "EM-Substat plus Team-ATK- und Normal/Skill/Burst-Buff nach 2 Reaktionen"
+   "notiz": "EK-Substat plus Team-Buff von 20 % ATK und 16 % Normal/Skill/Burst nach zwei Reaktionen – Swirl stapelt sofort, das ganze Team gewinnt Schaden"
   },
   {
    "key": "FavoniusSword",
    "rang": 2,
-   "notiz": "Partikel-Generierung bei CRIT macht Burst loopable"
+   "notiz": "Partikel bei KT machen den Burst even bei niedriger Aufladerate loopbar und befreien das Team von einer eigenen Battery"
   },
   {
    "key": "XiphosMoonlight",
    "rang": 3,
-   "notiz": "Hoechste EM-Stat, konvertiert in Energy Recharge"
+   "notiz": "Höchste EK-Stange hier, wandelt einen Teil in Aufladerate für Träger und Team – bei R1 meist schlechter als Favonius, bei hoher Veredelung konkurrenzfähig zu Freedom-Sworn"
   },
   {
    "key": "SacrificialSword",
    "rang": 4,
-   "notiz": "Skill-Reset fuer zweite Plunge und Partikel"
+   "notiz": "Skill-Reset gibt einen zweiten Plunge und Pull für mehr Gruppierung und doppelte Partikel – hauptsächlich wegen der Aufladerate"
   },
   {
    "key": "FleuveCendreFerryman",
    "rang": 5,
-   "notiz": "Energy Recharge Substat, laut genshin-builds als Alternative gelistet"
+   "notiz": "Budget-Aufladerate-Option: erstattet Partikel bei Skill-Treffern und gibt KT-Rate, hält die Shred-Rolle auch ohne EK-Ausrüstung online"
   },
   {
    "key": "SkywardBlade",
    "rang": 6,
-   "notiz": "Hohe Basis-ATK und Energy Recharge"
+   "notiz": "Hohe Basis-ATK und Aufladerate plus Passiv mit Extra-Treffern und ANG-Tempo – wenn die EK-Waffen von anderen belegt sind"
   },
   {
    "key": "IronSting",
    "rang": 7,
-   "notiz": "Craftbar: EM-Substat und 12% All-DMG-Bonus"
+   "notiz": "Gratis schmiedbar: EK-Substat und 12 % aller-SCH bei zwei Stacks, was Swirl ständig erneuert – zuverlässiger Platzhalter"
+  },
+  {
+   "key": "ToukabouShigure",
+   "rang": 8,
+   "notiz": "EK-Substat mit 24 % Skill-SCH-Fenster nach Reaktion – begünstigt Builds, die auf Plunge und Skill-Treffer setzen"
+  },
+  {
+   "key": "SkyriderSword",
+   "rang": 9,
+   "notiz": "Startersatz aus Truhen; KT-Rate- und ATK-Passiv lassen frühe Swirl-Treffer landen, während man nach einem 4★ farmt"
   }
  ],
  "sets": [
@@ -41,13 +51,13 @@
    "key": "ViridescentVenerer",
    "teile": 4,
    "rang": 1,
-   "notiz": "Swirl senkt RES um 40% – Kern-Set fuer Anemo-Support"
+   "notiz": "Kern-Set: Swirl senkt den passenden RES um 40 % für 10 s und hebt damit allen Pyro-, Hydro-, Elektro- und Cryo-Schaden des Teams; Hauptwerte EK/EK/EK"
   },
   {
    "key": "ThunderingFury",
    "teile": 4,
    "rang": 2,
-   "notiz": "Off-Meta fuer Electro-Teams mit Skill-CD-Reduktion"
+   "notiz": "Off-Meta für elektrolastige Teams: Skill-CD-Senkung durch Reaktionen gibt mehr Gruppierungs-Würfe, der 20-%-Buff stärkt Overload und Electro-Charged"
   }
  ],
  "hauptwerte": {
@@ -79,6 +89,6 @@
   9
  ],
  "krit_wert": null,
- "notiz": "Kazuha ist Anemo-Reaktions-DPS und Buff-Support. Burst-Absorption folgt Pyro > Hydro > Electro > Cryo.",
- "hinweis": "4. Ascension Passive gibt Elementar-DMG-Bonus basierend auf EM. Favonius Sword will CRIT Rate fuer zuverlaessige Procs."
+ "notiz": "Anemo-Reaktions-DPS und Buff-Support. Die Burst-Absorption folgt der Priorität Pyro > Hydro > Elektro > Cryo und kann Auren sowohl vom aktiven Charakter als auch von Gegnern absorptionieren – im Bennett-Burst steht, weil das Feld Pyro auf den aktiven Charakter legt.",
+ "hinweis": "Sands EK oder Aufladerate, Goblet EK, Circlet EK. Nebenwerte Aufladerate > EK > KT-Rate. Der 4. Ascensions-Passiv gibt Elementar-SCH auf Basis der EK, also EK stapeln und genug Aufladerate für einen Burst pro Rotation. Favonius Sword will etwas KT-Rate für zuverlässige Procs. Xiphos' Moonlight bei R1 meist schlechter als Favonius Sword. Thundering Fury 4 nur in Teams, in denen Kazuha on-field bleibt und über aggravate-Swirl-Treffer Schaden macht."
 }

@@ -1,0 +1,194 @@
+{
+ "waffen": [
+  {
+   "key": "DisasterAndRemorse",
+   "rang": 1,
+   "notiz": "Hier die höchste Obergrenze: KT-SCH-Substat plus ansteigender SCH-Buff, der sich über die lange N1>CA-Loop füllt, statt früh zu gipfeln"
+  },
+  {
+   "key": "FracturedHalo",
+   "rang": 2,
+   "notiz": "KT-orientierter Passiv, der On-Field-Bleiben belohnt – sein Buff-Fenster deckt alle drei Angriffszyklen ab, bevor man erneut skillt"
+  },
+  {
+   "key": "PrimordialJadeWingedSpear",
+   "rang": 3,
+   "notiz": "KT-Rate-Substat und stapelnde ATK bei Treffern – kontinuierliche N1>CA-Ketten halten die Stacks über die ganze Rotation oben"
+  },
+  {
+   "key": "StaffOfHoma",
+   "rang": 4,
+   "notiz": "Riesiger KT-SCH und ATK-Bonus nach der HP des Trägers – lohnt sich nur in HP-gestapelten Builds oder mit HP-buffenden Teammitgliedern"
+  },
+  {
+   "key": "SymphonistOfScents",
+   "rang": 5,
+   "notiz": "Reaktions-getriggerte ATK- und EK-Buffs – passt zu Melt-/Vaporize-Teams, in denen die EK nicht verschwendet wird"
+  },
+  {
+   "key": "CrimsonMoonsSemblance",
+   "rang": 6,
+   "notiz": "KT-Rate plus SCH-Bonus, der mit Bond of Life skaliert – mit einem Heiler paaren, der den Bond zwischen den Kombos herunterzählen lässt"
+  },
+  {
+   "key": "LumidouceElegy",
+   "rang": 7,
+   "notiz": "KT-Rate-Substat mit ATK-Buff an Skill-/Burst-Nutzung – die Loop wirkt bereits jeden Zyklus einmal Skill, die Uptime ist also leicht"
+  },
+  {
+   "key": "CalamityQueller",
+   "rang": 8,
+   "notiz": "ATK%-Substat, flacher Elementar-SCH-Bonus und Consummation-ATK-Stacks, die beim On-Field-Angreifen bauen"
+  },
+  {
+   "key": "BloodsoakedRuins",
+   "rang": 9,
+   "notiz": "Hohe Basis-ATK mit trefferzählendem Schadenswachstum – zuverlässige Statstange, wenn eine KT-Speer-Waffe fehlt"
+  },
+  {
+   "key": "StaffOfTheScarletSands",
+   "rang": 10,
+   "notiz": "Wandelt Elementar-Meisterschaft in ATK – besonders starke Wahl in Melt-Teams, die EK ohnehin wollen"
+  },
+  {
+   "key": "SkywardSpine",
+   "rang": 11,
+   "notiz": "Aufladerate erlaubt, ER-Substats gegen KT zu tauschen; KT-Rate- und Angriffstempo-Bonus straffen die N1>CA-Eingaben"
+  },
+  {
+   "key": "Deathmatch",
+   "rang": 12,
+   "notiz": "Billige KT-Rate aus dem Shop; gibt ATK gegen zwei oder mehr Gegner, die DEF-Klausel ist im Einzelziel-Bosskampf nutzlos"
+  },
+  {
+   "key": "VortexVanquisher",
+   "rang": 13,
+   "notiz": "ATK% mit On-Field-ATK-Stack, der nach wenigen Sekunden maximal ist, plus Schildstärke für Teams mit Schildträger"
+  },
+  {
+   "key": "SacrificersStaff",
+   "rang": 14,
+   "notiz": "Aufladerate plus Chance auf Skill-Reset – zusätzliche Würfe nähren Partikel und tragen Skill-SCH erneut in die Loop"
+  },
+  {
+   "key": "BlackcliffPole",
+   "rang": 15,
+   "notiz": "KT-SCH mit ATK-Stacks bei Kills – ausgezeichnet in Multi-Wellen-Abgrund-Etagen, gegen einen einzelnen Boss fast tot"
+  },
+  {
+   "key": "EngulfingLightning",
+   "rang": 16,
+   "notiz": "Wandelt Aufladerate in ATK und erhöht Burst-SCH – ideal, wenn das Team für die Burst-Uptime ohnehin hohes ER verlangt"
+  },
+  {
+   "key": "MissiveWindspear",
+   "rang": 17,
+   "notiz": "Gratis-Event-Speer mit ATK und Elementar-Meisterschaft nach einer Reaktion – passt gut zu Melt-Setups"
+  },
+  {
+   "key": "FavoniusLance",
+   "rang": 18,
+   "notiz": "Support-lastige Wahl: erzeugt Partikel für das Team, trägt aber kaum eigenes KT oder Schadens-Skalierung bei"
+  },
+  {
+   "key": "WhiteTassel",
+   "rang": 19,
+   "notiz": "3★-KT-Rate-Statstange; günstigster Weg, ein schiefes KT-Verhältnis zu korrigieren, bis bessere Speere dazukommen. R5"
+  },
+  {
+   "key": "ProspectorsShovel",
+   "rang": 20,
+   "notiz": "Budget-Platzhalter mit ATK%-Zeile und kleinem Treffer-Bonus – sobald eine KT-Speer-Waffe verfügbar ist, tauschen"
+  },
+  {
+   "key": "TamayurateiNoOhanashi",
+   "rang": 21,
+   "notiz": "ATK-Stacks bei Skill-Nutzung – die Combo wirkt bereits jeden Zyklus einmal Skill, der Buff fällt also nie weg. R5"
+  },
+  {
+   "key": "CrescentPike",
+   "rang": 22,
+   "notiz": "Der Physis-SCH-Passiv wirkt nichts in einer Elementar-Rotation; nur für eine dedizierte Physis-N1/CA-Variante erwägen. R5"
+  },
+  {
+   "key": "PrototypeStarglitter",
+   "rang": 23,
+   "notiz": "Schmiedbar: ATK%-Substat und nach dem Skill zurückgegebene Energie – glättet die Rotation, wenn ER sonst knapp wäre. R5"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ADayCarvedFromRisingWinds",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Stapelt ATK und Schaden, während Treffer landen; ununterbrochener On-Field-Angriff erfüllt die Bedingung fast sofort"
+  },
+  {
+   "key": "BlizzardStrayer",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2er Cryo-SCH, 4er gibt bis zu 40 % KT-Rate gegen cryo-affizierte oder frozen Gegner – macht Substats für KT-SCH frei"
+  },
+  {
+   "key": "ShimenawasReminiscence",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "+50 % Normal- und Verwüstungs-Angriffs-SCH für 10 s nach dem Skill – passt exakt zur Combo; zieht aber 15 Energie ab, also weglassen, wenn der Burst wichtig ist"
+  },
+  {
+   "key": "DesertPavilionChronicle",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "+15 % ATK, dann +40 % Normal-/Verwüstungs-/Sturz-SCH nach landendem Verwüstungs-Angriff – das eröffnende N1>CA schaltet den Buff sofort"
+  },
+  {
+   "key": "BlizzardStrayer",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "Generischer 2er Cryo-SCH +15 %; zwei davon nehmen, solange kein volles 4er-Set bereitsteht"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "Gibt KT-Rate-Stacks, sobald sich HP ändern; braucht einen Heiler oder HP-Abzugs-Support, um oben zu bleiben – dann ist sie die größte verfügbare KT-Quelle"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "cryo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "atk"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  8,
+  10,
+  9
+ ],
+ "krit_wert": 180,
+ "notiz": "Cryo-Speer als On-Field-DPS im Masterstroke-Modus. Kombo: N1 > CA > N1 > CA > E > N1 > CA > N1 > CA, dreimal wiederholen. Der Verwüstungs-Angriff führt automatisch eine Normal-Attacke aus, man kann also allein CA eingeben, um N1 > CA auszuführen. A1: Nahestehende Verbündete sammeln für ihn Will to Win, wenn ihr Schaden in Masterstroke nicht unter 3000 % seiner Basis-ATK liegt. A4: Nach einer Cryo-Reaktion durch Verbündete in der Nähe bekommt dieser Charakter und Lohen für 8 s je +15 % ATK. Passiv: nach Unforeseen Strike High Spirits für 9 s (+1 Skill-Stufe; bei talentstarken Verbündeten +6 s länger).",
+ "hinweis": "Sands ATK%, Goblet Cryo-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > ATK% > ATK > Aufladerate. Shimenawa's Reminiscence 4 passt exakt zur Combo, kostet aber 15 Energie – weglassen, wenn der Burst zählt. Desert Pavilion Chronicle 4 wird durch das eröffnende N1>CA sofort aktiv. Marechaussee Hunter 4 braucht Heiler oder HP-Abzug, ist dann aber die größte KT-Quelle. Crimson Moon's Semblance nur mit Heiler, der den Bond zwischen den Kombos herunterzählen lässt."
+}

@@ -1,0 +1,145 @@
+{
+ "waffen": [
+  {
+   "key": "SkywardHarp",
+   "rang": 1,
+   "notiz": "KT-Rate + KT-SCH, höchste Basis-ATK für den Buff und gute eigene Stats – beste Overall-Wahl"
+  },
+  {
+   "key": "PolarStar",
+   "rang": 2,
+   "notiz": "KT-Rate + stapelnde ATK aus Skill/Burst; mit E CA N1 Q fast sofort voll, tauscht Buff gegen Eigenschaden"
+  },
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 3,
+   "notiz": "Aufladerate finanziert den 80er-Burst, Passive gibt dem Team 100 EK und 20 % ATK – zweiter Team-Buff"
+  },
+  {
+   "key": "TheFirstGreatMagic",
+   "rang": 4,
+   "notiz": "KT-SCH bei hoher Basis-ATK, ATK aus gleich-elementaren Teammitgliedern – passt in Mono-Elektro"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 5,
+   "notiz": "Riesiger KT-SCH, SCH-Bonus wirkt auch off-field – wo sie fast die ganze Rotation verbringt"
+  },
+  {
+   "key": "HuntersPath",
+   "rang": 6,
+   "notiz": "KT-Rate, wandelt EK in Verwüstungs-SCH – nur sinnvoll, wenn sie on-field spielt"
+  },
+  {
+   "key": "ThunderingPulse",
+   "rang": 7,
+   "notiz": "KT-SCH + stapelnde ATK aus Treffern; stark beim Weben von Angriffen, schwächer als reiner Buff-Support"
+  },
+  {
+   "key": "AmosBow",
+   "rang": 8,
+   "notiz": "ATK-Substat und Verwüstungs-Skalierung, Statstick für On-field-Bogen-Spiel"
+  },
+  {
+   "key": "FadingTwilight",
+   "rang": 9,
+   "notiz": "Aufladerate + steigender SCH-Buff mit großem ATK-Spike am Ende – Taktung passt zur kurzen Buff-Rotation"
+  },
+  {
+   "key": "MouunsMoon",
+   "rang": 10,
+   "notiz": "ATK-Substat, Burst-SCH skaliert mit dem gesamten Team-Energieaufwand – bei R5 ähnlich oder besser als Thundering Pulse"
+  },
+  {
+   "key": "AlleyHunter",
+   "rang": 11,
+   "notiz": "ATK-Substat + Off-field-Stacks; bleibt bei Quickswap nahe Maximum"
+  },
+  {
+   "key": "TheViridescentHunt",
+   "rang": 12,
+   "notiz": "KT-Rate + Zyklon, das Gegner sammelt – nützlich, wenn sie auch on-field auto-angreift"
+  },
+  {
+   "key": "ScionOfTheBlazingSun",
+   "rang": 13,
+   "notiz": "Premium-Statstick für Rohschaden, aber nichts für Energie – dann ER-Sands oder Batterin einplanen"
+  },
+  {
+   "key": "SacrificialBow",
+   "rang": 14,
+   "notiz": "Reset erlaubt einen zweiten Krähenfeder-Abwurf: doppelte Partikel und längere Buff-Uptime"
+  },
+  {
+   "key": "ChainBreaker",
+   "rang": 15,
+   "notiz": "Budget-Füller für den Burst-Nuke, sobald Favonius oder 5★ verfügbar ist, ersetzen"
+  },
+  {
+   "key": "FavoniusWarbow",
+   "rang": 16,
+   "notiz": "Einfachste Energie-Lösung: KT-Treffer erzeugen 6 Partikel und decken den 80er-Burst ab"
+  }
+ ],
+ "sets": [
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Wandelt Aufladerate in Burst-SCH; bei ca. 200 % ER rund 50 % mehr Schaden auf dem Haupt-Nuke"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Gibt dem Team nach dem Burst 20 % ATK – Wahl, wenn niemand sonst den Träger hat"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-Beilage: +18 % ATK"
+  },
+  {
+   "key": "ThunderingFury",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-Beilage: +80 EK"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "atk_"
+  ],
+  "goblet": [
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Elektro-Quickswap-Support: Skill → Verwüstungs-Schuss platziert die Krähenfeder und bufft die ATK des aktiven Charakters nach ihrer Basis-ATK. Burst gewährt/erneuert denselben Buff; für Eigenschaden erst Skill-Buff nehmen, dann Burst-Buff an den nächsten Charakter geben. C2: Verwüstungsschuss überspringen, Krähenfeder fällt sofort. C6: KT-SCH-Buff wird nicht gesnapshottet und ist nicht auf der Attributseite sichtbar.",
+ "hinweis": "Sands Aufladerate oder ATK%, Goblet Elektro-SCH, Circlet KT-Rate bei Skyward Harp/Polar Star, sonst KT-SCH. Nebenwerte Aufladerate > KT-Rate > KT-SCH > ATK%. Ziel-Aufladerate ca. 200 %, damit Emblem 4 den Burst-Nuke maximal skaliert. Krähenfeder-Partikel entstehen nur aus Skill + Verwüstungsschuss mit Treffer (3 Partikel), C2-Krähenfedern erzeugen keine."
+}

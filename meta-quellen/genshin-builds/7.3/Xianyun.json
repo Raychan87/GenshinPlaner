@@ -1,0 +1,108 @@
+{
+ "waffen": [
+  {
+   "key": "CranesEchoingCall",
+   "rang": 1,
+   "notiz": "Hohe Basis-ATK und ATK%-Substat stärken Heilung und Buff-Skalierung; der Passiv gibt dem Team ATK nach Sturzangriffen, verlangt aber Sturzangriff-Nutzung – für reine E/Q-Support weniger ideal"
+  },
+  {
+   "key": "FavoniusCodex",
+   "rang": 2,
+   "notiz": "Erzeugt Partikel bei KT-Treffern und löst den hohen Aufladerate-Bedarf direkt – Best-in-slot-Batterie für Teams, die den Burst jede Rotation finanzieren müssen"
+  },
+  {
+   "key": "OathswornEye",
+   "rang": 3,
+   "notiz": "Nach dem Skill erhöht sie Aufladerate und ATK; kostenlose Event-Waffe, die den Energiebedarf mildert und kleinen Buff mitliefert"
+  },
+  {
+   "key": "WineAndSong",
+   "rang": 4,
+   "notiz": "Aufladerate-Substat plus ATK- und Bewegungstempo-Buff nach dem Aufsammeln von Partikeln – zuverlässige Budget-Option für energiehungrige Supports"
+  },
+  {
+   "key": "BalladOfTheBoundlessBlue",
+   "rang": 5,
+   "notiz": "Aufladerate-Substat und ATK-/ER-Buff nach dem Skill – ausgezeichnete F2P-Wahl, um den Burst außerhalb der Abklingzeit zu halten"
+  },
+  {
+   "key": "HakushinRing",
+   "rang": 6,
+   "notiz": "Gibt Aufladerate und buffert den Team-Elementar-SCH nach Elektro-Reaktionen – spitz, solange das Team beständig Elektro aufträgt; mit Elektro-Verbündeten vor Ballad of the Boundless Blue"
+  },
+  {
+   "key": "PrototypeAmber",
+   "rang": 7,
+   "notiz": "HP%-Substat erhöht die Heilung; der Passiv stellt Aufladerate wieder her und heilt das Team nach dem Burst – schmiedbare Option als Energie- und Heil-Support. Bei niedriger Veredelung nicht wert; bei R5 ähnlich oder besser als Ballad"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Redet den RES des infundierten Elements um 40 % hinunter und verstärkt den Team-Schaden; 2er gibt Anemo-SCH – Kern-Support-Set, wenn geswirbelt werden kann. Noblesse Oblige 4 ist stärker, wenn ein Verbündeter schon VV trägt oder Pyro-/Hydro-/Cryo-/Elektro-SCH keine große Team-Schadenquelle ist"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Gibt dem Team für 12 s 20 % ATK nach dem Burst – stapelt mit anderen Buffs und kostet keine Feldzeit über den Burst-Wurf hinaus"
+  },
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Wandelt Heilung in schädigende Blasen – tragfähig bei häufiger Heilung; fügt Off-field-SCH hinzu, ohne die Support-Uptime zu opfern. Konsistenter als Song of Days Past"
+  },
+  {
+   "key": "SongOfDaysPast",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Buffert Team-ATK um 20 % für 12 s nach Heilung – verlangt beständige Heilung aus Burst oder Passiv für die Uptime; kann single-target besser sein"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "2er gibt Aufladerate; 4er buffert den Team-Elementar-SCH nach Reaktionen – hilft beim hohen Energiebedarf und erhöht Team-SCH"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 2,
+   "rang": 6,
+   "notiz": "Doppelte 2er-ATK%-Belege für 36 % ATK – Priorität auf Aufladerate- und ATK%-Substats, um den Burst-Kosten gerecht zu werden"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "atk_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "atk"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Anemo-Katalysator als Sturzangriffs-Support: Nutzwert sind Sprunghöhen-Boost, Heilung und Sturzangriffs-Buff. Die Heilung skaliert mit dem Burst-Level, der Sturz-Buff nur mit der gesamten ATK. Alle drei Skill-Sprünge zu ketten verbrennt für die meisten Teams zu viel Feldzeit – ein Skill in den Burst (E Q) ist die Standard-Rotation. A1: getroffene Gegner geben dem Team Storm-Pinion-Stacks für je 4/6/8/10 % KT-Rate auf Sturzangriffe. A4: Sturzangriff-Schockwelle +200 % ihrer ATK, maximal 9000.",
+ "hinweis": "Sands ATK% oder Aufladerate, Goblet ATK%, Circlet ATK%. Nebenwerte Aufladerate > ATK% > ATK. Thrilling Tales of Dragon Slayers ist wertabhängig davon, wer den Buff zuverlässig erhält. Hakushin Ring mit Elektro-Verbündeten vor Ballad. Wine and Song: Dash für den ATK%-Passiv. Prototype Amber bei R5 ähnlich oder besser als Ballad. Ocean Hued Clam 4 ist konsistenter, Song of Days Past 4 kann single-target besser sein."
+}

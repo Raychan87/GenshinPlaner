@@ -1,0 +1,121 @@
+{
+ "waffen": [
+  {
+   "key": "FangOfTheMountainKing",
+   "rang": 1,
+   "notiz": "Hohe Basis-ATK und KT-Rate-Substat; Passiv rampt ATK und SCH nach Pyro-Treffern – passt in ein reaktionslastiges On-Field-Fenster"
+  },
+  {
+   "key": "GestOfTheMightyWolf",
+   "rang": 2,
+   "notiz": "Stapelt ATK bei aufeinanderfolgenden Treffern und belohnt lange Kleiner-Kombos – stark, wenn er on-field bleibt und den Passiv oben hält"
+  },
+  {
+   "key": "AThousandBlazingSuns",
+   "rang": 3,
+   "notiz": "Signature-Niveau: KT-SCH-Substat, riesige ATK und Bonus auf Normal-/Verwüstungs-SCH nach Skill/Burst – ideal für einen Pyro-Kleiner-Hypercarry"
+  },
+  {
+   "key": "BeaconOfTheReedSea",
+   "rang": 4,
+   "notiz": "Gibt nach Skill-Treffern ATK, erlittener Schaden stapelt zusätzlich – komfortable Stange ohne strenge Rotation"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 5,
+   "notiz": "Bei R5 bis 50 % SCH bei vollen Stacks; mit Schildträger gegen den erhöhten Schaden absichern – ohne Schild deutlich schwächer, bei R5 stärker als Beacon"
+  },
+  {
+   "key": "Verdict",
+   "rang": 6,
+   "notiz": "KT-Rate-Substat und ATK-Stacking nach Skill – begünstigt Quickswap in On-Field-Normal-/Verwüstungs-Angriffe"
+  },
+  {
+   "key": "EarthShaker",
+   "rang": 7,
+   "notiz": "F2P-freundlich: Skill-Treffer erhöhen Normal-Attacken- und Skill-SCH; in reinen Dendro-/Pyro-Teams inkonsistent, weil nur Burning-Aktivierung zählt"
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 8,
+   "notiz": "Massive ATK und Team-ATK-Buff bei Gegnern mit niedriger HP – rohe Stange für vorgelagerten Schaden; Teammitglieder außerhalb von Xiangling, Emilie, Mavuika oder Xingqiu profitieren kaum"
+  },
+  {
+   "key": "RedhornStonethresher",
+   "rang": 9,
+   "notiz": "KT-SCH-Substat, wandelt VER in Normal-/Verwüstungs-SCH – nur wenn er mit VER skaliert oder die KT-Werte gebraucht werden"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ObsidianCodex",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Top-Wahl bei Nightsoul-Mechanik: 2er gibt 15 % SCH, 4er gibt mehr nach Verbrauch von Nightsoul-Punkten"
+  },
+  {
+   "key": "UnfinishedReverie",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2er ATK; 4er gibt 50 % SCH nach Verlassen von Burning – mit Xiangling plus Dendro, damit Burning aktiv bleibt"
+  },
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "2er Skill-SCH; 4er begünstigt Off-field-Skill-Schaden – on-field-DPS verliert Wert, außer der größte Teil kommt aus dem Skill"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "2er Normal-/Verwüstungs-SCH; 4er bis 36 % KT-Rate bei HP-Änderung – beste mit Furina und Heiler, in Burgeon ähnlich wie Unfinished Reverie 4"
+  },
+  {
+   "key": "DeepwoodMemories",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er-Beilage +18 % ATK"
+  },
+  {
+   "key": "GoldenTroupe",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er-Beilage: Dendro-SCH; der 4er-Effekt redet Dendro-RES für das Team – nur wenn er Dendro-Schaden macht"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "dendro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": 190,
+ "notiz": "On-Field-Dendro-DPS: er tethert sich mit dem Greifhaken an Gegner, feuert Loop Shots, um Nightsoul-Punkte aufzubauen, und gibt sie dann in die Scalespiker-Kanone. Sowohl Loop Shots als auch die Kanone gelten als Skill-SCH. A1 versetzt getetherte Gegner in Verödungszustand – Burning oder Burgeon darauf erzeugt zusätzliche Nightsoul-Punkte. Ajaw beschwören verlängert Nightsoul-Segen kurz. Mit Xiangling gegen den Uhrzeigersinn rotieren, damit Pyronado häufiger trifft.",
+ "hinweis": "Sands ATK%, Goblet Dendro-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > ATK% > Aufladerate. Waffen-Ranking setzt Bennett im Team voraus. Obsidian Codex 4 und Unfinished Reverie 4 sind etwa gleichwertig: weniger externer SCH%-Bonus spricht für Unfinished Reverie, mehr für Obsidian Codex. Marechaussee Hunter 4 nur mit Furina oder in Burgeon. Serpent Spine ohne Schildträger deutlich schwächer."
+}

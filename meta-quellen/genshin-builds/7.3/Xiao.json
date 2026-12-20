@@ -1,0 +1,160 @@
+{
+ "waffen": [
+  {
+   "key": "FracturedHalo",
+   "rang": 1,
+   "notiz": "KT-SCH-Substat plus hohe Basis-ATK; der Passiv belohnt On-Field-Bleiben und häufige Treffer, was die ungestörte Sturz-Loop dauerhaft leistet"
+  },
+  {
+   "key": "StaffOfHoma",
+   "rang": 2,
+   "notiz": "KT-SCH-Substat, wandelt HP in ATK und gibt unter 50 % HP einen Extra-Schub – am besten mit Schildträger, damit das niedrige-HP-Fenster sicher ist"
+  },
+  {
+   "key": "PrimordialJadeWingedSpear",
+   "rang": 3,
+   "notiz": "KT-Rate-Substat mit stapelnder ATK, die mit der On-Field-Zeit wächst – sieben Stacks bleiben über die ganze Sturz-Rotation oben"
+  },
+  {
+   "key": "LumidouceElegy",
+   "rang": 4,
+   "notiz": "Aufladerate-Substat plus Team-Buff nach Skill-Würfen – dient als Batterie und Team-Support, wenn die Rotation trocken läuft"
+  },
+  {
+   "key": "SymphonistOfScents",
+   "rang": 5,
+   "notiz": "Buff hängt an Verwüstungs-Angriffen – nur nehmen, wenn die Rotation auf kurze Verwüstungs-Einschübe setzt statt reinem High-Plunge-Spam"
+  },
+  {
+   "key": "StaffOfTheScarletSands",
+   "rang": 6,
+   "notiz": "KT-Rate-Substat und Elementar-Meisterschaft-zu-ATK-Konversion – ausgezeichnete Statstange, wenn die Artefakte verstreute EK-Würfel tragen"
+  },
+  {
+   "key": "CalamityQueller",
+   "rang": 7,
+   "notiz": "ATK%-Substat mit stapelndem SCH-Bonus on-field; ohne Bennett oder Xianyun besser als andere"
+  },
+  {
+   "key": "Deathmatch",
+   "rang": 8,
+   "notiz": "Budget-KT-Rate-Option: flache ATK gegen lone Bosse plus ATK und VER in Multiziel-Räumen – billig und rotations-unabhängig"
+  },
+  {
+   "key": "CrimsonMoonsSemblance",
+   "rang": 9,
+   "notiz": "Schwere Basis-ATK mit großem SCH-Bonus, solange ein Bond of Life aktiv ist – nur wert, wenn eine andere Quelle den Bond of Life aufträgt; sonst Statstange (Basis-ATK, KT-Rate)"
+  },
+  {
+   "key": "VortexVanquisher",
+   "rang": 10,
+   "notiz": "ATK%-Substat, dessen Passiv von der Schildstärke skaliert – nimmt keinen Schild an; besser mit Schild oder ohne Xianyun/Bennett"
+  },
+  {
+   "key": "SkywardSpine",
+   "rang": 11,
+   "notiz": "Aufladerate-Substat, flacher KT-Rate-Schub und Angriffstempo, das die Sturz-Erholungsframes strafft – deutlich besser bei sehr hohem Aufladerate-Bedarf"
+  },
+  {
+   "key": "BlackcliffPole",
+   "rang": 12,
+   "notiz": "KT-SCH-Substat mit stapelnder ATK bei Kills – glänzt in Multi-Wellen-Inhalten; mit Bennett ähnlich wie Calamity Queller, Passiv unzuverlässig, kann aber höher ranken"
+  },
+  {
+   "key": "TamayurateiNoOhanashi",
+   "rang": 13,
+   "notiz": "4★-Füller mit Schadenspassiv, der über Skill-Würfe zündet – passt zum Doppel-Skill-Opener"
+  },
+  {
+   "key": "LithicSpear",
+   "rang": 14,
+   "notiz": "KT-Rate, die mit der Zahl der Liyue-Charaktere im Team skaliert – nur in Liyue-gestapelten Teams wertvoll; R5 etwa auf Blackcliff Pole (1 Stack) bzw. Calamity Queller (2 Stacks)"
+  },
+  {
+   "key": "MissiveWindspear",
+   "rang": 15,
+   "notiz": "Gratis-ATK%-Speer; der Passiv gibt ATK und Elementar-Meisterschaft nach Reaktionen, die Swirl-Trigger gratis liefern – bei zuverlässigem Passiv nahe an Blackcliff Pole"
+  },
+  {
+   "key": "ProspectorsDrill",
+   "rang": 16,
+   "notiz": "Schmiedbarer Platzhalter mit schlichtem ATK-Passiv ohne Rotationsanforderungen – bei zuverlässigem Heiler ähnlich wie Skyward Spine (R5)"
+  },
+  {
+   "key": "WavebreakersFin",
+   "rang": 17,
+   "notiz": "ATK%-Substat und Passiv, der die gesamte Teamenergie in Burst-SCH wandelt – natürliche Passung, da der Burst jede Rotation eröffnet"
+  },
+  {
+   "key": "FavoniusLance",
+   "rang": 18,
+   "notiz": "Pure Batterie: Aufladerate-Substat und Partikel bei Krit finanzieren den Burst jeden Zyklus – auf Kosten des Eigenschadens; deutlich besser bei sehr hohem ER-Bedarf"
+  },
+  {
+   "key": "WhiteTassel",
+   "rang": 19,
+   "notiz": "KT-Rate-Statstange für das Early Game; der Normal-Attacken-Passiv wirkt nicht auf Stürze – sofort tauschen, sobald etwas Besseres dazukommt"
+  }
+ ],
+ "sets": [
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Die KT-Rate-Stacks verlangen HP-Änderung – mit Heiler oder Selbstschadens-Effekt paaren; mit Bennett oder Xianyun stärker als Vermillion Hereafter 4, mit KT-Rate-Waffe schwer zu bauen"
+  },
+  {
+   "key": "VermillionHereafter",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "ATK% 2er plus 4er, das nach dem Burst ATK gibt, verdoppelt unter 50 % HP –exakt passend zur Burst-first-Rotation"
+  },
+  {
+   "key": "LongNightsOath",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Das dedizierte Sturz-Set: 2er gibt flachen Sturzangriffs-SCH, 4er stapelt weitere Sturz-Boni über Sturz-, Verwüstungs- und Skill-Treffer – starke Alternative, aber ineffiziente Domäne und team-/skillabhängiger Schaden; Farmen aktuell nicht empfohlen"
+  },
+  {
+   "key": "DesertPavilionChronicle",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Gibt nach landendem Verwüstungs-Angriff einen großen Normal-/Verwüstungs-/Sturz-Buff – für die Einzelziel-Linie mit Verwüstungs-Kurzabbrüchen; mit Waffe niedriger Basis-ATK und Bennett nahe an Vermillion Hereafter 4, gezieltes Farmen nicht wert"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "anemo_dmg_",
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  8
+ ],
+ "krit_wert": 180,
+ "notiz": "Anemo-Speer als Sturz-Hypercarry: Sein teurer Burst braucht hohe Aufladerate und/oder eine Anemo-Batterie (Sucrose, C6 Faruzan, Xianyun). Rotation: Skill→Skill→Burst→Sturz-Spam. Einzelziel: Normal-Attacke→Verwüstungs-Angriff→High Plunge (ohne Kollision) oder Low Plunge (nur Kollision); Multiziel: High-Plunge-Spam. A1: unter Bane of All Evil +5 % SCH, alle 3 s weitere +5 %, maximal 25 %. A4: jeder Lemniscatic-Wind-Cycling-Wurf stärkt die folgenden um 15 %, max. 3 Stacks.",
+ "hinweis": "Sands ATK%, Goblet Anemo-SCH oder ATK%, Circlet KT-Rate oder KT-SCH. Nebenwerte Aufladerate > KT-Rate > KT-SCH > ATK%. Skyward Spine und Favonius Lance werden bei sehr hohem Aufladerate-Bedarf deutlich besser. Vortex Vanquisher nimmt keinen Schild an. Marechaussee Hunter 4 braucht HP-Schwankung (Heiler oder Selbstschaden). Long Night's Oath 4 und Desert Pavilion Chronicle 4 sind brauchbar, aber das Farmen lohnt nicht speziell."
+}

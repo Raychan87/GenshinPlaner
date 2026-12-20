@@ -1,0 +1,170 @@
+{
+ "waffen": [
+  {
+   "key": "MistsplitterReforged",
+   "rang": 1,
+   "notiz": "KT-SCH + bis 12 % Elektro-SCH; Burst vor der Combo anzünden, damit die vollen Emblem-Stacks auf N1C wirken"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 2,
+   "notiz": "Höchste KT-Rate überhaupt, ATK-Stacks überleben die ganze Rotation – schnellste Lösung bei schiefem KT-Verhältnis"
+  },
+  {
+   "key": "HaranGeppakuFutsu",
+   "rang": 3,
+   "notiz": "KT-Rate + Elektro-SCH aus Kongou-Stacks; Normal-Attacken zwischen den Skills weben, damit die Stacks oben bleiben"
+  },
+  {
+   "key": "LightOfFoliarIncision",
+   "rang": 4,
+   "notiz": "KT-SCH, wandelt EK in ATK und gibt Elementar-SCH nach Dendro-Reaktionen – jeder Aggravate-Proc hält ihn aktiv"
+  },
+  {
+   "key": "UrakuMisugiri",
+   "rang": 5,
+   "notiz": "88,2 % KT-SCH + 20 % Skill-SCH; stark, wenn die Rotation auf wiederholte Skill-Treffer setzt"
+  },
+  {
+   "key": "HarbingerOfDawn",
+   "rang": 6,
+   "notiz": "Budget: 28 % KT bei R5, solange HP über 90 % bleibt – Schild oder Heiler nötig"
+  },
+  {
+   "key": "SplendorOfTranquilWaters",
+   "rang": 7,
+   "notiz": "KT-SCH, Skill-SCH bis 3× bei ständiger HP-Änderung durch Heilung"
+  },
+  {
+   "key": "LightbearingMoonshard",
+   "rang": 8,
+   "notiz": "Reaktions-Statline, wenn die 5★-KT-Waffen an Teammitglieder gebunden sind"
+  },
+  {
+   "key": "Absolution",
+   "rang": 9,
+   "notiz": "KT-SCH + 16 % SCH nur bei aktivem Bond of Life – Heilung muss einen erzeugen"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 10,
+   "notiz": "EK-Substat bläht Aggravate auf, Reaktionen geben dem Team 20 % ATK + 16 % NA/CA/TA-SCH"
+  },
+  {
+   "key": "WolfFang",
+   "rang": 11,
+   "notiz": "Günstige KT-Rate mit 20 % Skill-/Burst-SCH; bei R5 ähnlich wie Light of Foliar Incision"
+  },
+  {
+   "key": "TheBlackSword",
+   "rang": 12,
+   "notiz": "KT-Rate + 20 % Normal-/Charged-SCH und Heilung bei KT – kommt ohne eigenen Heiler aus"
+  },
+  {
+   "key": "ToukabouShigure",
+   "rang": 13,
+   "notiz": "165 EK und SCH-Buff nach Skill; einfachste EK-Injektion, schwächelt gegen mehrere Gegner"
+  },
+  {
+   "key": "CalamityOfEshu",
+   "rang": 14,
+   "notiz": "Schmiedbar: ATK-Substat, NA/CA-Bonus nur mit Schild"
+  },
+  {
+   "key": "IronSting",
+   "rang": 15,
+   "notiz": "Gratis-EM-Statstick, 12 % aller-SCH stapeln automatisch über die Aggravate-Rotation"
+  },
+  {
+   "key": "FinaleOfTheDeep",
+   "rang": 16,
+   "notiz": "Schmiedbar: ATK-Buff nach Skill, passt zur kurzen Skill-Kühlzeit"
+  },
+  {
+   "key": "SummitShaper",
+   "rang": 17,
+   "notiz": "ATK-Stacks, doppelt so hoch mit Schild – sonst nur mit EM-Waffen gleichwertig"
+  },
+  {
+   "key": "LionsRoar",
+   "rang": 18,
+   "notiz": "20 % SCH gegen elektro-affizierte Gegner, in Aggravate-Teams praktisch permanenter Uptime"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ThunderingFury",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Senkt Skill-CD bei jeder Quicken/Aggravate-Reaktion → Doppel-Skill-Loop EQE 2N1C E 2N1C; 2er gibt 15 % Elektro-SCH"
+  },
+  {
+   "key": "Thundersoother",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "35 % mehr SCH gegen elektro-affizierte Gegner, was Aggravate permanent hält; nur komplett tragen"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Bei gemischten Elementen bis 14 % ATK und 100 EK – größter Einzel-SCHub aus einem 4er-Set"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Nur mit Furina im Team; ähnlich stark wie Thundering Fury 4"
+  },
+  {
+   "key": "ThunderingFury",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er-Beilage: +80 EK"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er-Beilage: +18 % ATK"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  9
+ ],
+ "krit_wert": 180,
+ "notiz": "Elektro-DPS für Aggravate (Catalyse). Combo mit Thundering Fury 4: EQE 2N1C E 2N1C, ohne 4er: EQE 4N1C. E = Skill, Q = Burst, N# = Normal, C = Charged. Quickbloom-Variante mit Dendro/Core-Unterstützung möglich, dann Uraku oder Light of Foliar Incision bevorzugen.",
+ "hinweis": "Sands ATK% oder EK, Goblet Elektro-SCH, Circlet KT-Rate bei Mistsplitter/PJC/Haran, sonst KT-SCH. Nebenwerte KT-Rate > KT-SCH > ATK% > EK > Aufladerate; in Reaktions-Teams EK über ATK%. Harbinger of Dawn nur über 90 % HP, Calamity of Eshu und Summit Shaper nur mit entsprechender Bedingung. Marechaussee Hunter 4 nur mit Furina."
+}

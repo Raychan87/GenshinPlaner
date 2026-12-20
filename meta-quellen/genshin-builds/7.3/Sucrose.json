@@ -1,0 +1,100 @@
+{
+ "waffen": [
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 1,
+   "notiz": "265 Elementar-Meisterschaft bei R1 plus stapelnder Team-EK-Buff nach jeder Reaktion – die höchste rohe EK auf einem Katalysator und die Standard-Wahl"
+  },
+  {
+   "key": "SunnyMorningSleepIn",
+   "rang": 2,
+   "notiz": "Hohe Basis-ATK mit EK-lastigem Passiv – nehmen, wenn eine andere Einheit schon A Thousand Floating Dreams trägt oder mehr Eigenschaden gewünscht ist"
+  },
+  {
+   "key": "WanderingEvenstar",
+   "rang": 3,
+   "notiz": "EK-Substat plus Passiv, das EK in einen Team-ATK-Buff wandelt – der gestapelte Wert nährt also auch den DPS"
+  },
+  {
+   "key": "SacrificialFragments",
+   "rang": 4,
+   "notiz": "Setzt den Skill bei einer Reaktion zurück und gibt ein zweites Swirl-Fenster, um den 4er-RES-Shred erneut aufzutragen und die Sammlung zu erneuern"
+  },
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 5,
+   "notiz": "Billigster Buffer im Slot – Einwechseln gibt dem nächsten Charakter 10 s lang 48 % ATK; nutzen, wenn niemand sonst einen Noblesse-Buff trägt. Ohne EK, aber der 48 % ATK-Bonus ist einen Hauptwert wert, gegenüber ~44 EK (zwei Substats) von Sacrificial Fragments"
+  },
+  {
+   "key": "HakushinRing",
+   "rang": 6,
+   "notiz": "Aufladerate-Substat und Passiv, der den SCH des geswirbelten Elements stärkt – glänzt beim Swirlen von Elektro oder Pyro; in Electro-Charged-Teams bufft er auch Hydro-SCH"
+  },
+  {
+   "key": "MagicGuide",
+   "rang": 7,
+   "notiz": "187 Elementar-Meisterschaft bei R5 ohne Upgrade-Kosten – Platzhalter-EK-Stange, bis ein besserer 4★-Katalysator dazukommt"
+  },
+  {
+   "key": "FavoniusCodex",
+   "rang": 8,
+   "notiz": "Partikel bei KT-Treffern finanzieren die Bursts des Teams – wählen, wenn der Aufladerate-Bedarf der eigentliche Engpass ist; ein paar KT-Rate-Substats halten den Proc zuverlässig"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Nicht verhandelbarer 4er: −40 % RES des geswirbelten Elements und +60 % Swirl-SCH. On-field bleiben, bis der Swirl tatsächlich zündet – zu früh auswechseln hebt den RES-Shred komplett auf"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Gibt dem Team nach jeder Reaktion 120 Elementar-Meisterschaft – günstiger Einstieg, bevor ein gutes Viridescent-Venerer-Set dazukommt; 4★-Stats deckeln niedrig"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "EK-Stapelung für hyper-investierte Reaktions-Teams, aber man verzichtet auf den RES-Shred – nur nutzen, wenn ein anderer Anemo schon Viridescent Venerer trägt"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  6
+ ],
+ "krit_wert": null,
+ "notiz": "Anemo-EK-Support: A4 teilt 20 % ihrer gesamten Elementar-Meisterschaft mit dem Team – EK auf den Artefakten über alles stapeln. Ihr Wert kommt fast vollständig aus A1 und A4, daher können Normal-Attacken, Skill und Burst ungelvelt bleiben. A1 gibt beim Swirl allen anderen Teammitgliedern des passenden Elements +50 EK für 8 s.",
+ "hinweis": "Sands, Goblet und Circlet alle EK. Nebenwerte EK > Aufladerate > ATK% > KT-Rate > KT-SCH. Thrilling Tales of Dragon Slayers statt EK-Waffen, wenn EK nicht die Priorität ist – Freeze-Teams oder Anemo-Batterie für Xiao. Hakushin Ring ist ideal, wenn sie Elektro swirlen kann. Favonius Codex für Extra-Partikel, dann einige KT-Rate-Substats. Mit Viridescent Venerer 4 nach Skill oder Burst nicht sofort auswechseln – die Trägerin muss on-field sein, wenn der Swirl zündet, sonst greift der 4er-RES-Shred nie."
+}

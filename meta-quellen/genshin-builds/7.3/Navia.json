@@ -1,0 +1,140 @@
+{
+ "waffen": [
+  {
+   "key": "Verdict",
+   "rang": 1,
+   "notiz": "KT-SCH plus 20 % ATK und 36 % Skill-SCH bei Wirken – jeder Skill in der Kombo erneuert den Buff, also landet die ganze Kette gebufft"
+  },
+  {
+   "key": "AThousandBlazingSuns",
+   "rang": 2,
+   "notiz": "Hohe Basis-ATK mit KT-Rate und ATK-/SCH-Stacks, die mit jedem Wirken wachsen; der Skill-first-Opener holt den Wert sofort"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 3,
+   "notiz": "KT-Rate-Substat befreit den Circlet-Slot; der stapelnde SCH-Bonus bleibt nur auf Maximum, solange keine Treffer kassiert werden – also Schildträger oder Bennett-Heilung. Bei R5 mit vollen Stacks auf A Thousand Blazing Suns-Niveau"
+  },
+  {
+   "key": "BeaconOfTheReedSea",
+   "rang": 4,
+   "notiz": "KT-Rate und 20 % ATK, unter Schild verdoppelt auf 40 % – mit Schildträger fällt der ATK-Buff in der Rotation nie ab"
+  },
+  {
+   "key": "SkywardPride",
+   "rang": 5,
+   "notiz": "Aufladerate löst das Burst-Uptime-Problem, wenn die Substats schwach sind; 8 % SCH-Bonus und Vacuum-Blade-Procs geben jeder Normal-Attacken-Kette gratis Schaden"
+  },
+  {
+   "key": "RedhornStonethresher",
+   "rang": 6,
+   "notiz": "Riesiger KT-SCH und VER-skalierender Normal-/Verwüstungs-Bonus – reine Stange, außer das Kit wandelt VER wirklich in Schaden"
+  },
+  {
+   "key": "FangOfTheMountainKing",
+   "rang": 7,
+   "notiz": "Starke Basis-Stats mit Skill-getriggertem Schadenpassiv, der zum Opener passt, und ohne Schild- oder Heilbedingung aktiv bleibt"
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 8,
+   "notiz": "ATK%-Stat plus 40 % Team-ATK gegen Gegner mit niedriger HP; löst bei Treffer aus, also schaltet ein Skill als Erster einen Takt früher"
+  },
+  {
+   "key": "TheUnforged",
+   "rang": 9,
+   "notiz": "Schild-ATK-Stacks bis 40 % – braucht einen Schildträger, der zugleich den 4er von Nighttime Whispers ermöglicht"
+  },
+  {
+   "key": "TalkingStick",
+   "rang": 10,
+   "notiz": "Budget-Option: ATK-Basis mit Schadenspassiv zum Skill-first-Opener, Veredelungen sind billig"
+  },
+  {
+   "key": "TidalShadow",
+   "rang": 11,
+   "notiz": "Schmiedbar: eine Heilung gibt bei R5 24 % ATK, und Bennetts Burst-Feld hält den Buff über die ganze Kombo"
+  },
+  {
+   "key": "UltimateOverlordsMegaMagicSword",
+   "rang": 12,
+   "notiz": "Event-4★ mit flacher ATK und großem Bonus auf Einzeltreffer, den der eröffnende Skill-Wurf zuverlässig einsammelt"
+  },
+  {
+   "key": "EarthShaker",
+   "rang": 13,
+   "notiz": "4★ mit Passiv für Skill-SCH, also tragen die zwei Skill-Würfe der Rotation den größten Teil; Ranking setzt eine Pyro-Reaktion vor ihrer Feldzeit voraus"
+  },
+  {
+   "key": "PrototypeArchaic",
+   "rang": 14,
+   "notiz": "Gratis schmiedbar: 30 % Normal-Attacken-SCH nach Skill-Treffer plus ein 240 %-AoE-Proc bei R5, den der Skill-first-Opener jeden Zyklus auslöst"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NighttimeWhispersInTheEchoingWoods",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Best-in-slot: 18 % ATK und 20 % Geo-SCH nach Skill-Wurf, unter Schild 150 % – die Skill-first-Kombo hält ihn permanent oben"
+  },
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "On-field zählt nur der 2er (20 % Skill-SCH); als 2er/2er-Partner nutzen, solange die Teile des Hauptsets schwach sind"
+  },
+  {
+   "key": "ArchaicPetra",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-Beilage +18 % ATK"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er Geo-SCH ist sauberer Füller; der 4er-Buff beim Einsammeln von Splittern kostet zu viel Feldzeit für diese Rotation"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "2er Normal-/Verwüstungs-SCH, 4er stapelt bis 36 % KT-Rate bei HP-Änderung – ideal neben Heiler oder HP-schwankendem Verbündeten"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "geo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  8
+ ],
+ "krit_wert": 190,
+ "notiz": "Geo-DPS mit wenig Feldzeit; der Schaden ist vorgelagert in den Skill, aber für das 4s-Fenster der Geo-Konvertierung on-field bleiben. Der Burst erzeugt Crystal-Shrapnel-Stacks – jede Rotation ausnutzen. Komplette Kombo: Skill > N3D > N2 > Skill > N3D > N2; das letzte N2 weglassen, wenn vor Bennett Fischl oder Xiangling eingesetzt werden.",
+ "hinweis": "Sands ATK%, Goblet Geo-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte Aufladerate > KT-Rate > KT-SCH > ATK%. Waffen-Wahl setzt Bennett und 125 % Aufladerate voraus. Tidal Shadow nimmt Heilung an, sonst nicht empfohlen. Earth Shaker nimmt eine Pyro-Reaktion vor der Feldzeit an – Bennetts Skill oder eine Off-field-Pyro-Einheit wie Xiangling oder Mavuika. Serpent Spine bei R5 mit vollen Stacks auf A Thousand Blazing Suns-Niveau. Fang of the Mountain King nimmt 0,5 Burst%-Stack und einen Skill%-Stack für den zweiten Skill an. The Unforged nimmt Schild und dynamische Stacks an, Wolf's Gravestone inaktiven Passiv."
+}

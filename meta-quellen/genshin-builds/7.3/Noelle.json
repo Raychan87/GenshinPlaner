@@ -1,0 +1,91 @@
+{
+ "waffen": [
+  {
+   "key": "RedhornStonethresher",
+   "rang": 1,
+   "notiz": "Best-in-slot: KT-SCH und VER-Skalierung stärken Schaden und Robustheit; Verwüstungs-Bonus macht lange Spins stark – Karte/Handbuch einmal mitten im Spin öffnen oder schließen, um das 5s-Limit zu umgehen"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 2,
+   "notiz": "KT-Rate und stapelnder SCH%-Bonus für ungestörte Normal-Attacken-Ketten; Schildträger oder sauberes Ausweichen für alle 5 Stacks, bei R5 konkurrenzfähig"
+  },
+  {
+   "key": "SkywardPride",
+   "rang": 3,
+   "notiz": "Aufladerate-Substat und Vakuumklingen helfen der Burst-Uptime und geben Off-field-Treffer; niedrigeres KT-Ziel als Redhorn, aber solide für ruhigere Rotationen"
+  },
+  {
+   "key": "Whiteblind",
+   "rang": 4,
+   "notiz": "Budget: VER-Substat und stapelnde ATK/VER bei Treffern passen zum VER-Kit; schwächere KT- und Basiswerte, nur bis 5★ oder Serpent Spine verfügbar"
+  }
+ ],
+ "sets": [
+  {
+   "key": "HuskOfOpulentDreams",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "2er +20 % VER, 4er-Neugier-Stacks geben weiteren VER und Geo-SCH; Stackaufbau off-field oder über On-Field-Geo-Treffer"
+  },
+  {
+   "key": "RetracingBolide",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "+40 % Normal-/Verwüstungs-SCH unter Schild; mit zuverlässigem Schildträger am stärksten für Spin-Muster und N3-Dash-Cancel"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "+18 % ATK und +35 % Normal-Attacken-SCH als einfacher bedingungsloser Schub für N1–N3; für Verwüstungs-Spins weniger wert, aber leicht zu farmen"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "+15 % Normal-/Verwüstungs-SCH und bis 36 % KT-Rate bei HP-Änderung; ausgezeichnet mit Furina oder Selbst-Abzug, sonst HP-Schwankung nötig"
+  },
+  {
+   "key": "ArchaicPetra",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Als Driver mit Off-field-DPS: bufft das Team über die Shards und nutzt ihre AoE- und defensive Nutzwirkung"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "def_",
+   "atk_"
+  ],
+  "goblet": [
+   "geo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "def_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  8
+ ],
+ "krit_wert": 170,
+ "notiz": "Geo-Kleiner mit Schild, Heilung und Geo-AoE – als On-Field-DPS nur bei C6 empfohlen, weil der Burst zusätzlich 50 % ihrer VER in ATK umwandelt. Kombos: 1–2 Ziele N1>N2>N3>N4>Dash/Hop, mehrere Ziele N1>N2>N3>Dash/Hop. Redhorn macht Verwüstungs-Spins rentabel (Karte/Handbuch einmal im Spin umstoßen).",
+ "hinweis": "Sands VER% oder ATK%, Goblet Geo-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > Aufladerate > VER%. Bei C6 schlägt VER%-Sands ATK%. Mit Serpent Spine und Husk 4 die Serpent-Stacks über die Husk-Stacks stellen (On-Field gegen Off-Field). Husk snapshottet VER beim Burst: 12 s off-field warten für volle 4 Stacks zum ersten Burst; im Abyss zählt auch die Zeit vor dem Raumstart. Mit Furina ist DEF% knapp – mehrere VER%-Hauptwerte nötig."
+}

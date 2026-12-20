@@ -1,0 +1,83 @@
+{
+ "waffen": [
+  {
+   "key": "HuntersPath",
+   "rang": 1,
+   "notiz": "Hohe KT-Rate trägt den Build, und auch wenn der Passiv gezielte Schüsse begünstigt, gibt ein kurzer Verwüstungs-Angriff vor dem Auto-Attacken-Loop 24 % Normal-Attacken-SCH – solide, wenn Verwüstungs-Procs eingewebt werden"
+  },
+  {
+   "key": "AstralVulturesCrimsonPlumage",
+   "rang": 2,
+   "notiz": "Erheblicher ATK%-Buff mit stapelndem Normal-Attacken-SCH-Effekt, der während des On-Field-Bleibens ansteigt – passt zur anhaltenden Auto-Attacken-Rotation"
+  },
+  {
+   "key": "Slingshot",
+   "rang": 3,
+   "notiz": "Budget-König für Normal-Attacken-Bogenschützen – bei R5 bis 60 % mehr Normal- und Verwüstungs-SCH, wenn innerhalb 0,3 s getroffen wird; perfekt für aggressive Nahkampfnähe, aber Distanzdisziplin nötig"
+  }
+ ],
+ "sets": [
+  {
+   "key": "WanderersTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Stärkt Elementar-Meisterschaft und Verwüstungs-SCH – großartig, wenn Verwüstungsschüsse zwischen Normal-Attacken eingewebt werden, weil beides steigt: roher Schaden und Reaktions-Output"
+  },
+  {
+   "key": "DesertPavilionChronicle",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Nach einem Swirl erhöhen sich Normal-Attacken-Tempo und -SCH – am besten, wenn ein Anemo-Driver im Team ist, damit mehr Auto-Attacken ins gleiche Fenster passen"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Gibt je nach Team bis 230 EK oder 14 % ATK – ausgezeichnet für reaktionslastige On-Field-DPS, weil Reaktions-SCH und Auto-Attacken-Skalierung steigen"
+  },
+  {
+   "key": "ThunderingFury",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Stärkt Elektro-Reaktionsschaden und senkt den Skill-CD nach Overload, Electro-Charged oder Superconduct – ideal, wenn er als Elektro-Normal-Attacker mit Skill-Spam für Reaktionen läuft"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  10,
+  8,
+  8
+ ],
+ "krit_wert": 180,
+ "notiz": "Elektro-Bogen als Normal-Attacken-DPS. Abgesehen vom Aufladerate-Bedarf sind Normal- und Verwüstungs-Angriffs-Builds fast identisch. A1 senkt bei gezielten Schüssen die Ladezeit um 0,285 s pro gesammelter Energie (min. 0,3 s, max. 20 Energie), A4 gibt Schattendurchdringungs-Schüssen +700 % ihrer EK als SCH (Scorching Sandshade, erlischt nach 5 s oder 4 Schüssen).",
+ "hinweis": "Sands EK oder Aufladerate, Goblet Elektro-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte Aufladerate > KT-Rate > KT-SCH > EK > ATK%. Über die drei genannten Waffen hinaus sind die Optionen mau – nicht nur wegen ihm ziehen. Desert Pavilion Chronicle lässt durch das ATK-Tempo mehr Normal-Attacken während des Bursts landen."
+}

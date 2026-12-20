@@ -1,0 +1,158 @@
+{
+ "waffen": [
+  {
+   "key": "TulaytullahsRemembrance",
+   "rang": 1,
+   "notiz": "Best-in-slot: KT-SCH-Substat; der Skill gibt Normal-Attacken-SCH und Angriffstempo plus gestapelte Verwüstungs-SCH – perfekt für N2C-Loops"
+  },
+  {
+   "key": "MemoryOfDust",
+   "rang": 2,
+   "notiz": "Hohe Basis-ATK und ATK%-Substat; der Passiv stärkt Schildstärke und gibt gestapelte ATK% bei Treffern – ideal mit Schildträger wie Zhongli oder Diona"
+  },
+  {
+   "key": "SkywardAtlas",
+   "rang": 3,
+   "notiz": "Hohe Basis-ATK mit ATK%-Substat; der Passiv fügt Anemo-SCH-Bonus und gelegentlichen Normal-Attacken-Folgeschaden hinzu – starke Statistik-Stange"
+  },
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 4,
+   "notiz": "KT-Rate-Substat und über Zeit stapelnder Anemo-SCH-Bonus – großartig für anhaltenden On-Field-DPS, ohne Downtime-Anforderung"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 5,
+   "notiz": "KT-SCH-Substat mit zufälligem Buff: ATK%, Anemo-SCH oder Elementar-Meisterschaft – ausgezeichnet für kurze Rotationen, besonders Swirl-Teams; inkonsistent, wenn die EK-Auslage kommt, da er nicht auf Swirl-SCH setzt"
+  },
+  {
+   "key": "DodocoTales",
+   "rang": 6,
+   "notiz": "Gratis-Option: ATK%-Substat; der Passiv stärkt Normal-Attacken-SCH und löst eine kleine Explosion aus – Rotation E N1 CA×6 N1 CA×6, um den Passiv maximal zu nutzen"
+  },
+  {
+   "key": "KagurasVerity",
+   "rang": 7,
+   "notiz": "KT-SCH-Substat; der Skill stapelt Anemo-SCH-Bonus – verlangt häufige Skill-Nutzung, funktioniert gut mit niedrigen Abklingzeiten"
+  },
+  {
+   "key": "TomeOfTheEternalFlow",
+   "rang": 8,
+   "notiz": "HP%-Substat, aber der Passiv gibt ATK% und Anemo-SCH nach dem Skill und buffert Team-ATK – gut, wenn der Skill oft ausgelöst werden kann"
+  },
+  {
+   "key": "SolarPearl",
+   "rang": 9,
+   "notiz": "KT-Rate-Substat; der Passiv erhöht Normal-Attacken- und Skill-SCH – solider 4★ für On-Field-Schaden"
+  },
+  {
+   "key": "BalladOfTheBoundlessBlue",
+   "rang": 10,
+   "notiz": "ATK%-Substat; stärkt Normal-Attacken-SCH und Swirl-SCH – großartig für einen Swirl-Driver-Spielstil"
+  },
+  {
+   "key": "BlackcliffAgate",
+   "rang": 11,
+   "notiz": "KT-SCH-Substat; ATK%-Buff nach besiegtem Gegner – situationsabhängig, aber hoher KT-SCH für den Stat-Ausgleich"
+  },
+  {
+   "key": "EyeOfPerception",
+   "rang": 12,
+   "notiz": "ATK%-Substat; der Passiv gibt Anemo-SCH nach dem Aufsammeln eines Elementar-Orbs – Budget-Option mit begrenzter Uptime"
+  },
+  {
+   "key": "MappaMare",
+   "rang": 13,
+   "notiz": "Elementar-Meisterschafts-Substat; der Passiv gibt Anemo-SCH-Bonus nach einer Reaktion – gut für Swirl-Schaden"
+  },
+  {
+   "key": "Frostbearer",
+   "rang": 14,
+   "notiz": "ATK%-Substat; Normal-Attacken lassen ein Eiszapfen fallen, der Cryo-SCH macht – spitzer Fund zum Ermöglichen von Swirl mit Cryo oder in Freeze-Teams"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DesertPavilionChronicle",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Nach einem Verwüstungs-Angriff gibt der 4er ATK% und Normal-/Verwüstungs-SCH – am besten für CA-fokussierte Rotationen; mit der Signature-Waffe wegen Angriffstempo gepaart"
+  },
+  {
+   "key": "ShimenawasReminiscence",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Erhöht Normal-/Verwüstungs-/Sturz-SCH um 50 % auf Kosten von 15 Energie – ideal für Normal-Attacken-Spam; Energie managen, um den Burst trotzdem zu wirken. Bei C2+ nicht empfohlen"
+  },
+  {
+   "key": "EchoesOfAnOffering",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "36 % Chance, Normal-Attacken-SCH auf Basis der ATK zu erhöhen – gut für hohe-ATK-Builds; der Zufall macht ihn inkonsistenter. Bei über 100 Ping nicht empfohlen"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 2,
+   "rang": 4,
+   "notiz": "2er-Beilage +18 % ATK als Füller mit einem anderen 2er-Set, solange ein volles 4er fehlt"
+  },
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Redet den RES des geswirbelten Elements um 40 % hinunter, 2er gibt Anemo-SCH – brauchbar als Swirl-Driver, wenn der Großteil des Schadens nicht von ihm selbst kommt und kein anderer Träger viable ist"
+  },
+  {
+   "key": "BlizzardStrayer",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "KT-Rate gegen Frozen und Cryo-SCH – spitz für Freeze-Teams; nur mit fast 100 % Freeze-Uptime empfohlen (synergisiert mit 20 % KT-Rate aus Cryo-Swirl), selbst dann schwächer als Desert Pavilion Chronicle 4"
+  },
+  {
+   "key": "Lavawalker",
+   "teile": 4,
+   "rang": 7,
+   "notiz": "Erhöht den SCH gegen pyro-affizierte Gegner um 35 % – mit beständiger Pyro-Antragung (z. B. Bennett) etwa auf Echoes of an Offering 4-Niveau"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "anemo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "atk"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  8
+ ],
+ "krit_wert": 180,
+ "notiz": "Anemo-Katalysator als On-Field-DPS: Schaden entsteht über den Skill in verstärkte Normal-Attacken. In diesem Zustand gibt es keine Unterbrechungsfestigkeit – Schildträger oder Unterbrechungsfestigkeit empfohlen. Aufladerate für einen Burst pro Rotation lohnt sich nur bei C2; stattdessen jeden anderen Rotation einen Burst. Rotationen: Desert Pavilion + Signature Burst→Skill→CA→N3; Standard Burst→Skill→N3; Desert Pavilion Burst→Skill→CA→N2C; andere Sets Burst→Skill→N2C; Shimenawa's Reminiscence Skill→N2C→Burst; Swirl-Driver Skill→N3C.",
+ "hinweis": "Sands ATK%, Goblet Anemo-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > ATK% > ATK > EK > Aufladerate. Memory of Dust führt mit Schild deutlich und hält die Rangfolge ohne Bennett, schlägt mit Bennett The Widsith. Externe Buffs (ATK-geber wie Bennett oder Yun Jin) senken die ATK-Abhängigkeit. Shimenawa's Reminiscence 4 bei C2+ nicht empfohlen; Echoes of an Offering 4 bei über 100 Ping nicht; Blizzard Strayer 4 nur mit fast 100 % Freeze, selbst dann hinter Desert Pavilion Chronicle 4."
+}

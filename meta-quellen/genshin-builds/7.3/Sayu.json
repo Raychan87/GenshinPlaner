@@ -1,0 +1,116 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusGreatsword",
+   "rang": 1,
+   "notiz": "KT-Treffer erzeugen Partikel und erleichtern den Energiebedarf; KT-Rate stapeln, damit der Proc zuverlässig zündet, und finanziert so die Burst-Heilung"
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 2,
+   "notiz": "Wenn Heilung von ATK skaliert, hebt die massive ATK sowohl die Heilung als auch den Team-ATK-Buff nach Treffern auf Gegner mit niedriger HP; sonst reine Stange für Support-Schaden. Beste Wahl, sobald der ER-Schwellenwert erfüllt ist"
+  },
+  {
+   "key": "KatsuragikiriNagamasa",
+   "rang": 3,
+   "notiz": "Skill stellt 6 Energie direkt nach der Nutzung wieder her und finanziert damit den Burst; die Aufladerate-Substat hält das Heilfeld aktiv, ohne extra Funneling"
+  },
+  {
+   "key": "SkywardPride",
+   "rang": 4,
+   "notiz": "Aufladerate-Substat und Vacuum-Klingen für Extra-Schaden; die ER allein kann die Burst-Uptime tragen, wenn Favonius-Procs fehlen"
+  },
+  {
+   "key": "SacrificialGreatsword",
+   "rang": 5,
+   "notiz": "Setzt die Skill-Abklingzeit zurück, lässt den Halten-andern-Tippen-Partikeltrick doppelt anwenden; zusätzliche Sammlung und mehr Partikel pro Rotation"
+  },
+  {
+   "key": "MakhairaAquamarine",
+   "rang": 6,
+   "notiz": "EK-Substat und Team-ATK-Buff aus EK – großartig in Swirl-/Hyperbloom-Teams, in denen Reaktionen mehr zählen als rohe Heilung"
+  },
+  {
+   "key": "MailedFlower",
+   "rang": 7,
+   "notiz": "EK-Substat plus ATK-Buff nach Skill oder Burst – günstige Option für reaktionsfokussierte Heil-Builds, die etwas Support wollen"
+  },
+  {
+   "key": "ForestRegalia",
+   "rang": 8,
+   "notiz": "Erzeugt nach einer Reaktion ein Blatt, das Sammler EK und ATK gibt; unterstützt Swirl-Schaden und Team-Buffs. In Aggravate-Teams stärker als Katsuragikiri Nagamasa, sonst ER-Statstick"
+  },
+  {
+   "key": "Rainslasher",
+   "rang": 9,
+   "notiz": "EK-Substat und 20 % SCH gegen hydro-/elektro-affizierte Gegner – stark in Electro-Charged- oder Hyperbloom-Teams"
+  },
+  {
+   "key": "BloodtaintedGreatsword",
+   "rang": 10,
+   "notiz": "EK-Substat und Extra-SCH gegen pyro-/elektro-affizierte Gegner – Budget-Reaktions-Support-Option"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "4er redet Anemo-RES um 40 % und stärkt Swirl-SCH – Standard-Support-Set für jeden Anemo-Heiler in Reaktions-Teams; zentriert RES-Shred und buffed Swirl-Schaden"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "4er buffert Team-ATK um 20 % nach dem Burst; nutzen, wenn niemand sonst es trägt und jede Rotation ein Burst für Heilung möglich ist"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "2er Aufladerate, 4er verstärkt Burst-SCH aus ER – löst den Energiebedarf und ergänzt Eigenschaden, wenn die Heilung ausreicht"
+  },
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Wandelt Heilung in Sea-Dyed-Foam-Blasen, die Schaden machen; fügt Off-field-SCH hinzu, während geheilt wird – gut in Teams mit geringem Heilbedarf. Tauscht Nutzwert gegen stärkere Heilung und Extra-Schaden, nicht speziell für sie farmen"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "eleMas"
+  ],
+  "goblet": [
+   "eleMas",
+   "atk_"
+  ],
+  "circlet": [
+   "heal_",
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Anemo-Heiler und Support: Skill halten und sofort erneut tippen, um zusätzliche Partikel zu erzeugen. EK-Builds erhöhen den Eigenschaden, ATK-Hybrid-Builds heilen mehr; ein Heilungsbonus-Circlet verbessert die Heilung bei ansehnlichem Schaden. Als einziger Anemo-Slot braucht sie hohe Aufladerate.",
+ "hinweis": "Sands Aufladerate oder EK, Goblet EK oder ATK%, Circlet Heilungsbonus oder EK. Nebenwerte Aufladerate > EK > ATK% > KT-Rate. Wolf's Gravestone ist der universelle Kleiner, der Teammitglieder bufft und ihre Heilung stärkt – beste Wahl nach Erreichen des ER-Schwellenwerts. Forest Regalia kann in Aggravate-Teams stärker sein als Katsuragikiri Nagamasa. Viridescent Venerer 4 ist das Kern-Anemo-Set. Ocean-Hued Clam 4 ist nicht empfohlen, speziell für sie zu farmen."
+}

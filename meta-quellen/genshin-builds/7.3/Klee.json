@@ -1,0 +1,117 @@
+{
+ "waffen": [
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 1,
+   "notiz": "CRIT Rate + Normal-/Charged-DMG-Stacks"
+  },
+  {
+   "key": "ReliquaryOfTruth",
+   "rang": 2,
+   "notiz": "CRIT DMG + Normal-Attacken-Stacks"
+  },
+  {
+   "key": "KagurasVerity",
+   "rang": 3,
+   "notiz": "CRIT DMG + Skill-/Burst-SCH-Stacks"
+  },
+  {
+   "key": "SolarPearl",
+   "rang": 4,
+   "notiz": "CRIT DMG, Bonus bei Reaktionen"
+  },
+  {
+   "key": "SkywardAtlas",
+   "rang": 5,
+   "notiz": "CRIT Rate + Skill-/Burst-SCH nach Energie-Kosten"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 6,
+   "notiz": "Hohe Basis-ATK mit zufälligen Stacks"
+  },
+  {
+   "key": "MappaMare",
+   "rang": 7,
+   "notiz": "CRIT Rate + ATK-Stacks nach Reaktionen"
+  },
+  {
+   "key": "SacrificialFragments",
+   "rang": 8,
+   "notiz": "Energy Recharge + Skill-Reset"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ADayCarvedFromRisingWinds",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Pyro-SCH + Charged-Attacken-DMG nach Skill/Burst"
+  },
+  {
+   "key": "Lavawalker",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Pyro-SCH gegen brennende/feuchte Gegner"
+  },
+  {
+   "key": "EchoesOfAnOffering",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Normal-Attacken-DMG, benötigt niedrigen Ping"
+  },
+  {
+   "key": "DesertPavilionChronicle",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Charged-/Normal-Attacken-DMG"
+  },
+  {
+   "key": "WanderersTroupe",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "Pyro-SCH als 2er-Beilage"
+  },
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "Pyro-SCH als 2er-Beilage"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_",
+   "max": 80
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  9
+ ],
+ "krit_wert": 180,
+ "notiz": "Pyro-DPS: Burst als Haupt-Schaden, danach Charged-Angriffe mit Skill-Bombs. CA-Stacks nicht zu früh abbrechen.",
+ "hinweis": "Sands ATK% oder Energy Recharge bei wenig Team-Unterstützung. Circlet CRIT Rate bei Lost Prayer/Skyward Atlas, sonst CRIT DMG. Burst erst nach Skill-Bombs zünden, damit die Boni greifen."
+}

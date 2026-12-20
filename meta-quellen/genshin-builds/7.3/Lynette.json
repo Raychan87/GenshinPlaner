@@ -1,0 +1,95 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusSword",
+   "rang": 1,
+   "notiz": "Hohe Aufladerate plus Partikel bei KT-Treffern – versorgt den Burst jede Rotation; braucht etwas KT-Rate für den Proc"
+  },
+  {
+   "key": "FleuveCendreFerryman",
+   "rang": 2,
+   "notiz": "Aufladerate und erhöht die KT-Rate des Skills – verbessert direkt Off-field-Skill-Schaden und Burst-Uptime"
+  },
+  {
+   "key": "SacrificialSword",
+   "rang": 3,
+   "notiz": "Setzt die Skill-CD zurück, für einen zweiten Anemo-Wurf mit mehr Schaden, Energie und VV-Procs; Ziel R3+"
+  },
+  {
+   "key": "AmenomaKageuchi",
+   "rang": 4,
+   "notiz": "Aufladerate und stapelnde ATK aus Skill-Nutzung – stärkt Burst und Skill und senkt den Energiebedarf"
+  },
+  {
+   "key": "SkywardBlade",
+   "rang": 5,
+   "notiz": "Aufladerate und KT-Rate, der Vakuumklingenhieb gibt gelegentlich Extra-Schaden"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 6,
+   "notiz": "Beste Buff-Waffe (EK + Team-ATK nach zwei Treffern), aber ohne Aufladeraten-Waffe werden die Anforderungen schwer erfüllt"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Redet den RES der geswirbelten Elemente – verstärkt Team-Schaden, ihre Off-field-Procs lösen ihn zuverlässig aus"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Beste eigene Schadensoption, wenn das Team schon Viridescent Venerer 4 trägt; 4er wandelt ER in Burst-SCH"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Gut, wenn das Team vom VV-Shred wenig profitiert oder der Schadenverlust am geringsten ist; 4er gibt dem Team 20 % ATK nach dem Burst"
+  },
+  {
+   "key": "ViridescentVenerer",
+   "teile": 2,
+   "rang": 4,
+   "notiz": "2er-Beilage: +15 % Anemo-SCH skaliert Skill und Burst direkt"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "atk_"
+  ],
+  "goblet": [
+   "anemo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  8,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Burst-orientierte Anemo-Einheit. Sie ist in keiner Einzelrolle herausragend (Eigenschaden, Crowd Control, Buffen); Crowd Control hängt an C1 und C4, ATK-Buff und Eigenschaden bleiben modest. Ihr Alleinstellungsmerkmal ist die Ousia-Ausrichtung als Fontaine-Charakter: Sie löst über Arkhe die Annihilation-Reaktion aus und neutralisiert damit bestimmte Gegnerfähigkeiten.",
+ "hinweis": "Sands Aufladerate oder ATK%, Goblet Anemo-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte Aufladerate > KT-Rate > KT-SCH > ATK%. Ohne Aufladeraten-Waffe sind die ER-Anforderungen off-field schwer zu erfüllen. Freedom-Sworn ist die beste Buff-Waffe, Favonius Sword die zuverlässigste Energie-Lösung."
+}

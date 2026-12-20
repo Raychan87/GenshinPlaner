@@ -1,0 +1,119 @@
+{
+ "waffen": [
+  {
+   "key": "RedhornStonethresher",
+   "rang": 1,
+   "notiz": "Erhöht DEF und wandelt es in Normal-/Verwüstungs-Attacken-SCH um – ausgezeichnet, wenn man DEF für Überleben stapelt und trotzdem eine riesige KT-SCH-Stat behält"
+  },
+  {
+   "key": "SkywardPride",
+   "rang": 2,
+   "notiz": "Fügt nach dem Burst eine Vakuumklinge hinzu, die Physis-SCH macht, dazu Aufladerate für die Burst-Uptime und einen kleinen Angriffstempo-Schub"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 3,
+   "notiz": "Steigert den Schaden über Zeit; On-Field-Zeit nützt dem Stapel-Effekt. Braucht einen Schild, damit keine Stacks durch einkehrende Treffer verloren gehen. Bei R5 stärker als Skyward Pride"
+  },
+  {
+   "key": "TheUnforged",
+   "rang": 4,
+   "notiz": "Gibt hohes ATK% und zusätzlich ATK mit Schild – synergisiert gut mit Schild-Supports, die ungestörte Physis-Kombos ermöglichen. Die Rangfolge nimmt keinen Schild an; mit Schild schlägt sie Serpent Spine niedriger Veredelung"
+  },
+  {
+   "key": "SongOfBrokenPines",
+   "rang": 5,
+   "notiz": "Liefert Physis-SCH-Bonus als Sekundärwert und lässt Normal-Attacken einen Team-ATK- und Tempo-Buff auslösen – ideal für On-Field-Teams"
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 6,
+   "notiz": "Bietet massiven ATK%-Schub und Team-ATK-Buff bei Treffern auf Gegner mit niedrigen HP – ein direkter Schadensverstärker"
+  },
+  {
+   "key": "LuxuriousSeaLord",
+   "rang": 7,
+   "notiz": "Erhöht Burst-SCH und lässt nach dem Burst einen physischen AoE-Absturz – passt gut zu einer physischen, burst-lastigen Rotation"
+  },
+  {
+   "key": "SnowTombedStarsilver",
+   "rang": 8,
+   "notiz": "Gibt einen Physis-SCH-Bonus-Substat und lässt periodisch ein Eiszapfen fallen, der bei Normal-Attacken zusätzlichen Physis-SCH macht"
+  },
+  {
+   "key": "PrototypeArchaic",
+   "rang": 9,
+   "notiz": "Liefert eine ATK%-Stat und eine Chance auf eine AoE-Schockwelle – zuverlässige F2P-Option für Physis-Schaden. Bei R5 stärker als Snow-Tombed Starsilver R5"
+  }
+ ],
+ "sets": [
+  {
+   "key": "PaleFlame",
+   "teile": 2,
+   "rang": 1,
+   "notiz": "2er gibt 25 % Physis-SCH-Bonus; in Kombination mit Bloodstained Chivalry 2 den ganzen 4er-Effekt über Mischsets"
+  },
+  {
+   "key": "BloodstainedChivalry",
+   "teile": 2,
+   "rang": 1,
+   "notiz": "2er Physis-SCH +25 %; der 4er stärkt bei Elementar-Skill-Treffern zusätzlich ATK und Physis-SCH – perfekt für eine Skill-auslösende Rotation"
+  },
+  {
+   "key": "PaleFlame",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Voller 4er: 25 % Physis-SCH plus zusätzlicher ATK- und Physis-SCH-Bonus bei Skill-Treffern"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "Stärkt Aufladerate und wandelt sie in Burst-SCH – wertvoll, wenn der Physis-Schaden stark aus den Vakuumklingen des Bursts kommt"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 2,
+   "rang": 4,
+   "notiz": "Generischer Platzhalter: jeder 2er mit 25 % Physis-SCH-Bonus (Pale Flame oder Bloodstained Chivalry-Teile) bringt zusammen 50 %"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "physical_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "def_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  8
+ ],
+ "krit_wert": 180,
+ "notiz": "Pyro-Kleiner als On-Field-Physis-DPS. Bei C2 statt der üblichen 1:2 ein KT-Rate:KT-SCH-Verhältnis von 1:3 bauen. Als reiner Schild-Support: Tenacity of the Millelith 4 mit maximalem Schild-Level-3-Uptime gibt dauerhaft 30 % Schildstärke und 20 % Team-ATK, solange die Pulse treffen – Sacrificial Greatsword und C2 (idealerweise C4) sind dafür entscheidend, ohne beides ist der Schild-Support nicht empfohlen. Ohne Sacrificial Greatsword oder mindestens C2 stattdessen als DPS bauen. Pyro-Antragung ist generell nicht empfohlen: die Pulse zünden nur bei Schild-Level 3 und sind beim Brechen von Cryo-Schilden ineffizient. A4: durch Sweeping Fervor geschützte Charaktere machen 15 % mehr Physis-SCH.",
+ "hinweis": "Sands ATK% oder Aufladerate, Goblet Physis-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > ATK% > Aufladerate > DEF%. Die Pyro-DPS-Variante braucht C6 Bennett – dann ist Lavawalker 4 ihr bestes Set, weil sie die Pyro-Aura-Uptime hoch hält; Serpent Spine R5 kann mit gutem Stack-Management Redhorn Stonethresher R1 schlagen; Lithic Blade nimmt 2 Stacks an, Beacon of the Reed Sea 1. Die Schild-Uptime ist entscheidend für Physis-/Schild-Support."
+}

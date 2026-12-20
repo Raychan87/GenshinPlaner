@@ -1,0 +1,169 @@
+{
+ "waffen": [
+  {
+   "key": "PolarStar",
+   "rang": 1,
+   "notiz": "KT-Rate-Substat plus stapelnde ATK und Skill-/Burst-SCH-Bonus – das Haltungs-Fenster hält alle vier Ashen-Nightstar-Stacks fast permanent am Leben"
+  },
+  {
+   "key": "HuntersPath",
+   "rang": 2,
+   "notiz": "KT-Rate-Stange, die Elementar-Meisterschaft in Verwüstungs-Angriffs-SCH wandelt – die 2NA+1CA-Kombo fahren und EK-lastige Vaporize-Teams mitnehmen"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 3,
+   "notiz": "Massiver KT-SCH plus flacher SCH-Bonus, solange Gegner innerhalb von 8 m bleiben – Nahkampf-Haltungs-Spiel hält die Bedingung die ganze Rotation über aktiv"
+  },
+  {
+   "key": "SkywardHarp",
+   "rang": 4,
+   "notiz": "KT-SCH-Substat plus weitere 20 % KT-SCH und ein gratis physischer Proc – schnellste Lösung, wenn die Artefakte fast gar keine KT-Rate gewürfelt haben"
+  },
+  {
+   "key": "ThunderingPulse",
+   "rang": 5,
+   "notiz": "Stapelt ATK und bis 40 % Normal-Attacken-SCH allein durch landende Normal-Attacken – also die 5NA+1CA-Linie fahren, damit alle drei Stacks oben bleiben"
+  },
+  {
+   "key": "AstralVulturesCrimsonPlumage",
+   "rang": 6,
+   "notiz": "Premium-5★-Statline mit Schadensbonus, der aus anhaltenden On-Field-Treffern ansteigt – am einfachsten auf Maximum zu halten in langen Einzelziel-Kämpfen mit stabiler Aura für Vaporize"
+  },
+  {
+   "key": "TheFirstGreatMagic",
+   "rang": 7,
+   "notiz": "ATK skaliert mit Teammitgliedern gleichen Elements – also in einen Mono-Hydro-Kern setzen; die zusätzliche Bewegungsgeschwindigkeit hilft, Ziele mitten in der Kombo zu verfolgen"
+  },
+  {
+   "key": "TheViridescentHunt",
+   "rang": 8,
+   "notiz": "4★-Sammlungswerkzeug: der Zyklon zieht Gegner an einen Punkt, damit ein einzelnes Haltungs-Fenster den ganzen Haufen trifft; die KT-Rate-Substat bleibt bei jeder Investition relevant. R5 fast auf The First Great Magic-Niveau"
+  },
+  {
+   "key": "KingsSquire",
+   "rang": 9,
+   "notiz": "Budget-Elementar-Meisterschafts-Quelle für Vaporize-Setups; früh nutzbar, aber die niedrige KT-Obergrenze bremst den Build, sobald echte Artefakte da sind"
+  },
+  {
+   "key": "AmosBow",
+   "rang": 10,
+   "notiz": "ATK%-Substat mit Normal- und Verwüstungs-SCH, die mit der Pfeilflugzeit wachsen – aus der Distanz feuern statt am Ziel kleben, um den Bonus zu halten"
+  },
+  {
+   "key": "TheStringless",
+   "rang": 11,
+   "notiz": "Günstige Elementar-Meisterschaft plus 24 % Skill- und Burst-SCH – am stärksten, wenn die Rotation auf Burst-Schaden statt langer Normal-Attacken-Ketten setzt"
+  },
+  {
+   "key": "ScionOfTheBlazingSun",
+   "rang": 12,
+   "notiz": "High-End-5★-Option, deren Passiv einen gleichmäßigen Treffer-Rhythmus belohnt; funktioniert mit 3NA+1CA oder 5NA+1CA, passt also zu jeder Kombo, die die Ausdauer erlaubt"
+  },
+  {
+   "key": "BlackcliffWarbow",
+   "rang": 13,
+   "notiz": "KT-SCH-Substat mit ATK-Stacks bei Kills – ideal für Überwelt-Räumdung und Multi-Wellen-Kammern, in denen der finishing blow zuverlässig landet"
+  },
+  {
+   "key": "ChainBreaker",
+   "rang": 14,
+   "notiz": "Situationaler Gratisfund; der Passiv braucht ein bestimmtes Team-Setup, um sich zu lohnen – als Platzhalter behandeln, bis ein KT-Bogen dazukommt"
+  },
+  {
+   "key": "WindblumeOde",
+   "rang": 15,
+   "notiz": "Elementar-Meisterschafts-Substat und Team-ATK-Buff nach dem Skill – nur als Event-Bonus, aber guter Füller in Reaktions-Teams"
+  },
+  {
+   "key": "Hamayumi",
+   "rang": 16,
+   "notiz": "Stärkt Normal- und Verwüstungs-SCH und verdoppelt diese Boni bei voller Energie – also beim Fern-Burst-Rückerstattungsmuster bleiben statt Energie zu verwerfen"
+  },
+  {
+   "key": "MouunsMoon",
+   "rang": 17,
+   "notiz": "ATK%-Substat und Burst-SCH nach der gesamten Energiekosten der Teammitglieder – am besten in teuren Burst-Aufstellungen, die auch den Nah-Burst-Plan unterstützen"
+  },
+  {
+   "key": "Rust",
+   "rang": 18,
+   "notiz": "ATK% mit 40 % Normal-Attacken-SCH bei R1 und Verwüstungs-Strafmal, das die 5NA+1CA-Kombo kaum merkt – günstigste Hochschaden-Wahl"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NymphsDream",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Stapelt bis 25 % ATK und 15 % Hydro-SCH, wenn Normal-Attacken und Skill-/Burst-Treffer landen – ein volles Haltungs-Fenster hält alle drei Stacks am Leben"
+  },
+  {
+   "key": "HeartOfDepth",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Gibt nach landenden Treffern 30 % Normal- und Verwüstungs-SCH – die direkteste Passung zur Standard-Rotation 3NA+1CA"
+  },
+  {
+   "key": "HeartOfDepth",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-Beilage +15 % Hydro-SCH; die Kombination 2er Hydro + 2er ATK liegt nur 1–2 Substats hinter Heart of Depth 4"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-Beilage +18 % ATK – flache 15 % Hydro-SCH aus zwei Teilen sind der stärkste pure 2er-Bonus, laufen, wenn die besten KT-Würfel auf Mischsets liegen"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 2,
+   "rang": 4,
+   "notiz": "Nur den 2er nehmen, für 20 % Burst-SCH in einer burst-lastigen Variante; der 4er-Team-Buff gehört zu einem Support, nicht zur damage-dealing Einheit"
+  },
+  {
+   "key": "ShimenawasReminiscence",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Tauscht 15 Energie gegen 50 % Normal-Attacken-SCH – die höchste Obergrenze auf dieser Liste, erzwingt aber das Fern-Burst-Rückerstattungsmuster, um die Energie oben zu halten; in der Einzelrotation (ohne ER) stärker als Heart of Depth 4"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "hydro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  8
+ ],
+ "krit_wert": 180,
+ "notiz": "On-Field-Hydro-DPS und Enabler; am besten mit Xiangling in Vaporize kombiniert – er kann seinen Burst vaporisieren und gleichzeitig konstanten Vaporize für sie ermöglichen. Skill-Dauer-Ziele: C0 7 s/9 s/12 s, C1 9 s/11 s/14 s. Nah-Burst nur, wenn eine einzelne Rotation den Kampf löscht – dessen Uptime zu halten braucht 170–190 % Aufladerate; sonst jede Rotation mit Fern-Burst eröffnen, um Energie zurückzuerstatten. Skill-Kombos: 2NA+1CA höchster Schaden, kostet Ausdauer; 3NA+1CA stamina-neutral, Standard für die meisten Waffen; 5NA+1CA zu Rust oder Thundering Pulse. Die empfohlenen Kombos tauschen etwas Schaden gegen Stamina-Neutralität.",
+ "hinweis": "Sands ATK%, Goblet Hydro-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > ATK% > EK > Aufladerate. Waffen-Werte sind mit Bennett und kürzerer Rotation gerechnet. Polar Star passt zu Nymph's Dream 4. Hunter's Path macht EK sehr wertvoll, besonders bei N2C/N1C. Shimenawa's Reminiscence 4 braucht ~150 % Aufladerate für einen Burst pro Rotation, liegt dadurch zurück, schlägt aber Heart of Depth 4 in der Einzelrotation (ER ignoriert). King's Squire: Verwüstungs-Angriff statt Skill für doppelten Swirl nutzen."
+}

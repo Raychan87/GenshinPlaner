@@ -1,0 +1,148 @@
+{
+ "waffen": [
+  {
+   "key": "SkywardAtlas",
+   "rang": 1,
+   "notiz": "Höchste Basis-ATK im Katalysator-Pool plus ATK%-Substat, der Passiv gibt 12 % Elementar-SCH und eine Wolke mit Extra-Treffern – statistisch effizienteste generische Wahl ohne Bedingungswaffe"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 2,
+   "notiz": "KT-SCH-Substat mit 10s rotierendem Buff – die EK- oder Elementar-SCH-Auslage hebt kurze Vaporize-Burst-Fenster über die meisten 4★"
+  },
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 3,
+   "notiz": "KT-Rate-Substat mit 8 % Elementar-SCH alle 4 s on-field bis 40 % – am besten, wenn sie lange für Normal-Attacken-Ketten on-field bleibt"
+  },
+  {
+   "key": "SolarPearl",
+   "rang": 4,
+   "notiz": "KT-Rate-Substat; Normal-Attacken geben 6 s lang 20 % Skill- und Burst-SCH, belohnt also eine Angriffs-dann-Wirken-Rotation statt reinem Verwüstungs-Spam"
+  },
+  {
+   "key": "DodocoTales",
+   "rang": 5,
+   "notiz": "ATK%-Substat mit 16 % Verwüstungs-SCH, nach dem Skill bis 24 % und 8 % ATK für 10 s – kostenlose Event-Option für Verwüstungs-Rotationen"
+  },
+  {
+   "key": "BlackcliffAgate",
+   "rang": 6,
+   "notiz": "KT-SCH-Substat plus 12 % ATK pro Kill bis dreimal – glänzt in Multi-Wellen-Böden mit steten Adds, schwächer in Einzelzielen"
+  },
+  {
+   "key": "MappaMare",
+   "rang": 7,
+   "notiz": "Schmiedbare EK-Substat; jede Reaktion gibt 10 s lang 8 % Elementar-SCH bis 16 % – billiger Füller für Reaktions-Teams, wenn EK rohe ATK übertrifft"
+  },
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 8,
+   "notiz": "Burst-Support: generell die beste Freeze-Support-Option, weil sie dem Main DPS ATK gibt – vorausgesetzt, 100 % Aufladerate-Uptime für den Burst bleibt, sonst eine ER-Waffe nehmen"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 9,
+   "notiz": "Nur überspringen, außer das Team braucht EK und gewinnt wenig aus ATK% – dann konkurriert sie mit Thrilling Tales"
+  },
+  {
+   "key": "FavoniusCodex",
+   "rang": 10,
+   "notiz": "Energie-Lösung für den Burst, wenn die Aufladerate nicht ausreicht"
+  }
+ ],
+ "sets": [
+  {
+   "key": "HeartOfDepth",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "15 % Hydro-SCH im 2er, 4er gibt 30 % Normal-/Verwüstungs-SCH für 15 s nach dem Skill – sauberste Passung für einen On-Field-Angreifer"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "20 % Burst-SCH oder 20 % Team-ATK für 12 s im 4er, wenn der Burst die Rotation trägt; den 4er bei einem dedizierten Support lassen, wenn die On-Field-Einheit Schaden braucht"
+  },
+  {
+   "key": "WanderersTroupe",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "80 EK plus 35 % Verwüstungs-SCH im 4er – ideal, wenn die Rotation auf Verwüstungs-Angriffe und Reaktionen statt Normal-Attacken-Ketten setzt"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Laufen, wenn ein Teammitglied schon Noblesse Oblige 4 trägt"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Alternative, wenn Noblesse Oblige 4 von einem anderen getragen wird"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Nische für den Nuke: nur für bestimmte Hu-Tao-Nuke-Setups"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "Wandelt Aufladerate in Burst-SCH – für Lunar-Charged- und Burst-lastige Setups"
+  },
+  {
+   "key": "HeartOfDepth",
+   "teile": 2,
+   "rang": 7,
+   "notiz": "2er-Beilage +15 % Hydro-SCH"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 2,
+   "rang": 7,
+   "notiz": "2er-Beilage +20 % Burst-SCH"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hydro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  8
+ ],
+ "krit_wert": 180,
+ "notiz": "Hydro-Katalysator in drei Rollen. DPS: am besten bei C2 nutzbar, funktioniert aber ohne – in dieser Rolle unterdurchschnittlich gegenüber vielen Alternativen. Nuke: Skill spottet und trägt Hydro auf, Burst fixiert kleinere Gegner (vorausgesetzt, sie sind über 20 Level unter ihr) und liefert einen großen Treffer plus Omen-Debuff. Burst-Support: der Burst trägt Omen, damit Teammitglieder mehr Schaden machen – am häufigsten in Freeze-Teams, weil Freeze die Omen-Dauer verlängert; Cryo vor dem Burst auftragen, dann Cryo-/Hydro-Auren erneut auftragen.",
+ "hinweis": "Sands ATK% oder Aufladerate, Goblet Hydro-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > ATK% > EK > Aufladerate. Der A4-Passiv gibt Hydro-SCH in Höhe von 20 % ihrer Aufladerate – Aufladerate ist also auch ein Schadensstat. Für Burst-Support 100 % Aufladerate-Uptime anstreben; Thrilling Tales nur, wenn das gesichert ist, sonst eine ER-Waffe. Tenacity 4 oder Scroll of the Hero of Cinder City 4, wenn ein anderer Noblesse Oblige 4 trägt."
+}

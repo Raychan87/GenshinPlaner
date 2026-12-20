@@ -1,0 +1,123 @@
+{
+ "waffen": [
+  {
+   "key": "SymphonistOfScents",
+   "rang": 1,
+   "notiz": "Spezielle Support-Lanze, die Team-Elementarschaden oder Energie stärkt; hält die Burst-Uptime hoch und passt mit einem Passiv-Buff in die Heiler-/Support-Rolle. Ohne C4 ist die nötige Aufladerate für einen Burst pro Rotation schwer zu erreichen"
+  },
+  {
+   "key": "FavoniusLance",
+   "rang": 2,
+   "notiz": "Erzeugt Partikel bei KT und hilft dem ganzen Team, Bursts nachzuladen; braucht etwas KT-Rate, ist aber meist Best-in-slot"
+  },
+  {
+   "key": "DialoguesOfTheDesertSages",
+   "rang": 3,
+   "notiz": "Gibt Aufladerate und einen unterstützenden Passiv, der Team-Reaktionen schärft – solide in reaktionslastigen Teams, in denen Heilung zweitrangig ist"
+  },
+  {
+   "key": "EngulfingLightning",
+   "rang": 4,
+   "notiz": "Wandelt Aufladerate in ATK und erhöht Eigenschaden, während er die Rotationszyklen glättet – für reine Support überdimensioniert, für Hybrid-Builds ausgezeichnet"
+  },
+  {
+   "key": "PrototypeStarglitter",
+   "rang": 5,
+   "notiz": "Schmiedbare Lanze mit Aufladerate als Substat – einfach und zuverlässig für mehr Burst-Frequenz ohne Gacha-Optionen"
+  },
+  {
+   "key": "TheCatch",
+   "rang": 6,
+   "notiz": "Verbessert Burst-Schaden und KT-Rate; wenn der Burst auch heilt oder bufft, macht der Extra-Schaden sie zur verlockenden Gratis-Option"
+  },
+  {
+   "key": "RightfulReward",
+   "rang": 7,
+   "notiz": "HP-fokussierte Lanze, die gut mit Heilfähigkeiten skaliert und die Heilung direkt erhöht – sichere Wahl für reinen Support"
+  },
+  {
+   "key": "BlackTassel",
+   "rang": 8,
+   "notiz": "Billigste HP%-Lanze; wenn Heilung von HP skaliert, maximiert sie rohe Heilungszahlen ohne Investition – guter Startwaffen"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "2er erhöht Burst-SCH, 4er hebt den Team-ATK um 20 % nach dem Burst – Kern eines Buff-Support-Stils"
+  },
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Zeichnet Heilung auf und wandelt sie in physischen Schaden – macht Überheilung zu Extra-Chip-Schaden, gut für sustain-lastige Teams; solide, wenn ein Teammitglied schon Noblesse 4 trägt"
+  },
+  {
+   "key": "SongOfDaysPast",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Wandelt Heilung in einen teamweiten Schadenbuff für ein kurzes Fenster – ideal, wenn die Burst-Fenster der Carries mit den Heilungen ausgerichtet werden sollen"
+  },
+  {
+   "key": "MaidenBeloved",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Erhöht Heilungswirkung um 15 % (2er) und stärkt zusätzlich die Team-Heilung (4er) – reine Heilungspotenz, wenn das das einzige Ziel ist"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Support-Set mit Energie oder Team-Buff nach Elementar-Reaktionen; in Physis-Schaden-Teams nur wenig Wert"
+  },
+  {
+   "key": "MaidenBeloved",
+   "teile": 2,
+   "rang": 6,
+   "notiz": "2er-Heilungsbonus, mit anderen Sets gestapelt – einfache, zuverlässige Heilungssteigerung"
+  },
+  {
+   "key": "TheExile",
+   "teile": 4,
+   "rang": 7,
+   "notiz": "Erzeugt beim Burst Energie für die ganze Partei – Budget-Favorit für energiehungrige Teams, senkt aber die eigenen Stats"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "hp_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "heal_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "hp"
+  }
+ ],
+ "talente": [
+  10,
+  8,
+  6
+ ],
+ "krit_wert": null,
+ "notiz": "Cryo-Heiler und Buff-Support: bufft Physis-SCH über Detector-Stacks und gibt bei C6 Physis-KT-SCH, heilt und erhöht zugleich die ANG-Tempo. Die Buffs wirken nur auf den On-Field-Charakter und bleiben nicht hängen – bei Eula senkt das frühen Detonieren der Lightfall-Schwerter sie.",
+ "hinweis": "Sands Aufladerate oder HP%, Goblet HP%, Circlet Heilungsbonus oder KT-Rate. Nebenwerte Aufladerate > KT-Rate > HP% > HP. Aufladerate-Waffen priorisieren, damit die Burst-Uptime konsistent bleibt. Ein KT-Rate-Circlet lohnt sich mit Favonius Lance für ruhigere Procs, ebenso KT-Rate-Substats. Ocean-Hued Clam 4 ist solide, wenn ein Teammitglied schon Noblesse Oblige 4 trägt. Scroll of the Hero of Cinder City 4 bringt in Physis-Teams wenig."
+}

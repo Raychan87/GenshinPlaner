@@ -1,0 +1,115 @@
+{
+ "waffen": [
+  {
+   "key": "KitainCrossSpear",
+   "rang": 1,
+   "notiz": "Gibt Elementar-Meisterschaft und stellt nach dem Burst Energie wieder her, sodass der Träger seine Skills werfen kann, um Kerne zu zünden, ohne Energieprobleme; hohe Veredelung senkt zusätzlich den Aufladerate-Bedarf"
+  },
+  {
+   "key": "FavoniusLance",
+   "rang": 2,
+   "notiz": "Erneuert die Energie für das ganze Team – wählen, wenn die Burst-Uptime fehlt, aber mit niedrigerem Eigenschaden beim Burgeon rechnen; für Schild-Support generell am besten, etwas KT-Rate bauen, damit der Passiv zündet"
+  },
+  {
+   "key": "DragonsBane",
+   "rang": 3,
+   "notiz": "Gibt Elementar-Meisterschaft und Schadensbonus gegen hydro- oder pyro-affizierte Gegner – beides in Burgeon-Aufstellungen häufig; bei C4 vernünftiger"
+  },
+  {
+   "key": "Moonpiercer",
+   "rang": 4,
+   "notiz": "Sekundärwert Elementar-Meisterschaft ist großartig, der Blatt-Buff hilft dem Team etwas leicht; der ATK-Gewinn ist ein kleines Extra"
+  },
+  {
+   "key": "BlackTassel",
+   "rang": 5,
+   "notiz": "Nur für Budget; HP% hilft dem Burgeon-Schaden nicht, also vermeiden, solange es etwas anderes gibt"
+  },
+  {
+   "key": "RightfulReward",
+   "rang": 6,
+   "notiz": "Gibt Aufladerate und stellt Energie bei Heilung wieder her – brauchbar für die Burst-Uptime, aber ohne Elementar-Meisterschaft; vernünftig, wenn Thoma beständig geheilt wird (Überheilung zählt)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "FlowerOfParadiseLost",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für einen Burgeon-Trigger: der 4er stärkt Burgeon-SCH um 40 % und gibt nach dem Auslösen weitere 25 %"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Erhöht Elementar-Meisterschaft nach Team-Elementen – solide Alternative mit flexiblen 2er- und 4er-Boni"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "Zwei 2er-Sets mit je +80 EK für zusammen +160 – einfach und zuverlässig, um den Burgeon-Schaden zu skalieren"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-Aufladerate als Beilage der EK-2er, wenn die Burst-Uptime das Nadelöhr ist"
+  },
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Erhöht Pyro-SCH und Burgeon-SCH um 40 % – gute Option, wenn ein starkes 4er-Set vorhanden ist"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Support-Variante: am besten in stark reaktionsfokussierten Teams wie Hu-Tao-Vaporize, wo Elementar-Meisterschaft gut genutzt wird; Nachteil: 4★-Artefakte geben weniger Substat-Würfe, was Aufladerate- und HP-Ziele erschwert"
+  },
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "Support-Option für Teams mit relevanter Dendro-Schaden (z. B. Kinich)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "eleMas"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "hp"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  10,
+  8,
+  6
+ ],
+ "krit_wert": null,
+ "notiz": "Pyro-Lanze als Burgeon-Trigger: langsame Pyro-Antragung plus häufige Fiery-Collapse-Trigger machen ihn zu einem großartigen Burgeon-Trigger, und seine Schilde ergänzen die Verteidigung. A4 erhöht den Fiery-Collapse-SCH um 2,2 % ihres max HP. Talent-Level beeinflussen den Burgeon-Schaden nicht, sind also dafür optional – für stärkere Schilde leveln. Als Support maximal als Schild-Support ausbauen.",
+ "hinweis": "Sands Aufladerate oder EK, Goblet EK, Circlet EK. Nebenwerte Aufladerate > EK > HP% > HP > KT-Rate. Maximale EK mit genug Aufladerate für Schaden; einige HP%-Hauptwerte können die Schilde stärken – wichtig in Teams ohne andere Verteidigung, da Burgeon Selbstschaden macht. Kitain Cross Spear ist der Top-Trigger, Favonius Lance der beste Schild-Support, Dragon's Bane bei C4, Rightful Reward bei beständiger Heilung."
+}

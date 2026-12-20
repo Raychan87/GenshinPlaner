@@ -1,0 +1,113 @@
+{
+ "waffen": [
+  {
+   "key": "WhitelakeFrostfeather",
+   "rang": 1,
+   "notiz": "Signature-Klinge: gibt ATK bei Skill-Treffern und stärkt bei vollen Stacks den KT-SCH der Stellar-Glimmer-Reaktionen, dazu Off-field-Energie-Rückerstattung"
+  },
+  {
+   "key": "Azurelight",
+   "rang": 2,
+   "notiz": "Hohe Basis-ATK und KT-Rate machen sie zu einer starken Stange; großer ATK-Buff nach dem Skill plus zusätzlicher KT-SCH bei 0 Energie"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 3,
+   "notiz": "Erhöht Team-ATK und Normal-/Verwüstungs-/Sturz-SCH, wenn Reaktionen auslösen – verstärkt den Schaden des ganzen Stellar-Teams"
+  },
+  {
+   "key": "FinaleOfTheDeep",
+   "rang": 4,
+   "notiz": "F2P schmiedbar: ATK% plus 12 % ATK nach dem Skill; den Bond of Life mit einem Heiler abzubauen gibt bis zu 150 flache ATK"
+  },
+  {
+   "key": "Emberwell",
+   "rang": 5,
+   "notiz": "Schmiedbar und erhöht den Stellar-Glimmer-Reaktionsschaden nach jeder Reaktion; der EK-Wert ist nicht ideal, aber der Passiv rechtfertigt ihn, wenn sie selbst reagiert"
+  },
+  {
+   "key": "AquilaFavonia",
+   "rang": 6,
+   "notiz": "Reine ATK-Stange mit hoher Basis-ATK; der Physis-SCH-Wert ist meist verschwendet, aber der 20 % ATK-Passiv ist nützlich"
+  },
+  {
+   "key": "HarbingerOfDawn",
+   "rang": 7,
+   "notiz": "Wirksame F2P-KT-SCH-Klinge; HP über 90 % halten, um den 14 % KT-Rate-Bonus zu bekommen"
+  },
+  {
+   "key": "XiphosMoonlight",
+   "rang": 8,
+   "notiz": "Kleine ATK- und Aufladerate-Unterstützungsoption; wandelt zusätzlich EK in Aufladerate für das Team"
+  }
+ ],
+ "sets": [
+  {
+   "key": "HeartOfTheFurnace",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Best-in-slot: der 4er erhöht ihren ATK nach Stellar-Glimmer-Reaktionen und gibt allen nahen Teammitgliedern 50 % Stellar-Glimmer-Reaktionsschaden – wirkt auch off-field"
+  },
+  {
+   "key": "DisenchantmentInDeepShadow",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Solide Stellar-Conduct-Option, wenn ein Teammitglied schon Heart of the Furnace trägt: +40 % Stellar-Conduct-SCH und KT-Rate gegen betroffene Gegner"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-ATK%-Kombination als einfache temporäre Option, während ein besseres Set farmt"
+  },
+  {
+   "key": "ADayCarvedFromRisingWinds",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-Beilage, mit Gladiator's Finale zu einer ATK%-Kombination gestapelt"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Alternative, wenn Stellar-Conduct-SCH-Boni von einem anderen getragen werden"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  8
+ ],
+ "krit_wert": 190,
+ "notiz": "Cryo-Stellar-Support und Enabler: wandelt Superconduct und Cryo-Swirl in Stellar-Conduct bzw. Stellar Swirl und erhöht deren Basis-SCH um 0,7 % je 100 ATK (max. 14 %). Mit A4 steigt ihr Stellar-Glimmer-SCH um 1,5 % je 100 ATK über 1000 (max. 30 %). Schwachpunkte: langsame Cryo-Antragung macht sie allein als Reaktionstrigger unzuverlässig, sie braucht Stellar-DPS-Partner, und ihr Burst ist meist ein Team-SCH-Verlust. Stärken: teamweiter Stellar-Glimmer-Buff über A4, beide Stellar-Glimmer-Reaktionen enablebar, einfacher Build, weil der Skill nur Schadens-Stats und KT will.",
+ "hinweis": "Sands ATK%, Goblet ATK%, Circlet KT-Rate oder KT-SCH. Der Aufstiegswert ist KT-SCH, also KT-Rate im Circlet priorisieren, um das Verhältnis zu balancieren. Cryo-SCH% auf dem Goblet ist nicht empfohlen – ATK% stapeln, um den A4-Passiv zu speisen; auch EK auf dem Goblet ist nicht empfohlen. Nebenwerte KT-SCH > KT-Rate > ATK% > Aufladerate > EK. Heart of the Furnace 4 und Disenchantment in Deep Shadow 4 austauschbar, je nachdem welches das Team nicht schon trägt."
+}

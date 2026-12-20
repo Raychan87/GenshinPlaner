@@ -1,0 +1,118 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusLance",
+   "rang": 1,
+   "notiz": "Partikel bei KT-Treffern lösen das Energieproblem des ganzen Teams; Skill dann zwei Normal-Attacken, um den Proc zu suchen"
+  },
+  {
+   "key": "DialoguesOfTheDesertSages",
+   "rang": 2,
+   "notiz": "HP-Substat erhöht die Heilung direkt, der Buff beim Heilen gibt dem Verbündeten etwas ATK – solide Alternative, wenn Favonius belegt ist"
+  },
+  {
+   "key": "BlackTassel",
+   "rang": 3,
+   "notiz": "3★-HP-Stange: günstig und leicht zu veredeln, skaliert die Heilung ohne Banner-Pulls; keine Team-Nutzen, daher ersetzbar"
+  },
+  {
+   "key": "RightfulReward",
+   "rang": 4,
+   "notiz": "HP-Substat skaliert die Heilung, der Passiv erstattet Energie bei Heilung – hilft dem Burst in längeren Kämpfen; verliert Wert ohne Burst-Nutzung"
+  },
+  {
+   "key": "Moonpiercer",
+   "rang": 5,
+   "notiz": "EK-Substat nährt Bloom und Aggravate, das Blatt der Erkenntnis gibt Träger-ATK – beste Wahl in reaktionslastigen Teams"
+  },
+  {
+   "key": "KitainCrossSpear",
+   "rang": 6,
+   "notiz": "Schmiedbare EK-Option, der Passiv stellt nach dem Skill Energie wieder her; schlägt Favonius Lance, wenn sie viele Bloom-Kerne besitzt"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Redet Dendro-RES bei Skill-Treffern – der Heiler-Slot hebt damit alle Bloom- und Spread-Zahlen des Teams; Standard, wenn niemand sonst es trägt"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2er HP skaliert die Heilung, 4er gibt dem Team ATK und Schildstärke bei Skill-Treffer – für Teams ohne RES-Shred"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Gibt dem Team nach einer Reaktion 120 EK; billig farmbar und echter Gewinn in Hyperbloom- oder Burgeon-Teams"
+  },
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Wandelt Überheilung in Schaden um – für On-Field-Yaoyao, wenn kein Support-Set gebraucht wird"
+  },
+  {
+   "key": "MaidenBeloved",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Reiner Heilungsbonus, 4er verlängert die Heilung aufs Team – wenn Überleben wichtiger ist als Team-Schaden"
+  },
+  {
+   "key": "FlowerOfParadiseLost",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "Verstärkt Bloom, Hyperbloom und Burgeon – Heiler wird zum Reaktions-Enabler; 2er gibt flache EK"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 7,
+   "notiz": "EK und ATK je nach Teamzusammensetzung, am höchsten in Dendro-Lineups, in denen sie selbst die Reaktion auslöst"
+  },
+  {
+   "key": "MaidenBeloved",
+   "teile": 2,
+   "rang": 8,
+   "notiz": "2er-Beilage Heilungsbonus, kombiniert mit einer HP- oder Energie-2er"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "heal_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "hp"
+  }
+ ],
+ "talente": [
+  1,
+  8,
+  8
+ ],
+ "krit_wert": null,
+ "notiz": "Dendro-Heiler und Support: heilt und trägt Dendro über Skill und Burst. Ihr Skill allein ist zu spärlich, um Bloom/Hyperbloom/Burgeon dauerhaft zu versorgen. Die zusätzlichen Yueguis aus dem Burst verschwinden, wenn sie das Feld verlässt.",
+ "hinweis": "Sands HP% oder Aufladerate, Goblet HP%, Circlet Heilungsbonus. Nebenwerte Aufladerate > HP% > KT-Rate > HP. Bei hohem Bloom-Besitz (Nilou-Teams) statt HP% EK auf Goblet und Circlet, EK-Sands außer wenn Aufladerate gebraucht wird – dann gewinnen EK-Substats an Wert. Deepwood 4 ist Standard, wenn niemand sonst Dendro-RES redet."
+}

@@ -1,0 +1,140 @@
+{
+ "waffen": [
+  {
+   "key": "TheDaybreakChronicles",
+   "rang": 1,
+   "notiz": "5★-Bogen mit KT-SCH-Substat – auf der Seite als beste Wahl für ihn geführt"
+  },
+  {
+   "key": "PolarStar",
+   "rang": 2,
+   "notiz": "Bietet KT-Rate und ATK%, der Passiv stärkt Skill- und Burst-SCH – ideal für ein Off-field-Anemo-DPS-Kit"
+  },
+  {
+   "key": "AstralVulturesCrimsonPlumage",
+   "rang": 3,
+   "notiz": "Gibt KT-SCH und ATK%; Swirl-Trigger stapeln Elementar-SCH-Bonus und verstärken damit direkt den Off-field-Schaden. Mit 3 einzigartigen Elementen etwa auf Thundering Pulse-Niveau on-field"
+  },
+  {
+   "key": "HuntersPath",
+   "rang": 4,
+   "notiz": "Liefert KT-Rate und Elementar-Meisterschaft; der Passiv gibt Elementar-SCH-Bonus nach gezielten Schüssen und stärkt Swirl- und Anemo-SCH"
+  },
+  {
+   "key": "TheFirstGreatMagic",
+   "rang": 5,
+   "notiz": "Gibt KT-SCH und ATK% aus der Teamaufstellung – eine hoch-personale Schadensstange für Off-field-Anemo-DPS. Off-field mit 3 Gimmick-Stacks die beste Wahl"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 6,
+   "notiz": "Bietet KT-SCH und einen bedingungslosen SCH-Bonus bei nahen Gegnern – sorgt für konstanten Off-field-Schaden"
+  },
+  {
+   "key": "SkywardHarp",
+   "rang": 7,
+   "notiz": "Liefert KT-Rate, ATK% und KT-SCH – zuverlässige Statstick, wenn limitierte Optionen fehlen"
+  },
+  {
+   "key": "ThunderingPulse",
+   "rang": 8,
+   "notiz": "Gibt KT-SCH und ATK%, aber der Passiv begünstigt Normal-Attacken, die Off-field selten landen – on-field mit 3 einzigartigen Elementen brauchbar"
+  },
+  {
+   "key": "MouunsMoon",
+   "rang": 9,
+   "notiz": "Stärkt ATK% und Burst-SCH nach der Teamenergie – solide Budget-Option für burst-fokussiertes Off-field-Spiel; R5 etwa auf Hunter's Path-Niveau"
+  },
+  {
+   "key": "SongOfStillness",
+   "rang": 10,
+   "notiz": "Gibt ATK%; geheilt zu sein gibt einen SCH-Bonus, der mit Heiler leicht auszulösen ist – nimmt aktiven Passiv an"
+  },
+  {
+   "key": "TheStringless",
+   "rang": 11,
+   "notiz": "Gibt Elementar-Meisterschaft und stärkt Skill- und Burst-SCH – ausgezeichnet für Swirl-Reaktionen"
+  },
+  {
+   "key": "AlleyHunter",
+   "rang": 12,
+   "notiz": "Gibt ATK% und bis 20 % SCH-Bonus, solange der Träger off-field ist – passt perfekt zur Off-field-DPS-Rolle"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Redet 40 % RES des geswirbelten Elements hinunter und stärkt Swirl-SCH. On-field bleiben, bis der Swirl zündet, damit der Shred vor dem Auswechseln greift"
+  },
+  {
+   "key": "ADayCarvedFromRisingWinds",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2er Anemo-SCH +15 %; 4er gibt dem Team nach Swirl 15 % Anemo-SCH plus zusätzlichen Off-field-Bonus – stark für Off-field-Anemo-DPS"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "2er Burst-SCH +20 %; 4er gibt dem Team nach dem Burst 20 % ATK – nutzen, wenn niemand sonst es trägt"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Löst über Swirl 12 % Elementar-SCH-Bonus für das Team und 28 % für das geswirbelte Element aus – verstärkt den Team-Schaden"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "2er Elementar-Meisterschaft +80; 4er gibt bis 150 EK und 30 % ATK – stärkt Swirl und Eigenschaden"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "2er Aufladerate +20 %; 4er wandelt Aufladerate in Burst-SCH – nutzen, wenn der Schaden hauptsächlich aus dem Burst kommt und ER gebraucht wird"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "anemo_dmg_",
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Anemo-Bogen in zwei Rollen. Off-field: bufft das Team über Viridescent Venerer oder, mit Anemo-Verbündeten, über den Hexerei-Passiv; die Hexerei-Talente entfernen das reaktionsbasierte Spiel, kommen aber in einigen Teams weiter vor. On-field: mit einem weiteren Hexerei-Charakter ein starker Normal-Attacken-DPS mit Schaden aus mehreren Quellen. Reingehen in den Sturm mit Elementar-Aura infundiert ihn – z. B. Bennetts Burst, dann reinlaufen für Pyro-Infusion.",
+ "hinweis": "Sands ATK%, Goblet Anemo-SCH oder ATK%, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > ATK% > EK > Aufladerate. Nicht direkt nach dem Burst auswechseln – on-field bleiben, bis der Viridescent-Venerer-4er-Shred über den Swirl zuerst greift; Skill → Burst umgeht das Problem. Off-field: The First Great Magic (3 Gimmick-Stacks) vor Astral Vulture's Crimson Plumage; Mouun's Moon R5 etwa auf Hunter's Path. On-field: Rust R5 vor Amos' Bow; Desert Pavilion Chronicle 4 verlangt einen schnellen Verwüstungs-Angriff zum Kombo-Start; Echoes of an Offering 4 verliert bei über 100 Ping Wert; Viridescent Venerer 4 gewinnt Wert, wenn Pyro-/Hydro-/Elektro-/Cryo-Einheiten relevanten Schaden machen."
+}

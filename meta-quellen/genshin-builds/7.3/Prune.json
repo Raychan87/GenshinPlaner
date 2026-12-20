@@ -1,0 +1,96 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusCodex",
+   "rang": 1,
+   "notiz": "Erzeugt bei KT Energie-Partikel und finanziert so den Burst, um Tolling Rally aktiv zu halten; die Aufladerate-Substat erleichtert die Rotation. Überspringen, wenn die Energie comfy ist – eine höhere Basis-ATK gibt einen stärkeren Buff"
+  },
+  {
+   "key": "AngelosHeptades",
+   "rang": 2,
+   "notiz": "Erhöht Team-ATK nach dem Skill und stärkt damit direkt den Buff – ideal, wenn ihr Eigenschaden zweitrangig ist"
+  },
+  {
+   "key": "CranesEchoingCall",
+   "rang": 3,
+   "notiz": "Gibt ATK und Energie, skaliert den Buff und hält den Burst bereit – ausgewogene Support-Option"
+  },
+  {
+   "key": "SkywardAtlas",
+   "rang": 4,
+   "notiz": "Hohe Basis-ATK und ATK%-Substat erhöhen die ATK und damit die Wirksamkeit des Buffs, wenn er von ihrer ATK skaliert"
+  },
+  {
+   "key": "MemoryOfDust",
+   "rang": 5,
+   "notiz": "ATK%-Substat und stapelnder ATK-Passiv verstärken den Buff; braucht einen Schildträger, um die Stacks zu halten"
+  },
+  {
+   "key": "OathswornEye",
+   "rang": 6,
+   "notiz": "Gibt nach dem Skill einen ATK-Buff und stärkt damit direkt den Buff; die Aufladerate-Substat hilft der Burst-Uptime"
+  },
+  {
+   "key": "FlowingPurity",
+   "rang": 7,
+   "notiz": "Skill-Nutzung gibt ATK und Elementar-SCH-Bonus und erhöht so die Buff-Skalierung; der HP-Abfluss ist mit Heilung gut zu handhaben"
+  },
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 8,
+   "notiz": "Auswechseln gibt dem nächsten Charakter 48 % ATK – klassischer Support-Buff, der mit Tolling Rally stapelt. Die niedrige Basis-ATK schwächt ihren Buff, aber der 48 % ATK-Bonus kann je nach Team trotzdem wert sein"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Anemo-Swirl senkt die Elementar-RES um 40 % und verstärkt damit den Team-Schaden; braucht Swirls, die das Team auslöst"
+  },
+  {
+   "key": "CelestialGift",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Erhöht Team-ATK nach dem Burst und stapelt mit Tolling Rally – nutzen, wenn die Energie-Anforderungen schon erfüllt sind"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Gibt nach dem Burst 20 % ATK an alle Verbündeten – einfach und wirksam für einen Buff-Support"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "atk_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Anemo-Buff-Support: verlässt sich auf Swirl – dessen Auslösung wandelt Banehunter Oathhammer (Skill) in das geswirbelte Element. Mit A4 aktivieren konvertierte Skill- oder Burst-Treffer Tolling Rally und geben dem Team einen von der ATK skalierten SCH-Buff. Tolling Rally wirkt nicht auf sie selbst und deckelt bei 4000 ATK – eine Schwelle, die selten erreicht wird, außer sie läuft in einem Hexerei-Team. Solange ein Hexerei-Verbündeter unter Tolling Rally eine Reaktion auslöst, gewinnt sie ATK%; ist es ein Swirl, gewinnt auch der auslösende Verbündete ATK%. C1 stellt pro 1,8 s und konvertiertem Oathhammer-Treffer 2 Energie wieder her, C6 verlängert den Burst um 4 s.",
+ "hinweis": "Sands Aufladerate oder ATK%, Goblet ATK%, Circlet ATK% oder KT-Rate. Nebenwerte Aufladerate > ATK% > KT-Rate. Viridescent Venerer 4 und Celestial Gift 4 sind austauschbar – das nehmen, was das Team nicht schon trägt. Favonius Codex überspringen, wenn die Energie comfy ist: eine höhere Basis-ATK ergibt einen stärkeren Buff. Thrilling Tales of Dragon Slayers schwächt durch niedrige Basis-ATK ihren Buff, kann den 48 % ATK-Bonus für den DPS aber wert sein."
+}

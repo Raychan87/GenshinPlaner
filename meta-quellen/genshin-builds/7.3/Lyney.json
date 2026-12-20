@@ -1,0 +1,132 @@
+{
+ "waffen": [
+  {
+   "key": "TheFirstGreatMagic",
+   "rang": 1,
+   "notiz": "KT-SCH + Verwüstungs-SCH; bei 2 Passiv-Stacks stark, mit 3 Stacks klar besser als Astral Vulture's Crimson Plumage"
+  },
+  {
+   "key": "AstralVulturesCrimsonPlumage",
+   "rang": 2,
+   "notiz": "Hohe KT-Rate-Secondary und SCH-Bonus nach Reaktionen; bei 1 Stack läuft sie auf Thundering Pulse-Niveau"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 3,
+   "notiz": "KT-SCH mit bedingtem SCH-Bonus, der auch off-field wirkt – gut für Quickswap-Rotationen"
+  },
+  {
+   "key": "ThunderingPulse",
+   "rang": 4,
+   "notiz": "Stapelnder Normal-/Verwüstungs-SCH mit KT-SCH; belohnt konstante Angriffe, perfekt für dauerhaften Schaden"
+  },
+  {
+   "key": "SkywardHarp",
+   "rang": 5,
+   "notiz": "Ausgewogene KT-Rate und KT-SCH mit physischem AoE-Proc, zuverlässig ohne Bedingungen"
+  },
+  {
+   "key": "AmosBow",
+   "rang": 6,
+   "notiz": "Stärkt Verwüstungs-SCH über Flugzeit – ideal bei stationären Gegnern oder Fernkampf"
+  },
+  {
+   "key": "PolarStar",
+   "rang": 7,
+   "notiz": "Stapelt ATK und Skill-/Burst-SCH; harmoniert mit Reaktions-Spam und burst-lastigen Rotationen"
+  },
+  {
+   "key": "SongOfStillness",
+   "rang": 8,
+   "notiz": "KT-SCH und Elementar-SCH, wenn der Träger geheilt wird – mit Heiler im Team leicht auszulösen"
+  },
+  {
+   "key": "PrototypeCrescent",
+   "rang": 9,
+   "notiz": "F2P-Option: ATK% und Verwüstungs-SCH-Bonus nach Treffern auf schwache Punkte, gut an Bossern und großen Gegnern"
+  },
+  {
+   "key": "ScionOfTheBlazingSun",
+   "rang": 10,
+   "notiz": "Premium-Statstick für Rohschaden in Pyro-Teams"
+  }
+ ],
+ "sets": [
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bis 36 % KT-Rate bei HP-Änderung; kombiniert mit Fontaine-Heilern oder eigener HP-Schwankung"
+  },
+  {
+   "key": "Lavawalker",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "35 % mehr SCH gegen pyro-affizierte Gegner – stark in Mono-Pyro-Teams"
+  },
+  {
+   "key": "VermillionHereafter",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Nur wenn er jede Rotation burstet; dann stärker als Lavawalker 4, Rotation mit dem Burst eröffnen"
+  },
+  {
+   "key": "ShimenawasReminiscence",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Nur wenn er nicht jede Rotation bursten kann; ebenfalls stärker als Lavawalker 4, Rotation mit dem Skill eröffnen"
+  },
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er-Beilage: Pyro-SCH und Melt/Vaporize-Bonus, Standard für Reaktions-Pyro-DPS"
+  },
+  {
+   "key": "RetracingBolide",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "Nur mit starkem Schildträger sinnvoll: +40 % Normal-/Verwüstungs-SCH unter Schild"
+  },
+  {
+   "key": "WanderersTroupe",
+   "teile": 4,
+   "rang": 7,
+   "notiz": "35 % Verwüstungs-SCH und 80 EK – für Verwüstungs-Schuss-Builds mit Reaktionen"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critDMG_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  9
+ ],
+ "krit_wert": 190,
+ "notiz": "Pyro-DPS: Der Schaden kommt überwiegend aus Verwüstungs-Angriffen, Skill und Burst sind Supplement. A4-Passiv macht Mono-Pyro zur Standard-Hülle (+60 % SCH an pyro-affizierte Gegner, +20 % pro weiterem Pyro-Teammitglied, bis 100 %). Waffen-Ranking setzt Bennett und Marechaussee Hunter 4 voraus.",
+ "hinweis": "Sands ATK%, Goblet Pyro-SCH, Circlet KT-SCH bei Marechaussee Hunter 4 – auf anderen Sets gewinnt ein KT-Rate-Circlet an Wert. Nebenwerte KT-Rate > KT-SCH > ATK% > Aufladerate. Investition Skill gegen Burst richtet sich danach, wie oft er burstet und wie viele Prop-Surplus-Stacks pro Rotation entstehen."
+}

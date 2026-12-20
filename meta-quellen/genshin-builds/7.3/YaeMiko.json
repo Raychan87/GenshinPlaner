@@ -1,0 +1,124 @@
+{
+ "waffen": [
+  {
+   "key": "KagurasVerity",
+   "rang": 1,
+   "notiz": "KT-SCH-Substat plus stapelnder Skill-SCH; die EEE→Burst→EEE-Schleife erneuert den Buff ohne Feldzeitkosten"
+  },
+  {
+   "key": "SkywardAtlas",
+   "rang": 2,
+   "notiz": "Große Basis-ATK, ATK%-Substat und 12 % Elementar-SCH-Bonus; die Passiv-Wolke fügt zwischen den Swaps gratis Chip-SCH hinzu"
+  },
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 3,
+   "notiz": "KT-Rate-Stat und 10 %→40 % Elementar-SCH-Bonus-Anstieg, aber die Stacks bauen nur on-field auf – schwach für einen Turm, der ausgewechselt bleibt"
+  },
+  {
+   "key": "MemoryOfDust",
+   "rang": 4,
+   "notiz": "ATK%-Substat mit bis 20 % ATK aus Treffern, unter einem Schild verdoppelt – mit Schildträger paaren, sonst läuft sie unter Wert"
+  },
+  {
+   "key": "SolarPearl",
+   "rang": 5,
+   "notiz": "KT-Rate-Substat und bis 20 % Extra-SCH auf Skill und Burst – passt zu einer Turm-first-Rotation. Profitiert von Veredelungen und ATK-Buffs wie Bennett; R5 ohne Buff oder mit Bennett-Buff kann Skyward Atlas erreichen. Beim Ein- und Auswechseln je eine Normal-Attacke für die Passiv-Uptime"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 6,
+   "notiz": "Elementar-Meisterschaft-Hauptstat mit ATK% und Team-EK – am stärksten, wenn das Team um Aggravate gebaut ist; der Team-EK-Buff kann sie Begehrlicher machen als andere Optionen"
+  },
+  {
+   "key": "OathswornEye",
+   "rang": 7,
+   "notiz": "ATK%-Substat plus starke Aufladerate nach dem Skill – repariert die Burst-Uptime an einer kostenlosen Waffe"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 8,
+   "notiz": "KT-SCH-Substat und großer zufälliger Buff, aber nur 10 s Fenster – auf die Burst-Zündung timen. Bei R5 in Aggravate gleichauf mit A Thousand Floating Dreams"
+  },
+  {
+   "key": "HakushinRing",
+   "rang": 9,
+   "notiz": "Aufladerate und bis 20 % Elektro-SCH-Bonus für das Team nach Reaktionen – Team-Support-Wahl; kann off-field nicht auslösen und ist potenziell mehr wert als Eigenschaden"
+  },
+  {
+   "key": "MappaMare",
+   "rang": 10,
+   "notiz": "Elementar-Meisterschafts-Substat und 16 % Elementar-SCH-Bonus nach Reaktionen – billige Statstange für Quicken-Teams"
+  }
+ ],
+ "sets": [
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "2er Skill-SCH +20 % und 4er weitere 25 % off-field – zusammen 45 % auf Toems, die on-field nie angreifen. Am besten in Einzelzielen; bevorzugt, wenn sie nicht burstet"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "20 % Aufladerate und Burst-SCH aus ER skaliert – wenn die Burst-Uptime wichtiger ist als Turm-SCH; am besten in Multiziel, wenn der Burst mehrere Gegner trifft und sie jede Rotation burstet. Ohne Batterie wie Raiden oder Fischl jeden anderen Rotation bursten oder ganz lassen"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "Doppelter 2er-ATK%-Schritt für 36 % ATK – der Rückfall, wenn die Substat-Qualität jeden kompletten Set-Bonus überwiegt"
+  },
+  {
+   "key": "Thundersoother",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Gibt 35 % SCH gegen elektro-affizierte Gegner – zuverlässig in Mono-Elektro, wo die Aura nie abfällt. Unter 100 % Uptime konkurrenzfähiges BiS; am besten in Electro-Charged-Teams"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "2er HP% ist verschwendet, aber Skill-Treffer zünden den 4er-20 %-Team-ATK-Buff – ein support-lastiger Kompromiss. Gut, wenn man Teile vom Pale-Flame-Farmen für Eula hat; speziell für sie nicht zu farmen"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "atk_"
+  ],
+  "goblet": [
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  6
+ ],
+ "krit_wert": 180,
+ "notiz": "Elektro-Katalysator als Off-field-DPS-Turm. Eröffnung mit Skill ×3, um Sesshou Sakura zu stapeln und den Burst-SCH zu heben; Kombo: Skill×3 → Burst → Skill×3. Nach dem ersten EEE auswechseln für Buffs, dann zurück für den Burst. Keiner ihrer Fähigkeiten snapshottet. A1: jeder von Tenko Kenshin zerstörte Sakura setzt die Abklingzeit einer E-Ladung zurück. A4: jeder EK-Punkt erhöht den Sesshou-Sakura-SCH um 0,15 %. Der Burst trifft bei mehreren Gegnern stärker als der Skill; bei hoher Aufladerate jeden zweiten Rotation bursten statt ER-Substats zu stapeln.",
+ "hinweis": "Sands Aufladerate oder ATK%, Goblet Elektro-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > ATK% > Aufladerate > EK. Emblem 4 in Multiziel mit Burst jeder Rotation; hohe Aufladerate ist nicht empfohlen, weil sie Offensive-Stats kostet. Golden Troupe 4 bevorzugt, wenn nicht geburstet wird. Solar Pearl: je eine Normal-Attacke beim Ein- und Auswechseln. Hakushin Ring löst off-field nicht aus. Aggravate-Variante: A Thousand Floating Dreams wegen Team-EK-Buff, The Widsith R5 gleichauf, Solar Pearl R5 vor Tome of the Eternal Flow."
+}

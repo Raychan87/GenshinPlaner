@@ -1,0 +1,121 @@
+{
+ "waffen": [
+  {
+   "key": "CashflowSupervision",
+   "rang": 1,
+   "notiz": "Ausgezeichnete KT-Statstange; ihre Offensiv-Boni passen gut zu einer schweren Normal-Attacken-Rotation und nähren zuverlässige Melt-Krits"
+  },
+  {
+   "key": "TulaytullahsRemembrance",
+   "rang": 2,
+   "notiz": "Skill oder Burst vor dem Angriff auslösen, um die Normal-Attacken-Tempo- und -SCH-Boni zu aktivieren und die Melt-Uptime zu maximieren"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 3,
+   "notiz": "Hohe Elementar-Meisterschaft verstärkt Melt-SCH; gibt dem Team zusätzlich EK und erhöht so den Reaktionswert insgesamt"
+  },
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 4,
+   "notiz": "Klebende On-Field-Option mit Elementar-SCH-Bonus, der während des aktiven Bleibens ansteigt – ideal für anhaltende All-in-Melt-Fenster"
+  },
+  {
+   "key": "TomeOfTheEternalFlow",
+   "rang": 5,
+   "notiz": "KT-SCH-Sekundärwert erleichtert den Verhältnis-Aufbau; ATK- und Normal-Attacken-Boni belohnen eingewebte Angriffe zwischen Skills und Bursts"
+  },
+  {
+   "key": "SkywardAtlas",
+   "rang": 6,
+   "notiz": "Rohe ATK% und bedingungsloser Elementar-SCH-Bonus – ein einfacher, aber wirksamer Allrounder für die Melt-Führung"
+  },
+  {
+   "key": "MappaMare",
+   "rang": 7,
+   "notiz": "Schmiedbare Elementar-Meisterschafts-Wahl; zuverlässiges Melt-Lösen triggert ihren Elementar-SCH-Bonus"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 8,
+   "notiz": "Zufälliger Buff beim Wechseln; schlägt sie Elementar-Meisterschaft oder Elementar-SCH-Bonus aus, spike der Burst-SCH hart"
+  },
+  {
+   "key": "BalladOfTheBoundlessBlue",
+   "rang": 9,
+   "notiz": "F2P-freundlich mit ATK%; ermöglicht schnelleren Burst und vereinfacht den Stat-Ausgleich in frühen Builds"
+  },
+  {
+   "key": "FlowingPurity",
+   "rang": 10,
+   "notiz": "Schmiedbare Option, die den Elementar-SCH-Bonus nach Heilung stärkt; passt gut zu einem Heiler und erzeugt starke Melt-Procs. Stärker, wenn der Bond of Life zuverlässig abgebaut wird – dann gleichwertig oder besser als Ballad of the Boundless Blue R5"
+  }
+ ],
+ "sets": [
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Gibt bei HP-Änderung einen großen KT-Rate-Buff; mit Heiler oder HP-Schwankungs-Mechaniken für zuverlässige Melt-Krits"
+  },
+  {
+   "key": "ShimenawasReminiscence",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2er ATK% und 4er-Verwüstungs-Boni belohnen schweres Normal-/Verwüstungs-Spiel – Energie sparen, um den Burst nicht zu verfehlen"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "2er Elementar-Meisterschaft und 4er ATK-/EK-Bonus nach Team-Elementen scheinen in Dreielement-Teams und skalieren den Melt-SCH direkt"
+  },
+  {
+   "key": "EchoesOfAnOffering",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Stärkt Normal-Attacken-SCH bei Treffern mit ordentlicher Proc-Rate – schnelle Angriffs-Kette nutzen, um Melt konsistent auszulösen"
+  },
+  {
+   "key": "BlizzardStrayer",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Der 4er gibt KT-Rate gegen cryo-affizierte Gegner und stützt Melt-Krits; der 2er Cryo-SCH ist auf einem Pyro-DPS verschwendet. Shattering Freeze kostet Uptime, und anders als Marechaussee Hunter 4 lässt er sich in Melt-Teams nicht nutzen – geringere Vielseitigkeit"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "cryo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  8
+ ],
+ "krit_wert": 180,
+ "notiz": "Cryo-Katalysator als Melt-DPS: verstärkt Angriffsschaden über Melt; Skill vor der Angriffs-Kette wirken, verstärkte Normal-Attacken brauchen HP über 50 %. A1: bei unter 60 % HP wird der nächste Verwüstungs-Angriff zu Rebuke: Vaulting Fist – keine Ausdauer, +50 % SCH und heilt 30 % Max HP (alle 5 s). A4: jede HP-Änderung im Chilling-Penalty-Zustand gibt einen Prosecution-Edict-Stack für +6 % ATK, max. 5. Alternativ Mono-Cryo/Freeze für Cryo-Resonanz: sein Verwüstungs-Angriff zersplittert, die Freeze-Uptime ist deshalb inkonsistent; Mono-Cryo verzichtet auf Freeze, um Platz für einen weiteren Cryo-Support zu haben.",
+ "hinweis": "Sands ATK% oder EK, Goblet Cryo-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > ATK% > EK. Waffen-Rankings setzen Bennett voraus. Marechaussee Hunter 4 braucht Heiler oder HP-Schwankung – Gesamte KT-Rate unter 100 % halten. Shimenawa's Reminiscence 4: Energie sparen für den Burst. Gilded Dreams 4 in Dreielement-Teams. Flowing Purity nur bei zuverlässigem Bond-of-Life-Abbau stark."
+}

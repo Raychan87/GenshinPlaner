@@ -1,0 +1,111 @@
+{
+ "waffen": [
+  {
+   "key": "StarsealedEdict",
+   "rang": 1,
+   "notiz": "Signature-Waffe: KT-SCH, EK und Stellar-SCH-Bonus – deckt sich perfekt mit Mityas Skalierung"
+  },
+  {
+   "key": "ReliquaryOfTruth",
+   "rang": 2,
+   "notiz": "Starke Stange mit KT-SCH, KT-Rate und EK; der Nebeneffekt wird nicht voll ausgenutzt, aber die rohen Stats sind ausgezeichnet"
+  },
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 3,
+   "notiz": "Hohe KT-Rate und Elementar-SCH-Bonus; der Passiv stapelt bei Bewegung und passt zum mobilen Beacon-Stil"
+  },
+  {
+   "key": "DawningFrost",
+   "rang": 4,
+   "notiz": "Wechselt zwischen EK- und KT-Buffs bei Skill-/Verwüstungs-Nutzung – Mitya löst beides in einer Kombo aus und bekommt beide Vorteile"
+  },
+  {
+   "key": "WintersHeavyHeart",
+   "rang": 5,
+   "notiz": "KT-SCH plus entweder EK oder Stellar-Glimmer-SCH je nach Teamzusammensetzung – flexibel für Stellar-Conduct-Teams"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 6,
+   "notiz": "Zufällige Buff-Rotation mit EK, ATK und Elementar-SCH; hohe Uptime beim EK-Buff macht sie zu einer tragfähigen 4★-Option"
+  },
+  {
+   "key": "EtherlightSpindlelute",
+   "rang": 7,
+   "notiz": "F2P schmiedbar (Event): löst Energieprobleme und gibt EK bei Skill-Nutzung – beste zugängliche Option ohne Gacha"
+  },
+  {
+   "key": "WanderingEvenstar",
+   "rang": 8,
+   "notiz": "EK-Substat und SCH-Bonus gegen elektro-affizierte Gegner – funktioniert gut in elektro-lastigen Stellar-Conduct-Teams"
+  }
+ ],
+ "sets": [
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Best-in-slot 4er: gibt bis 160 EK bei zwei Cryo-Teammitgliedern und verstärkt damit direkt seinen transformierenden Stellar-Conduct-Schaden"
+  },
+  {
+   "key": "DisenchantmentInDeepShadow",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative 4er für on-field: 2er ATK%, 4er Stellar-Conduct-SCH-Bonus – stark, wenn von Gilded Dreams Teile fehlen"
+  },
+  {
+   "key": "WanderersTroupe",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-EK-Kombination mit Gilded Dreams 2er als temporäres F2P-Setup, bis die 4er farmen; EK-Substats priorisieren"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Beste Off-field-Option neben Gilded Dreams"
+  },
+  {
+   "key": "HeartOfTheFurnace",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Off-field-Option, wenn Tenacity nicht passt"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "eleMas",
+   "richtwert": 450
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  9
+ ],
+ "krit_wert": 220,
+ "notiz": "Elektro-Katalysator mit zwei Spielweisen: On-Field-Main-DPS in Stellar-Conduct-Teams mit primär Elektro-Schaden, oder Off-field-Sub-DPS mit kontinuierlicher Elektro-Antragung und Schaden, ähnlich Yae Miko. Welche Variante, entscheidet die Nutzung ihres Skills; der Burst erhöht zusätzlich den Gesamtschaden. C2 ist die beste Konstellations-Investition wegen Cryo-/Elektro-RES-Shred und EK-Buffs.",
+ "hinweis": "EK-Sands und -Goblet maximieren den Beacon-Schaden, ein KT-Circlet nutzt den passiven KT-Rate-Bonus. Bei C1 kann Aufladerate komplett ignoriert werden (Bedarf sinkt auf 100 %). Zielwerte: 400–500 EK, 60–70 % KT-Rate, über 200 % KT-SCH. Nebenwerte KT-SCH > KT-Rate > EK > Aufladerate. Starke externe EK-Buffs oder eine EK-Waffe entwerten EK-Hauptwerte."
+}

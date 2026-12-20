@@ -1,0 +1,130 @@
+{
+ "waffen": [
+  {
+   "key": "FreedomSworn",
+   "rang": 1,
+   "notiz": "Hohe EK-Substat und Team-Buff nach Reaktionen – hält die eigene EK hoch und stärkt das Team"
+  },
+  {
+   "key": "XiphosMoonlight",
+   "rang": 2,
+   "notiz": "EK-Substat, wandelt EK in Aufladerate für das Team – bessere Burst-Uptime ohne Hyperbloom-Verlust"
+  },
+  {
+   "key": "IronSting",
+   "rang": 3,
+   "notiz": "Schmiedbare EK-Klinge; der All-SCH-Passiv wirkt nicht auf Hyperbloom, aber die Substat allein macht sie zur besten Budget-Wahl"
+  },
+  {
+   "key": "KeyOfKhajNisut",
+   "rang": 4,
+   "notiz": "HP-Substat, gibt EK nach max HP; mit HP-Sands oder Team-HP-Buffs konkurrenzfähig, braucht aber HP-Stacking"
+  },
+  {
+   "key": "ToukabouShigure",
+   "rang": 5,
+   "notiz": "EK-Substat bei R5; bedingter SCH-Bonus wirkt nicht auf Hyperbloom – reine EK-Stange"
+  },
+  {
+   "key": "DarkIronSword",
+   "rang": 6,
+   "notiz": "3★-EK-Klinge; der Elektro-SCH-Passiv greift bei Hyperbloom nicht, entscheidend ist nur die Substat"
+  },
+  {
+   "key": "SapwoodBlade",
+   "rang": 7,
+   "notiz": "Aufladerate + EK für das Team nach Reaktionen; hilft der Burst-Uptime, eigene EK aber niedriger"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 8,
+   "notiz": "Reine Support-Variante: Passive füttert Energie ans Team, dafür KT-Rate-Circlet oder -Substats nötig"
+  },
+  {
+   "key": "TheDockhandsAssistant",
+   "rang": 9,
+   "notiz": "Tauscht Nutzen gegen stärkere Heilung – wenn Reaktionen unzuverlässig sind oder keine Partikel gebraucht werden"
+  }
+ ],
+ "sets": [
+  {
+   "key": "FlowerOfParadiseLost",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "40 % Hyperbloom-SCH pro Stack (bis 4) nach der Reaktion, stapelt zusätzlich EK – Best-in-Slot für reinen Hyperbloom-Trigger"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Bis 150 EK je nach Teamzusammensetzung; starke Alternative, wenn von Paradise Lost Teile fehlen"
+  },
+  {
+   "key": "ThunderingFury",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Senkt Skill-CD und gibt Elektro-SCH; Hyperbloom ignoriert SCH-Boni – nur bei Bedarf an schnellerer Elektro-Anwendung"
+  },
+  {
+   "key": "Thundersoother",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Mögliches BIS bei fast permanenter Elektro-Aura (3 Elektro-Charaktere oder 2 plus Kazuha/Venti-Swir)"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Support-Variante: genug Aufladerate stapeln, um den Burst abklingfrei zu wirken und den Passive-Uptime zu halten"
+  },
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "Support-Variante: fügt auf einem vollen Heil-Build ordentlich Extra-Schaden hinzu"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 7,
+   "notiz": "Günstige Alternative, wenn der ATK% von Tenacity oder Noblesse nicht gebraucht wird"
+  },
+  {
+   "key": "TheExile",
+   "teile": 4,
+   "rang": 7,
+   "notiz": "Günstige Alternative mit Aufladerate statt ATK%"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "eleMas",
+   "richtwert": 900
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  6,
+  6
+ ],
+ "krit_wert": null,
+ "notiz": "Elektro-Support und Heiler: Skill-Ring heilt und detoniert Dendro-Kerne zu Hyperbloom. Heilung und Reaktionsschaden skalieren mit EK (75 % bzw. 25 % der EK). Aggravate-Off-Field-Variante möglich, dann ist ihr Eigenschaden relevant; Primordial Jade Cutter gibt dort den höchsten Eigenschaden, aber fast keinen Nutzen.",
+ "hinweis": "Alle drei Hauptwerte EK. Ziel ca. 850–950+ EK, genau genommen abhängig davon, ob eine EK-Waffe getragen wird. Nebenwerte EK > HP% > Aufladerate. Key of Khaj-Nisut schlägt Iron Sting erst bei C4 und vollen 3 Passiv-Stacks. Thundering Fury 4 nur bei Bedarf an schnellerer Elektro-Anwendung, sonst EK-Sets."
+}

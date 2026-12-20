@@ -1,0 +1,119 @@
+{
+ "waffen": [
+  {
+   "key": "ThunderingPulse",
+   "rang": 1,
+   "notiz": "Stacks bauen bei jedem Normal-Attacken-Treffer auf und zahlen sich als +40 % Normal-Attacken-SCH aus – ideal für die volle N5-Kette"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 2,
+   "notiz": "88,2 % KT-SCH plus flache 20 % SCH-Bonus, solange Gegner nahe sind – reine Statstange"
+  },
+  {
+   "key": "TheFirstGreatMagic",
+   "rang": 3,
+   "notiz": "66,2 % KT-SCH mit ATK%-Skalierung aus gleich-elementigen Teammitgliedern – am stärksten in Mono-Pyro-Aufstellungen"
+  },
+  {
+   "key": "PolarStar",
+   "rang": 4,
+   "notiz": "Normal-Attacken bauen Ashen-Nightstar-Stacks auf und steigen bis 48 % ATK mit Skill-/Burst-SCH-Bonus. Nimmt 2 Stacks aus einem schnellen Gezielten Schuss vor dem Skill an"
+  },
+  {
+   "key": "HuntersPath",
+   "rang": 5,
+   "notiz": "Rein als KT-Rate-Statstange genommen; der EK-skalierende Verwüstungs-Passiv wirkt hier nicht"
+  },
+  {
+   "key": "SkywardHarp",
+   "rang": 6,
+   "notiz": "22,1 % KT-Rate plus 20 % Extra-KT-SCH; zuverlässiger Füller ohne Normal-Attacken-Skalierung"
+  },
+  {
+   "key": "Slingshot",
+   "rang": 7,
+   "notiz": "Budget-Wahl: 31,2 % KT-Rate und +36 % Normal-Attacken-SCH, da ihre Pfeile in Nahdistanz treffen"
+  },
+  {
+   "key": "AmosBow",
+   "rang": 8,
+   "notiz": "Nur ATK%-Substat – Pfeile, die fast sofort einschlagen, lösen die Flugzeit-Skalierung nie aus, es bleibt das flache +12 %. Nimmt 3 Stacks an; bei 2 Stacks verliert sie gegen Slingshot R5 – je näher man steht, desto weniger Stacks"
+  },
+  {
+   "key": "Rust",
+   "rang": 9,
+   "notiz": "+40 % Normal-Attacken-SCH gegen 10 % Verwüstungs-Strafmal, das nichts kostet, solange nie verwüstet wird. Skaliert mit Veredelungen: R5 gleichauf mit Polar Star, R4+ stärker als Slingshot R5"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ShimenawasReminiscence",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Zieht beim Skill 15 Energie ab und gibt dafür +50 % Normal-Attacken-SCH über das ganze 10-s-Fenster; eine Batterie hinzufügen, um den Burst zu finanzieren"
+  },
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "15 % Pyro-SCH plus Vaporize-Multiplikator-Bonus – genau dort, wo N1, N3 und N5 landen"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Tauscht Elementar-Meisterschaft gegen ATK% aus der Team-Elementvielfalt – stark, wenn Vaporize die Schadensquelle ist; nur in Teams, in denen sie oft Reaktionen auslöst"
+  },
+  {
+   "key": "EchoesOfAnOffering",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "36 % Chance pro Normal-Attacke, 70 % der ATK als Bonus-SCH hinzuzufügen – rast in einer hochfrequenten Kette schnell hoch. In Ordnung, wenn man schon ein gutes Set hat, aber zu inkonsistent zum Farmen – schlechter über 100 Ping oder bei viel Springen"
+  },
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er-Beilage mit einem weiteren 2er-Set (ATK% oder EK +80) für Mischbuilds"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  8
+ ],
+ "krit_wert": 180,
+ "notiz": "On-Field-Pyro-DPS, die über ihre Normal-Attacken-Kette Schaden macht. Unterbrechungsfestigkeit mitbringen – die Kette zureißen ist ein großer Schadenverlust. Ihr härtester Treffer ist N5; in Vaporize-Teams darauf zielen, N1 (erster Treffer), N3 und N5 zu vaporisieren. A1: Schüsse während Niwabi Fire-Dance geben je 2 % Pyro-SCH-Bonus, max. 10 Stacks. Die Rangfolge setzt ein Vaporize-Team mit Bennett voraus.",
+ "hinweis": "Sands ATK% oder EK, Goblet Pyro-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > ATK% > EK > Aufladerate. Rust R5 gleichauf mit Polar Star; Polar Star nimmt 2 Stacks aus einem schnellen Gezielten Schuss vor dem Skill an. Amos' Bow nimmt 3 Stacks an, je näher man am Ziel steht desto weniger. Shimenawa's Reminiscence 4 braucht eine Batterie für den Burst. Gilded Dreams nur bei häufigen Reaktionen; Echoes of an Offering nicht speziell farmen."
+}

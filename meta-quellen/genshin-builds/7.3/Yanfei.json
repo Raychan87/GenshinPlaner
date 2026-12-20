@@ -1,0 +1,124 @@
+{
+ "waffen": [
+  {
+   "key": "ReliquaryOfTruth",
+   "rang": 1,
+   "notiz": "Hier die höchste Obergrenze – eine KT-Stat plus schadensteigernder Passiv, wodurch jeder Vaporize-Verwüstungs-Angriff härter landet. Nehmen, wenn die Passiv-Bedingung zur Rotation passt; nimmt 80 EK aus dem Passiv an"
+  },
+  {
+   "key": "TomeOfTheEternalFlow",
+   "rang": 2,
+   "notiz": "KT-SCH-Substat plus HP-skalierender Passiv, das auch Verwüstungs-Angriffe stärkt; der HP-Trigger zündet natürlich in jedem Team, das Chip-Schaden einsteckt"
+  },
+  {
+   "key": "CashflowSupervision",
+   "rang": 3,
+   "notiz": "Bündelt flache ATK mit Verwüstungs-SCH in einem Passiv, der ausgelöst wird, sobald sich die aktuelle HP ändert – leichte Uptime in Heil- oder HP-Abzugs-Aufstellungen. Mit zuverlässigem Stacken (z. B. Furina) gerechnet; ohne Rückstand auf Flowing Purity R5"
+  },
+  {
+   "key": "VividNotions",
+   "rang": 4,
+   "notiz": "Schwerer ATK-Stapel hinter einer KT-freundlichen Substat – nimmt Druck von den Artefakten, während man das 3:4-Verhältnis jagt"
+  },
+  {
+   "key": "SurfsUp",
+   "rang": 5,
+   "notiz": "Konstanter Füller: der Passiv fügt jede Rotation Schaden hinzu ohne HP-, Energie- oder Team-Aufbau-Anforderungen"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 6,
+   "notiz": "Elementar-Meisterschafts-Substat multipliziert den Vaporize-SCH direkt, der Passiv teilt weitere EK mit dem Team – beste reaktionsfokussierte Wahl"
+  },
+  {
+   "key": "StarcallersWatch",
+   "rang": 7,
+   "notiz": "Hohe Basis-ATK mit Passiv, der den Schaden im Verlauf des Kampfes skaliert – Mittelweg zwischen rohen Stats und Reaktions-SCH; bei C4+ ähnlich wie A Thousand Floating Dreams"
+  },
+  {
+   "key": "FlowingPurity",
+   "rang": 8,
+   "notiz": "Schmiedbar: ATK%-Substat und Elementar-SCH-Bonus, der an Skill-Nutzung hängt – den wirft sie jede Rotation, die Uptime ist praktisch permanent. Nimmt abgebauten Bond of Life an; ohne beständigen Heiler wertlos"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 9,
+   "notiz": "KT-SCH-Substat mit zufälligem Buff – die EK-Auslage ist der Jackpot für Vaporize, die ATK-Auslage bleibt nutzbar. Bei R5 gleichauf mit Cashflow Supervision"
+  },
+  {
+   "key": "DawningFrost",
+   "rang": 10,
+   "notiz": "KT-orientierte Statline; passend, wenn die Passiv-Bedingung besser zur Rotation passt als bei den reinen ATK-Optionen. Passiv immer aktiv; R5 gleichauf mit Tome of the Eternal Flow"
+  }
+ ],
+ "sets": [
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Fügt Pyro-SCH und einen flachen Schub auf die Vaporize-Multiplikatoren hinzu plus Skill-Abklingzeit-Erleichterung – die reaktionsspezifische Obergrenze für diesen Build"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Elementar-Meisterschaft 2er plus ATK-Bonus aus EK konvertiert; mit zwei gleich ausgerichteten Verbündeten bleibt der 4er-Buff fast permanent"
+  },
+  {
+   "key": "WanderersTroupe",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "2er Elementar-Meisterschaft plus saubere +35 % Verwüstungs-SCH beim 4er – der direkteste Buff auf eine Nur-Verwüstungs-Rotation"
+  },
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 2,
+   "rang": 4,
+   "notiz": "2er-Beilage mit einem weiteren 2er-Set (ATK% oder EK +80) für Mischbuilds"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Stapelt Richtung +36 % KT-Rate, solange sich HP ändern – der einfachste Weg zu einem funktionierenden 3:4-Verhältnis ohne perfekte KT-Rate-Substats. BiS mit Furina"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  10,
+  8,
+  9
+ ],
+ "krit_wert": 200,
+ "notiz": "Pyro-Katalysator als Verwüstungs-Angriffs-DPS, dessen Normal-Attacken-Stacks den Verwüstungs-SCH heben. N2C maximiert den Schaden, besonders im Burst-Zustand. Zwei Hydro-Einheiten ergeben konstanten Vaporize; mit nur einer ist N3C vielleicht besser. A4 verlangt einen KT-Treffer, also KT-Verhältnis 3:4 oder 3:5 statt der üblichen 1:2 anpeilen. A1: verbrauchte Scharlach-Siegel geben je 5 % Pyro-SCH-Bonus für 6 s. Berechnungen setzen Bennett voraus.",
+ "hinweis": "Sands ATK% oder EK, Goblet Pyro-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > ATK% > EK > Aufladerate. Aufladerate nur über EK stellen, wenn es einen Burst pro Rotation sichert, sonst ignorieren. Tome of the Eternal Flow, Surf's Up und Cashflow Supervision mit zuverlässigem Stacken gerechnet (z. B. Furina). Der Schild-Support baut um ihren C4-Schild; Burst ab Abklingzeit heißt hoher Energiebedarf."
+}

@@ -1,0 +1,133 @@
+{
+ "waffen": [
+  {
+   "key": "SurfsUp",
+   "rang": 1,
+   "notiz": "Hohe KT-SCH-Stange; stärkt zusätzlich Normal-Attacken und EK nach Reaktionen, sodass jeder Vaporize-Treffer härter trifft"
+  },
+  {
+   "key": "ReliquaryOfTruth",
+   "rang": 2,
+   "notiz": "Gibt EK und erhöht den Schaden nach ausgelöster Reaktion – gut für konsistente Vaporize-Uptime"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 3,
+   "notiz": "Gibt dem Team EK und erhöht den Schaden des Trägers nach Teamelementen – ausgezeichnet für reaktionsfokussierte Teams"
+  },
+  {
+   "key": "TomeOfTheEternalFlow",
+   "rang": 4,
+   "notiz": "Starke KT-SCH und erhöht Verwüstungs- und Skill-SCH – nützlich für HP-basierte Hydro-DPS"
+  },
+  {
+   "key": "StarcallersWatch",
+   "rang": 5,
+   "notiz": "Bietet KT-Rate plus Skill-/Burst-SCH-Buffs und hilft, große Vaporize-Treffer zu landen"
+  },
+  {
+   "key": "SacrificialJade",
+   "rang": 6,
+   "notiz": "Hohe KT-Rate und HP%; belohnt On-Field-Bleiben für den Passiv, passt also zu einer On-Field-DPS-Rotation. Mit Obsidian Codex oder Marechaussee Hunter machen KT-Rate-Substats unerwünscht"
+  },
+  {
+   "key": "SunnyMorningSleepIn",
+   "rang": 7,
+   "notiz": "Erhöht EK und den Skill-SCH nach dem Wirken – solide Gratis-Option für Vaporize-Setups"
+  },
+  {
+   "key": "RingOfYaxche",
+   "rang": 8,
+   "notiz": "Wandelt HP in Bonus-SCH um; funktioniert gut mit einem HP-skalierenden Hydro-Kit und hält den Vaporize-Multiplikator konsistent"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 9,
+   "notiz": "Zufällige Buffs beim Wechseln, darunter EK oder SCH%; der EK-Buff lässt Vaporize-Treffer deutlich spike. Bei R5 im Mittel wie Ring of Yaxche R5, aber Buff-Downtime und ATK-Auslagen drücken die Konsistenz"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ObsidianCodex",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "4er gibt 15 % SCH-Bonus und 40 % KT-Rate nach Verbrauch von Nightsoul-Punkten – nutzbar, wenn sie in Nightsoul's Blessing gehen kann"
+  },
+  {
+   "key": "HeartOfDepth",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2er Hydro-SCH +15 %, 4er erhöht Normal-/Verwüstungs-SCH nach dem Skill – zuverlässige Basis für einen Hydro-Carry"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Gibt bis 36 % KT-Rate bei HP-Änderung; mit HP-Verlust- oder Heil-Supports für fast permanente KT. Nur mit Furina, liegt hinter Obsidian Codex 4"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 2,
+   "rang": 4,
+   "notiz": "2er HP% erhöht max HP und passt zu HP-skalierenden Talenten, macht sie in langen Kämpfen zäher"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er-Beilage HP +20 %"
+  },
+  {
+   "key": "HeartOfDepth",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er-Beilage +15 % Hydro-SCH"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "2er-Beilage +80 EK"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "eleMas"
+  ],
+  "goblet": [
+   "hydro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_",
+   "hp_",
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "hp"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  8
+ ],
+ "krit_wert": 190,
+ "notiz": "Hydro-Vaporize-DPS: Mualani vaporisiert Sharky Bites zuverlässig, weil Kollidieren auf dem Sharky Surfboard kein Hydro aufträgt. Trifft ein Sharky Bite einen markierten Gegner, fliegen zusätzliche Shark Missiles zu anderen markierten Gegnern. Beides gilt als Normal-Attacken-SCH. Der Skill bringt sie in Nightsoul's Blessing, Wave-Momentum-Stacks entstehen durch Treffer.",
+ "hinweis": "Sands HP% oder EK, Goblet Hydro-SCH, Circlet KT-Rate/KT-SCH, bei KT-SCH-Waffen auch HP% oder EK. Nebenwerte KT-Rate > KT-SCH > EK > HP% > HP. Starke externe EK-Buffs oder eine EK-Waffe entwerten EK-Hauptwerte; ein HP-Circlet dient hauptsächlich KT-SCH-Waffen. Marechaussee Hunter 4 nur mit Furina und schwächer als Obsidian Codex 4."
+}

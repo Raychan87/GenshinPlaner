@@ -1,0 +1,125 @@
+{
+ "waffen": [
+  {
+   "key": "AThousandBlazingSuns",
+   "rang": 1,
+   "notiz": "Signature-Obergrenze: KT-SCH-Substat, stapelnde ATK nach jedem Wirken und eine zusätzliche Pyro-SCH-Schicht, die auf vollen Fighting-Spirit-Burst-Linien auszahlt"
+  },
+  {
+   "key": "GestOfTheMightyWolf",
+   "rang": 2,
+   "notiz": "Riesige Basis-ATK plus Team-weiter flacher ATK-Buff bei Treffer; kein KT oder SCH% im Passiv, also müssen KT-Substats der Artefakte die Lücke decken"
+  },
+  {
+   "key": "RedhornStonethresher",
+   "rang": 3,
+   "notiz": "KT-SCH-Stange mit Normal-/Verwüstungs-Bonus, der auf die Charged-Slash-Kombo wirkt; die VER-Skalierung ist hier verschwendet"
+  },
+  {
+   "key": "Verdict",
+   "rang": 4,
+   "notiz": "KT-Rate-Substat plus ATK-Stacks bei Skill-Wurf – glättet die KT-Konsistenz über die mehrteilige Burst-Sequenz; Ranking setzt einen Stack voraus"
+  },
+  {
+   "key": "BeaconOfTheReedSea",
+   "rang": 5,
+   "notiz": "Hohe KT-Rate, Bonus-ATK nach Skill und eine zweite ATK-Schicht unter Schild – günstige Konsistenz, wenn ein Schildträger im Team ist; Ranking nimmt an, dass kein Schaden kassiert wird"
+  },
+  {
+   "key": "MailedFlower",
+   "rang": 6,
+   "notiz": "EK-Hauptwert mit ATK aus Skill und Normal-Attacken – am besten, wenn Vaporize-/Melt-Schaden rohe ATK übertrifft"
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 7,
+   "notiz": "Große ATK und Team-ATK-Buff, sobald Gegner unter 30 % HP fallen; schwache Uptime an Solo-Bossen, aber die rohe Statline trägt"
+  },
+  {
+   "key": "TheUnforged",
+   "rang": 8,
+   "notiz": "ATK plus SCH-Boost unter Schild – mit beliebigem Schildträger besser als die meisten 4★-Optionen bei niedriger Investition"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 9,
+   "notiz": "Battle-Pass-KT-Rate mit bis 40 % SCH-Bonus; der Selbstschaden wird durch Bennett oder einen On-Field-Heiler ausgeglichen. Bei R5 kommt sie in Melt an Beacon und in Vaporize an Verdict heran, mit vollen Stacks schlägt sie Redhorn"
+  },
+  {
+   "key": "FangOfTheMountainKing",
+   "rang": 10,
+   "notiz": "EK plus steigende KT-Rate/KT-SCH aus Pyro-Reaktionen – stark in Vaporize/Melt, fast tot in Mono-Pyro"
+  },
+  {
+   "key": "TidalShadow",
+   "rang": 11,
+   "notiz": "ATK, das nach Heilung oder HP-Regeneration anspringt – freier Wert, sobald ein Heiler im Team ist"
+  },
+  {
+   "key": "Rainslasher",
+   "rang": 12,
+   "notiz": "Budget-EK-Option mit Extra-SCH gegen hydro- oder pyro-affizierte Gegner; ausgezeichnet in Vaporize, totes Gewicht ohne Aura"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ObsidianCodex",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Best-in-slot: 2er erhöht On-Field-SCH während Nightsoul's Blessing, 4er gibt 40 % KT-SCH nach Verbrauch eines Nightsoul-Punkts – deckt sich mit jedem Charged-Slash-Wurf"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Support-lastige Wahl: 4er gibt dem Träger 12 % Pyro-SCH und dem Team bis 28 % Elementar-SCH nach einer Reaktion; der 2er-Effekt Aufladerate ist bei diesem Kit tot"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Stapelt bis 36 % KT-Rate bei HP-Änderung – braucht Heiler oder HP-schiebenden Support wie Furina; liegt leicht hinter Obsidian Codex 4"
+  },
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Nur für Burgeon-/Hyperbloom-Driver-Rollen: redet Dendro-RES 8 s nach Skill-/Burst-Treffer und hebt den Reaktionsschaden des Teams"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "atk_"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  9
+ ],
+ "krit_wert": 190,
+ "notiz": "Pyro-DPS und Buff-Support: on-field verursacht sie schweren Pyro-Schaden von ihrem Motorrad Flamestrider. Am besten mit Cryo-Teammitgliedern: Naherklemmern an Flamestrider löst zuverlässig Melt, Vaporize mit Furina, Yelan oder Mona. Der Schaden hängt von Fighting Spirit ab, einer charaktereigenen Mechanik; Citlali und Xilonen sind die besten Partner. Combos: einfachere Melt-Linie 4CA > Sprung > 3CA > Final Slash, geübte Linie 3CA > Final Slash > Dash > 3CA > Final Slash, optimal on-field für Vaporize/Kaeya-Melt/reaktionslos 5[2CA > Dash], mit permanenter Cryo-/Hydro-Aura 6[CA > Dash > NA] für mehr Schildbruch.",
+ "hinweis": "Sands EK oder ATK%, Goblet Pyro-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > ATK% > EK. Eine EK-Sands schlägt meist eine ATK%-Sands, außer sie ist nicht in einer verstärkenden Reaktions-Team (Vaporize/Melt); bei starken externen EK-Buffs wie Instructor 4 oder Sucrose verliert EK etwas Wert. Aufladerate-Substats sind tot, weil sie über Fighting Spirit statt Energie läuft – nur die Hälfte des Burst-Balkens nötig, aber der Schaden skaliert mit angesammeltem Fighting Spirit, also erst füllen. Waffen-Ranking setzt Bennett voraus. Marechaussee Hunter 4 nur mit Furina. Scroll of the Hero of Cinder City 4 ist ihr bestes Off-field-Set, wenn kein Teammitglied es trägt."
+}

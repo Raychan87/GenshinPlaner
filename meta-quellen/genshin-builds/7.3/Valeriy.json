@@ -1,0 +1,105 @@
+{
+ "waffen": [
+  {
+   "key": "SummitShaper",
+   "rang": 1,
+   "notiz": "Best-in-slot: gibt Schildstärke und ATK%, was Überlebensfähigkeit und Support-Output direkt erhöht"
+  },
+  {
+   "key": "AquilaFavonia",
+   "rang": 2,
+   "notiz": "Hohe Basis-ATK macht sie zu einer starken Stange für ATK-Skalierung"
+  },
+  {
+   "key": "SkywardBlade",
+   "rang": 3,
+   "notiz": "Aufladerate-Variante der 5★-Klingen"
+  },
+  {
+   "key": "CalamityOfEshu",
+   "rang": 4,
+   "notiz": "ATK%-Sekundärwert; der Passiv stärkt Verwüstungs-Angriffe beim Consumption von Momentum"
+  },
+  {
+   "key": "MoonweaversDawn",
+   "rang": 5,
+   "notiz": "ATK%-Sekundärwert mit Burst-SCH-Bonus – hilft, wenn der Burst häufig genutzt wird"
+  },
+  {
+   "key": "FinaleOfTheDeep",
+   "rang": 6,
+   "notiz": "F2P schmiedbare Option; nur wegen des ATK%-Sekundärwerts gewählt"
+  },
+  {
+   "key": "MistsplitterReforged",
+   "rang": 7,
+   "notiz": "KT-SCH-Variante der 5★-Klingen"
+  },
+  {
+   "key": "Azurelight",
+   "rang": 8,
+   "notiz": "KT-Rate-Variante"
+  },
+  {
+   "key": "SturdyBone",
+   "rang": 9,
+   "notiz": "ATK%-Variante; hilft der Burst-Uptime bei knappem Energiebedarf"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ADayCarvedFromRisingWinds",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "BiS 4er: Hexerei-ATK-Set, das Valeriy voll ausnutzt, um maximales ATK zu stapeln"
+  },
+  {
+   "key": "HeartOfTheFurnace",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative 4er für Stellar-Conduct-Teams, wenn Odette oder anderer Stellar-Support fehlt; gibt dem Team Stellar-SCH-Bonus"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-ATK%-Set-Kombination für Early-/F2P-Builds; mit Shimenawa's Reminiscence 2er für +36 % ATK gepaart"
+  },
+  {
+   "key": "ShimenawasReminiscence",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-Beilage der ATK%-Kombination"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "atk_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "atk"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  6
+ ],
+ "krit_wert": null,
+ "notiz": "Elektro-Schwert als dedizierter Support für elektro-lastige Stellar-Conduct-Teams: Sein spezieller Verwüstungs-Angriff gibt zusätzliche Schadensskalierung für Elektro-basierten Stellar-Conduct-SCH, seine Konstellationen geben Elementar-Meisterschaft, Elektro-KT-Rate und KT-SCH-Boni, und er kann Teammitgliedern Schilde geben. Spezial-Verwüstungs-Angriff nach Skill – einfacher Spielstil, nur ATK-Stats nötig. Stärken: bufft Elektro-Einheiten mit Schadensbuffs, robuste Elektro-Schilde mit 100 % Uptime gegen Unterbrechung. Schwächen: passt nur in Stellar-Conduct- oder Elektro-Teams mit Elektro-Main-DPS; will Hoch-Basis-ATK-Waffen und ATK-fokussierte Artefakte, was die Build-Wahl unorthodox macht.",
+ "hinweis": "Sands, Goblet und Circlet alle ATK%. Ziel 2800+ ATK. Aufladerate 160–180 % nur, wenn der Burst jede Rotation genutzt wird; sonst ATK-Substats priorisieren. Nebenwerte ATK% > ATK > Aufladerate. Talent-Priorität: Normal-Attacken zuerst für den Verwüstungs-Angriffs-Buff, Skill zweits für den Schild, Burst zuletzt."
+}

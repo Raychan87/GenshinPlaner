@@ -1,0 +1,182 @@
+{
+ "waffen": [
+  {
+   "key": "ReliquaryOfTruth",
+   "rang": 1,
+   "notiz": "Bester Stat-Spread für Reaktionsschaden – hohe Basis-ATK plus EK-/SCH-Passivs, die direkt in Aggravate-Ticks fließen"
+  },
+  {
+   "key": "VividNotions",
+   "rang": 2,
+   "notiz": "KT-fokussierter Katalysator, dessen Passiv wiederholte Skill-Würfe belohnt – passt zu einer Rotation, die zwischen Verwüstungs-Angriffen immer tE tapt; glänzt, wenn sie springen kann"
+  },
+  {
+   "key": "KagurasVerity",
+   "rang": 3,
+   "notiz": "Jeder Skill-Wurf stapelt Elementar-SCH% bis 3×, der Tap-E-Loop hält volle Stacks und gibt zusätzlich Elektro-SCH-Bonus"
+  },
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 4,
+   "notiz": "KT-Rate-Substat plus stapelnder Elementar-SCH%-Buff, der umso stärker wird, je länger sie on-field bleibt – passt zu einem Carry, das selten getauscht wird"
+  },
+  {
+   "key": "TomeOfTheEternalFlow",
+   "rang": 5,
+   "notiz": "Starke rohe Stange, aber Verwüstungs-Bonus und HP-Skalierung tun für ein Aggravate-Kit wenig – nur als generische Hoch-ATK-Option"
+  },
+  {
+   "key": "SurfsUp",
+   "rang": 6,
+   "notiz": "KT-SCH-Substat und ATK-Buff nach Burst, den die Rotation jeden Zyklus erneuert; der Normal-Attacken-Teil belohnt eingewebte N1"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 7,
+   "notiz": "Riesiger EK-Hauptwert und Team-weiter EK-Buff – EK ist der beste Einzel-Multiplikator für Aggravate-Schaden; nur in Quicken-Teams"
+  },
+  {
+   "key": "CashflowSupervision",
+   "rang": 8,
+   "notiz": "ATK%-Statline mit Normal- und Verwüstungs-SCH-Boni – genau das Schadensprofil der tE-C-Loop"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 9,
+   "notiz": "F2P-freundlicher KT-SCH mit zufälligem Buff – eine Auslage gibt EK, eine andere Elementar-SCH%, beide hier stark; bei R4–R5 läuft sie auf Lost Prayer-Niveau"
+  },
+  {
+   "key": "SolarPearl",
+   "rang": 10,
+   "notiz": "Budget-KT-Rate-Option; der Passiv stärkt Normal-Attacken- und Skill-SCH nach KT, was die häufigen Taps aktiv hält"
+  },
+  {
+   "key": "SacrificialJade",
+   "rang": 11,
+   "notiz": "Gibt KT-Rate und EK, solange sie einen Teil der Zeit off-field bleibt – passt zum Quickswap-tE-Stil"
+  },
+  {
+   "key": "FlowingPurity",
+   "rang": 12,
+   "notiz": "ATK%-Substat; zuverlässiges Abbauen des Bond of Life aus ihrem Skill gibt Elementar-SCH% – bei R5 mit erfüllter Bedingung auf Solar-Pearl-Niveau"
+  },
+  {
+   "key": "MappaMare",
+   "rang": 13,
+   "notiz": "Billigste echte Option: EK-Substat plus Elementar-SCH% nach Reaktion, aber die niedrige Basis-ATK deckelt die Obergrenze; bei R5 gleichwertig oder besser als Solar Pearl"
+  },
+  {
+   "key": "HakushinRing",
+   "rang": 14,
+   "notiz": "Off-field-Variante: gibt dem Team einen SCH%-Buff, verbreitet in Quicken-Teams; der Passiv kann off-field nicht auslösen"
+  },
+  {
+   "key": "FavoniusCodex",
+   "rang": 15,
+   "notiz": "Für Teams mit hohem Aufladerate-Bedarf oder wenn zusätzliche Partikel zählen"
+  },
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 16,
+   "notiz": "Tauscht Eigenschaden gegen einen Buff für ein Ziel – bei niedriger Investition in Ordnung"
+  },
+  {
+   "key": "EtherlightSpindlelute",
+   "rang": 17,
+   "notiz": "Reaktions-DPS: bei R4–R5 konkurrenzfähig zu 5★-Optionen und packt erhebliche Aufladerate"
+  },
+  {
+   "key": "FruitOfFulfillment",
+   "rang": 18,
+   "notiz": "Reaktions-DPS: bei R4–R5 konkurrenzfähig zu 5★-Optionen mit viel Aufladerate"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ThunderingFury",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Aggravate-Standard: +20 % Quicken-Familien-SCH und reaktionsgetriggerte CD-Reduktion, damit Hold Skill und Burst jeden Zyklus zurückkommen"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Riesige EK und ATK aus dem 4er, wenn ein Dendro-Teammitglied Reaktionen auslöst – paart sich natürlich mit dem Doppel-Dendro-Kern; auch für Hyperbloom resin-effizienter als Flower of Paradise Lost"
+  },
+  {
+   "key": "Thundersoother",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "+35 % SCH gegen elektro-affizierte Gegner, und Aggravate-Uptime hält das Ziel fast permanent elektro-laden"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Off-field-Variante: sie kann ihn nicht vollständig auslösen, aber der Team-weite SCH%-Bonus zahlt sich aus, wenn niemand sonst ihn trägt"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Team-weites ATK% kann das Stapeln des eigenen Schadens schlagen"
+  },
+  {
+   "key": "FlowerOfParadiseLost",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "Reaktions-DPS: nur etwa 4–6 % besser für Hyperbloom – Gilded Dreams 4 im resin-effizienteren Domäne zu farmen lohnt sich mehr"
+  },
+  {
+   "key": "ThunderingFury",
+   "teile": 2,
+   "rang": 7,
+   "notiz": "2er-Beilage +80 EK"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 2,
+   "rang": 7,
+   "notiz": "2er-Beilage +18 % ATK"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": 180,
+ "notiz": "Elektro-Katalysator. Aggravate-DPS nutzt ihr ganzes Kit: EK-Aufstiegswert, schnelle Elektro-Antragung und Driver-Aufgabe. On-Field-Quicken zu treiben senkt auch ihren Energiebedarf und ist ihre stärkste On-Field-Rolle. Rotation: Hold Skill + Burst jede Rotation, Normal-Attacken mit tE oder Verwüstungs-Angriffen mischen, z. B. tE Q tE C N1 tE C tE … tE h3E 2[N2C].",
+ "hinweis": "Sands ATK% oder EK, Goblet Elektro-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > ATK% > EK > Aufladerate. Off-field-Variante: Aufladerate priorisieren, damit der Burst als Verteidigungs-Shred-Tool oben bleibt. Reaktions-DPS (Hyperbloom/Overload): EK und Aufladerate stapeln, Burst-Uptime hoch halten; in Overload auf ein zweites Elektro verzichten, damit die Pyro-Aura überlebt."
+}

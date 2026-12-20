@@ -1,0 +1,173 @@
+{
+ "waffen": [
+  {
+   "key": "GestOfTheMightyWolf",
+   "rang": 1,
+   "notiz": "Riesige Basis-ATK plus Team-ATK-Buff bei Gegnern unter niedriger HP – größte rohe Statstick, KT-Rollen tragen das Build"
+  },
+  {
+   "key": "AThousandBlazingSuns",
+   "rang": 2,
+   "notiz": "Hohe Basis-ATK mit KT-SCH-Passiv, der im On-Field-Fenster ansteigt – passt fast exakt auf die Combo tE > Q > tE"
+  },
+  {
+   "key": "BeaconOfTheReedSea",
+   "rang": 3,
+   "notiz": "Gibt ATK nach erlidenem Schaden und stapelt off-field – hier praktisch permanent, weil das Burst-Fenster im Gegentreffer steht"
+  },
+  {
+   "key": "Verdict",
+   "rang": 4,
+   "notiz": "Basis-ATK und SCH-Bonus von der eigenen ATK – ohne Rotationsanforderungen, funktioniert in jedem Team"
+  },
+  {
+   "key": "RedhornStonethresher",
+   "rang": 5,
+   "notiz": "Wandelt VER in Normal-/Verwüstungs-SCH und legt eine flache Schadensschicht hinzu, die ATK-Buffs nicht verwässern – am stärksten bei Normal-Attacken-lastiger Rotation"
+  },
+  {
+   "key": "FangOfTheMountainKing",
+   "rang": 6,
+   "notiz": "Stapelt Schaden bei Skill- und Burst-Treffern, genau die zwei Buttons des Openers; hält nach tE > Q > tE das ganze On-Field-Fenster"
+  },
+  {
+   "key": "SongOfBrokenPines",
+   "rang": 7,
+   "notiz": "Physischer SCH-Bonus und Team-ATK-Buff nach Normal-/Verwüstungs-Treffern – beste Wahl, wenn das Team physisch statt elektroLastig ist"
+  },
+  {
+   "key": "TalkingStick",
+   "rang": 8,
+   "notiz": "Zahlt Extra-SCH sofort nach erlidenem Treffer, belohnt Schild oder Heiler im Team; Ranking setzt Bennett voraus"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 9,
+   "notiz": "Battle-Pass-Kleiner mit KT-Rate und stapelndem SCH-Passiv, der bei Schaden bricht – mit Schildträger halten, sonst nur KT-Stange"
+  },
+  {
+   "key": "SkywardPride",
+   "rang": 10,
+   "notiz": "Aufladerate als Secondary und Passiv mit Extra-SCH auf Normal-/Verwüstungs-Angriffe – erleichtert die Burst-Uptime, Battery-Teammate entfällt"
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 11,
+   "notiz": "Nahezu identisches Profil: hohe Basis-ATK plus Team-ATK-Buff bei Treffer für 12 s, passend zur Länge einer Burst-Rotation"
+  },
+  {
+   "key": "TheUnforged",
+   "rang": 12,
+   "notiz": "Erhöht Schildstärke und stapelt ATK unter Schild – die defensive Schicht macht stapelnde Passivs sicher"
+  },
+  {
+   "key": "TidalShadow",
+   "rang": 13,
+   "notiz": "Flache ATK-Secondary, Passiv erhöht den Schaden nach dem Skill – synchronisiert mit dem Tap-Opener; liegt unter Earth Shaker, wenn nicht geheilt werden kann"
+  },
+  {
+   "key": "BlackcliffSlasher",
+   "rang": 14,
+   "notiz": "Budget-Kleiner mit KT-SCH und ATK-Stacks bei Kills – stark in Multi-Wellen-Inhalten, schwächer in Solo-Bosskämpfen"
+  },
+  {
+   "key": "Akuoumaru",
+   "rang": 15,
+   "notiz": "Erhöht Burst-SCH als Anteil der gesamten Aufladerate – macht ein ER-lastiges Artefakt-Spread wirklich nutzbar"
+  },
+  {
+   "key": "EarthShaker",
+   "rang": 16,
+   "notiz": "Bekommt Aufladerate zurück nach Pyro-, Hydro-, Cryo- oder Elektro-Schaden – verkleinert die Lücke zwischen den Burst-Fenstern; setzt einen Pyro-Teammitglied-Reaktor voraus"
+  },
+  {
+   "key": "PrototypeArchaic",
+   "rang": 17,
+   "notiz": "Schmiedbar mit ATK-Secondary und Chance auf 240 % AoE alle 15 s – Standard-Gratisoption"
+  },
+  {
+   "key": "FavoniusGreatsword",
+   "rang": 18,
+   "notiz": "Tauscht etwas Reaktionsschaden gegen Team-Energie – für Hyperbloom-/Reaktions-DPS"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ADayCarvedFromRisingWinds",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "2er ATK plus 4er, das Belohnung für Durchhalten durch die volle Rotation gibt – passt zum anhaltenden Normal-Attacken-Fenster"
+  },
+  {
+   "key": "EchoesOfAnOffering",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Rund 70 % Normal-Attacken-SCH am Peak, menüabhängig proziert – zahlt nur bei hoher Angriffs Frequenz und stabilem Ping konsistent aus"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Wandelt Aufladerate in Burst-SCH – beste Wahl mit ER-Waffe oder ER-Sands, wenn der Reset-Combo hart treffen soll"
+  },
+  {
+   "key": "ThunderingFury",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "2er Elektro-SCH; 4er senkt die Skill-CD bei Reaktion – erlaubt weitere Taps und schnellere Energiefüllung in Overload-Teams"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "2er ATK und 4er +35 % Normal-Attacken-SCH für Kleiner-Nutzer – bedingungslos, ohne Reaktions-Timing"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "Billige KT-Rate bei HP-Änderung – will Heiler oder HP-senkendes Teammitglied; mit Furina etwa gleichwertig zu A Day Carved from Rising Winds"
+  },
+  {
+   "key": "ThunderingFury",
+   "teile": 2,
+   "rang": 7,
+   "notiz": "2er-Beilage +18 % ATK, mit jeder zweiten 2er kombinierbar, während man farmt"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  9
+ ],
+ "krit_wert": 180,
+ "notiz": "Elektro-DPS: Schaden überwiegend über Burst und Skill, dazu nicht unerheblicher Normal-Attacken-Schaden aus dem Kleiner. Tap-Skill statt Hold-Skill wegen der kürzeren Abklingzeit. Der Burst setzt die Skill-CD zurück, daher ist tE > Q > tE der Standard-Opener. Andere Hexerei-Charaktere sind nicht nötig, senken aber den Energiebedarf. Vor C6 fällt der Schaden deutlich ab und der Energiebedarf steigt.",
+ "hinweis": "Sands ATK% oder Aufladerate, Goblet Elektro-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte Aufladerate > KT-Rate > KT-SCH > ATK%. Talking Stick setzt Bennett voraus, ohne ihn deutlich schwächer. Skyward Pride gewinnt an Wert, wenn der Energiebedarf steigt. Marechaussee Hunter 4 mit Furina etwa gleichwertig zu A Day Carved from Rising Winds."
+}

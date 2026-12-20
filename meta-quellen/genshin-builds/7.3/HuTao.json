@@ -1,9 +1,69 @@
 {
  "waffen": [
   {
-   "key": "DragonsBane",
+   "key": "StaffOfHoma",
    "rang": 1,
-   "notiz": ""
+   "notiz": "HP%-Substat plus KT-SCH; der ATK-Bonus unter 50 % HP belohnt den niedrige-HP-Spielstil direkt"
+  },
+  {
+   "key": "StaffOfTheScarletSands",
+   "rang": 2,
+   "notiz": "Elementar-Meisterschafts-Substat, die in ATK% konvertiert, und jeder Vaporize-Treffer gibt einen Stack"
+  },
+  {
+   "key": "BalladOfTheFjords",
+   "rang": 3,
+   "notiz": "EK-Substat; drei verschiedene Team-Elemente geben stapelnde ATK% – in Reaktions-Teams leicht zu halten. Bei R5 stärker als Staff of the Scarlet Sands"
+  },
+  {
+   "key": "LumidouceElegy",
+   "rang": 4,
+   "notiz": "Hohe KT-Rate-Statstange mit ATK%; die Burning-/Dendro-Klausel greift hier selten"
+  },
+  {
+   "key": "DragonsBane",
+   "rang": 5,
+   "notiz": "EK-Substat plus starker SCH% gegen Pyro- oder Hydro-affizierte Ziele – ideal für Vaporize"
+  },
+  {
+   "key": "Deathmatch",
+   "rang": 6,
+   "notiz": "Billige KT-Rate-Quelle; die ATK%-Klausel aktiviert sich bei zwei oder mehr Gegnern auf dem Feld. Schlägt Dragon's Bane, wenn nicht vaporisiert wird"
+  },
+  {
+   "key": "PrimordialJadeWingedSpear",
+   "rang": 7,
+   "notiz": "KT-Rate, HP% und stapelnde ATK aus einem Slot – deckt beide Skalierungspfade ab; voll gestapelt stärker als R1 Dragon's Bane und Deathmatch, aber Stacks zu halten ist unrealistisch, also unkonstanter"
+  },
+  {
+   "key": "LithicSpear",
+   "rang": 8,
+   "notiz": "ATK%-Substat mit KT-Rate pro Liyue-Mitglied – in gemischten Region-Teams überspringen. Mit 4 Stacks bei R5 stärker als Staff of the Scarlet Sands"
+  },
+  {
+   "key": "MissiveWindspear",
+   "rang": 9,
+   "notiz": "Gratis-Speer: ATK%-Substat, dann geben Reaktionen weitere ATK%- und EK-Stacks"
+  },
+  {
+   "key": "WhiteTassel",
+   "rang": 10,
+   "notiz": "3★-Füller mit KT-Rate-Substat und Normal-Attacken-SCH-Bonus, aber niedriger Basis-ATK; begünstigt N2C gegenüber N1C"
+  },
+  {
+   "key": "BlackcliffPole",
+   "rang": 11,
+   "notiz": "KT-SCH-Statstange; kill-getriggerter ATK%-Schub hilft beim Räumen von Überwelt-Mobs. Trotz KT-SCH-Substat schlägt sie bei 1 Stack nur leicht R5 White Tassel – für sie nicht kaufen"
+  },
+  {
+   "key": "KitainCrossSpear",
+   "rang": 12,
+   "notiz": "EK-Substat plus bei Skill-Treffern zurückgegebene Energie – erleichtert die Burst-Uptime"
+  },
+  {
+   "key": "RightfulReward",
+   "rang": 13,
+   "notiz": "HP%-Substat und bei Heilung zurückgegebene Energie – eine schmiedbare Komfortwahl für HP-skalierenden Schaden"
   }
  ],
  "sets": [
@@ -11,12 +71,37 @@
    "key": "CrimsonWitchOfFlames",
    "teile": 4,
    "rang": 1,
-   "notiz": ""
+   "notiz": "Erhöht Pyro-SCH und Reaktions-Multiplikatoren – die Top-Wahl, wenn die Vaporize-Uptime hoch ist"
+  },
+  {
+   "key": "ShimenawasReminiscence",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "+50 % Verwüstungs-Angriffs-SCH nach dem Skill; die 15 Energie vor der Loop ausgeben, sonst verliert man die Burst-Uptime. Mehr Normal- und Verwüstungs-SCH als Crimson Witch, aber weniger Burst-SCH kürzt AoE – ohne Burst droht der Tod, solange kein Heiler da ist"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Gibt EK und ATK nach Team-Elementen – am besten, wenn Reaktionen und nicht rohes Pyro den Schaden tragen. Bei 3 EK-Stacks gleichauf mit Crimson Witch 4, wenn es keine andere EK-Quelle gibt"
+  },
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 2,
+   "rang": 4,
+   "notiz": "2er-Beilage mit einem weiteren 2er-Set (EK +80 oder HP +20 %) für Mischbuilds"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Die HP-Kosten des Skills halten die KT-Rate-Stacks die ganze Rotation über am Rollen – bestes Set, wenn 3 Stacks zuverlässig sind, typischerweise über Furina oder einen langsamen Heiler wie Xianyun oder Chevreuse"
   }
  ],
  "hauptwerte": {
   "sands": [
-   "hp_"
+   "hp_",
+   "eleMas"
   ],
   "goblet": [
    "pyro_dmg_"
@@ -28,26 +113,27 @@
  },
  "nebenwerte": [
   {
-   "stat": "critRate_",
-   "max": 75
+   "stat": "critRate_"
   },
   {
    "stat": "critDMG_"
   },
   {
-   "stat": "eleMas",
-   "richtwert": 150
+   "stat": "eleMas"
   },
   {
    "stat": "hp_"
+  },
+  {
+   "stat": "atk_"
   }
  ],
  "talente": [
   10,
-  10,
+  9,
   8
  ],
- "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist ihre beste 4★-Waffe für Verdampfen.",
  "krit_wert": 180,
- "notiz": ""
+ "notiz": "Pyro-Speer als auf Verwüstungs-Angriffe fokussierter DPS, der genug Off-field-Hydro braucht, um jeden Treffer zu vaporisieren. Kombo-Enden: Der Burst bekommt den Skill-Buff, auch wenn der letzte Verwüstungs-Angriff nicht per Sprung/Dash abgebrochen wurde. Abbrüche stärken den Schaden: N2CJ (C0) und N2CD (C1); N3CJ/N3CD spart Ausdauer, verliert Schaden. A4: bei HP unter oder gleich 50 % gibt es +33 % Pyro-SCH-Bonus.",
+ "hinweis": "Sands HP% oder EK, Goblet Pyro-SCH, Circlet KT-Rate oder KT-SCH. Nebenwerte KT-Rate > KT-SCH > EK > HP% > ATK%. Weil die meisten Treffer vaporisieren, ist EK wertvoll: Unter rund 100 gesamt EK (inkl. Sucrose-Anteil, Instructor 4) gehen EK-Substats vor KT-Rate/KT-SCH. Staff of the Scarlet Sands macht Gilded Dreams 4 konkurrenzfähig mit Crimson Witch 4; Ballad of the Fjords und Lithic Spear (4 Stacks) bei R5 stärker als Ersteres. Primordial Jade Winged-Spear nur voll gestapelt stark."
 }

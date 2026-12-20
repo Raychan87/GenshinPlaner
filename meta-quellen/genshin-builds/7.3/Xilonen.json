@@ -1,0 +1,88 @@
+{
+ "waffen": [
+  {
+   "key": "PeakPatrolSong",
+   "rang": 1,
+   "notiz": "DEF%-Substat stärkt direkt den Sampler-Shred; Normal-/Sturz-Treffer stapeln DEF, bevor nahe Verbündete einen flachen SCH-Bonus erhalten – stärkste Option für diesen Slot. Buff deckelt bei 3200 DEF"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 2,
+   "notiz": "Eine Reaction gibt dem Team für 12 s 20 % SCH-Bonus und 20 % ATK – in Vaporize-, Melt- oder Electro-Charged-Aufstellungen trivial aufrechtzuerhalten. Konkurrenzfähig mit Peak Patrol Song, wenn das Team beide Buffs nutzt; für sie muss sie nicht gelvelt werden"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 3,
+   "notiz": "Aufladerate plus weiße Partikel bei KT-Treffern füllen die Energie des ganzen Teams, damit der heilende Burst auch off-field jede Rotation wirkt. Unterhalb davon ändern die Optionen die Support-Leistung kaum"
+  },
+  {
+   "key": "FluteOfEzpitzal",
+   "rang": 4,
+   "notiz": "Schmiedbares DEF%-Schwert; der Skill erhöht DEF weiter und stärkt Sampler-SCH und Burst-Heilung, wenn kein 5★ verfügbar ist. Veredelungen sind unbedeutend"
+  },
+  {
+   "key": "SkyriderSword",
+   "rang": 5,
+   "notiz": "Budget-Aufladerate-Statstange; der ATK-Buff nach dem Burst trägt hier kaum bei – nur nutzen, um frühe Energieprobleme zu flicken"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Konvertierte Sampler verursachen PHEC-SCH, also gibt eine Reaktion dieses Elements dem Team 12 % Elementar-SCH-Bonus, innerhalb Segens des Nachengeists 40 % – außerdem Energie-Rückerstattung bei Nachengeist-Bursts. Höchste Priorität, wenn kein Verbündeter es trägt"
+  },
+  {
+   "key": "ArchaicPetra",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Das Aufsammeln eines Crystallize-Splitters gibt 35 % SCH-Bonus des passenden Elements – passt gut zu einem PHEC-Carry, aber jemand muss physisch über den Splitter laufen"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Gibt dem Team für 12 s 20 % ATK nach dem Burst – die Heilung erzwingt den Wurf bereits, der Buff kostet also keine zusätzliche Feldzeit"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Billige 4★-Option, die dem Team nach einer Reaktion 120 Elementar-Meisterschaft gibt – anständiger Behelf für Vaporize- oder Hyperbloom-Teams vor dem Farmen besserer Sets"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "def_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "def_"
+  ],
+  "circlet": [
+   "def_",
+   "heal_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "def_"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  1
+ ],
+ "krit_wert": null,
+ "notiz": "Geo-Schwert als Buff- und Heil-Support: Kernrolle ist der RES-Shred über die Samplers ihres Skills – mit 2 oder mehr Pyro-/Hydro-/Elektro-/Cryo-Verbündeten reden sie den gegnerischen Elementar-RES hinunter. Skill antippen, dann Normal-Attacken, bis die Nachengeist-Punkte gefüllt sind (2–3 Treffer). Ihr Burst heilt den aktiven Charakter über Zeit, wenn 2+ Samplers ihr Element konvertiert haben, sonst adds Geo-SCH. Bei C2 bleiben Geo-Samplers aktiv, sie passt also in Teams mit bereits 2+ Geo.",
+ "hinweis": "Sands DEF% oder Aufladerate, Goblet DEF%, Circlet DEF%, Heilungsbonus oder KT-Rate. Nebenwerte Aufladerate > DEF% > DEF > KT-Rate. Ist Heilung nicht nötig, ihren Burst ignorieren – dann zählen auch die Artefakt-Stats nicht, solange Peak Patrol Song nicht getragen wird. Freedom-Sworn konsistent proczieren, indem jeder Rotation geburstet wird oder zwischen dem ersten Skill-Treffer und den Normal-Attacken gewartet wird."
+}

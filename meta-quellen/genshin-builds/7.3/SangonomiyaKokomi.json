@@ -1,0 +1,102 @@
+{
+ "waffen": [
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 1,
+   "notiz": "HP%-Substat nährt die Heilungsformel direkt, und R5 gibt dem nächsten Charakter 10 s lang +48 % ATK – ein Gratis-Statstick jede Rotation"
+  },
+  {
+   "key": "PrototypeAmber",
+   "rang": 2,
+   "notiz": "Schmiedbarer HP%-Katalysator; der Burst erstattet pro Teammitglied 4 Energie und heilt alle tropfenweise – glättet Rotationen und erlaubt es, ER-Werte zu kürzen"
+  },
+  {
+   "key": "AshGravenDrinkingHorn",
+   "rang": 3,
+   "notiz": "Natlan schmiedbarer Katalysator mit HP%-Substat und Bauplan, den man früh auf R5 farmen kann – günstigster Weg, die Heilung zu skalieren, wenn Prototype Amber fehlt"
+  },
+  {
+   "key": "HakushinRing",
+   "rang": 4,
+   "notiz": "Inazuma schmiedbar mit Aufladerate; nach einer Elektro-Reaktion geben nahe Verbündete +10 % SCH auf die reagierenden Elemente – glänzt in Electro-Charged-Aufstellungen und schlägt Prototype Amber, wenn Schaden mehr zählt als Heilung"
+  },
+  {
+   "key": "SacrificialFragments",
+   "rang": 5,
+   "notiz": "Die EK-Substat tut für rohe Heilung wenig, aber der Skill-Reset verdoppelt Beschwörungs-Uptime und Hydro-Antragung pro Rotation – in Bloom-Teams kann Notfall-Umpositionierung mehr wert sein als höhere EK"
+  }
+ ],
+ "sets": [
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "2er HP erhöht die Heilung; 4er löst bei Skill-Treffern +20 % Team-ATK und 30 % Schildstärke aus, und eine Off-field-Beschwörung hält den Buff permanent erneuert"
+  },
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Wandelt Überheilung in Sea-Dyed-Foam-Blasen, die für AoE-SCH nach Gesamtheilung explodieren – macht aus dem reinen Heiler-Slot echten Schaden; für Bloom auch Heilung gegen Selbstschaden, aber resin-ineffizient"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "2er gibt Verbündeten +12 % SCH für die an der Reaktion beteiligten Elemente; 4er erweitert das auf 28 % für 20 s, wenn die Trägerin einen Nightsoul Burst auslösen kann"
+  },
+  {
+   "key": "SongOfDaysPast",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "2er Heilungsbonus plus 4er: Geheiltes wird zu flachem SCH, der den Treffern des aktiven Charakters zugeschlagen wird – am besten, wenn ein einzelner On-Field-DPS das Team trägt"
+  },
+  {
+   "key": "MaidenBeloved",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "2er +15 % Heilungsbonus, 4er gibt nach Skill oder Burst 10 s lang weitere 20 % auf alle Heilung – die direkte Wahl für maximale Heilung"
+  },
+  {
+   "key": "MaidenBeloved",
+   "teile": 2,
+   "rang": 6,
+   "notiz": "Jeder 2er mit +15 % Heilungsbonus als halbe Füllung; mit HP- oder Aufladerate-Teilen paaren, während ein eigenes 4er gefarmt wird"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "hp_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "heal_",
+   "hp_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "hp"
+  }
+ ],
+ "talente": [
+  10,
+  8,
+  6
+ ],
+ "krit_wert": null,
+ "notiz": "Hydro-Heilerin und Support: ihr Burst verändert den Skill-SCH dynamisch, man kann Buffs also nicht auf Bake-Kurage snapshotten und auswechseln. Als Support den Burst wirken, bevor der Skill abläuft, um die Dauer zu erneuern – fast 100 % Hydro-Uptime für Freeze/Electro-Charged. Aufladerate zuerst stapeln, damit der Burst immer oben ist, wenn der Skill ausläuft. Als DPS lohnt sich Investment nur während des Bursts; außerhalb ist es mau. In Bloom-Teams treibt sie die meisten Kerne.",
+ "hinweis": "Sands Aufladerate oder HP%, Goblet HP%, Circlet Heilungsbonus oder HP%. Nebenwerte Aufladerate > HP% > ATK% > HP. Hakushin Ring gibt Team-Elementar-SCH% in Electro-Charged. Sacrificial Fragments nimmt den Burst für die Uptime raus, dadurch glattere Rotationen. Tenacity 4 hält den 4er-Buff bei fast 100 % Uptime, wenn der Skill verlängert wird. Ocean-Hued Clam 4 ist für Skill-only-Nutzung gerankt; On-Field-Burst-Angriffe können ihn nach vorne bringen."
+}
