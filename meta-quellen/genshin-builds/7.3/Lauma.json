@@ -1,0 +1,115 @@
+{
+ "waffen": [
+  {
+   "key": "EtherlightSpindlelute",
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "NightweaversLookingGlass",
+   "rang": 2,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "StarcallersWatch",
+   "rang": 4,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "SunnyMorningSleepIn",
+   "rang": 5,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "FruitOfFulfillment",
+   "rang": 6,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "FlowerOfParadiseLost",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "WanderersTroupe",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "NightOfTheSkysUnveiling",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "AubadeOfMorningstarAndMoon",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "SilkenMoonsSerenade",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 180
+  },
+  {
+   "stat": "eleMas",
+   "richtwert": 1000
+  },
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Laterne des schwarzen Marks (schmiedbar, viel EK). Die empfohlene Waffe war ein Event-Geschenk.",
+ "krit_wert": null,
+ "notiz": "Aufladerate zuerst (ab 180 %), danach so viel EK wie möglich. Die Serenade trägt in diesem Team Ineffa, deshalb hier Tiefwald oder 2+2 aus EK-Sets."
+}

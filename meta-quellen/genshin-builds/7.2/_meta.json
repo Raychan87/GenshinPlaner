@@ -1,0 +1,51 @@
+{
+ "_info": "ERZEUGTE DATEI, NICHT VON HAND ÄNDERN. Quelle der Wahrheit sind die Einzeldateien in meta-quellen/<quelle>/<version>/ (eine Datei je Charakter). Änderungen dort machen, danach im Projektordner `go run ./tools/metawerk alle` ausführen; das baut diese Datei neu. Anleitung: app/KI-Vorlage-Meta.md. Meta-Datenbank: Empfehlungen je Charakter. Die KI pflegt diese Datei aus aktuellen Meta-Quellen (z. B. Game8, GameWith, Mobalytics; nur Seiten zur aktuellen Spielversion). Der Planer markiert die Einträge in den Auswahllisten (rang 1 = Empfehlung, ab 2 = Alternative) und nutzt rang 1 für „Empfehlung als Ziel“ und beim Übernehmen von KI-Teams. Fallback: Fehlt ein Charakter oder ein einzelnes Feld in dieser Datei, nimmt der Planer den Wert aus der nächstälteren Meta-Datei (laut index.json). Eine neue Datei muss also nur geänderte oder neue Charaktere enthalten, darf aber auch komplette Einträge haben.",
+ "schema": {
+  "stand": "Spielversion, auf die sich die Daten beziehen",
+  "quellen": "Liste der genutzten Quellen mit Datum",
+  "chars.<Key>": {
+   "waffen": "[{key, rang, notiz}] — key = GOOD-Waffen-Key aus daten/waffen.json",
+   "sets": "[{key, teile (4 oder 2), rang, notiz}] — key = GOOD-Set-Key aus daten/artefakte.json; 2+2 als zwei Einträge mit teile 2",
+   "hauptwerte": "{sands:[...], goblet:[...], circlet:[...]} — erlaubte Hauptwerte, Keys siehe README-KI.md",
+   "nebenwerte": "[{stat, min?, max?, richtwert?, optional?}] in Priorität. stat = Stat-Key. min = Mindestwert (z. B. Aufladerate 180), max = Obergrenze (z. B. KT 75), richtwert = Wert, ab dem es sich kaum noch lohnt (z. B. EK 800), optional = nur bei Bedarf. Werte als Gesamtwert im Charakterbildschirm.",
+   "talente": "[Normal, Skill, Burst] Zielstufen",
+   "hinweis": "freier Text, wird in der Karte nicht angezeigt, nur in den Auswahllisten",
+   "krit_wert": "Ziel für Krit-Wert (2 × KT + KSCH aus den Nebenwerten der 5 Artefakte), null für Supports",
+   "notiz": "kurzer Text unter den Nebenwerten in der Karte",
+   "gratis": "optional: Text zu einer gratis/schmiedbaren Waffen-Alternative (Detailansicht)",
+   "aufgaben": "optional: Liste {id,title,desc,tag?,show?} mit konkreten Farm-/Bau-Aufgaben (Notiz, derzeit nicht angezeigt)"
+  }
+ },
+ "stand": "7.2",
+ "quellen": [
+  "Meta-Abgleich v7.1/v7.2 vom 13.11.2026 (Meta-Quellen-v7.2.md)"
+ ],
+ "abgleich": [
+  "Abgleich 13.11. (18 Seiten DE/EN/JP/CN, nur Stand 7.1/7.2): Nefer – Laterne bestätigt auf allen Seiten, Gebete der Vier Winde nirgends empfohlen.",
+  "Abgleich 13.11.: Vesna – zurück auf Exaiphanes-Klinge (米游社, Game8 JP, GameWith JP), Silberlampe Alternative. Aufladerate 120 % mit Faruzan.",
+  "Abgleich 13.11.: Faruzan – Schriftrolle des Helden der Glutstadt bzw. Altes Hofritual statt Grünlicher Schatten; Aufladerate 240 %.",
+  "Abgleich 13.11.: Qiqi – 4er Zähigkeit der Millelithen mit ANG/ANG/ANG statt Meeresmuschel (nach Quest „Offenbarung der Hexe“).",
+  "Abgleich 13.11.: Skirk – Alternative jetzt Unheil von Eshu (nur mit Schild), Kagotsurube steht in keinem aktuellen Ranking.",
+  "Abgleich 13.11.: Aufladerate-Ziele angehoben: Columbina 180, Escoffier 180, Furina 180, Shenhe 190, Linnea 160.",
+  "Abgleich 13.11.: Chiori und Diona – zusätzliche gleichwertige Sets (Schale der üppigen Träume bzw. Zähigkeit).",
+  "Abgleich 13.11. unverändert bestätigt: Lauma, Ineffa (Serenade fürs Team), Zibai, Aino, Linnea-Waffe.",
+  "v7.1/7.2 (12.11.): Nefer – Laterne des schwarzen Marks statt Gebete der Vier Winde. Die Gebete stehen in keinem 7.2-Guide mehr, Krone jetzt KT oder KSCH.",
+  "v7.1/7.2: Vesna – Silberlampe (R5, schon im Inventar) statt Exaiphanes-Klinge. Flammenquelle R5 wäre etwas stärker, kostet aber 5 Schmiedeaufträge.",
+  "v7.1/7.2: Furina – 4er Zähigkeit der Millelithen zählt im Skirk-Team ebenfalls als erfüllt.",
+  "v7.1/7.2: Linnea – 4er Schale der üppigen Träume zählt ebenfalls als erfüllt.",
+  "v7.1/7.2: Diona – Krone darf auch Heilungsbonus sein.",
+  "v7.1/7.2 bestätigt ohne Änderung: Lauma, Columbina, Ineffa, Skirk, Escoffier, Shenhe, Zibai, Aino, Chiori, Faruzan, Qiqi.",
+  "Shenhe: Favonius-Lanze statt Hellebarde (zweite Kopie vorhanden).",
+  "Faruzan: Favonius-Jagdbogen statt Amos’ Bogen, KT-Krone, Skill nur Stufe 6.",
+  "Lauma: 4er Erinnerungen des tiefen Waldes oder 2+2 aus EK-Sets statt Blumen des verlorenen Paradieses, weil Ineffa die Serenade trägt. Aufladerate ab 180 %.",
+  "Beidou: 4er Altes Hofritual statt Wappen (Team-Buff im Sandrone-Team).",
+  "Nicole: 2+2 aus ANG-Sets zählt als erfüllt. Im Sandrone-Team bringt der 4er-Effekt von Gabe des Himmels nichts.",
+  "Talente: Skirk 1/10/10 (normaler Angriff unnötig), Hu Tao 10/10/8, Aino 1/8/8, Nicole 1/10/8, Faruzan 1/6/10.",
+  "Krit-Schaden-Krone bevorzugt bei Vesna und Linnea, weil KT schon von Waffe, Set oder Aufstieg kommt.",
+  "Neue Ziele: Vesna KT 68 %, Nefer EK 800, Escoffier Aufladerate 160 %, Sandrone 140 %, Aino 130 %, Columbina 160 %, Varesa 125 %.",
+  "Nilou: 2+2 aus LP-Sets zählt als erfüllt.",
+  "Online geprüft: Nefer, Lauma, Columbina, Ineffa, Skirk, Escoffier, Zibai, Linnea, Aino, Chiori, Vesna, Faruzan, Varesa, Sandrone, Beidou, Qiqi, Nicole.",
+  "Nicht neu nachgeschlagen, weil seit Langem stabil: Furina, Diona, Ayaka, Nilou, Nahida, Hu Tao, Yelan, Xingqiu, Raiden, Chevreuse, Xiangling.",
+  "Die Ziele für Aufladerate und EK sind Richtwerte aus Guides."
+ ]
+}

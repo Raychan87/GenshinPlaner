@@ -8,7 +8,7 @@ Ein lokaler Planer für Genshin Impact: Charaktere, Wunschziele, ToDo-Liste für
 - **ToDo**: rechnet aus den Zielen deiner eigenen Teams aus, welche Items fehlen, mit Herkunft (Monster, Boss, Domäne, Sammelitem).
 - **Eigene Teams** per Drag and Drop, mit Elementarresonanz, Hexerei, Mondomen, Stellar-Reaktionen usw. über dem Team.
 - **Charakter-Planer**: Ist-Stand übernehmen, C0–C6, Level, Waffe, Artefakte mit allen Nebenwerten, Talent-Fenster, Index gegen das Meta-Ideal, als Wunschziel speichern.
-- **Meta-Stand** pro Patch umschaltbar (`daten/meta/`), dazu KI-Vorlagen, mit denen eine KI neue Patches einpflegt.
+- **Meta-Stand** pro Quelle und Patch umschaltbar (`app/daten/meta/`, erzeugt aus `meta-quellen/`), dazu KI-Rezepte und Werkzeuge, mit denen auch eine kleine KI neue Charaktere, Waffen, Sets, Items und Meta fehlerfrei einpflegt.
 - **Daten kommen von dir**: entweder GOOD-Export aus einem Scanner (z. B. Irminsul, Inventory Kamera) oder von Hand im **Bearbeiten-Modus**.
 
 ## Screenshots
@@ -64,6 +64,10 @@ Im Debug-Fenster (Strg+Umschalt+D) oben auswählen:
 | `main.go` | Lokaler Server (nur 127.0.0.1, Port 8765–8775), liefert `app/` aus, speichert den Spielstand, öffnet den Browser |
 | `app/` | Der eigentliche Planer (wird eingebettet) |
 | `VERSION` | Versionsnummer (wird eingebettet, erscheint im Titel) |
+| `tools/einspielen/` | Trägt neue Charaktere, Waffen, Sets und Items aus einer kleinen Datei in alle Stammdaten ein (`go run ./tools/einspielen neu/x.json`) |
+| `tools/metawerk/` | Meta: `fehlt`, `neu`, `neueversion`, `alle` (baut `app/daten/meta/…` aus `meta-quellen/`) |
+| `meta-quellen/` | Meta-Daten, eine Datei pro Charakter (Quelle der erzeugten Meta-Dateien) |
+| `app/KI-Rezepte.md` | Einfache Rezepte für KIs: neuer Charakter, Waffe, Set, Item, Meta |
 | `tools/pruefen/` | Prüft die Datenbank auf Pflichtfelder und Tippfehler (`go run ./tools/pruefen`) |
 | `tools/referenz/` | Referenzskripte (Python), wie die Daten aus yatta erzeugt wurden |
 | `app/KI-Vorlage-Patch-Update.md` | Auftrag für eine KI: nach einem Patch neue Charaktere, Waffen, Sets, Meta einpflegen |
@@ -77,10 +81,10 @@ Im Debug-Fenster (Strg+Umschalt+D) oben auswählen:
 | `bin/` | Gebaute .exe |
 
 ## Neuer Spielpatch: Daten aktualisieren
-Neue Charaktere, Waffen, Artefakt-Sets, Materialien und den Meta-Stand kann eine KI einpflegen. Auftrag und Ablauf stehen in [`app/KI-Vorlage-Patch-Update.md`](app/KI-Vorlage-Patch-Update.md) (dazu `app/README-KI.md` und `app/KI-Vorlage-Meta*.md`). Danach: `go run ./tools/bilder` (Bilder holen), `go run ./tools/pruefen` (Daten prüfen), `VERSION` erhöhen, neu bauen.
+Neue Charaktere, Waffen, Artefakt-Sets, Materialien und den Meta-Stand kann eine KI einpflegen. Am einfachsten sind die Rezepte in [`app/KI-Rezepte.md`](app/KI-Rezepte.md). Auftrag und Ablauf für einen ganzen Patch stehen in [`app/KI-Vorlage-Patch-Update.md`](app/KI-Vorlage-Patch-Update.md) (dazu `app/README-KI.md` und `app/KI-Vorlage-Meta*.md`). Danach: `go run ./tools/bilder` (Bilder holen), `go run ./tools/pruefen` (Daten prüfen), `VERSION` erhöhen, neu bauen.
 
 ## Daten ohne Neubauen ergänzen
-Dateien neben der fertigen .exe haben Vorrang vor den eingebetteten. Beispiel: `daten/meta/meta-7.4.json` und `daten/meta/index.json` neben die .exe legen. Dauerhaft übernimmst du sie, indem du sie nach `app/daten/...` kopierst und neu baust.
+Dateien neben der fertigen .exe haben Vorrang vor den eingebetteten. Beispiel: `daten/meta/genshin-builds/meta-7.4.json` und `daten/meta/index.json` neben die .exe legen. Dauerhaft übernimmst du sie, indem du sie nach `app/daten/...` kopierst und neu baust.
 
 ## Fenster und Beenden
 - Gibt es Edge oder Chrome, öffnet sich ein eigenes Programmfenster (eigenes Profil unter `%LOCALAPPDATA%\GenshinPlaner\Fenster`). Wird es geschlossen, endet das Programm.

@@ -1,0 +1,87 @@
+{
+ "waffen": [
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 1,
+   "notiz": "Energy Recharge mit EM und ATK%-Buff für das Team nach Skill/Burst-Treffern"
+  },
+  {
+   "key": "TheStringless",
+   "rang": 2,
+   "notiz": "EM-Substat für Reaktions-Support"
+  },
+  {
+   "key": "Slingshot",
+   "rang": 3,
+   "notiz": "CRIT Rate mit Charged-Attack-Bonus"
+  },
+  {
+   "key": "Rust",
+   "rang": 4,
+   "notiz": "ATK% mit Charged-Attack-Bonus und Normal-Attack-Malus"
+  },
+  {
+   "key": "SharpshootersOath",
+   "rang": 5,
+   "notiz": "ATK% Substat für reine Schadens Builds"
+  }
+ ],
+ "sets": [
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "EM-Buff für das Team nach Critical Hits – Best in Slot für Support Amber"
+  },
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Pyro-DMG-Bonus und Reaktions-Bonus – für Main DPS Amber"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Normal-Attack-Bonus für On-Field DPS"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Amber ist Pyro-Off-Field-DPS oder Charged-Attack-Melt-DPS (ab C2). Kann als Support oder Main DPS spielen. Burst hat nur 40 Energie-Kosten.",
+ "hinweis": "Support: ATK 1500+, EM 150-250. Main DPS (C2+): ATK 1800-2000, CRIT Rate 60%+, CRIT DMG 120%+. Baron Bunny ab C2 manuell mit Charged Attack detonieren für 200% extra DMG."
+}

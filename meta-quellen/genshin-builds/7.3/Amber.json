@@ -1,0 +1,102 @@
+{
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "TheFirstGreatMagic",
+   "notiz": "KSCH + geladene Angriff-DMG + Stapel pro Element im Team"
+  },
+  {
+   "rang": 2,
+   "key": "AquaSimulacra",
+   "notiz": "KSCH + 20 % DMG wenn Gegner nah"
+  },
+  {
+   "rang": 3,
+   "key": "ThunderingPulse",
+   "notiz": "KSCH + stapelbarer ANG-Buff"
+  },
+  {
+   "rang": 4,
+   "key": "SkywardHarp",
+   "notiz": "KT/KSCH + AoE-Trigger"
+  },
+  {
+   "rang": 5,
+   "key": "PolarStar",
+   "notiz": "KT mit Stapel-ANG-Buff"
+  },
+  {
+   "rang": 6,
+   "key": "Slingshot",
+   "notiz": "Budget-KT + 60 % geladener DMG auf kurze Distanz"
+  },
+  {
+   "rang": 7,
+   "key": "AmosBow",
+   "notiz": "Hoher ANG + Verzögerungs-Buff für geladene Schüsse"
+  },
+  {
+   "rang": 8,
+   "key": "HuntersPath",
+   "notiz": "EK → KSCH für geladene Angriff, bucht für Melt-Bogen"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "ShimenawasReminiscence",
+   "notiz": "18 % ANG + 50 % geladener DMG nach 15 Energie (burst-light Rotation)",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "WanderersTroupe",
+   "notiz": "80 EK + 35 % geladener DMG für Bogen (Melt-DPS-Set)",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "CrimsonWitchOfFlames",
+   "notiz": "12 % Pyro-Schaden + 15 % Melt + Pyro-Bonus nach Reaktion",
+   "teile": 4
+  },
+  {
+   "rang": 4,
+   "key": "GildedDreams",
+   "notiz": "80 EK + ANG/EK nach Reaktionen",
+   "teile": 4
+  }
+ ],
+ "hauptwerte": {
+  "circlet": [
+   "critDMG_"
+  ],
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas",
+   "richtwert": 800
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  9
+ ],
+ "hinweis": "Gratis/schmiedbar: Prototyp-Mondsichel (ANG% bei Schwachpunkt)",
+ "krit_wert": 150,
+ "notiz": "Melt-DPS: Geladene Angriff + Bennett. KT-Substat-Waffen verlieren Wert (Schwachpunkt-Treffer kritisieren immer). Amos' Bow auf kurze Distanz kann Aqua Simulacra outclassen."
+}

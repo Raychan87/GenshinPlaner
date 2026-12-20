@@ -1,0 +1,107 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusLance",
+   "rang": 1,
+   "notiz": "BiS: Partikel bei KT-Treffern erstatten Energie fuer das ganze Team; braucht etwas KT aus Substats"
+  },
+  {
+   "key": "EngulfingLightning",
+   "rang": 2,
+   "notiz": "Riesige ER wird nach Burst in ANG umgewandelt; staerkste Wahl, wenn das Team Energie abdeckt"
+  },
+  {
+   "key": "StaffOfHoma",
+   "rang": 3,
+   "notiz": "Nur wenn das Kit auf HP skaliert oder man schadensoffensiv spielen will"
+  },
+  {
+   "key": "Deathmatch",
+   "rang": 4,
+   "notiz": "Guenstige KT und ANG als Fuelloption fuer Favonius-Procs oder eigenen Schaden"
+  },
+  {
+   "key": "TheCatch",
+   "rang": 5,
+   "notiz": "Gratis-Option: ER plus Burst-Schaden und Burst-KT"
+  },
+  {
+   "key": "PrototypeStarglitter",
+   "rang": 6,
+   "notiz": "Schmiedbarer ER-Stick mit Skill-Ausgelöstem ANG-Buff"
+  },
+  {
+   "key": "SkywardSpine",
+   "rang": 7,
+   "notiz": "ER-Substat plus Passive-KT und Angriffsgeschwindigkeit"
+  },
+  {
+   "key": "BlackTassel",
+   "rang": 8,
+   "notiz": "Budget-HP-Stick, wenn nichts Besseres verfuegbar ist"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Gibt dem Team 12 % Element-Schaden und Traeger 28 % bei passender Hydro-Reaktion; groesster Einzelbuff eines Support-Sets"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Nur wenn ihr Burst wirklich Schaden macht; rechnet ER in Burst-Schaden um statt Team-Buffs"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "+120 EK fuer die Partei nach jeder Reaktion; kompetitiv in Verdampfungs-/Hyperbloom-/Bloom-Teams"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 2,
+   "rang": 4,
+   "notiz": "2+2-Fallback: 2er EoSF (20 % ER) + 2er Hydro-Schaden oder Noblesse"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "hp_"
+  ],
+  "goblet": [
+   "hp_",
+   "hydro_dmg_"
+  ],
+  "circlet": [
+   "hp_",
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "hp"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "genshin-builds v7.3: Buff-Support. Solo-Hydro braucht ~300 % ER; mit zweiter Hydro-Einheit 200-250 %. Jeder Favonius-Proc spart ~20 % davon. Talents: Burst > Skill > Normal.",
+ "hinweis": ""
+}

@@ -1,0 +1,86 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusLance",
+   "rang": 1,
+   "notiz": "Standard-Pick: CRIT Rate Rolls auf Skill koennen Partikel-Passiv triggern"
+  },
+  {
+   "key": "FootprintOfTheRainbow",
+   "rang": 2,
+   "notiz": "Craftbare Natlan-Polearm mit DEF-Substat"
+  },
+  {
+   "key": "EngulfingLightning",
+   "rang": 3,
+   "notiz": "Energy Recharge-Substat plus ATK%-Konvertierung"
+  },
+  {
+   "key": "PrototypeStarglitter",
+   "rang": 4,
+   "notiz": "Budget-Option: Energy Recharge deckt Burst-Zyklus"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Geo-DMG-Bonus fuer das Team nach Geo-Reaktion"
+  },
+  {
+   "key": "ArchaicPetra",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "35% DMG-Bonus fuer das Element des aufgehobenen Shards"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Team-ATK-Buff nach Burst"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Team-ATK- und Shield-Staerke-Buff"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "def_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "geo_dmg_",
+   "def_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "def_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Kachina ist Geo-Off-Field-Support. Turbo Twirly appliziert Geo off-field; Burst weitet Shockwave-Radius aus.",
+ "hinweis": "C1 restored 3 Energy on picking up a Crystallize Shard. Mit Favonius Lance CRIT Rate fuer konsistente Procs priorisieren."
+}

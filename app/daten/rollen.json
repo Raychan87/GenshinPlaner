@@ -1,20 +1,6 @@
 {
  "_info": "Rollen je Charakter und Skalierungswert für den Index. rollen: Haupt-DPS, Sub-DPS, Support, Heiler, Schild (mehrere möglich, wichtigste zuerst). skaliert: atk | hp | def | em = Wert, mit dem der Schaden hauptsächlich skaliert; skaliert2 = zweiter Wert (z. B. EK bei Nahida). geprueft:false = noch nicht aus einer aktuellen Quelle bestätigt (neuere Charaktere), die KI soll das beim nächsten Meta-Abgleich prüfen. Optional talentgewicht:{auto,skill,burst} (Anteil am Schaden, Summe egal) – sonst leitet der Planer es aus den Talent-Zielen der Meta-Datei ab.",
  "chars": {
-  "Aether": {
-   "rollen": [
-    "Haupt-DPS",
-    "Sub-DPS"
-   ],
-   "skaliert": "atk"
-  },
-  "Lumine": {
-   "rollen": [
-    "Haupt-DPS",
-    "Sub-DPS"
-   ],
-   "skaliert": "atk"
-  },
   "TravelerAnemo": {
    "rollen": [
     "Sub-DPS",

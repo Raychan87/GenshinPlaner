@@ -1,0 +1,83 @@
+{
+ "hinweis": "Emilie verursacht keinen Schaden durch Burning selbst – die Reaktion triggert nur kontinuierliche Dendro-Treffer.",
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "LumidouceElegy",
+   "notiz": "ATK% Substat mit Schadenspassiv, der auch Off-Field wirkt – Skill- und Burst-Treffer bleiben stark"
+  },
+  {
+   "rang": 2,
+   "key": "CalamityQueller",
+   "notiz": "ATK% Substat, verdoppelt ATK-Bonus waehrend Off-Field-Zeit – perfekt fuer gewechselten DPS"
+  },
+  {
+   "rang": 3,
+   "key": "SymphonistOfScents",
+   "notiz": "Hoher CRIT-Wert und reaktionssteigernder Passiv, der anhaltenden Off-Field-Schaden belohnt"
+  },
+  {
+   "rang": 4,
+   "key": "StaffOfHoma",
+   "notiz": "CRIT DMG und wandelt HP in ATK um; mit etwas HP-Stacking schlaegt Nefer von ueberall hart zu"
+  },
+  {
+   "rang": 5,
+   "key": "Deathmatch",
+   "notiz": "CRIT Rate Substat; Passiv erhoebt ATK und Elementar-DMG basierend auf naechen Feinden"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "UnfinishedReverie",
+   "notiz": "Erhoebt ATK um 18% und 4-teilig verstarkt Schaden nach Reaktionen – flexibel fuer Off-Field-Burst-Fenster",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "DeepwoodMemories",
+   "notiz": "Boost Dendro DMG und shredded RES – Schluessel fuer Dendro-Off-Field-Carries",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "GoldenTroupe",
+   "notiz": "Top-Wahl fuer Off-Field-Skill-Schaden: 4-teilig gibt bis zu +70% Elemental Skill DMG waehrend Off-Field",
+   "teile": 4
+  }
+ ],
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "notiz": "Emilie ist Off-Field-DPS, die durch Lumidouce Case Dendro-Schaden verursacht. Buildet ATK und CRIT statt Reaktions-Stats. Skill-Talent hat hoechste Prioritaet.",
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "hauptwerte": {
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ],
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "dendro_dmg_"
+  ]
+ }
+}

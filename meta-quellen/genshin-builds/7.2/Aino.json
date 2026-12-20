@@ -1,0 +1,48 @@
+{
+ "waffen": [
+  {
+   "key": "FlameForgedInsight",
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "SilkenMoonsSerenade",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 130
+  },
+  {
+   "stat": "eleMas",
+   "richtwert": 600
+  }
+ ],
+ "talente": [
+  1,
+  8,
+  8
+ ],
+ "hinweis": "Gratis/schmiedbar: Universalschlüssel (schmiedbar, Nod-Krai) oder Favonius-Großschwert",
+ "krit_wert": null,
+ "notiz": "Ihr eigener Schaden ist klein, EK verstärkt die Lunar-Reaktion. Talente haben niedrige Priorität.",
+ "gratis": "Universalschlüssel (schmiedbar, Nod-Krai) oder Favonius-Großschwert"
+}

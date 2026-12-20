@@ -1,0 +1,54 @@
+{
+ "waffen": [
+  {
+   "key": "SacrificialSword",
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "hydro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "enerRech_",
+   "min": 150
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Favonius-Schwert",
+ "krit_wert": null,
+ "notiz": "",
+ "gratis": "Favonius-Schwert"
+}

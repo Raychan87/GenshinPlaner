@@ -1,0 +1,104 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusLance",
+   "rang": 1,
+   "notiz": "ER-Substat und Partikel für das ganze Team; braucht CRIT Rate"
+  },
+  {
+   "key": "EngulfingLightning",
+   "rang": 2,
+   "notiz": "Viel ER – Burst auch als einziger Hydro-Charakter zuverlässig"
+  },
+  {
+   "key": "StaffOfTheScarletSands",
+   "rang": 3,
+   "notiz": "5★-Stat-Stick für persönlichen Schaden"
+  },
+  {
+   "key": "StaffOfHoma",
+   "rang": 4,
+   "notiz": "5★-Stat-Stick für persönlichen Schaden"
+  },
+  {
+   "key": "SkywardSpine",
+   "rang": 5,
+   "notiz": "ER-Substat, leichter Schadensboost"
+  },
+  {
+   "key": "TheCatch",
+   "rang": 6,
+   "notiz": "Beste F2P-Option (Fischen): ER, Burst-DMG und CRIT Rate-Buff, R5"
+  },
+  {
+   "key": "RightfulReward",
+   "rang": 7,
+   "notiz": "Fontaine-Schmiede: Energie bei Heilung, R5"
+  },
+  {
+   "key": "PrototypeStarglitter",
+   "rang": 8,
+   "notiz": "Liyue-Schmiede: ER-Substat"
+  },
+  {
+   "key": "BlackTassel",
+   "rang": 9,
+   "notiz": "HP%-Substat für ihren HP-Skalings-Passiv"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Team-ATK-Buff nach Burst – gut, wenn niemand sonst Noblesse trägt"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "ER und Burst-DMG-Bonus"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "Alternative in Kombination (z. B. Emblem 2 + Tenacity 2)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_"
+  ],
+  "goblet": [
+   "hydro_dmg_",
+   "hp_"
+  ],
+  "circlet": [
+   "critRate_",
+   "hp_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Candace ist Hydro-Off-Field-Support (Tier B): Burst gibt Nahkampfwaffen Hydro-Infusion. Ihr Buff skaliert mit HP. C6 macht sie mit AoE-Hydro-Anwendung relevant.",
+ "hinweis": "Stat Goals: HP 30.000-40.000, CRIT Rate 50%+ (mit Favonius Lance), CRIT DMG 100%+, ER 260%+ ohne weiteren Hydro-Teammate bzw. 220%+ mit. Nilou-Bloom-Variante: Flower of Paradise Lost x4, EM-Sands/Goblet/Circlet, EM ~800, ER 180-200%; dann Kitain Cross Spear als beste F2P-Waffe."
+}

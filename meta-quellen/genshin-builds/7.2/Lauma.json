@@ -1,0 +1,85 @@
+{
+ "waffen": [
+  {
+   "key": "EtherlightSpindlelute",
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "FlowerOfParadiseLost",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "WanderersTroupe",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "NightOfTheSkysUnveiling",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "AubadeOfMorningstarAndMoon",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 180
+  },
+  {
+   "stat": "eleMas",
+   "richtwert": 1000
+  },
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Laterne des schwarzen Marks (schmiedbar, viel EK). Die empfohlene Waffe war ein Event-Geschenk.",
+ "krit_wert": null,
+ "notiz": "Aufladerate zuerst (ab 180 %), danach so viel EK wie möglich. Die Serenade trägt in diesem Team Ineffa, deshalb hier Tiefwald oder 2+2 aus EK-Sets.",
+ "gratis": "Laterne des schwarzen Marks (schmiedbar, viel EK). Die empfohlene Waffe war ein Event-Geschenk."
+}

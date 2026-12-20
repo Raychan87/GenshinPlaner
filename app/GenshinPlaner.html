@@ -283,7 +283,7 @@ td.mh{font-size:.84rem;color:var(--muted)}.ha{font-size:.68rem;padding:1px 6px;b
   <button class="tab" data-v="inv">Inventar</button>
   <span class="sp"></span>
   <label class="mut" title="Blendet alle Charaktere, Gebets-Waffen und Artefakt-Sets aus, die du nicht besitzt"><input type="checkbox" id="hu"> Nicht Besitzbares ausblenden</label>
-  <label class="mut" title="Welcher Meta-Stand für Empfehlungen, Auswahllisten und „Meta-Build als Ziel“ gilt">Meta-Stand <select id="mv"></select></label><span class="mut" id="stamp"></span>
+  <label class="mut" title="Meta-Quelle: genshin-builds.com (nach Patch) oder KeqingMains (nach Guide-Version)">Quelle <select id="mq"></select></label><label class="mut" title="Welcher Meta-Stand für Empfehlungen, Auswahllisten und „Meta-Build als Ziel“ gilt">Meta-Stand <select id="mv"></select></label><span class="mut" id="stamp"></span>
   <button class="tab edm" id="edm" title="Bearbeiten-Modus: Charaktere, Waffen, Materialien und Artefakte selbst eintragen, ohne Scanner">✎ Bearbeiten</button>
   <label class="tab" style="border-color:var(--line)" title="GOOD-Export aus einem Scanner wie Irminsul oder Inventory Kamera laden">Export laden<input id="file" type="file" accept=".json,application/json" hidden></label>
 </header>
@@ -313,27 +313,35 @@ function load(){
   var files=['daten/charaktere.json','daten/waffen.json','daten/artefakte.json','daten/materialien.json',null,'planer-stand.json','eigene-teams.json','ki-teams.json','daten/werte.json','daten/grundwerte.json','daten/herkunft.json','daten/meta/index.json','daten/rollen.json','daten/teameffekte.json'];
   return Promise.all(files.map(function(f){return f?get(f).catch(function(){return null;}):Promise.resolve(null);})).then(function(r){
     D.chars=(r[0]&&r[0].chars)||{};D.weapons=(r[1]&&r[1].weapons)||{};D.sets=(r[2]&&r[2].sets)||{};
-    D.mats=r[3]||{};D.werte=r[8]||{};D.grund=r[9]||{};D.herk=r[10]||{};D.metaIdx=r[11]||{versionen:[]};D.roll=(r[12]&&r[12].chars)||{};D.fx=r[13]||{};
+    D.mats=r[3]||{};D.werte=r[8]||{};D.grund=r[9]||{};D.herk=r[10]||{};D.metaIdx=r[11]||{quellen:[]};D.roll=(r[12]&&r[12].chars)||{};D.fx=r[13]||{};
     if(r[5]&&r[5].version)S=r[5];
     S.wunschziele=S.wunschziele||{};
     T=(r[6]&&r[6].teams)?r[6]:{teams:[]};T.teams.forEach(norm);KT=r[7]||{teams:[],phases:[]};
   });
 }
-function metaId(){var i=D.metaIdx||{},v=(i.versionen||[]),want=S.ui&&S.ui.meta;if(want&&v.some(function(x){return x.id===want;}))return want;return i.standard||(v[0]&&v[0].id)||'';}
-/* Meta: alle Versionen aus index.json laden. Für den gewählten Stand gilt je Charakter und je Feld der neueste
-   Eintrag bis einschließlich dieser Version (fehlt ein Charakter oder ein Feld in 7.3, gilt 7.2 usw.). */
+function metaId(){
+  var i=D.metaIdx||{},qs=(i.quellen||[]),want=S.ui&&S.ui.meta;
+  var q=metaSrc(),qq=qs.filter(function(x){return x.id===q;})[0]||qs[0]||{versionen:[]};
+  var vs=qq.versionen||[];
+  if(want&&vs.some(function(x){return x.id===want;}))return want;
+  return qq.standard||(vs[0]&&vs[0].id)||'';
+}
+/* Meta: alle Versionen der gewaehlten Quelle laden. Fuer den gewaehlten Stand gilt je Charakter und je Feld der neueste
+   Eintrag bis einschiesslich dieser Version (fehlt ein Charakter oder ein Feld, gilt die naechstaeltere Version).
+   Quellen stehen in index.json unter „quellen“ (z. B. genshin-builds, kqm); neue Quellen einfach dort ergaenzen. */
 function verCmp(a,b){var x=String(a).split('.').map(Number),y=String(b).split('.').map(Number);for(var i=0;i<Math.max(x.length,y.length);i++){var d=(x[i]||0)-(y[i]||0);if(d)return d;}return 0;}
+function metaSrc(){var i=D.metaIdx||{},qs=i.quellen||[],want=S.ui&&S.ui.metaSrc;if(want&&qs.some(function(x){return x.id===want;}))return want;var d=qs.filter(function(x){return x.standard;})[0]||qs[0];return d?d.id:'';}
 function loadMeta(){
-  var i=D.metaIdx||{versionen:[]},id=metaId(),vs=(i.versionen||[]).slice();
+  var i=D.metaIdx||{},qs=i.quellen||[],src=metaSrc(),qq=qs.filter(function(x){return x.id===src;})[0]||{versionen:[]},vs=(qq.versionen||[]).slice(),id=metaId();
+  var qsel=$('mq');if(qsel)qsel.innerHTML=qs.map(function(x){return '<option value="'+esc(x.id)+'"'+(x.id===src?' selected':'')+'>'+esc(x.label||x.id)+'</option>';}).join('');
   var sel=$('mv');if(sel)sel.innerHTML=vs.map(function(x){return '<option value="'+esc(x.id)+'"'+(x.id===id?' selected':'')+'>'+esc(x.label||x.id)+'</option>';}).join('');
   D.metaFiles=D.metaFiles||{};
-  return Promise.all(vs.map(function(v){if(D.metaFiles[v.id])return null;return get('daten/meta/'+v.datei).then(function(m){D.metaFiles[v.id]=m;}).catch(function(){D.metaFiles[v.id]={chars:{}};});})).then(function(){
+  return Promise.all(vs.map(function(v){var key=src+'/'+v.id;if(D.metaFiles[key])return null;return get('daten/meta/'+(qq.ordner||src)+'/'+v.datei).then(function(m){D.metaFiles[key]=m;}).catch(function(){D.metaFiles[key]={chars:{}};});})).then(function(){
     var use=vs.filter(function(v){return verCmp(v.id,id)<=0;}).sort(function(a,b){return verCmp(a.id,b.id);}),out={};
-    use.forEach(function(v){var ch=(D.metaFiles[v.id]||{}).chars||{};Object.keys(ch).forEach(function(k){var o=out[k]||(out[k]={_von:{}});Object.keys(ch[k]).forEach(function(f){o[f]=ch[k][f];o._von[f]=v.id;});o._ver=v.id;});});
-    D.meta=out;D.metaInfo=D.metaFiles[id]||{};
+    use.forEach(function(v){var ch=(D.metaFiles[src+'/'+v.id]||{}).chars||{};Object.keys(ch).forEach(function(k){var o=out[k]||(out[k]={_von:{}});Object.keys(ch[k]).forEach(function(f){o[f]=ch[k][f];o._von[f]=v.id;});o._ver=v.id;});});
+    D.meta=out;D.metaInfo=D.metaFiles[src+'/'+id]||{};
   });
-}
-function metaVer(k){var m=metaOf(k);return m?m._ver:metaId();}
+}function metaVer(k){var m=metaOf(k);return m?m._ver:metaId();}
 function metaFrom(k){var m=metaOf(k);return m&&m._ver!==metaId()?'<span class="mfrom" title="Für Meta '+esc(metaId())+' ist für diesen Charakter nichts hinterlegt. Es gilt der letzte ältere Stand.">aus Meta '+esc(m._ver)+'</span>':'';}
 /* Empfehlung im kompakten Format (für Detailansicht und „Meta-Build als Ziel“), abgeleitet aus der Meta-Datei */
 function recOf(k){var m=metaOf(k);if(!m)return null;
@@ -350,7 +358,7 @@ function ex(){return S.export||{characters:[],weapons:[],artifacts:[]};}
 function chars(){return ex().characters||[];}
 function curOf(k){return chars().filter(function(c){return c.key===k;})[0];}
 function hideU(){return !!(S.ui&&S.ui.hideUnowned);}
-function allKeys(){var m={};Object.keys(D.chars).forEach(function(k){if(!/^Traveler/.test(k))m[k]=1;});chars().forEach(function(c){m[c.key]=1;});return Object.keys(m).filter(function(k){return !hideU()||curOf(k);});}
+function allKeys(){var m={};Object.keys(D.chars).forEach(function(k){m[k]=1;});chars().forEach(function(c){m[c.key]=1;});return Object.keys(m).filter(function(k){return !hideU()||curOf(k);});}
 function setOwned(key){return (ex().artifacts||[]).some(function(a){return a.setKey===key;});}
 function weaponOf(k){return (ex().weapons||[]).filter(function(w){return w.location===k;})[0];}
 function setOf(k){
@@ -367,7 +375,7 @@ function expAt(l){for(var i=1;i<EXP.length;i++){if(l<=EXP[i][0]){var a=EXP[i-1],
 function add(r,k,v){if(k&&v)r[k]=(r[k]||0)+v;}
 function maxAsc(l){return l>=90?6:l>=80?5:l>=70?4:l>=60?3:l>=50?2:l>=40?1:0;}
 var TT=[null,null,[0,3,0,6,0,12500],[1,2,1,3,0,17500],[1,4,1,4,0,25000],[1,6,1,6,0,30000],[1,9,1,9,0,37500],[2,4,2,4,1,120000],[2,6,2,6,1,260000],[2,12,2,9,2,450000],[2,16,2,12,2,700000]];
-function talentCost(p,from,to,r){var m=0;for(var lv=from+1;lv<=to;lv++){var t=TT[lv];if(!t)continue;add(r,p.book[t[0]],t[1]);add(r,p.com[t[2]],t[3]);if(t[4])add(r,p.weekly,t[4]);if(lv===10)add(r,'CrownOfInsight',1);m+=t[5];}return m;}
+function talentCost(p,from,to,r){var m=0;for(var lv=from+1;lv<=to;lv++){var t=TT[lv];if(!t)continue;add(r,p.books?p.books[(lv-2)%3][t[0]]:p.book[t[0]],t[1]);add(r,(p.tcom||p.com)[t[2]],t[3]);var wn=(p.wn&&lv>=7)?p.wn[lv-7]:t[4];if(wn)add(r,p.weekly,wn);if(lv===10)add(r,'CrownOfInsight',1);m+=t[5];}return m;}
 function levelCost(p,c,target,r){
   var G=[[0,1],[1,3],[1,6],[2,3],[2,6],[3,6]],B=[0,2,4,8,12,20],SP=[3,10,20,30,45,60],CO=[[0,3],[0,15],[1,12],[1,18],[2,12],[2,24]],MO=[20000,40000,60000,80000,100000,120000];
   var m=0;for(var a=(c.ascension||0)+1;a<=maxAsc(target);a++){var i=a-1;add(r,p.gem[G[i][0]],G[i][1]);add(r,p.boss,B[i]);add(r,p.spec,SP[i]);add(r,p.com[CO[i][0]],CO[i][1]);m+=MO[i];}
@@ -898,7 +906,7 @@ document.addEventListener('click',function(e){
 function findIdx(b){var m=b.closest('.mem');return m?m.getAttribute('data-fi'):'';}
 document.addEventListener('change',function(e){
   if(e.target.classList.contains('tn')){var t=T.teams.filter(function(x){return x.id===e.target.getAttribute('data-t');})[0];if(t){t.name=e.target.value;saveTeams();}}
-  if(e.target.id==='mv'){S.ui=S.ui||{};S.ui.meta=e.target.value;save();loadMeta().then(render);return;}
+  if(e.target.id==='mv'||e.target.id==='mq'){S.ui=S.ui||{};if(e.target.id==='mv')S.ui.meta=e.target.value;else S.ui.metaSrc=e.target.value;save();loadMeta().then(render);return;}
   if(e.target.id==='fxf'){fxF=e.target.value;render();}
   if(e.target.id==='rf'||e.target.id==='rf2'){roleF=e.target.value;render();}
   if(e.target.id==='hu'){S.ui=S.ui||{};S.ui.hideUnowned=e.target.checked;save();render();}

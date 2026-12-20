@@ -1,0 +1,87 @@
+{
+ "hinweis": "Denial-Form aktiviert sich, wenn Durin Burst direkt nach E N1 nutzt. In Denial trifft Burst alle 1,25s und kann jeden zweiten Treffer Vaporize/Melt auslösen.",
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "AthameArtis",
+   "notiz": "Signature-tier für diese Rolle: kritischer Stat-Strang plus Reaktionsboni stapeln mit alternierenden Vaporize/Melt-Ticks"
+  },
+  {
+   "rang": 2,
+   "key": "PrimordialJadeCutter",
+   "notiz": "Hohe Basis-ATK, Kritische Rate und stapelbarer ATK-Passiv; reiner Statstick, der Sands frei für Elementarkunde lässt"
+  },
+  {
+   "rang": 3,
+   "key": "MistsplitterReforged",
+   "notiz": "Kritischer Schaden Substat und bedingungsloser Pyro DMG Bonus"
+  },
+  {
+   "rang": 4,
+   "key": "HaranGeppakuFutsu",
+   "notiz": "Wert liegt an Kritischer Rate und ATK%-Sekundärstat; Normal Attack DMG Passiv tut fast nichts für Burst-Rotation"
+  },
+  {
+   "rang": 5,
+   "key": "Absolution",
+   "notiz": "Großer kritischer Schaden mit stapelbarem DMG% Buff, der bei jedem Schaden ausgelöst wird"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "ADayCarvedFromRisingWinds",
+   "notiz": "Reaktionsausgelöste stapelnde Buffs zu DMG und Elementarkunde; Top-Wahl, wenn Bedingung über Off-Feld-Fenster lebendig gehalten werden kann",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "GildedDreams",
+   "notiz": "Schwere Elementarkunde plus ATK aus 4-teilig, egal welche Reaktion ausgelöst wird – sicherste generische Wahl",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "EmblemOfSeveredFate",
+   "notiz": "Wandelt Energieaufladung in Burst-DMG um, sodass man einen ER-Waffen- oder -Sands nutzen kann und Denial-Form jede Rotation aufrechterhält",
+   "teile": 4
+  }
+ ],
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "notiz": "Durin ist ein Pyro-Neben-DPS oder Buff-Support, der durch Denial-Form Vaporize und Melt Schaden verstärkt. Verwendet E N1 (Skill + Normal Attack) für Denial-Aktivierung.",
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "hauptwerte": {
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ],
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "pyro_dmg_",
+   "atk_"
+  ]
+ }
+}

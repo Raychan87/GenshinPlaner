@@ -1,0 +1,97 @@
+{
+ "waffen": [
+  {
+   "key": "FlameForgedInsight",
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "FavoniusGreatsword",
+   "rang": 2,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "MakhairaAquamarine",
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "MasterKey",
+   "rang": 4,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "SacrificialGreatsword",
+   "rang": 5,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "Rainslasher",
+   "rang": 6,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "SilkenMoonsSerenade",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 130
+  },
+  {
+   "stat": "eleMas",
+   "richtwert": 600
+  }
+ ],
+ "talente": [
+  1,
+  8,
+  8
+ ],
+ "hinweis": "Gratis/schmiedbar: Universalschlüssel (schmiedbar, Nod-Krai) oder Favonius-Großschwert",
+ "krit_wert": null,
+ "notiz": "Ihr eigener Schaden ist klein, EK verstärkt die Lunar-Reaktion. Talente haben niedrige Priorität."
+}

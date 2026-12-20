@@ -1,0 +1,54 @@
+{
+ "waffen": [
+  {
+   "key": "NocturnesCurtainCall",
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "AubadeOfMorningstarAndMoon",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 180
+  },
+  {
+   "stat": "critRate_",
+   "max": 60
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "hp_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Bernstein-Prototyp (schmiedbar, mehr eigener Schaden, aber weniger Team-Energie)",
+ "krit_wert": null,
+ "notiz": "Abgleich 7.1/7.2: Aufladerate eher 180–200 % (Game8, GameWith, KQM), damit der Burst im Nefer-Team jede Rotation bereit ist. LP-Ziel etwa 35.000. Ihr Bonus gibt im Kampf bis zu +15 % KT.",
+ "gratis": "Bernstein-Prototyp (schmiedbar, mehr eigener Schaden, aber weniger Team-Energie)"
+}

@@ -1,0 +1,61 @@
+{
+ "waffen": [
+  {
+   "key": "LightbearingMoonshard",
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "NightOfTheSkysUnveiling",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "def_"
+  ],
+  "goblet": [
+   "def_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 65
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "def_"
+  },
+  {
+   "stat": "enerRech_",
+   "min": 110
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Ezpitzal-Flöte (schmiedbar, Natlan), falls die Signaturwaffe woanders gebraucht wird",
+ "krit_wert": 150,
+ "notiz": "Das 4er-Set gibt im Kampf bis zu +30 % KT, deshalb reichen etwa 65 % im Charakterbildschirm.",
+ "gratis": "Ezpitzal-Flöte (schmiedbar, Natlan), falls die Signaturwaffe woanders gebraucht wird",
+ "aufgaben": [
+  {
+   "id": "zibai-goblet",
+   "title": "Zibai: VTD%-Kelch",
+   "desc": "Kandidat aus dem Export vom 08.11.: Kelch aus Verbeugung des Gladiators mit VTD% (+0, gesperrt) und Krit-Rate plus Krit-Schaden."
+  }
+ ]
+}

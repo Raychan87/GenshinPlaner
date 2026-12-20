@@ -1,0 +1,75 @@
+{
+ "waffen": [
+  {
+   "key": "FinaleOfTheDeep",
+   "rang": 1,
+   "notiz": "Bestes 4★-Schwert ohne Schild (alle 7.1/7.2-Seiten). Unheil von Eshu (R5, hast du) ist laut KQM und GenshinBuilds nur mit dauerhaftem Schild besser. Kagotsurube Isshin steht in keinem aktuellen Ranking. Hast du schon auf R5 und Level 90."
+  },
+  {
+   "key": "CalamityOfEshu",
+   "rang": 2,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "FinaleOfTheDeepGalleries",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "cryo_dmg_",
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist schmiedbar und ohne Schildgeber ihr bestes 4★-Schwert. Mit Schildgeber: Unheil von Eshu.",
+ "krit_wert": 180,
+ "notiz": "Der normale Angriff muss nicht gelevelt werden, ihr Schaden läuft über die Skill-Stufe. Aufladerate bringt ihr nichts.",
+ "gratis": "Die empfohlene Waffe ist schmiedbar und ohne Schildgeber ihr bestes 4★-Schwert. Mit Schildgeber: Unheil von Eshu.",
+ "aufgaben": [
+  {
+   "id": "skirk-circlet",
+   "show": "cv",
+   "tag": "top",
+   "title": "Skirk: Krone am Artefakt-Transmutator herstellen",
+   "desc": "Set Finale der tiefen Korridore, Hauptwert Krit-Rate oder Krit-Schaden, Wunsch-Nebenwerte: der andere Krit-Wert und ANG%."
+  },
+  {
+   "id": "skirk-elixir",
+   "title": "Skirk: restliche Elixiere für Sanduhr (ANG%), Blume und Feder",
+   "desc": "Wunsch-Nebenwerte jeweils Krit-Rate und Krit-Schaden."
+  },
+  {
+   "id": "skirk-farm",
+   "title": "Domäne für Finale der tiefen Korridore farmen",
+   "desc": "Für alles, was die Elixiere nicht abdecken. Ziel: Krit-Rate zu Krit-Schaden etwa 1 : 2, danach ANG%."
+  }
+ ]
+}

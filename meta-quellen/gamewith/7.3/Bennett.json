@@ -1,0 +1,101 @@
+{
+ "waffen": [
+  {
+   "key": "SkywardBlade",
+   "rang": 1,
+   "notiz": "Hohe Basis-ATK (boostet seinen Buff) und ER-Substat für den Energiebedarf"
+  },
+  {
+   "key": "MistsplitterReforged",
+   "rang": 2,
+   "notiz": "5★-Option mit hoher Basis-ATK"
+  },
+  {
+   "key": "AquilaFavonia",
+   "rang": 3,
+   "notiz": "Höchste Basis-ATK unter den Standard-5★; braucht viel ER aus Artefakten"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 4,
+   "notiz": "Hohe Basis-ATK; bester Buff-Wert, wenn 2 Reaktionen pro Rotation ausgelöst werden"
+  },
+  {
+   "key": "PeakPatrolSong",
+   "rang": 5,
+   "notiz": "Buff-Waffe mit vielen DEF%-Rolls"
+  },
+  {
+   "key": "TheAlleyFlash",
+   "rang": 6,
+   "notiz": "Höchste Basis-ATK unter den 4★-Schwertern"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 7,
+   "notiz": "ER-Substat; CRIT Rate 80%+ für zuverlässigen Partikel-Passiv"
+  },
+  {
+   "key": "SapwoodBlade",
+   "rang": 8,
+   "notiz": "Beste F2P-Option (Sumeru-Schmiede): hohe Basis-ATK, ER-Substat, R5"
+  },
+  {
+   "key": "PrototypeRancour",
+   "rang": 9,
+   "notiz": "Tempo-Option bis Sapwood Blade fertig ist (kostenlos ab AR 10)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Team-ATK-Buff nach Burst – Standard für ATK-skalierende DPS"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "12% Elementar-DMG-Bonus für das Team, wenn er eine Reaktion auslöst; nur 1x im Team"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "EM-Buff fürs Team nach Reaktion – für Melt/Vape-Teams"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "hp_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Bennett ist Pyro-Off-Field-Support (Tier SS): Burst heilt und gibt ATK-Buff, der nur mit seiner Basis-ATK skaliert – ATK% auf Artefakten wirkt nicht auf den Buff.",
+ "hinweis": "Stat Goals: ER 200-250% ohne weiteren Pyro-Teammate, 180-220% mit 1, 165-190% mit 2 Pyro-Charakteren; CRIT Rate 80%+ nur mit Favonius Sword. Circlet HP oder CRIT Rate (bei Favonius Sword). Rotation: Skill (Tap) → Burst. Vorsicht: Pyro am aktiven Charakter kann mit Hydro/Cryo tödlich sein."
+}

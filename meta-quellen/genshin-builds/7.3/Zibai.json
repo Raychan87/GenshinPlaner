@@ -1,0 +1,84 @@
+{
+ "waffen": [
+  {
+   "key": "LightbearingMoonshard",
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "UrakuMisugiri",
+   "rang": 2,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "LightOfFoliarIncision",
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "HarbingerOfDawn",
+   "rang": 4,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "PeakPatrolSong",
+   "rang": 5,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "SplendorOfTranquilWaters",
+   "rang": 6,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NightOfTheSkysUnveiling",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "HuskOfOpulentDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "def_"
+  ],
+  "goblet": [
+   "def_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 65
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "def_"
+  },
+  {
+   "stat": "enerRech_",
+   "min": 110
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Ezpitzal-Flöte (schmiedbar, Natlan), falls die Signaturwaffe woanders gebraucht wird",
+ "krit_wert": 150,
+ "notiz": "Das 4er-Set gibt im Kampf bis zu +30 % KT, deshalb reichen etwa 65 % im Charakterbildschirm."
+}

@@ -1,0 +1,86 @@
+{
+ "hinweis": "Kugeln feuern last-in, first-out. Benötigt 3 unterschiedliche Pyro/Hydro/Elektro/Kryo-Verbündete für Umrechnungssatz und DMG Bonus aus Bullet Trick.",
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "AstralVulturesCrimsonPlumage",
+   "notiz": "ANG% als Substatt + stapelbarer SCH-Bonus skaliert mit Pyro/Hydro/Elektro/Kryo-Verbündeten"
+  },
+  {
+   "rang": 2,
+   "key": "AquaSimulacra",
+   "notiz": "HP%-Unterwert ist totes Gewicht, aber grosser CRIT DMG-Wurf + bedingungsloser DMG Bonus"
+  },
+  {
+   "rang": 3,
+   "key": "TheFirstGreatMagic",
+   "notiz": "KSCH-SCHD Unterwert mit SCHD-Bonus fuer aufgeladene Angriffe, steigt bei jedem Schuss"
+  },
+  {
+   "rang": 4,
+   "key": "ThunderingPulse",
+   "notiz": "KSCH-SCHADEN Unterwert, ANG passiv + stapelbarer Standardangriffs-SCHADEN"
+  },
+  {
+   "rang": 5,
+   "key": "SkywardHarp",
+   "notiz": "KRIT-Rate als Unterwert + passives Talent gewaehrt kostenloses ANG als festen Wert"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "ObsidianCodex",
+   "notiz": "Best-in-Slot: Verbrauchen von Nightsoul-Punkten gewaehrt 40% SCHADENS-Bonus auf dem Feld",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "ViridescentVenerer",
+   "notiz": "2er-Set Anemo-SCHADENSbonus ist sauberer Fueller; 4er-Set WDS-Reduktion teamabhaengig",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "MarechausseeHunter",
+   "notiz": "Stapelt bis 36% CRIT-Rate durch HP-Aenderungen; kombinieren mit Furina oder HP-zehrendem Heiler",
+   "teile": 4
+  }
+ ],
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "notiz": "Chasca DPS Schaden fliesst durch konvertierte Schattenjagd-Huellengeschosse; eigener Anemo-Schaden ist gering. Mehrere Pyro/Hydro/Elektro/Kryo-Verbündete einsetzen, damit mehr Geschosse konvertieren und Reaktionen ausloesen.",
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "hauptwerte": {
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ],
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ]
+ }
+}

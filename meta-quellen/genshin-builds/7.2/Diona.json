@@ -1,0 +1,57 @@
+{
+ "waffen": [
+  {
+   "key": "SacrificialBow",
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 2,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "hp_",
+   "heal_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 160
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "hp"
+  }
+ ],
+ "talente": [
+  1,
+  8,
+  8
+ ],
+ "hinweis": "Gratis/schmiedbar: Favonius-Jagdbogen",
+ "krit_wert": null,
+ "notiz": "Schild und Heilung skalieren mit LP. Abgleich 7.1/7.2: Altes Hofritual (Game8 JP, GenshinBuilds). KQM empfiehlt Zähigkeit, die trägt aber schon Qiqi. Für die Vesna-Buffs braucht sie die Quest „Offenbarung der Hexe“.",
+ "gratis": "Favonius-Jagdbogen"
+}

@@ -1,0 +1,84 @@
+{
+ "hinweis": "Skill-Schild skaliert mit Elementarkunde. A1 Passive gewaehrt 20% Pyro/Hydro RES Shred bei Frozen oder Melt.",
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "StarcallersWatch",
+   "notiz": "Erhöht Energy Recharge für konstante Burst-Up-Time; passive kann extra DMG an Truppe verleihen"
+  },
+  {
+   "rang": 2,
+   "key": "ThrillingTalesOfDragonSlayers",
+   "notiz": "Nach Tausch nach Lohen erhält nächste Charakter massive ATK-Erhöhung; Rückgrat vieler Budget-Support-Builds"
+  },
+  {
+   "rang": 3,
+   "key": "FavoniusCodex",
+   "notiz": "Erzeugt weisse Partikel für gesamtes Team bei CRIT, senkt Energiebedarf und glättet Rotationen"
+  },
+  {
+   "rang": 4,
+   "key": "EtherlightSpindlelute",
+   "notiz": "Bietet offensive Boni für Teamkollegen, während Burst-Uptime optimiert wird; nischig, aber potent"
+  },
+  {
+   "rang": 5,
+   "key": "SacrificialFragments",
+   "notiz": "Skill zurücksetzen, sodass Lohen Unterstützungreaktionen zweimal auslöst und doppelt von Artefakt-Boni profitiert"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "notiz": "Nach Auslösen einer Reaktion verleiht Team grossen elementaren Schadenbonus; passt zu reaktionslastigen Teams",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "TenacityOfTheMillelith",
+   "notiz": "Beim Fähigkeits-Treffer verleiht 20% ATK für 3s allen Parteimitgliedern; nahe permanenter Buff",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "Instructor",
+   "notiz": "Auslösen einer Reaktion verleiht gesamtem Team 120 Elementarkunde; 4-Stern-Set, das Reaktionselementarschaden massiv verstärkt",
+   "teile": 4
+  }
+ ],
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "notiz": "Citlali ist ein Shield Support mit Pyro- und Hydro-RES-Shred durch 4pc Scroll of the Hero of Cinder City und unterstuetzenden Waffen wie TTDS. Bietet Off-Field-Cryo-Anwendung, die Melt für Pyro-Schadensdealer oder Freeze für Hydro-Schadensdealer ermöglicht.",
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "hauptwerte": {
+  "circlet": [
+   "eleMas",
+   "critRate_"
+  ],
+  "sands": [
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "eleMas"
+  ]
+ }
+}

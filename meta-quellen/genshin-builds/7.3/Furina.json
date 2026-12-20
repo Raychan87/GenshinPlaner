@@ -1,0 +1,91 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusSword",
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "SplendorOfTranquilWaters",
+   "rang": 2,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "FesteringDesire",
+   "rang": 4,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "KeyOfKhajNisut",
+   "rang": 5,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "UrakuMisugiri",
+   "rang": 6,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "FleuveCendreFerryman",
+   "rang": 7,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 2,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hp_",
+   "hydro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "enerRech_",
+   "min": 180
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Schiffer des Fleuve Cendré (Angeln, Fontaine)",
+ "krit_wert": null,
+ "notiz": "Abgleich 7.1/7.2: Aufladerate mindestens 180 %, laut Game8 JP etwa 220 %, wenn sie die einzige Hydro-Figur ist (im Skirk-Team der Fall). 4er Zähigkeit der Millelithen zählt ebenfalls (GenshinBuilds, Icy Veins)."
+}

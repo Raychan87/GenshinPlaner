@@ -1,0 +1,65 @@
+{
+ "waffen": [
+  {
+   "key": "Slingshot",
+   "rang": 1,
+   "notiz": "Steinschleuder (R5) bringt ihr viel Krit-Rate und mehr Schaden. Netzhaken nur, wenn du ihren Burst für Heilung jede Rotation brauchst."
+  },
+  {
+   "key": "SnareHook",
+   "rang": 2,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "AubadeOfMorningstarAndMoon",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "HuskOfOpulentDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "def_"
+  ],
+  "goblet": [
+   "def_"
+  ],
+  "circlet": [
+   "critDMG_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "def_"
+  },
+  {
+   "stat": "enerRech_",
+   "min": 160
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Die Steinschleuder (3★) ist die beste leicht erhältliche Waffe. Frostschneeschwur (schmiedbar, Snezhnaya) liegt laut einem 7.1-Guide knapp hinter der Signaturwaffe, andere 7.x-Guides nennen weiter die Steinschleuder.",
+ "krit_wert": null,
+ "notiz": "Steinschleuder und Aufstieg geben schon viel KT, deshalb eher eine Krit-Schaden-Krone. Meta 7.1: Auch 4er Schale der üppigen Träume ist gleichwertig.",
+ "gratis": "Die Steinschleuder (3★) ist die beste leicht erhältliche Waffe. Frostschneeschwur (schmiedbar, Snezhnaya) liegt laut einem 7.1-Guide knapp hinter der Signaturwaffe, andere 7.x-Guides nennen weiter die Steinschleuder."
+}

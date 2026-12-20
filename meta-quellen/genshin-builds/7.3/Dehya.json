@@ -1,0 +1,88 @@
+{
+ "hinweis": "Dehyas Burst löst keine Normal Attack-basierten Effekte aus (z.B. Xingqiu, Beidou).",
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "BeaconOfTheReedSea",
+   "notiz": "Kritische Rate Substat plus ATK stapeln bei Skill-Wirkung und zweiter ATK-Buff außerhalb des Feldes"
+  },
+  {
+   "rang": 2,
+   "key": "RedhornStonethresher",
+   "notiz": "Kritischer Schaden Substat und DEF-skalierende Normal/Charged Attack Buffs"
+  },
+  {
+   "rang": 3,
+   "key": "Verdict",
+   "notiz": "Hohe Basis-ATK, Kritische Rate Substat und Schadensstapel, die mit Elementarschaden der Partei anwachsen"
+  },
+  {
+   "rang": 4,
+   "key": "WolfsGravestone",
+   "notiz": "Enorme ATK Substat mit Team-ATK-Buff bei Treffern – am besten, wenn Artefakte bereits Kritische Rate liefern"
+  },
+  {
+   "rang": 5,
+   "key": "FangOfTheMountainKing",
+   "notiz": "Kritischer Fokus 5-Stern, dessen Passiv ATK% stapelt, wenn Skill-Treffer landen"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "EmblemOfSeveredFate",
+   "notiz": "Wandelt Energieaufladung in Burst-Schaden um, bis zu 25% – Standard, wenn Burst die Hauptlast trägt",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "VourukashasGlow",
+   "notiz": "HP +20% mit Skill und Burst Schaden, der nach erlittenem Schaden wächst – natürliche Wahl für C1 HP%-Builds",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "CrimsonWitchOfFlames",
+   "notiz": "Pyro DMG plus stärkere Vaporize/Melt-Multiplikatoren und schnellerer Reaktionsstapel",
+   "teile": 4
+  }
+ ],
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "hp_"
+  }
+ ],
+ "notiz": "Dehya ist ein Pyro-Neben-DPS oder Support, der durch Skill und Burst Schaden verursacht. Bei C1 rivalisiert HP% mit ATK% und erhöht Überlebensfähigkeit.",
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "hauptwerte": {
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ],
+  "sands": [
+   "atk_",
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ]
+ }
+}

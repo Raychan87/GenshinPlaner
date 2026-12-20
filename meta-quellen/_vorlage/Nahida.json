@@ -1,0 +1,71 @@
+{
+ "waffen": [
+  {
+   "key": "A_WAFFEN_KEY",
+   "rang": 1,
+   "notiz": "warum (kurz)"
+  },
+  {
+   "key": "ANDERER_KEY",
+   "rang": 2,
+   "notiz": "Alternative, z. B. F2P"
+  }
+ ],
+ "sets": [
+  {
+   "key": "A_SET_KEY",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "SET_A",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "2+2 mit SET_B"
+  },
+  {
+   "key": "SET_B",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "2+2 mit SET_A"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas"
+  ],
+  "goblet": [
+   "dendro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "eleMas",
+   "richtwert": 800
+  },
+  {
+   "stat": "enerRech_",
+   "min": 120,
+   "optional": true
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "krit_wert": null,
+ "hinweis": "",
+ "notiz": ""
+}

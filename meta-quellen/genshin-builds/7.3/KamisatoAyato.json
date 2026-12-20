@@ -1,0 +1,100 @@
+{
+ "waffen": [
+  {
+   "key": "HaranGeppakuFutsu",
+   "rang": 1,
+   "notiz": "Signature-tier: Elementar-DMG-Bonus plus Wavespike-Stapel"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 2,
+   "notiz": "Grosse CRIT Rate-Substat und HP-zu-ATK-Konvertierung"
+  },
+  {
+   "key": "MistsplitterReforged",
+   "rang": 3,
+   "notiz": "Hoechste Basis-ATK mit CRIT DMG und Elementar-DMG-Bonus"
+  },
+  {
+   "key": "LightOfFoliarIncision",
+   "rang": 4,
+   "notiz": "DMG-Bonus-Stapel und EM-Skalierung"
+  },
+  {
+   "key": "SkywardBlade",
+   "rang": 5,
+   "notiz": "Energy Recharge deckt Solo-Anforderung 160%+"
+  },
+  {
+   "key": "TheBlackSword",
+   "rang": 6,
+   "notiz": "CRIT Rate plus 20% Normal-Attack-DMG"
+  }
+ ],
+ "sets": [
+  {
+   "key": "HeartOfDepth",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "30% Normal-Attack-DMG nach Skill – passt zur Infusions-Fenster"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "35% Normal-Attack-DMG ohne Bedingung"
+  },
+  {
+   "key": "NymphsDream",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Hydro-DMG plus ATK- und Hydro-DMG-Stapel"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "CRIT Rate pro HP-Aenderung, bis zu 36%"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "hydro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Ayato ist Hydro-On-Field-DPS. Skill und Burst applizieren Hydro kontextlich.",
+ "hinweis": "Burst vor Skill casten fuer mehr Normal-Attack-DMG. Energy Recharge variiert je nach Team. Quelle: genshin-builds Seite steht noch auf v7.2 (geprueft 20.12.2026), Reihenfolge der Waffen und Sets stimmt mit der Seite ueberein."
+}

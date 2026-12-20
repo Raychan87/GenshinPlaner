@@ -1,0 +1,87 @@
+{
+ "waffen": [
+  {
+   "key": "AquaSimulacra",
+   "rang": 1,
+   "notiz": "CRIT DMG Substat mit bedingungslosem DMG-Bonus wenn Feinde nahe sind"
+  },
+  {
+   "key": "PolarStar",
+   "rang": 2,
+   "notiz": "CRIT Rate Substat mit ATK-Boost und Skill/Burst-DMG-Bonus"
+  },
+  {
+   "key": "MouunsMoon",
+   "rang": 3,
+   "notiz": "ATK% Substat mit Burst-DMG-Bonus basierend auf Team-Energiekosten"
+  },
+  {
+   "key": "SacrificialBow",
+   "rang": 4,
+   "notiz": "Energy Recharge Substat mit Skill-Cooldown-Reset"
+  },
+  {
+   "key": "ChainBreaker",
+   "rang": 5,
+   "notiz": "F2P-Option mit ATK% und EM-Bonus wenn Team-Elemente unterschiedlich sind"
+  }
+ ],
+ "sets": [
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Energy Recharge und Burst-DMG-Bonus – Best in Slot für Burst-DPS Aloy"
+  },
+  {
+   "key": "BlizzardStrayer",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Cryo-DMG-Bonus und CRIT Rate gegen gefrorene Gegner"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Team-ATK-Buff nach Burst"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "atk_"
+  ],
+  "goblet": [
+   "cryo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Aloy ist Cryo-On-Field-DPS die Burst für Melt oder Freeze nutzt. Hat niedrigen Energie-Kosten-Burst und kann als DPS oder Sub-DPS spielen.",
+ "hinweis": "Burst ist ihre stärkste Angriff. Braucht Coil Stacks um Normalangriffe von Physical zu Cryo zu konvertieren. Talent-Priorität: Burst > Skill > Normalangriff."
+}

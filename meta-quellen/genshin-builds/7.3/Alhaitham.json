@@ -1,0 +1,111 @@
+{
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "LightOfFoliarIncision",
+   "notiz": "KSCH + EK-skalierender Passiv, bester Schwert für Spread/Normal-Attacken"
+  },
+  {
+   "rang": 2,
+   "key": "UrakuMisugiri",
+   "notiz": "KSCH mit Skill/Normal-DMG-Buffs (16 %), in Geo-Teams dauerhaft"
+  },
+  {
+   "rang": 3,
+   "key": "PrimordialJadeCutter",
+   "notiz": "KT mit HP-zu-ANG-Passiv"
+  },
+  {
+   "rang": 4,
+   "key": "MistsplitterReforged",
+   "notiz": "KSCH + Dendro-Schaden + Stapel für Normal-Attacken"
+  },
+  {
+   "rang": 5,
+   "key": "HaranGeppakuFutsu",
+   "notiz": "KT + Normal-Attacken-DMG-Buffs"
+  },
+  {
+   "rang": 6,
+   "key": "FreedomSworn",
+   "notiz": "EK mit Reaktions-Trigger für ANG/Normal-DMG"
+  },
+  {
+   "rang": 7,
+   "key": "WolfFang",
+   "notiz": "Budget-KT, Skill/Burst-DMG-Buffs"
+  },
+  {
+   "rang": 8,
+   "key": "IronSting",
+   "notiz": "F2P-EK-Option"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "GildedDreams",
+   "notiz": "EK + ANG/EK nach Reaktionen, ideal für Spread-DPS",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "DeepwoodMemories",
+   "notiz": "Dendro-Schaden + 30 % Dendro-WDS-Shred",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "MarechausseeHunter",
+   "notiz": "Normal/Heavy-DMG + bis 36 % KT bei HP-Änderungen (mit Furina)",
+   "teile": 4
+  },
+  {
+   "rang": 4,
+   "key": "EmblemOfSeveredFate",
+   "notiz": "Burst-DMG + ER-zu-Burst-Konversion",
+   "teile": 4
+  }
+ ],
+ "hauptwerte": {
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ],
+  "sands": [
+   "eleMas",
+   "atk_"
+  ],
+  "goblet": [
+   "dendro_dmg_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "eleMas",
+   "richtwert": 800
+  },
+  {
+   "stat": "enerRech_",
+   "min": 140
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Eisenstich (EK)",
+ "krit_wert": 170,
+ "notiz": "Spread-DPS: Skill → N2D + 2N3D + N1C + 2N2C. EK-Sanduhr bei Quicken/Quickbloom, ANG% bei Bloom/Hyperbloom ohne Spread. Mit Furina: MarechausseeHunter 4er."
+}

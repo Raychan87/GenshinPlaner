@@ -1,0 +1,81 @@
+{
+ "waffen": [
+  {
+   "key": "EngulfingLightning",
+   "rang": 1,
+   "notiz": "Energy Recharge Substat mit ATK-Bonus – deckt Alyoshas hohen Energiebedarf"
+  },
+  {
+   "key": "FavoniusLance",
+   "rang": 2,
+   "notiz": "Energy Recharge mit Partikel-Generierung bei CRIT-Treffern"
+  },
+  {
+   "key": "DragonsBane",
+   "rang": 3,
+   "notiz": "EM-Substat mit 20% DMG-Bonus gegen Hydro/Pyro-beeinflusste Feinde"
+  },
+  {
+   "key": "KitainCrossSpear",
+   "rang": 4,
+   "notiz": "EM-Substat und Energie-Rückerstattung nach Skill"
+  },
+  {
+   "key": "LithicSpear",
+   "rang": 5,
+   "notiz": "ATK%-Substat mit DEF-Bonus für Liyue-Charaktere"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Team-ATK-Buff nach Burst – passt zu Alyoshas Buff-Rolle"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Energy Recharge und Burst-DMG-Bonus"
+  },
+  {
+   "key": "TheExile",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Energie-Rückerstattung für das Team"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "heal_",
+   "atk_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Alyosha ist Elektro-Off-Field-Support und Heiler für Stellar-Conduct-Teams. Buff ATK% und Stellar-Conduct-DMG% mit seinem Burst.",
+ "hinweis": "Stat Goals: ATK 2000+, ER 180-200%, CRIT Rate 65%+ (mit Favonius Lance). Burst hat 70 Energie-Kosten und heilt den aktiven Charakter. Passive konvertiert 1% ER in 0.35% Skill/Burst-DMG (max 70% bei 200% ER)."
+}

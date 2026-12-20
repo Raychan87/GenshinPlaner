@@ -1,0 +1,82 @@
+{
+ "waffen": [
+  {
+   "key": "TheStringless",
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "FavoniusWarbow",
+   "rang": 2,
+   "notiz": ""
+  },
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 4,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "SacrificialBow",
+   "rang": 5,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hydro_dmg_",
+   "hp_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_",
+   "hp_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "enerRech_",
+   "min": 150
+  },
+  {
+   "stat": "hp_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Favonius-Jagdbogen bei Energiemangel",
+ "krit_wert": null,
+ "notiz": ""
+}

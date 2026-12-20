@@ -1,0 +1,81 @@
+{
+ "waffen": [
+  {
+   "key": "EngulfingLightning",
+   "rang": 1,
+   "notiz": "Energy Recharge Substat deckt Burst-Kosten; Passiv konvertiert ueberschuessige ER in ATK%, was direkt in den Buff einfliesst"
+  },
+  {
+   "key": "SymphonistOfScents",
+   "rang": 2,
+   "notiz": "Enorme Basis-ATK plus Off-Field-Team-ATK-Buff; stapelt sich mit dem Kinetic Energy Scale Transfer"
+  },
+  {
+   "key": "CalamityQueller",
+   "rang": 3,
+   "notiz": "Grosse Basis-ATK und ATK%-Substat, die waehrend Off-Field-Zeit weiter steigt"
+  },
+  {
+   "key": "FavoniusLance",
+   "rang": 4,
+   "notiz": "Guenstigste zuverlaessige Option: Partikel von On-Field-CRIT-Treffern erstatten Energie an das ganze Team"
+  },
+  {
+   "key": "TamayurateiNoOhanashi",
+   "rang": 5,
+   "notiz": "Kostenloses Inazuma-Craft: ER-Substat und ATK%-Passiv nach Skill-Wirkung"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "2-teilig ER deckt Burst-Kosten; 4-teilig gibt teamweiten 28% Elementar-DMG-Bonus nach Reaktion – meist groesserer Team-Gewinn als rohes ATK"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2-teilig +20% ATK erhoemt den transferierten Buff; 4-teilig legt separaten 20% Team-ATK-Buff auf Burst"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "Nur der 2-teilige ER-Bonus zaehlt; der 4-teilige Burst-Schadens-Skalierung ist wertlos auf einem Build ohne persoenlichen Schaden"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "atk_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  1,
+  1,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Iansan ist Elektro-Support, der einen Flaches-ATK-Buff gibt, der mit der Bewegung des On-Field-Charakters skaliert. Max. 54 Nightsoul Points; unter 42 faellt der Buff zurueck. Bewegung erhalten = Uptime halten.",
+ "hinweis": "Bewegung = jede Distanz, vertikal oder horizontal: Angriffe, Skill/Burst-Animationen, Spruenge. C1: 6 Nightsoul Points verbrauchen gewaehrt 15 Energie – senkt Burst-Kosten effektiv von 70 auf 55."
+}

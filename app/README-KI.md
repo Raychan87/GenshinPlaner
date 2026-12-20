@@ -1,3 +1,5 @@
+> **Neue Inhalte einpflegen: zuerst `KI-Rezepte.md` lesen.** Große JSON-Dateien nicht von Hand ergänzen, sondern `tools/einspielen` und `tools/metawerk` benutzen.
+
 # Anleitung für die KI: Daten nach einem Spielpatch ergänzen
 
 Der Planer (HTML) enthält keine Spieldaten. Alles liegt in `daten/*.json`. Nach einem Patch nur diese Dateien ergänzen, die HTML nicht anfassen.
@@ -8,7 +10,7 @@ Der Planer (HTML) enthält keine Spieldaten. Alles liegt in `daten/*.json`. Nach
 | `daten/waffen.json` | `weapons.<Key>` mit `de`, `rar`, `type` (S/C/P/B/K), `icon`, optional `prof` | neuen Key unter `weapons` |
 | `daten/artefakte.json` | `sets.<Key>` mit `de`, `icon` | neuen Key unter `sets` |
 | `daten/materialien.json` | `mats.<Key>` = [Name, Seltenheit, ID]; Stufenketten in `chains`; Wochenboss in `weekly` | neues Material + ggf. Kette |
-| `daten/meta/meta-<Version>.json` + `daten/meta/index.json` | **Meta-Datenbank, eine Datei pro Spielpatch** (z. B. `meta-7.3.json`). Nach einem Patch: neueste Datei kopieren, anpassen, unter neuer Version speichern und in `index.json` eintragen (`standard` auf die neue Version setzen). Alte Dateien nie überschreiben. Der Planer hat einen Umschalter „Meta-Stand“. **Fallback:** Fehlt ein Charakter oder ein Feld im gewählten Stand, nimmt der Planer den Wert aus der nächstälteren Meta-Datei (Karte zeigt dann „aus Meta 7.2“). Eine neue Datei darf also nur geänderte/neue Charaktere enthalten. Optionale Felder: `gratis` (Text zu schmiedbarer/gratis Alternative), `aufgaben`. Eine eigene `empfehlungen.json` gibt es nicht mehr, alles steht in den Meta-Dateien. Inhalt je Datei: je Charakter empfohlene Waffen und Sets mit Rang (1 = Empfehlung, ab 2 = Alternative), Hauptwerte, Nebenwerte mit Zielen (`min`, `max`, `richtwert`, `optional`), Krit-Wert-Ziel, Talente, Notiz und Hinweis. Schema steht in der Datei selbst. Der Planer markiert diese Einträge in den Auswahllisten und sortiert sie nach oben. | bei neuer Meta: Einträge je Charakter-Key aus aktuellen Quellen (nur Seiten zur aktuellen Version) neu schreiben, `stand` und `quellen` anpassen |
+| `daten/meta/<Quelle>/meta-<Version>.json` + `daten/meta/index.json` | **Erzeugte** Meta-Datenbank je Quelle und Patch. **Nicht von Hand ändern.** Quelle der Wahrheit sind die Einzeldateien in `meta-quellen/<Quelle>/<Version>/<CharKey>.json` (Projektwurzel); `go run ./tools/metawerk alle` baut daraus die Dateien. `index.json` (Quellen, Versionen, `standard`) pflegt man von Hand. Der Planer hat Umschalter für Quelle und Meta-Stand. **Fallback:** Fehlt ein Charakter oder Feld, gilt der Wert der nächstälteren Version. | `metawerk neu`, dann `metawerk alle` (siehe `KI-Rezepte.md`) |
 | `daten/werte.json` | Tabellen für Detailkarten und Rechner: Artefakt-Hauptwerte (`hauptwerte`), 2er-Set-Boni (`set2all`), Ziele für KT/Aufladerate/EK (`crcap`, `erz`, `emz`), feste Extra-Boni (`extra`) | neues Set in `set2all` als `["stat", Wert]`, neue Ziele je Charakter-Key |
 | `daten/grundwerte.json` | Grundwerte für den Werte-Rechner: `chars.<Key>` mit `base` [LP, ANG, VTD], `curve`, `asc` (Aufstiegswert-Typ) und `promo` je Aufstiegsstufe [LP, ANG, VTD, Aufstiegswert]; `weapons.<Key>` mit `atk` [Grundwert, Kurve], `promo` und `sub` [Typ, Grundwert, Kurve]; `kurven` = Wachstumskurven je Level | neuer Charakter oder neue Waffe nach gleichem Schema, Werte z. B. aus genshin-db |
 | `daten/herkunft.json` | Herkunft von Waffen (`weapons.<Key>` = schmiede, angeln, shop, bp, standard, quest, event) | neue Waffe mit Kategorie eintragen |
@@ -31,10 +33,10 @@ Hauptwert-Keys: hp, atk, hp_, atk_, def_, eleMas, enerRech_, critRate_, critDMG_
 
 
 ## Neuer Patch: kompletter Ablauf
-Schritt für Schritt (neue Charaktere, Waffen, Sets, Materialien, Talente, Meta, Prüfung): `KI-Vorlage-Patch-Update.md`.
+**Einfachster Weg: `KI-Rezepte.md`** (neuer Charakter, Waffe, Set, Item, Meta mit fertigen Beispielen und Werkzeugen, die Fehler abfangen). Schritt für Schritt für einen ganzen Patch: `KI-Vorlage-Patch-Update.md`.
 
 ## Meta-Datei per KI bauen
-Fertiger Auftrag (Prompt, Regeln, Format, Prüfliste): `KI-Vorlage-Meta.md`. Leere Beispieldatei: `daten/meta/meta-vorlage.json` (wird vom Planer nicht geladen, nur in `index.json` eingetragene Versionen).
+Fertiger Auftrag: `KI-Vorlage-Meta.md`. Rezepte mit allen Befehlen: `KI-Rezepte.md` (E, F). Beispiel eines Charakters: `daten/meta/meta-vorlage.json` (wird vom Planer nicht geladen).
 
 ## Alle Charaktere, Besitz und Ausblenden
 Der Planer zeigt alle Charaktere aus `daten/charaktere.json` plus alle Charaktere des Exports. Wer nicht im Export steht, erscheint grau („nicht im Besitz“). Nach einem neuen Import ist ein frisch gezogener Charakter automatisch normal sichtbar. Neue Charaktere/Waffen/Sets nach einem Patch also nur in `daten/*.json` ergänzen (Bilder: Feld `icon`; ohne Icon zeigt der Planer Initialen bzw. kein Bild). Die Kopfzeilen-Option „Nicht Besitzbares ausblenden“ versteckt nicht besessene Charaktere, Gebets-Waffen (Herkunft gacha/unbekannt) und Sets ohne Inventar-Teile.
@@ -56,7 +58,7 @@ Je Charakter: `rollen` (Haupt-DPS, Sub-DPS, Support, Heiler, Schild), `skaliert`
 ## Eigenständiges Programm (`programm/`)
 `GenshinPlaner.exe` enthält den ganzen Planer (HTML, `daten/`, Bilder, KI-Teams, Vorlagen). Start per Doppelklick: ein Konsolenfenster startet den lokalen Server (Port 8765, sonst bis 8775) und öffnet den Browser. Fenster schließen = beenden.
 - Spielstand: `planer-stand.json` und `eigene-teams.json` liegen **neben der .exe**. Fehlen sie, legt das Programm sie leer an (wie `vorlage/`). Ein neuer Nutzer startet also leer und lädt seinen GOOD-Export über „Export laden“.
-- Dateien neben der .exe haben Vorrang vor den eingebetteten. Eine KI kann also z. B. `daten/meta/meta-7.4.json` plus `daten/meta/index.json` neben die .exe legen, ohne neu zu bauen.
+- Dateien neben der .exe haben Vorrang vor den eingebetteten. Eine KI kann also z. B. die erzeugte `daten/meta/<Quelle>/meta-7.4.json` plus `daten/meta/index.json` neben die .exe legen, ohne neu zu bauen.
 - Neu bauen: VS-Code-Projekt `GenshinPlaner-Projekt` (dort liegt dieser Planer unter `app/`; Quelle `main.go`, Strg+Umschalt+B baut, F5 debuggt). Projektdateien auch in `programm/`.
 
 ## Bearbeiten-Modus (ohne Scanner)

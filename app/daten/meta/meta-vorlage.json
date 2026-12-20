@@ -1,5 +1,5 @@
 {
- "_info": "LEERE VORLAGE. Kopieren nach daten/meta/meta-<Version>.json (z. B. meta-7.4.json), Beispiel-Eintrag ersetzen/ergänzen, in daten/meta/index.json eintragen. Schema: siehe KI-Vorlage-Meta.md. Fallback: Fehlt ein Charakter oder ein einzelnes Feld in dieser Datei, nimmt der Planer den Wert aus der nächstälteren Meta-Datei (laut index.json). Eine neue Datei muss also nur geänderte oder neue Charaktere enthalten, darf aber auch komplette Einträge haben.",
+ "_info": "BEISPIEL für das Format EINES Charakters (hier Nahida). Der Planer lädt diese Datei nicht. Neue Charakter-Dateien nicht von Hand kopieren, sondern mit `go run ./tools/metawerk neu <quelle> <version> <CharaktersKey>` anlegen (Ordner meta-quellen/). Schema und Regeln: app/KI-Vorlage-Meta.md.",
  "stand": "7.4",
  "quellen": [
   "Quelle, Seite, Abrufdatum (z. B. game8.co, Nahida-Build, 20.01.2027)"

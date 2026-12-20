@@ -1,0 +1,93 @@
+{
+ "waffen": [
+  {
+   "key": "StarcallersWatch",
+   "rang": 1,
+   "notiz": "Signatur-Waffe: EM-Substat, Shield-Stärke und DMG-Buff für den aktiven Charakter"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 2,
+   "notiz": "EM-Substat mit EM- oder DMG-Bonus"
+  },
+  {
+   "key": "WanderingEvenstar",
+   "rang": 3,
+   "notiz": "EM-Substat, konvertiert EM in ATK; am besten auf R5"
+  },
+  {
+   "key": "FavoniusCodex",
+   "rang": 4,
+   "notiz": "ER-Substat und Partikel für das Team; braucht CRIT Rate"
+  },
+  {
+   "key": "SacrificialFragments",
+   "rang": 5,
+   "notiz": "EM-Substat als Platzhalter"
+  },
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 6,
+   "notiz": "Beste F2P-Option: ATK%-Buff für den Swap-Charakter (R5)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Volle Team-Buffs als Natlan-Charakter; Citlali sollte die Trägerin sein"
+  },
+  {
+   "key": "ArchaicPetra",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative, gut mit Xilonen (Crystallize-Splitter)"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Alternative ohne Xilonen"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Alternative, wenn Cinder City von Bennett getragen wird"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "eleMas"
+  ],
+  "goblet": [
+   "eleMas",
+   "cryo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Citlali ist Cryo-Off-Field-Support (Tier SS): Shield, Cryo-Anwendung um den aktiven Charakter und Pyro/Hydro-RES-Shred. Mavuikas ideale Partnerin.",
+ "hinweis": "Stat Goals: ER 180-195% als einziger Cryo-Charakter, 170-185% mit weiterem Cryo, 145-150% mit mind. 2 weiteren Natlan-Charakteren; EM ~700 für stabilere Shields. Talent-Prio: Skill > Burst. Skill + Burst geben ~50 Nightsoul-Punkte, damit Itzpapa Cryo-Stürme erzeugt."
+}

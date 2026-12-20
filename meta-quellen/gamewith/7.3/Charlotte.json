@@ -1,0 +1,82 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusCodex",
+   "rang": 1,
+   "notiz": "ER-Substat und Partikel bei CRIT-Treffer – beste Premium-Option (R5)"
+  },
+  {
+   "key": "PrototypeAmber",
+   "rang": 2,
+   "notiz": "Beste F2P-Option (Liyue-Schmiede): Energie und Heilung nach Burst, R5"
+  },
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 3,
+   "notiz": "ATK%-Buff für den Swap-Charakter, wenn ER aus Artefakten kommt (R5)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Team-ATK-Buff nach Burst – stärkste Generalisten-Option"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "12% Elementar-DMG-Bonus fürs Team nach Reaktion"
+  },
+  {
+   "key": "SongOfDaysPast",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Heilungs-Bonus und DMG-Buff für den aktiven Charakter"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Team-ATK-Buff; Hold-Skill für maximale Dauer"
+  },
+  {
+   "key": "OceanHuedClam",
+   "teile": 2,
+   "rang": 5,
+   "notiz": "Heilungs-Bonus und Off-Field-Schaden aus der Heilung"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "heal_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Charlotte ist Cryo-Off-Field-Heilerin (Tier B, Sustain A): Burst heilt die ganze Gruppe und appliziert Cryo. Burst-Kosten 80 Energie, daher ER-Priorität.",
+ "hinweis": "Stat Goals: ER 240%+ ohne Cryo-Teammate, 200%+ mit 1, 160-180% mit 2 Cryo-Charakteren; CRIT Rate 50-80% mit Favonius Codex. C4 senkt den ER-Bedarf um ~25-30%. Circlet CRIT Rate (bei Favonius Codex) oder Heilungsbonus."
+}

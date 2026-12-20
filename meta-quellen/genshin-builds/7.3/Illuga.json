@@ -1,0 +1,74 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusLance",
+   "rang": 1,
+   "notiz": "Gibt Energy Recharge und generiert Partikel bei CRIT-Treffern – finanziert Burst fuer das ganze Team"
+  },
+  {
+   "key": "DragonsBane",
+   "rang": 2,
+   "notiz": "Hohe Elementarkunde-Substat und 20% DMG-Bonus gegen Hydro/Pyro-beeinflusste Feinde"
+  },
+  {
+   "key": "KitainCrossSpear",
+   "rang": 3,
+   "notiz": "Elementarkunde-Substat und Energie-Rueckerstattung nach Skill; EM skaliert auch Crystallize-Shields und Moondrift-Output"
+  },
+  {
+   "key": "EngulfingLightning",
+   "rang": 4,
+   "notiz": "Massive Energy Recharge konvertiert zu ATK, stellt sicher dass Burst immer bereit ist"
+  },
+  {
+   "key": "SkywardSpine",
+   "rang": 5,
+   "notiz": "Energy Recharge Substat plus CRIT Rate und Angriffsgeschwindigkeit"
+  }
+ ],
+ "sets": [
+  {
+   "key": "SilkenMoonsSerenade",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "2-teilig +18% ATK; 4-teilig nach Skill gibt Team 20% ATK fuer 16s – buffed Team-Schaden waehrend Linnea Nightingale's Song aufbaut"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Taucht in den Showcase-Builds der Quelle auf (ca. 3 %), keine offizielle Empfehlung; 4er-Set steigert EM"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Illuga ist Geo-Off-Field-Buff-Support. Elemental Burst wendet Nightingale's Song an, buffed Geo-DMG und Lunar-Crystallize-DMG; skaliert mit Elementarkunde, A4 verstaerkt es pro Geo/Hydro-Verbündeten im Team.",
+ "hinweis": "Nightingale's Song startet bei 21 Stapeln; jeder Geo-Konstrukt auf dem Feld beim Burst-Wirkung – oder waehrenddesselben erstellt – gibt 5 Stapel, bis zu +15. Lunar-Crystallize-Moondrifts zaehlen als Geo-Konstrukte. Quelle nennt als Set nur Silken Moon's Serenade 4pc; die dort genannte „EM +80“-Zeile ist kein Set (frueher faelschlich als ElementalMasterySet gefuehrt)."
+}

@@ -1,0 +1,64 @@
+{
+ "waffen": [
+  {
+   "key": "UrakuMisugiri",
+   "rang": 1,
+   "notiz": "Albedos Signatur-Waffe mit CRIT DMG Substat und Skill-DMG-Bonus"
+  }
+ ],
+ "sets": [
+  {
+   "key": "HuskOfOpulentDreams",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "DEF%-Boost und Geo-DMG-Bonus – Best in Slot für Albedo"
+  },
+  {
+   "key": "ArchaicPetra",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Geo-DMG-Bonus nach Skill"
+  },
+  {
+   "key": "RetracingBolide",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "CRIT Rate bei über 15 Energie"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "def_"
+  ],
+  "goblet": [
+   "def_",
+   "geo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "def_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  6
+ ],
+ "krit_wert": 160,
+ "notiz": "Albedo ist Geo-Off-Field-DPS und Sub-DPS. Skaliert auf DEF für seinen Transient Bloom Schaden. Als Hexerei-Charakter buff er das Team wenn Secret Rite aktiv ist.",
+ "hinweis": "Skill-Bloom skaliert mit DEF. Burst heilt und generiert Transient Blossoms. C6 bufft Team CRIT Rate und ATK. Stat Goals: DEF 3000, CRIT Rate 75%+, CRIT DMG 180%+."
+}

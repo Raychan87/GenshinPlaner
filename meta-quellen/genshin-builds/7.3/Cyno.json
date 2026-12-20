@@ -1,0 +1,88 @@
+{
+ "hinweis": "Rotation: E N1 Q E 6[N4E] mit Thundering Fury, oder E N1 Q N2E 3[N5 N2E] ohne.",
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "StaffOfTheScarletSands",
+   "notiz": "Wandelt Elementarkunde in ATK und Kritische Rate um, direkt für Hyperbloom und Aggravate"
+  },
+  {
+   "rang": 2,
+   "key": "DisasterAndRemorse",
+   "notiz": "Bietet ATK und Elementarkunde nach Reaktionen, unterstützt Hyperbloom und Aggravate"
+  },
+  {
+   "rang": 3,
+   "key": "PrimordialJadeWingedSpear",
+   "notiz": "Hohe Kritische Rate und stapelbarer ATK-Buff, starke Generalistenoption, fehlt aber EM für Hyperbloom"
+  },
+  {
+   "rang": 4,
+   "key": "BalladOfTheFjords",
+   "notiz": "EM-Substat und Passiv, das Elementarkunde und ATK nach Reaktionen weiter steigert"
+  },
+  {
+   "rang": 5,
+   "key": "LumidouceElegy",
+   "notiz": "EM-Substat und Passiv, das ATK und Elementarkunde nach Skill-Nutzung erhöht"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "ThunderingFury",
+   "notiz": "4-teilig reduziert Skill-CD nach Reaktionen, ermöglicht häufigere Einsätze und mehr Aggravate/Hyperbloom-Uptime",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "GildedDreams",
+   "notiz": "Massive Elementarkunde und ATK-Buffs aus 4-teilig, erhöht direkt Hyperbloom und Aggravate Schaden",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "FlowerOfParadiseLost",
+   "notiz": "4-teilig erhöht Hyperbloom Schaden um bis zu 40% und gewährt Elementarkunde nach Reaktionen",
+   "teile": 4
+  }
+ ],
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "notiz": "Cyno ist ein Elektro-Haupt-DPS, der im Zustand Pactsworn Pathclearer Schaden durch Skills und Bursts verursacht. Er baut Elementarkunde auf und löst Hyperbloom oder Aggravate aus.",
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "hauptwerte": {
+  "circlet": [
+   "critRate_",
+   "critDMG_",
+   "eleMas"
+  ],
+  "sands": [
+   "eleMas"
+  ],
+  "goblet": [
+   "electro_dmg_",
+   "eleMas"
+  ]
+ }
+}

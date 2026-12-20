@@ -1,0 +1,75 @@
+{
+ "waffen": [
+  {
+   "key": "BlackTassel",
+   "rang": 1,
+   "notiz": "Schwarze Quaste (R5) gibt LP%, darauf skaliert ihr Buff."
+  },
+  {
+   "key": "FavoniusLance",
+   "rang": 2,
+   "notiz": ""
+  },
+  {
+   "key": "SymphonistOfScents",
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "DialoguesOfTheDesertSages",
+   "rang": 4,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "RightfulReward",
+   "rang": 5,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "PrototypeStarglitter",
+   "rang": 6,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "hp_",
+   "heal_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 150
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "hp"
+  }
+ ],
+ "talente": [
+  1,
+  8,
+  8
+ ],
+ "hinweis": "Gratis/schmiedbar: Rechtmäßige Belohnung (schmiedbar, Fontaine)",
+ "krit_wert": null,
+ "notiz": ""
+}

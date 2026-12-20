@@ -1,0 +1,84 @@
+{
+ "waffen": [
+  {
+   "key": "FreedomSworn",
+   "rang": 1,
+   "notiz": "EM-Substat plus Team-ATK- und Normal/Skill/Burst-Buff nach 2 Reaktionen"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 2,
+   "notiz": "Partikel-Generierung bei CRIT macht Burst loopable"
+  },
+  {
+   "key": "XiphosMoonlight",
+   "rang": 3,
+   "notiz": "Hoechste EM-Stat, konvertiert in Energy Recharge"
+  },
+  {
+   "key": "SacrificialSword",
+   "rang": 4,
+   "notiz": "Skill-Reset fuer zweite Plunge und Partikel"
+  },
+  {
+   "key": "FleuveCendreFerryman",
+   "rang": 5,
+   "notiz": "Energy Recharge Substat, laut genshin-builds als Alternative gelistet"
+  },
+  {
+   "key": "SkywardBlade",
+   "rang": 6,
+   "notiz": "Hohe Basis-ATK und Energy Recharge"
+  },
+  {
+   "key": "IronSting",
+   "rang": 7,
+   "notiz": "Craftbar: EM-Substat und 12% All-DMG-Bonus"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Swirl senkt RES um 40% – Kern-Set fuer Anemo-Support"
+  },
+  {
+   "key": "ThunderingFury",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Off-Meta fuer Electro-Teams mit Skill-CD-Reduktion"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Kazuha ist Anemo-Reaktions-DPS und Buff-Support. Burst-Absorption folgt Pyro > Hydro > Electro > Cryo.",
+ "hinweis": "4. Ascension Passive gibt Elementar-DMG-Bonus basierend auf EM. Favonius Sword will CRIT Rate fuer zuverlaessige Procs."
+}

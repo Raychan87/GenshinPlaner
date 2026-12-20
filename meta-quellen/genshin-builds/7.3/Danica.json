@@ -1,0 +1,76 @@
+{
+ "waffen": [
+  {
+   "key": "TorrentsOfSpring",
+   "rang": 1,
+   "notiz": "Signatur"
+  },
+  {
+   "key": "AThousandBlazingSuns",
+   "rang": 2,
+   "notiz": ""
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 3,
+   "notiz": ""
+  },
+  {
+   "key": "SkywardPride",
+   "rang": 4,
+   "notiz": ""
+  },
+  {
+   "key": "BlazingLionfang",
+   "rang": 5,
+   "notiz": "beste Gratis-Waffe (Event 7.3)"
+  },
+  {
+   "key": "BladeOfAtonement",
+   "rang": 6,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Support"
+  },
+  {
+   "key": "HeartOfTheFurnace",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "nur wenn es niemand anderes trägt"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "atk_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 200
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "krit_wert": null,
+ "talente": [
+  1,
+  9,
+  10
+ ],
+ "notiz": "Vorab-Guide 7.3: Danica als Stellar-Conduct-Support neben dem Haupt-DPS. Aufladerate bis etwa 200 %, solo Elektro mehr.",
+ "hinweis": "Gratis: Blazing Lionfang (Noelle-Event 7.3)"
+}

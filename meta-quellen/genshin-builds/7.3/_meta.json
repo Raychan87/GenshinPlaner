@@ -1,0 +1,25 @@
+{
+ "_info": "ERZEUGTE DATEI, NICHT VON HAND ÄNDERN. Quelle der Wahrheit sind die Einzeldateien in meta-quellen/<quelle>/<version>/ (eine Datei je Charakter). Änderungen dort machen, danach im Projektordner `go run ./tools/metawerk alle` ausführen; das baut diese Datei neu. Anleitung: app/KI-Vorlage-Meta.md. Meta-Datenbank: Empfehlungen je Charakter. Die KI pflegt diese Datei aus aktuellen Meta-Quellen (z. B. Game8, GameWith, Mobalytics; nur Seiten zur aktuellen Spielversion). Der Planer markiert die Einträge in den Auswahllisten (rang 1 = Empfehlung, ab 2 = Alternative) und nutzt rang 1 für „Empfehlung als Ziel“ und beim Übernehmen von KI-Teams. Fallback: Fehlt ein Charakter oder ein einzelnes Feld in dieser Datei, nimmt der Planer den Wert aus der nächstälteren Meta-Datei (laut index.json). Eine neue Datei muss also nur geänderte oder neue Charaktere enthalten, darf aber auch komplette Einträge haben.",
+ "schema": {
+  "stand": "Spielversion, auf die sich die Daten beziehen",
+  "quellen": "Liste der genutzten Quellen mit Datum",
+  "chars.<Key>": {
+   "waffen": "[{key, rang, notiz}] — key = GOOD-Waffen-Key aus daten/waffen.json",
+   "sets": "[{key, teile (4 oder 2), rang, notiz}] — key = GOOD-Set-Key aus daten/artefakte.json; 2+2 als zwei Einträge mit teile 2",
+   "hauptwerte": "{sands:[...], goblet:[...], circlet:[...]} — erlaubte Hauptwerte, Keys siehe README-KI.md",
+   "nebenwerte": "[{stat, min?, max?, richtwert?, optional?}] in Priorität. stat = Stat-Key. min = Mindestwert (z. B. Aufladerate 180), max = Obergrenze (z. B. KT 75), richtwert = Wert, ab dem es sich kaum noch lohnt (z. B. EK 800), optional = nur bei Bedarf. Werte als Gesamtwert im Charakterbildschirm.",
+   "talente": "[Normal, Skill, Burst] Zielstufen",
+   "hinweis": "freier Text, wird in der Karte nicht angezeigt, nur in den Auswahllisten",
+   "krit_wert": "Ziel für Krit-Wert (2 × KT + KSCH aus den Nebenwerten der 5 Artefakte), null für Supports",
+   "notiz": "kurzer Text unter den Nebenwerten in der Karte",
+   "gratis": "optional: Text zu einer gratis/schmiedbaren Waffen-Alternative (Detailansicht)",
+   "aufgaben": "optional: Liste {id,title,desc,tag?,show?} mit konkreten Farm-/Bau-Aufgaben (Notiz, derzeit nicht angezeigt)"
+  }
+ },
+ "stand": "7.3",
+ "quellen": [
+  "Meta-Abgleich v7.1/v7.2 vom 13.11.2026 (Meta-Quellen-v7.2.md)",
+  "7.3-Vorab-Guides Insider Gaming vom 03.12.2026 (Danica, Zarin Anastasya), noch vor Release; übrige Charaktere Stand 7.2",
+  "genshin-builds.com, Charakterseiten (Titel überwiegend v7.3, Kachina noch v7.2), abgerufen 15.–20.12.2026; Jean, Kachina, Kaeya, Kaveh am 20.12.2026 gegen die Seite geprüft; nicht abrufbar: Kamisato Ayaka, Hu Tao, Raiden Shogun, Kaedehara Kazuha, Kamisato Ayato"
+ ]
+}

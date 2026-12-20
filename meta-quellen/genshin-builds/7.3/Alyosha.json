@@ -1,0 +1,94 @@
+{
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "EngulfingLightning",
+   "notiz": "ER-zu-ANG-Konversion, löst beide Hauptstat-Bedürfnisse"
+  },
+  {
+   "rang": 2,
+   "key": "FavoniusLance",
+   "notiz": "Beste F2P-Alternative, erzeugt Team-Energie bei KT-Treffern"
+  },
+  {
+   "rang": 3,
+   "key": "TamayurateiNoOhanashi",
+   "notiz": "Event-Stangenwaffe mit ER + ANG bei Skill"
+  },
+  {
+   "rang": 4,
+   "key": "SongOfTheVigil",
+   "notiz": "Schmiedbar, Stellar-Glimmer-DMG + ANG"
+  },
+  {
+   "rang": 5,
+   "key": "SkywardSpine",
+   "notiz": "ER + KT für Burst-Uptime"
+  },
+  {
+   "rang": 6,
+   "key": "TheCatch",
+   "notiz": "Gratis (Angeln), Burst-DMG + Burst-KT"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "NoblesseOblige",
+   "notiz": "Best-in-Slot: 20 % ANG für das Team nach Burst",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "HeartOfTheFurnace",
+   "notiz": "Stellar-Glimmer-DMG + ANG für Stellar-Conduct-Teams",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "GladiatorsFinale",
+   "notiz": "18 % ANG (als 2+2 mit anderem ANG-Set)",
+   "teile": 2
+  },
+  {
+   "rang": 3,
+   "key": "ADayCarvedFromRisingWinds",
+   "notiz": "18 % ANG (als 2+2 mit anderem ANG-Set)",
+   "teile": 2
+  }
+ ],
+ "hauptwerte": {
+  "circlet": [
+   "atk_",
+   "critRate_"
+  ],
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "atk_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 180
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "critRate_",
+   "max": 75
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis: \"Der Fang\" (Angeln, Inazuma)",
+ "krit_wert": null,
+ "notiz": "Support: 180–230 % ER, 2000–3000 ANG. Heilung skaliert mit ANG, zweiter Passiv konvertiert ER in Skill/Burst-DMG (0,35 % pro 1 % ER, max 70 %). C6-unabhängig schwächer."
+}

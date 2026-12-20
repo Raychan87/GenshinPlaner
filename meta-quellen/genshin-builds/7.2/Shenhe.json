@@ -1,0 +1,110 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusLance",
+   "rang": 1,
+   "notiz": "Die Favonius-Lanze deckt ihren hohen Energiebedarf. Du hast eine zweite, unbenutzte Kopie. Schmiedbare Alternative für mehr ANG: Schaufel des Goldgräbers."
+  },
+  {
+   "key": "ProspectorsShovel",
+   "rang": 2,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "ShimenawasReminiscence",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "VermillionHereafter",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "EchoesOfAnOffering",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "ADayCarvedFromRisingWinds",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "LongNightsOath",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "ScarletProof",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "DisenchantmentInDeepShadow",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "HeartOfTheFurnace",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "atk_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 190
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "critRate_",
+   "max": 75
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Schaufel des Goldgräbers (schmiedbar, mehr ANG) oder Wächterlied (schmiedbar, Snezhnaya)",
+ "krit_wert": null,
+ "notiz": "Ihr Kryo-Buff skaliert mit ANG. 2+2 aus ANG-Sets ist fast so gut wie 4er Altes Hofritual. Abgleich 7.1/7.2: Für zwei Skills pro Rotation braucht sie etwa 190–200 % Aufladerate (KQM, GameWith).",
+ "gratis": "Schaufel des Goldgräbers (schmiedbar, mehr ANG) oder Wächterlied (schmiedbar, Snezhnaya)"
+}

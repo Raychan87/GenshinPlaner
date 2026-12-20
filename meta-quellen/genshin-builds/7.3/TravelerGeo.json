@@ -1,0 +1,146 @@
+{
+ "waffen": [
+  {
+   "key": "UrakuMisugiri",
+   "rang": 1,
+   "notiz": "Erhoht Normal- und Skill-Schaden, gibt KSCH; Passive staerkt Geo-Schaden, wenn Verbündete Geo einsetzen"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 2,
+   "notiz": "Riesiger KT-Stat-Stick, wandelt HP in ANG; ohne schwere Bedingungen"
+  },
+  {
+   "key": "MistsplitterReforged",
+   "rang": 3,
+   "notiz": "KSCH + bis zu 12 % Element-Schaden-Bonus; braucht Normal-Attacken-Combos fuer volle Stapel"
+  },
+  {
+   "key": "HaranGeppakuFutsu",
+   "rang": 4,
+   "notiz": "KT + erhoht Normal-Attacken-Schaden ueber Wavespike-Passiv"
+  },
+  {
+   "key": "Absolution",
+   "rang": 5,
+   "notiz": "Fokussiert Burst-Schaden + KSCH; gut fuer Quickswap-Burst-Setups"
+  },
+  {
+   "key": "LightOfFoliarIncision",
+   "rang": 6,
+   "notiz": "KSCH + flache ANG aus EK; nuetzlich bei Crystallize-Schilden"
+  },
+  {
+   "key": "SplendorOfTranquilWaters",
+   "rang": 7,
+   "notiz": "Skaliert mit HP-Aenderungen; bis zu 12 % Element-Schaden-Bonus + KSCH"
+  },
+  {
+   "key": "SummitShaper",
+   "rang": 8,
+   "notiz": "Schildstaerke-Bonus + ANG unter Schild; grossartig mit Zhongli oder Geo-Resonanz-Schild"
+  },
+  {
+   "key": "WolfFang",
+   "rang": 9,
+   "notiz": "BP-Schwert mit KT; stapelnder ANG-Buff bei Treffern"
+  },
+  {
+   "key": "FinaleOfTheDeep",
+   "rang": 10,
+   "notiz": "ANG%-Stat + Skill-Schaden nach Charged Attack; zieht HP ab, gut mit Heilern"
+  },
+  {
+   "key": "FesteringDesire",
+   "rang": 11,
+   "notiz": "Event-Schwert: Skill-Schaden + Skill-KT; fuer Support-Dealer mit niedrigen CDs"
+  },
+  {
+   "key": "AmenomaKageuchi",
+   "rang": 12,
+   "notiz": "ANG%-Schwert, stellt nach Burst Energie wieder her"
+  },
+  {
+   "key": "SkywardBlade",
+   "rang": 13,
+   "notiz": "Hohe Basis-ANG + ER; fuer anhaltende Feldzeit"
+  },
+  {
+   "key": "FleuveCendreFerryman",
+   "rang": 14,
+   "notiz": "F2P-ER-Schwert: Skill-KT + Energie bei Skill-Treffern"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NighttimeWhispersInTheEchoingWoods",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "18 % ANG + 24 % Geo-Schaden nach Burst-Treffer; ideal fuer On-Field-Geo-DPS (vorausgesetzt Crystallize-Schild)"
+  },
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2er +20 % Skill-Schaden, 4er +25 % Skill-Schaden auch off-field; fuer skill-lastige Rotationen"
+  },
+  {
+   "key": "ArchaicPetra",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "15 % Geo-Schaden; Crystallize-Split gibt der Partei 35 % Geo-Schaden; ausgezeichnet in Mono-Geo"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "+20 % ER, Burst-Schaden nach ER; besser als 2er-Mix bei hohem ER-Bedarf"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "2er +20 % Burst-Schaden, 4er teamweiter ANG-Buff nach Burst"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "Element-Schaden-Bonus fuer das Team nach Reaktion; weniger fuer reine DPS-Builds geeignet"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "geo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  8
+ ],
+ "krit_wert": 170,
+ "notiz": "genshin-builds v7.3: Geo-DPS / Quickswap. Summit Shaper setzt einen Schild voraus; Wolf-Fang R5 aehnlich Haran. Talents: Skill > Burst > Normal.",
+ "hinweis": ""
+}

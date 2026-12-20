@@ -1,0 +1,124 @@
+{
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "MistsplitterReforged",
+   "notiz": "Hoher Basis-ANG mit KSCH (nur bei eigenem Off-Field-Schaden)"
+  },
+  {
+   "rang": 2,
+   "key": "Absolution",
+   "notiz": "KSCH + ANG-Buff nach Skill"
+  },
+  {
+   "rang": 3,
+   "key": "Azurelight",
+   "notiz": "KT, ANG-Buff vor dem Buff-Fenster"
+  },
+  {
+   "rang": 4,
+   "key": "AquilaFavonia",
+   "notiz": "Sehr hoher Basis-ANG als reiner Stat-Stick"
+  },
+  {
+   "rang": 5,
+   "key": "TheAlleyFlash",
+   "notiz": "Hoechster 4-Stern-Basis-ANG mit EK"
+  },
+  {
+   "rang": 6,
+   "key": "FreedomSworn",
+   "notiz": "EK + 20 % ANG fuer das Team (staerkster Teambuffer)"
+  },
+  {
+   "rang": 7,
+   "key": "PeakPatrolSong",
+   "notiz": "VTD% -> Team-SCH-Bonus"
+  },
+  {
+   "rang": 8,
+   "key": "SkywardBlade",
+   "notiz": "ER fuer Burst-Verfuegbarkeit"
+  },
+  {
+   "rang": 9,
+   "key": "SapwoodBlade",
+   "notiz": "EK + 60 EK fuer das Team nach Reaktion"
+  },
+  {
+   "rang": 10,
+   "key": "PrototypeRancour",
+   "notiz": "Schmiedbar, ANG + Energie-Rueckerstattung"
+  },
+  {
+   "rang": 11,
+   "key": "CalamityOfEshu",
+   "notiz": "ANG% mit Schild (eher On-Field)"
+  },
+  {
+   "rang": 12,
+   "key": "FavoniusSword",
+   "notiz": "ER + Partikel fuer das Team (weniger Basis-ANG = schwaecherer Buff)"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "NoblesseOblige",
+   "notiz": "20 % ANG fuer das Team nach Burst (Standard)",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "Instructor",
+   "notiz": "120 EK fuer das Team nach Reaktion",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "notiz": "12 % Elementar-SCH-Bonus fuer das Team nach Reaktion",
+   "teile": 4
+  },
+  {
+   "rang": 4,
+   "key": "DeepwoodMemories",
+   "notiz": "30 % Dendro-WDS-Shred (Dendro-Teams)",
+   "teile": 4
+  }
+ ],
+ "hauptwerte": {
+  "circlet": [
+   "critRate_",
+   "hp_"
+  ],
+  "sands": [
+   "enerRech_",
+   "atk_",
+   "hp_"
+  ],
+  "goblet": [
+   "pyro_dmg_",
+   "hp_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  1,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Steinschneider-Prototyp (schmiedbar)",
+ "krit_wert": null,
+ "notiz": "Support: ANG-Buff skaliert nur mit Basis-ANG (externe ANG-Buffs wirken nicht darauf). Burst immer zuerst leveln. C6 verleiht Nahkampfwaffen im Feld Pyro."
+}

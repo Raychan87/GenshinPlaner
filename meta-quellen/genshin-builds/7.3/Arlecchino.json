@@ -1,0 +1,129 @@
+{
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "CrimsonMoonsSemblance",
+   "notiz": "KT + Charged-DMG + ATK-Stacks nach Skill"
+  },
+  {
+   "rang": 2,
+   "key": "PrimordialJadeWingedSpear",
+   "notiz": "KT + ATK/DMG-Stacks bei Treffern"
+  },
+  {
+   "rang": 3,
+   "key": "StaffOfTheScarletSands",
+   "notiz": "EM→ANG-Konversion, Charged-DMG für Vaporize/Melt"
+  },
+  {
+   "rang": 4,
+   "key": "StaffOfHoma",
+   "notiz": "KSCH + LP→ANG, mit Bennett"
+  },
+  {
+   "rang": 5,
+   "key": "LumidouceElegy",
+   "notiz": "EM + Reaktions-SCH-Verstärkung"
+  },
+  {
+   "rang": 6,
+   "key": "CalamityQueller",
+   "notiz": "ANG% + Pyro-SCH-Bonus + koordinierte Angriffe"
+  },
+  {
+   "rang": 7,
+   "key": "VortexVanquisher",
+   "notiz": "ANG% + SCH-Bonus, mit Schild"
+  },
+  {
+   "rang": 8,
+   "key": "Deathmatch",
+   "notiz": "KT + ANG/VTD je nach Gegnerzahl"
+  },
+  {
+   "rang": 9,
+   "key": "WhiteTassel",
+   "notiz": "KT + Normal-Attacken-DMG, günstig"
+  },
+  {
+   "rang": 10,
+   "key": "BalladOfTheFjords",
+   "notiz": "EM + ANG/EM nach Reaktionen"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "FragmentOfHarmonicWhimsy",
+   "notiz": "20 % ANG + Schwere-Angriff-DMG nach Fähigkeit",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "GladiatorsFinale",
+   "notiz": "35 % Normal-Attacken-DMG (N3D/N5D-Kombos)",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "DesertPavilionChronicle",
+   "notiz": "Normal/Charged-DMG, Heftiger Schlag nicht zu früh abbrechen",
+   "teile": 4
+  },
+  {
+   "rang": 4,
+   "key": "CrimsonWitchOfFlames",
+   "notiz": "Pyro-SCH (als 2+2)",
+   "teile": 2
+  },
+  {
+   "rang": 4,
+   "key": "MarechausseeHunter",
+   "notiz": "Normal/Charged-DMG + KT bei HP-Änderung (als 2+2)",
+   "teile": 2
+  },
+  {
+   "rang": 5,
+   "key": "EchoesOfAnOffering",
+   "notiz": "Normal-DMG basierend auf ANG, benötigt niedrigen Ping",
+   "teile": 4
+  }
+ ],
+ "hauptwerte": {
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ],
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "eleMas",
+   "richtwert": 800
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  9
+ ],
+ "hinweis": "Gratis/schmiedbar: Duelllanze (KT), Weiße Quaste (KT)",
+ "krit_wert": 170,
+ "notiz": "DPS: Bond of Life-Mechanik. Kann im Kampf nur durch Burst geheilt werden → Schild empfohlen. Skill → Team-Buffs → Charged → 6×(N3D) oder 3×(N5D). In Vaporize/Melt-Teams 6(N3D) bevorzugt."
+}

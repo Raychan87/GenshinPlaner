@@ -1,0 +1,61 @@
+{
+ "waffen": [
+  {
+   "key": "MissiveWindspear",
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "FavoniusLance",
+   "rang": 2,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "cryo_dmg_",
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 180
+  },
+  {
+   "stat": "critRate_",
+   "max": 80
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Wächterlied (schmiedbar, Snezhnaya): Stangenwaffe, die bei Reaktionen Energie zurückgibt. Favonius-Lanze bei Energiemangel.",
+ "krit_wert": null,
+ "notiz": "Abgleich 7.1/7.2: Aufladerate-Ziel 180 % (Seiten nennen 150–200 %). KQM hält Support-Sets (Zähigkeit, Altes Hofritual) fürs Team für besser, Game8/GameWith/GenshinBuilds bleiben bei Goldtruppe.",
+ "gratis": "Wächterlied (schmiedbar, Snezhnaya): Stangenwaffe, die bei Reaktionen Energie zurückgibt. Favonius-Lanze bei Energiemangel."
+}

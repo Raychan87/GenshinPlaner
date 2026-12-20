@@ -1,0 +1,83 @@
+{
+ "waffen": [
+  {
+   "key": "SongOfBrokenPines",
+   "rang": 1,
+   "notiz": "Hohe Basis-ATK und Physical-Schadensbonus; Passiv gewaehrt Sigil of Whispers"
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 2,
+   "notiz": "Massive ATK%-Substat und Passiv, der ATK und Team-ATK boostet"
+  },
+  {
+   "key": "BeaconOfTheReedSea",
+   "rang": 3,
+   "notiz": "CRIT-Rate-Substat und skill-getriggerte ATK-Buffs"
+  },
+  {
+   "key": "SkywardPride",
+   "rang": 4,
+   "notiz": "Energy-Recharge-Substat loest Burst-Uptime; Passiv fuegt DMG-Bonus und Vacuum Blades hinzu"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 5,
+   "notiz": "CRIT-Rate-Substat und stapelnder DMG-Bonus; bei vollen Stapeln +30% DMG, Schild empfohlen"
+  }
+ ],
+ "sets": [
+  {
+   "key": "PaleFlame",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Optimales Set: 25% Physical DMG, 4-teilig +50% Physical DMG und 18% ATK nach Skill-Treffern"
+  },
+  {
+   "key": "BloodstainedChivalry",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "2-teilig Physical DMG +25%; kombiniert mit Pale Flame 2 fuer konsistente 50%"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "2pc ATK +18%; 4pc Normalangriffs-DMG +35% fuer Claymore-Nutzer"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "physical_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Eula ist On-Field-Physical-DPS; viel ihres Schadens kommt aus dem Burst, bei niedriger Konstellation traegt auch der Normalangriff viel bei. Mindestens ~130% Energieaufladung anstreben.",
+ "hinweis": "Ohne Burst: NA-Spam mit getapptem Skill. Mit Burst: tap Skill, Burst, 4 NA, hold Skill, 4 NA. Hold-Skill erst fast am Ende des Lightfall Sword nutzen."
+}

@@ -1,0 +1,87 @@
+{
+ "hinweis": "Kombinations-Notation: N=Normal Attack, E=Skill, Q=Burst. Standard: Q N2 E N2 E N2 E.",
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "BeaconOfTheReedSea",
+   "notiz": "Kritische Rate Substat plus ATK bei Skill-Treffern und erneut bei erlittenem Schaden"
+  },
+  {
+   "rang": 2,
+   "key": "RedhornStonethresher",
+   "notiz": "Kritischer Schaden Substat und DEF-skalierende Normal/Charged Attack Buffs"
+  },
+  {
+   "rang": 3,
+   "key": "AThousandBlazingSuns",
+   "notiz": "Kritische Rate Substat mit Pyro DMG und stapelbarem ATK bei Skill-Wirkungen"
+  },
+  {
+   "rang": 4,
+   "key": "Verdict",
+   "notiz": "Hohe Basis-ATK und Kritische Rate, auch als reiner Statstick besser als die meisten 4-Sterne"
+  },
+  {
+   "rang": 5,
+   "key": "SerpentSpine",
+   "notiz": "Kritische Rate Substat und ansteigender All-Schadensbonus, der mit Feldzeit wächst"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "CrimsonWitchOfFlames",
+   "notiz": "4-teilig fügt Pyro DMG hinzu, verstärkt Vaporize/Melt-Multiplikatoren und stapelt weiteren Pyro DMG bei Skill-Wirkungen",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "GildedDreams",
+   "notiz": "Elementarkunde +80, dann mehr EM oder ATK nach 8s basierend auf Team-Elementen",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "GladiatorsFinale",
+   "notiz": "4-teilig gibt Normal Attack DMG +35% für Claymore-Nutzer ohne Bedingungen",
+   "teile": 4
+  }
+ ],
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "notiz": "Diluc ist ein Pyro-Haupt-DPS, der durch Normal Attack Schaden mit Pyro-Infusion verursacht. Standard: Q N2 E N2 E N2 E für Team-Buff-Fenster.",
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "hauptwerte": {
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ],
+  "sands": [
+   "eleMas",
+   "atk_"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ]
+ }
+}

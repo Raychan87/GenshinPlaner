@@ -1,0 +1,88 @@
+{
+ "hinweis": "Elementarer Ausbruch wird als Claymore-Schaden behandelt, wodurch Geo-Strukturen/Schilde schneller zerbrechen und Zersplittern ausgeloest werden kann.",
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "SerpentSpine",
+   "notiz": "KRIT-Rate als Substatt mit stapelbarem SCHADENS-Bonus, der auch ausserhalb des Feldes weiterläuft"
+  },
+  {
+   "rang": 2,
+   "key": "SacrificialGreatsword",
+   "notiz": "Zweiter Faehigkeit-Einsatz bedeutet zusaetzliche Kryo-Anwendung + mehr Partikel"
+  },
+  {
+   "rang": 3,
+   "key": "AThousandBlazingSuns",
+   "notiz": "CRIT DMG Nebenwert + ATK-Spike nach Skill-Wirkung, der genau ins Nuke-Fenster fällt"
+  },
+  {
+   "rang": 4,
+   "key": "RedhornStonethresher",
+   "notiz": "Höchster roher CRIT DMG in diesem Slot; VERT-basierter passiver Effekt ist hier nutzlos"
+  },
+  {
+   "rang": 5,
+   "key": "BeaconOfTheReedSea",
+   "notiz": "Hoher Basis-ANG mit KT-Rate; schildbedingte ANG-Stapel sind trivial aufrechtzuerhalten"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "NoblesseOblige",
+   "notiz": "4er-Set gewaehrt Gruppe nach Burst 20% ANG, was den gesamten Nuke vervielfacht",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "EmblemOfSeveredFate",
+   "notiz": "4er-Set wandelt Energieaufladung in bis zu 75% Spezialfähigkeit SCHADEN um",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "BlizzardStrayer",
+   "notiz": "2er-Set gibt 20% Burst SCH; sichere Fallback-Option",
+   "teile": 2
+  }
+ ],
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "notiz": "Chongyun wird als Burst-Nuke gegenueber dem Haupt-DPS bevorzugt. Burst trifft bei späteren Sternbildern viel härter und deckt groesseren Anteil des Gesamtschadens ab.",
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "hauptwerte": {
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ],
+  "sands": [
+   "atk_",
+   "enerRech_",
+   "eleMas"
+  ],
+  "goblet": [
+   "cryo_dmg_"
+  ]
+ }
+}

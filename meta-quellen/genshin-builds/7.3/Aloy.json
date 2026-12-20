@@ -1,0 +1,100 @@
+{
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "ThunderingPulse",
+   "notiz": "KSCH + hohe Basis-ANG für Burst-Schaden"
+  },
+  {
+   "rang": 2,
+   "key": "PolarStar",
+   "notiz": "KT mit stapelbarem ANG-Buff"
+  },
+  {
+   "rang": 3,
+   "key": "SkywardHarp",
+   "notiz": "KT + KSCH + AoE-Trigger"
+  },
+  {
+   "rang": 4,
+   "key": "TheStringless",
+   "notiz": "EK + Burst-DMG-Bonus, gut für Reverse-Melt"
+  },
+  {
+   "rang": 5,
+   "key": "AmosBow",
+   "notiz": "Hoher ANG + Stapel-Buff"
+  },
+  {
+   "rang": 6,
+   "key": "PrototypeCrescent",
+   "notiz": "Schmiedbar, ANG% bei Schwachpunkt-Treffer"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "BlizzardStrayer",
+   "notiz": "Kryo-Schaden + KT gegen gefrorene/gefrorene Gegner",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "NoblesseOblige",
+   "notiz": "20 % Burst-DMG + 20 % ANG für das Team nach Burst",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "EmblemOfSeveredFate",
+   "notiz": "Burst-DMG + ER-zu-Burst-Konversion",
+   "teile": 4
+  },
+  {
+   "rang": 4,
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "notiz": "Pyro-Schaden + Reaktions-Buffs",
+   "teile": 4
+  }
+ ],
+ "hauptwerte": {
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ],
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "cryo_dmg_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_",
+   "min": 140
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Prototyp-Mondsichel (ANG% bei Schwachpunkt)",
+ "krit_wert": 160,
+ "notiz": "Burst-Support: Kryo-Infusion ist unzuverlässig (4 Spulen, 1 pro 0,1s). In Freeze-Teams Batterie + Nuke, bei Reverse-Melt Melt-Burst. EK nur bei Reverse-Melt."
+}

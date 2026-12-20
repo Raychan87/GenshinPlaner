@@ -1,0 +1,98 @@
+{
+ "waffen": [
+  {
+   "key": "FlameForgedInsight",
+   "rang": 1,
+   "notiz": "genshin-builds: EM-Substat, Reaktions-Passiv stapelt EM pro Rotation (R5)"
+  },
+  {
+   "key": "FavoniusGreatsword",
+   "rang": 2,
+   "notiz": "N3-CRITs generieren Partikel, deckt Aufladerate fuer den Infusions-Burst"
+  },
+  {
+   "key": "SacrificialGreatsword",
+   "rang": 3,
+   "notiz": "Skill-Reset verdoppelt die Kern-Zahl pro Rotation"
+  },
+  {
+   "key": "MailedFlower",
+   "rang": 4,
+   "notiz": "EM-Hauptstat, ATK- und EM-Buff nach Skill-Treffern (R5)"
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 5,
+   "notiz": "Nur als CRIT-Hybrid-Statstick, ATK% wirkt kaum auf die Kerne"
+  },
+  {
+   "key": "Rainslasher",
+   "rang": 6,
+   "notiz": "EM-Substat plus Bonus gegen Hydro/Pyro-affectierte Gegner (Burgeon-Aura)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Dendro-Widerstand-Zerkleinerung erhoemt den Schaden aller Kerne – nicht tragen, wenn ein Teammitglied sie traegt"
+  },
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Heilung wird zu Blasenschaden; besser als Deepwood, wenn ein Alliiertes das Set tragen kann (ab C1 stark)"
+  },
+  {
+   "key": "FlowerOfParadiseLost",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Bloom/Hyperbloom/Burgeon-Bonus; besser als Ocean-Hued, wenn er die meisten Kerne ausloest"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Team-weit 120 EM nach Reaktion – wenn jemand anderes die Zerkleinerung traegt"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Bis zu 150 EM plus ATK – flexibel bei wechselnden Team-Elementen"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "eleMas"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Kaveh ist Dendro-On-Field-Driver fuer Bloom/Burgeon. Burst boostert Kern-Schaden und heilt sich selbst; Combo N3D (3 Normal, dann Dash).",
+ "hinweis": "Circlet CRIT Rate nur mit Favonius Greatsword. Deepwood nicht auf ihm, wenn ein Alliiertes es traegt."
+}

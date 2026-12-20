@@ -1,0 +1,130 @@
+{
+ "waffen": [
+  {
+   "key": "FreedomSworn",
+   "rang": 1,
+   "notiz": "EK erhoht Swirl-Schaden; Passive gibt ANG und Normal-/Charged-DMG nach Reaktionen"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 2,
+   "notiz": "Hohe KT und ANG-Bonus nach HP; bedingungslose Rohstats fuer On-Field-DPS"
+  },
+  {
+   "key": "MistsplitterReforged",
+   "rang": 3,
+   "notiz": "Riesiger KSCH + stapelnder Element-Schaden; bei ständigen Anemo-Angriffen volle Stapel"
+  },
+  {
+   "key": "SacrificialSword",
+   "rang": 4,
+   "notiz": "ER verbessert Burst-Uptime; Passive setzt Skill zurueck (zusaetzlicher Anemo-Schaden + Partikel)"
+  },
+  {
+   "key": "IronSting",
+   "rang": 5,
+   "notiz": "EK erhoht Swirl; Passive gibt DMG-Bonus nach Element-Schaden, stapelnd auf dem Feld"
+  },
+  {
+   "key": "SummitShaper",
+   "rang": 6,
+   "notiz": "ANG%-Substat + Passive gibt ANG unter Schild; mit Schild-Support starke bedingungslose DPS-Klinge"
+  },
+  {
+   "key": "SkywardBlade",
+   "rang": 7,
+   "notiz": "ER fuer Burst-Konsistenz; Vacuum-Blatt gibt Bonus-Schaden"
+  },
+  {
+   "key": "FesteringDesire",
+   "rang": 8,
+   "notiz": "Erhoht Skill-Schaden und Skill-KT, dazu ER; fuer skill-zentrierte Anemo-DPS-Rotation"
+  },
+  {
+   "key": "AquilaFavonia",
+   "rang": 9,
+   "notiz": "Hoechste Basis-ANG unter Schwertern + Heilungs-/Extra-Schaden-Passiv; auch mit verschenktem Physisch-Bonus"
+  },
+  {
+   "key": "LionsRoar",
+   "rang": 10,
+   "notiz": "ANG% + Bonus-Schaden gegen Pyro/Elektro-affected Gegner; gut bei regularer Swirl-Anwendung"
+  },
+  {
+   "key": "AmenomaKageuchi",
+   "rang": 11,
+   "notiz": "ANG% fuer Rohschaden; Passive regeneriert Energie ueber Skill-Nutzung"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 12,
+   "notiz": "ER fuer Burst-Uptime + Team-Energie; oekonomische DPS-Option, eher Utility"
+  },
+  {
+   "key": "DarkIronSword",
+   "rang": 13,
+   "notiz": "Budget 3-Stern mit EK und ANG-Bonus nach Reaktionen; Einstieg fuer Reaktions-Anemo-DPS"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "2er: +15 % Anemo-Schaden; 4er: erhoht Swirl-Schaden und senkt RES"
+  },
+  {
+   "key": "ViridescentVenerer",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "2er Anemo-DMG + 2er +80 EK oder 2er Noblesse (ANG +18 %)"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "2er Anemo-DMG + 2er +80 EK oder 2er Noblesse (ANG +18 %)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "eleMas",
+   "anemo_dmg_"
+  ],
+  "circlet": [
+   "eleMas",
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  8
+ ],
+ "krit_wert": 160,
+ "notiz": "genshin-builds v7.3: Anemo-DPS. EK- und ANG/KRIT-Builds verursachen aehnlichen Schaden. Amenoma R5 schlaegt Sacrificial Sword. Talents: Skill > Burst > Normal.",
+ "hinweis": ""
+}

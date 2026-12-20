@@ -1,0 +1,142 @@
+{
+ "waffen": [
+  {
+   "key": "Absolution",
+   "rang": 1,
+   "notiz": "Signatur-Waffe: CRIT DMG mit zusätzlichem CRIT DMG-Passiv – erlaubt CRIT-Rate-Fokus auf Artefakten"
+  },
+  {
+   "key": "BeyondTheChrysalis",
+   "rang": 2,
+   "notiz": "CRIT DMG mit gestaffelten Buffs nach Skill/Burst"
+  },
+  {
+   "key": "HaranGeppakuFutsu",
+   "rang": 3,
+   "notiz": "CRIT Rate mit Elementar- und Normal-Attack-DMG-Bonus"
+  },
+  {
+   "key": "MistsplitterReforged",
+   "rang": 4,
+   "notiz": "CRIT Rate mit Elementar-DMG-Bonus"
+  },
+  {
+   "key": "Azurelight",
+   "rang": 5,
+   "notiz": "CRIT Rate mit hoher Basis-ATK"
+  },
+  {
+   "key": "UrakuMisugiri",
+   "rang": 6,
+   "notiz": "CRIT Rate mit Normal-Attack-DMG-Bonus"
+  },
+  {
+   "key": "LightOfFoliarIncision",
+   "rang": 7,
+   "notiz": "CRIT Rate, EM-Passiv für Reaktions-Teams"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 8,
+   "notiz": "CRIT Rate mit ATK%-Buff basierend auf HP"
+  },
+  {
+   "key": "SummitShaper",
+   "rang": 9,
+   "notiz": "CRIT Rate mit ATK%-Buff bei Shield"
+  },
+  {
+   "key": "TheBlackSword",
+   "rang": 10,
+   "notiz": "CRIT Rate mit Normal-Attack-DMG und Heilung → Bond of Life"
+  },
+  {
+   "key": "FinaleOfTheDeep",
+   "rang": 11,
+   "notiz": "Beste F2P-Option (Fontaine-Schmiede): ATK%, Bond-of-Life-Synergie, R5"
+  },
+  {
+   "key": "CalamityOfEshu",
+   "rang": 12,
+   "notiz": "Event-Waffe: CRIT Rate und Normal-Attack-DMG mit Shield"
+  },
+  {
+   "key": "ExaiphanesBlade",
+   "rang": 13,
+   "notiz": "CRIT Rate und hohe Basis-ATK als Stat-Stick"
+  },
+  {
+   "key": "LionsRoar",
+   "rang": 14,
+   "notiz": "ATK% mit Bonus gegen Electro/Pyro-beeinflusste Feinde"
+  },
+  {
+   "key": "HarbingerOfDawn",
+   "rang": 15,
+   "notiz": "3★ mit großem CRIT-Bonus; Self-Healing hält die Bedingung"
+  }
+ ],
+ "sets": [
+  {
+   "key": "FragmentOfHarmonicWhimsy",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Aktiviert sich bei jeder Bond-of-Life-Änderung – passt perfekt zu ihrem Kit"
+  },
+  {
+   "key": "EchoesOfAnOffering",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "ATK-basierter Bonus auf Normal-Angriffe"
+  },
+  {
+   "key": "ThunderingFury",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Electro-DMG und Reaktions-Bonus; Skill-CD-Reduktion"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Statischer 35% Normal-Attack-DMG-Bonus (Schwert)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Clorinde ist Electro-On-Field-DPS (Tier S): Im Night-Vigil-Zustand werden Normal-Angriffe zu Electro-Pistolen-Schüssen; Bond of Life wird aufgebaut und mit Impale the Night verbraucht.",
+ "hinweis": "Stat Goals: ATK ~2000, ER 140%+ (Burst jede 2. Rotation) bzw. 200%+ (jede Rotation, mit weiterem Electro-Charakter 30-40% weniger), CRIT 70%/140%, EM 100-200 nur bei Aggravate/Hyperbloom. Talent-Prio: Skill > Burst (mind. Lv. 7 für >100% Bond of Life). Combos: N3E (3 Normal-Angriffe → Skill)."
+}

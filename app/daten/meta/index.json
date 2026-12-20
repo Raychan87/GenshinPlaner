@@ -1,16 +1,35 @@
 {
- "_info": "Liste der Meta-Stände. Nach einem Patch: neue Datei meta-<Version>.json anlegen (Kopie der letzten) und hier eintragen; standard = neueste Version.",
- "standard": "7.3",
- "versionen": [
+ "_info": "Meta-Quellen. Jede Quelle hat einen Ordner mit meta-<Version>.json. Diese Dateien sind ERZEUGT aus meta-quellen/<quelle>/<version>/ (go run ./tools/metawerk alle) und nicht von Hand zu ändern. Neue Version: go run ./tools/metawerk neueversion <quelle> <version> und die Version hier ganz oben unter \"versionen\" eintragen. Neue Quelle: neuen Block unter \"quellen\" anlegen. standard = vorausgewählte Quelle, pro Quelle optional \"standard\" = vorausgewählte Version (id).",
+ "quellen": [
   {
-   "id": "7.3",
-   "datei": "meta-7.3.json",
-   "label": "7.3 (aktuell, Vorab-Stand)"
+   "id": "genshin-builds",
+   "label": "genshin-builds.com",
+   "ordner": "genshin-builds",
+   "standard": true,
+   "versionen": [
+    {
+     "id": "7.3",
+     "datei": "meta-7.3.json",
+     "label": "7.3 (aktuell, Vorab-Stand)"
+    },
+    {
+     "id": "7.2",
+     "datei": "meta-7.2.json",
+     "label": "7.2 (Abgleich vom 13.11.2026)"
+    }
+   ]
   },
   {
-   "id": "7.2",
-   "datei": "meta-7.2.json",
-   "label": "7.2 (Abgleich vom 13.11.2026)"
+   "id": "gamewith",
+   "label": "GameWith",
+   "ordner": "gamewith",
+   "versionen": [
+    {
+     "id": "7.3",
+     "datei": "meta-7.3.json",
+     "label": "7.3 (Stand 19.12.2026)"
+    }
+   ]
   }
  ]
 }

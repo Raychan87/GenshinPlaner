@@ -1,0 +1,110 @@
+{
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "RedhornStonethresher",
+   "notiz": "Best-in-slot: DEF + KSCH, macht Normal/Charged zu Geo-Schaden"
+  },
+  {
+   "rang": 2,
+   "key": "SerpentSpine",
+   "notiz": "KT + DMG%-Stacks, stark bei R5 mit Schild"
+  },
+  {
+   "rang": 3,
+   "key": "BeaconOfTheReedSea",
+   "notiz": "KT + ANG%, HP-Trigger für ANG-Buff"
+  },
+  {
+   "rang": 4,
+   "key": "Verdict",
+   "notiz": "KT + Skill-KT/ANG%, aber weniger DEF-Synergie"
+  },
+  {
+   "rang": 5,
+   "key": "AThousandBlazingSuns",
+   "notiz": "KSCH + Elementar-Schaden-Bonus"
+  },
+  {
+   "rang": 6,
+   "key": "Whiteblind",
+   "notiz": "F2P: DEF% mit stapelbarem ANG/DEF-Buff"
+  },
+  {
+   "rang": 7,
+   "key": "SkywardPride",
+   "notiz": "ER + Vacuum-Klingen, für Burst-Uptime"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "HuskOfOpulentDreams",
+   "notiz": "DEF + Geo-Schaden pro Geo-Treffer, off-field leicht aufrechtzuerhalten",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "DesertPavilionChronicle",
+   "notiz": "Anemo-Boni nutzen nichts, nur als Platzhalter",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "RetracingBolide",
+   "notiz": "40 % Normal/Charged-DMG mit Schild (Zhongli/Diona)",
+   "teile": 4
+  },
+  {
+   "rang": 4,
+   "key": "ArchaicPetra",
+   "notiz": "15 % Geo-Schaden (als 2+2)",
+   "teile": 2
+  },
+  {
+   "rang": 4,
+   "key": "EmblemOfSeveredFate",
+   "notiz": "Burst-DMG (als 2+2)",
+   "teile": 2
+  }
+ ],
+ "hauptwerte": {
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ],
+  "sands": [
+   "def_"
+  ],
+  "goblet": [
+   "geo_dmg_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 140
+  },
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "def_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  9
+ ],
+ "hinweis": "Gratis/schmiedbar: Weißklinge (DEF%, stapelbar)",
+ "krit_wert": 160,
+ "notiz": "DPS: Burst → Ushi → Kesagiri-Stacks. Burst snapshotet DEF, also nach Gorou-Buff zaubern (0,3s warten). C2 senkt ER-Bedarf."
+}

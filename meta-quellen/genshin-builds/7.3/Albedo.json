@@ -1,0 +1,97 @@
+{
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "PeakPatrolSong",
+   "notiz": "DEF% mit stapelbarem DEF-Buff und Elementar-Schaden-Bonus für das Team"
+  },
+  {
+   "rang": 2,
+   "key": "UrakuMisugiri",
+   "notiz": "KSCH mit Skill-DMG-Bonus, der in Geo-Teams dauerhaft aktiv ist"
+  },
+  {
+   "rang": 3,
+   "key": "LightbearingMoonshard",
+   "notiz": "Hoher Wert für Konstrukt-Schaden"
+  },
+  {
+   "rang": 4,
+   "key": "FluteOfEzpitzal",
+   "notiz": "Schmiedbar, DEF% mit stapelbarem DEF-Buff"
+  },
+  {
+   "rang": 5,
+   "key": "HarbingerOfDawn",
+   "notiz": "KT/ KSCH, solange HP über 90 %"
+  },
+  {
+   "rang": 6,
+   "key": "CinnabarSpindle",
+   "notiz": "DEF% mit Skill-DMG-Bonus, beste Wahl wenn Konstrukt Haupt-Schadensquelle"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "HuskOfOpulentDreams",
+   "notiz": "30 % DEF + Geo-Schaden pro Geo-Treffer",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "GoldenTroupe",
+   "notiz": "20 % Skill-DMG + 25 % wenn off-field (ideal für Konstrukt)",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "ArchaicPetra",
+   "notiz": "15 % Geo-Schaden + 35 % Elementar-Schaden für das Team nach Kristallisieren",
+   "teile": 4
+  },
+  {
+   "rang": 4,
+   "key": "TenacityOfTheMillelith",
+   "notiz": "20 % ANG + 30 % Schild für das Team",
+   "teile": 4
+  }
+ ],
+ "hauptwerte": {
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ],
+  "sands": [
+   "def_"
+  ],
+  "goblet": [
+   "geo_dmg_",
+   "def_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "def_"
+  },
+  {
+   "stat": "enerRech_",
+   "min": 140
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Flöte des Ezpitzal (DEF%, stapelbar)",
+ "krit_wert": 160,
+ "notiz": "Skill direkt auf Boss zaubern, damit Solar Isotoma erscheint. Warten bis DEF-Stacks voll sind (ca. 12s) oder Skill neu zaubern. Burst nur wenn 125 EK genutzt werden."
+}

@@ -1,0 +1,91 @@
+{
+ "waffen": [
+  {
+   "key": "WolfsGravestone",
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "MailedFlower",
+   "rang": 2,
+   "notiz": ""
+  },
+  {
+   "key": "ATeaspoonOfTranscendence",
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "AThousandBlazingSuns",
+   "rang": 4,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "RedhornStonethresher",
+   "rang": 5,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "Verdict",
+   "rang": 6,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "TidalShadow",
+   "rang": 7,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DisenchantmentInDeepShadow",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "atk_",
+   "eleMas"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 140
+  },
+  {
+   "stat": "critRate_",
+   "max": 65
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  10,
+  8,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Gezeitenschatten (schmiedbar, Fontaine, braucht Heiler wie Qiqi): laut Guides ihre beste Gratis-Waffe. Auch Klinge der Erlösung (schmiedbar, Snezhnaya).",
+ "krit_wert": 180,
+ "notiz": "Aufladerate zuerst (etwa 140 %), ihr Burst macht viel Schaden. Set und Kryo-Resonanz geben im Kampf +31 % KT."
+}

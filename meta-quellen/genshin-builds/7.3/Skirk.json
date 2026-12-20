@@ -1,0 +1,104 @@
+{
+ "waffen": [
+  {
+   "key": "FinaleOfTheDeep",
+   "rang": 1,
+   "notiz": "Bestes 4★-Schwert ohne Schild (alle 7.1/7.2-Seiten). Unheil von Eshu (R5, hast du) ist laut KQM und GenshinBuilds nur mit dauerhaftem Schild besser. Kagotsurube Isshin steht in keinem aktuellen Ranking. Hast du schon auf R5 und Level 90."
+  },
+  {
+   "key": "CalamityOfEshu",
+   "rang": 2,
+   "notiz": ""
+  },
+  {
+   "key": "Azurelight",
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "HaranGeppakuFutsu",
+   "rang": 4,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "MistsplitterReforged",
+   "rang": 5,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 6,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "UrakuMisugiri",
+   "rang": 7,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "FinaleOfTheDeepGalleries",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "DesertPavilionChronicle",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "BlizzardStrayer",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "cryo_dmg_",
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist schmiedbar und ohne Schildgeber ihr bestes 4★-Schwert. Mit Schildgeber: Unheil von Eshu.",
+ "krit_wert": 180,
+ "notiz": "Der normale Angriff muss nicht gelevelt werden, ihr Schaden läuft über die Skill-Stufe. Aufladerate bringt ihr nichts."
+}

@@ -1,0 +1,83 @@
+{
+ "waffen": [
+  {
+   "key": "SongOfBrokenPines",
+   "rang": 1,
+   "notiz": "Best in Slot fuer Physical: Physical-DMG-Bonus-Substat plus Team-ATK-Buff und Angriffsgeschwindigkeit nach Normalangriff-Treffern"
+  },
+  {
+   "key": "SkywardPride",
+   "rang": 2,
+   "notiz": "Hohe Basis-ATK und Energy Recharge glatten Burst-Uptime; Passiv fuegt All-DMG-Bonus und Vacuum Blades hinzu"
+  },
+  {
+   "key": "FangOfTheMountainKing",
+   "rang": 3,
+   "notiz": "Top-Basis-ATK und CRIT Rate; Pyro-Reaktionspassiv feuert selten in Mono-Physical, reiner Statstick"
+  },
+  {
+   "key": "Verdict",
+   "rang": 4,
+   "notiz": "Hohe Basis-ATK und CRIT Rate; Passiv boostet ATK und Skill-DMG, passt zur E-lastigen Rotation"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 5,
+   "notiz": "Battle-Pass-Claymore mit CRIT Rate und stapelndem DMG-Bonus; eine der besten 4-Stern-Crit-Optionen"
+  }
+ ],
+ "sets": [
+  {
+   "key": "PaleFlame",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "4pc: 25% Physical DMG und nach Skill-Treffern 50% mehr – die E-lastige Rotation haelt das leicht; Default-Best-in-Slot"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "4pc +35% Normalangriffs-DMG und 2pc ATK +18%; boostet direkt die Physical-Normal-Strings der Rotation"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "4pc: CRIT Rate stapelt bei HP-Aenderung; mit Furina bis 36% CRIT Rate, allows CRIT DMG stacking"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "physical_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Freminet ist Cryo-Claymore-On-Field-DPS; sein Kit dreht sich um Pers-Timer-Stacks und Physical Shattering Pressure (Shatter/Physical).",
+ "hinweis": "Rotation: E, Q, N2, E, dann 3x [N1, E, N2]. Auf Druckstufe 4 kann ein Normalangriff den Skill ersetzen und beendet Pers-Timer."
+}

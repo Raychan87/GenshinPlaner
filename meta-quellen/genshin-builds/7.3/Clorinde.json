@@ -1,0 +1,87 @@
+{
+ "hinweis": "Fertigkeitenkombos: Mit Burst Q > E > E > 5N3E > N2 oder N3; Ohne Burst E > 6N3E. N = Normalangriff, E = Faehigkeit, Q = Burst.",
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "Absolution",
+   "notiz": "Hoch CRIT DMG Substat + passive Boni Skill und Normal Attack Schaden nach Cast von Skill"
+  },
+  {
+   "rang": 2,
+   "key": "LightOfFoliarIncision",
+   "notiz": "Verstärkt Elemental Mastery zu Normal Attack- und Skill-Schadensbonus nach Faehigkeitennutzung"
+  },
+  {
+   "rang": 3,
+   "key": "HaranGeppakuFutsu",
+   "notiz": "Verleiht Electro DMG Bonus aus Nutzung von Faehigkeiten ausserhalb des Feldes + konvertiert Stapel in Normal Attack DMG"
+  },
+  {
+   "rang": 4,
+   "key": "MistsplitterReforged",
+   "notiz": "Hohe CRIT DMG + passive Stapel Electro Schadensbonus, der Normal Attack und Skill Schaden steigert"
+  },
+  {
+   "rang": 5,
+   "key": "PrimordialJadeCutter",
+   "notiz": "Angebote Krit Rate + wandelt HP in ATK um; sichere Stat-Stick ohne Rotationsanforderung"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "FragmentOfHarmonicWhimsy",
+   "notiz": "Verstaerkt ATK und CRIT DMG, wenn sich HP ändert; harmoniert mit HP-verbrauchenden oder heilenden Supports wie Furina",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "GladiatorsFinale",
+   "notiz": "Erhöht direkt Normal Attack Schaden um 35%, ideal für N3E-Rotation",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "ThunderingFury",
+   "notiz": "Verleiht Electro DMG Bonus + reduziert Skill CD auf Reaktionen, ermöglicht häufige E-Casts",
+   "teile": 4
+  }
+ ],
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "notiz": "Clorinde ist ein Electro-DPS, der primär durch Elementarfähigkeit Schaden verursacht und den Zustand Nachtwache betritt. Angriffe in diesem Zustand bauen Bund des Lebens auf, der durch erneutes Wirken der Elementarfähigkeit entfernt werden kann.",
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "hauptwerte": {
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ],
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "electro_dmg_"
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusLance",
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 180
+  },
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "eleMas",
+   "richtwert": 200
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: „Der Fang“ (Angeln) oder Kitain-Kreuzlanze (schmiedbar, Inazuma)",
+ "krit_wert": null,
+ "notiz": "",
+ "gratis": "„Der Fang“ (Angeln) oder Kitain-Kreuzlanze (schmiedbar, Inazuma)"
+}

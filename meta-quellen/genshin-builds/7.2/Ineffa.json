@@ -1,0 +1,53 @@
+{
+ "waffen": [
+  {
+   "key": "ProspectorsShovel",
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "SilkenMoonsSerenade",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist schmiedbar und ihre beste Gratis-Waffe.",
+ "krit_wert": null,
+ "notiz": "EK ist für sie etwa so gut wie ANG%. Aufladerate braucht sie vor C2 kaum.",
+ "gratis": "Die empfohlene Waffe ist schmiedbar und ihre beste Gratis-Waffe."
+}

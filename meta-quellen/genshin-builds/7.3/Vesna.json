@@ -1,0 +1,94 @@
+{
+ "waffen": [
+  {
+   "key": "ExaiphanesBlade",
+   "rang": 1,
+   "notiz": "Abgleich 7.1/7.2: Die Exaiphanes-Klinge (Lv 90, R3, trägt sie schon) steht bei 米游社 (Platz 6, „solide Gratis-5★“) und Game8 JP (Kompromiss) vor bzw. gleichauf mit Silberlampe und Flammenquelle. GameWith JP gibt allen drei ★3. Silberlampe R5 ist die Alternative."
+  },
+  {
+   "key": "SilverLight",
+   "rang": 2,
+   "notiz": ""
+  },
+  {
+   "key": "BeyondTheChrysalis",
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "WhitelakeFrostfeather",
+   "rang": 4,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "Azurelight",
+   "rang": 5,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "Emberwell",
+   "rang": 6,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "HereticsMoltenBlade",
+   "rang": 7,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "Absolution",
+   "rang": 8,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ScarletProof",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "critDMG_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 68
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas",
+   "richtwert": 150
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Flammenquelle (schmiedbar, Snezhnaya) und Silberlampe (Event, hast du R5) liegen laut 7.1/7.2-Seiten etwa gleichauf, knapp hinter oder gleich mit der Exaiphanes-Klinge.",
+ "krit_wert": 180,
+ "notiz": "Set (+16 %) und Kryo-Resonanz geben im Kampf KT dazu, deshalb reichen etwa 68 % im Charakterbildschirm, Krone eher Krit-Schaden. Ziel ANG mindestens 2.000. Kein Anemo-Kelch."
+}

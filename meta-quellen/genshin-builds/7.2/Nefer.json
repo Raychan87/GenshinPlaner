@@ -1,0 +1,69 @@
+{
+ "waffen": [
+  {
+   "key": "BlackmarrowLantern",
+   "rang": 1,
+   "notiz": "Meta 7.2: Die Laterne des schwarzen Marks (hast du, Lv 80) steht in allen geprüften 7.1/7.2-Guides direkt hinter den Signaturwaffen (221 EK plus Lunar-Bloom-Bonus). Gebete der Vier Winde taucht in keiner 7.2-Liste mehr auf, ihr Bonus wirkt nicht auf Lunar-Bloom. Guides rechnen meist mit R5, deine Laterne ist R1."
+  },
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 2,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "NightOfTheSkysUnveiling",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 65
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "eleMas",
+   "richtwert": 800
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist schmiedbar (Nod-Krai). Weitere Kopien schmieden erhöht die Veredelung.",
+ "krit_wert": 150,
+ "notiz": "Ohne die KT der Gebete muss die Krit-Rate jetzt aus Artefakten kommen: Krone je nach Bedarf KT oder KSCH. EK-Ziel etwa 800 (mit der Laterne leichter). Aufladerate braucht sie nicht. Das 5. Teil darf aus jedem Set sein. Game8/GameWith JP: Team-Buffs liefern viel KT, eigene KT also nicht übertreiben.",
+ "gratis": "Die empfohlene Waffe ist schmiedbar (Nod-Krai). Weitere Kopien schmieden erhöht die Veredelung.",
+ "aufgaben": [
+  {
+   "id": "nefer-circlet",
+   "show": "cv",
+   "title": "Nefer: Krone mit Krit-Nebenwerten",
+   "desc": "Kandidat aus dem Export vom 08.11.: Krone aus Nacht der himmlischen Enthüllung mit Krit-Rate (+0, gesperrt) und Krit-Schaden-Nebenwert."
+  },
+  {
+   "id": "nefer-farm",
+   "title": "Domäne für Nacht der himmlischen Enthüllung farmen",
+   "desc": "Ziel für Nefer: EK-Sanduhr, EK-Kelch, Krit-Krone. Das Set brauchst du in Phase 2 auch für Zibai."
+  }
+ ]
+}

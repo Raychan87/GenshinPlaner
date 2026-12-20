@@ -1,0 +1,82 @@
+{
+ "hinweis": "Nutze 2 Elementar-Fähigkeiten pro Burst-Rotation, um ihre extreme Energieanforderungen zu allevieren.",
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "FavoniusGreatsword",
+   "notiz": "Erzeugt Energiepartikel bei kritischen Treffern, adressiert direkt ihre extreme Energieaufladungsbedürfnisse"
+  },
+  {
+   "rang": 2,
+   "key": "SacrificialGreatsword",
+   "notiz": "Setzt Elementar-Fähigkeiten-CD zurück, ermöglicht zwei Wirzungen pro Burst-Rotation ohne Warten"
+  },
+  {
+   "rang": 3,
+   "key": "KatsuragikiriNagamasa",
+   "notiz": "Stellt Energie nach Elementar-Fähigkeiten-Treffern wieder her, glättet die Doppel-Skill-Rotation"
+  },
+  {
+   "rang": 4,
+   "key": "ForestRegalia",
+   "notiz": "Lässt ein Blatt fallen, das Elementarkunde für das Team bufft, fördernd für Dendro-Reaktionen"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "NoblesseOblige",
+   "notiz": "4-teilig gewährt +20% ATK an das Team nach Burst, verwandelt Heilung in Schadensbuff",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "DeepwoodMemories",
+   "notiz": "4-teilig zerkleinert Dendro-RES bei Skill-Treffern, verstärkt Spread/Hyperbloom Schaden",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "Instructor",
+   "notiz": "4-teilig gibt +120 Elementarkunde an das Team nach Reaktionsauslösung, günstig und effektiv für Hyperbloom/Bloom",
+   "teile": 4
+  }
+ ],
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "notiz": "Dori ist ein Heil-Support mit Energie-Restaurierung für einen Verbündeten durch Burst. Verwendet zwei Elementar-Fähigkeiten pro Burst-Rotation, um extreme Energieanforderungen zu lindern.",
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "hauptwerte": {
+  "circlet": [
+   "heal_",
+   "hp_",
+   "eleMas"
+  ],
+  "sands": [
+   "enerRech_",
+   "hp_",
+   "eleMas"
+  ],
+  "goblet": [
+   "hp_",
+   "eleMas"
+  ]
+ }
+}

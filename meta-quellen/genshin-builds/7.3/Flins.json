@@ -1,0 +1,86 @@
+{
+ "waffen": [
+  {
+   "key": "BloodsoakedRuins",
+   "rang": 1,
+   "notiz": "Top-5-Stern-Peitsche fuer reaktionsskalierten Schaden; hoher Basiswert plus Schadensverstärkung, die seine Lunar-Charged-Fenster am staerksten pusht"
+  },
+  {
+   "key": "StaffOfTheScarletSands",
+   "rang": 2,
+   "notiz": "Wandelt Elementarkunde in flaches ATK um, jeder EM-Wurf tut doppelt so viel"
+  },
+  {
+   "key": "FracturedHalo",
+   "rang": 3,
+   "notiz": "Premium-Statstick, dessen Schadenspassiv mit seinem On-Field-Fenster synchron laeuft"
+  },
+  {
+   "key": "StaffOfHoma",
+   "rang": 4,
+   "notiz": "Massive CRIT DMG und HP-zu-ATK-Konversion; flaches ATK naehrt seine Multiplikatoren"
+  },
+  {
+   "key": "PrimordialJadeWingedSpear",
+   "rang": 5,
+   "notiz": "Steigende CRIT Rate und ATK-Stapel belohnen die lange ununterbrochene Feldzeit"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NightOfTheSkysUnveiling",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Speziell fuer Moonsign-Reaktionen gebaut: boostet Elementarkunde und Reaktionsausgabe; Best in Slot mit zweitem Moonsign-Buendnis"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Kostenlose Elementarkunde im 2teiler; 4teiler wandelt Team-Vielfalt in ATK und mehr EM – staerkster Generalisten-Fallback"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Flaches ATK% plus Normalangriffs-Schaden; nur lohnenswert, wenn ein grosser Teil des Outputs aus unbufften Normalangriffen kommt"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Flins ist Elektro-On-Field-DPS, der Elektro-Charged in Lunar-Charged wandelt (ATK-Skalierung). A4 wandelt 8% seiner ATK in Elementarkunde (max. 160).",
+ "hinweis": "Flins benoetigt einen zweiten Moonsign-Charakter im Team, um einen grossen Teil seines Schadenspotenzials freizuschalten."
+}

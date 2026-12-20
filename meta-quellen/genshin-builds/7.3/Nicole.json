@@ -1,0 +1,146 @@
+{
+ "waffen": [
+  {
+   "key": "OathswornEye",
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 2,
+   "notiz": ""
+  },
+  {
+   "key": "AngelosHeptades",
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "MemoryOfDust",
+   "rang": 4,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "CranesEchoingCall",
+   "rang": 5,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "SkywardAtlas",
+   "rang": 6,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "StarcallersWatch",
+   "rang": 7,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "CelestialGift",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "ShimenawasReminiscence",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "VermillionHereafter",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "EchoesOfAnOffering",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "ADayCarvedFromRisingWinds",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "LongNightsOath",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "ScarletProof",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "DisenchantmentInDeepShadow",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "HeartOfTheFurnace",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "atk_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_",
+   "optional": true
+  },
+  {
+   "stat": "atk"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  8
+ ],
+ "hinweis": "Gratis/schmiedbar: Fließende Reinheit (schmiedbar, Fontaine): laut Guides ihre beste Gratis-Waffe, etwas schwächer als das Auge des Gelöbnisses.",
+ "krit_wert": null,
+ "notiz": "Ihr Team-Buff ist bei 4.000 ANG maximal. Im Sandrone-Team bringt der 4er-Effekt nichts, 2+2 aus ANG-Sets ist dort gleich gut."
+}

@@ -1,0 +1,55 @@
+{
+ "waffen": [
+  {
+   "key": "TheWidsith",
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "LongNightsOath",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "electro_dmg_",
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 125
+  },
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  10,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Fließende Reinheit (schmiedbar, Fontaine, braucht Heiler) oder Echo des Herzens (schmiedbar, Snezhnaya)",
+ "krit_wert": 180,
+ "notiz": "Etwa 125 % Aufladerate. Der Obsidiankodex ist als Set fast gleich gut.",
+ "gratis": "Fließende Reinheit (schmiedbar, Fontaine, braucht Heiler) oder Echo des Herzens (schmiedbar, Snezhnaya)"
+}

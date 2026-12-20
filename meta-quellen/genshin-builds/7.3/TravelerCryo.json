@@ -1,0 +1,94 @@
+{
+ "waffen": [
+  {
+   "key": "ExaiphanesBlade",
+   "rang": 1,
+   "notiz": "Gratis-Quest-Schwert mit KT und Stellar-Glimmer-Bonus; hohe Verfeinerung staerker"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 2,
+   "notiz": "Stat-Stick mit 44 % KT + ANG; erlaubt KSCH-Stacking"
+  },
+  {
+   "key": "MistsplitterReforged",
+   "rang": 3,
+   "notiz": "Hohe Basis-ANG + Kryo-Bonus; Premium-Option ohne das Gratis-Schwert"
+  },
+  {
+   "key": "Emberwell",
+   "rang": 4,
+   "notiz": "Schmiedbar: EK, ANG und Stellar-Glimmer-Bonus in einem Paket"
+  },
+  {
+   "key": "WolfFang",
+   "rang": 5,
+   "notiz": "BP-Schwert mit KT; verbessert Skill-Leistung, guter Generalist"
+  },
+  {
+   "key": "HarbingerOfDawn",
+   "rang": 6,
+   "notiz": "3-Stern mit KSCH; nuetzlich bei hohem HP, fuellt die F2P-Luecke"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DisenchantmentInDeepShadow",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Stellar-Conduct-Spezifisch; gut mit Elektro-Trigger"
+  },
+  {
+   "key": "ScarletProof",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Stellar-Swirl-Set; macht den Reiser zum staerkeren On-Field-DPS (braucht Anemo- + Kryo-Anwendung)"
+  },
+  {
+   "key": "HeartOfTheFurnace",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Buffs allen anderen Stellar-Glimmer-Schaden; nur wenn kein Verbündeter es traegt"
+  },
+  {
+   "key": "Gambler",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "4-Stern-Option: +20 % Skill-Schaden,Cooldown-Reset moeglich"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "critDMG_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  8
+ ],
+ "krit_wert": 170,
+ "notiz": "genshin-builds v7.3: Ziel ~2400 ANG, 125-145 % ER, 70 % KT, 140 %+ KSCH (Verhaeltnis 1:2). Talents: Skill > Burst > Normal. Konstellationen derzeit auf C2 gedeckelt.",
+ "hinweis": ""
+}

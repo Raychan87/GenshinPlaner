@@ -1,0 +1,7382 @@
+{
+ "_info": "ERZEUGTE DATEI, NICHT VON HAND ÄNDERN. Quelle der Wahrheit sind die Einzeldateien in meta-quellen/<quelle>/<version>/ (eine Datei je Charakter). Änderungen dort machen, danach im Projektordner `go run ./tools/metawerk alle` ausführen; das baut diese Datei neu. Anleitung: app/KI-Vorlage-Meta.md. Meta-Datenbank: Empfehlungen je Charakter. Die KI pflegt diese Datei aus aktuellen Meta-Quellen (z. B. Game8, GameWith, Mobalytics; nur Seiten zur aktuellen Spielversion). Der Planer markiert die Einträge in den Auswahllisten (rang 1 = Empfehlung, ab 2 = Alternative) und nutzt rang 1 für „Empfehlung als Ziel“ und beim Übernehmen von KI-Teams. Fallback: Fehlt ein Charakter oder ein einzelnes Feld in dieser Datei, nimmt der Planer den Wert aus der nächstälteren Meta-Datei (laut index.json). Eine neue Datei muss also nur geänderte oder neue Charaktere enthalten, darf aber auch komplette Einträge haben.",
+ "schema": {
+  "stand": "Spielversion, auf die sich die Daten beziehen",
+  "quellen": "Liste der genutzten Quellen mit Datum",
+  "chars.<Key>": {
+   "waffen": "[{key, rang, notiz}] — key = GOOD-Waffen-Key aus daten/waffen.json",
+   "sets": "[{key, teile (4 oder 2), rang, notiz}] — key = GOOD-Set-Key aus daten/artefakte.json; 2+2 als zwei Einträge mit teile 2",
+   "hauptwerte": "{sands:[...], goblet:[...], circlet:[...]} — erlaubte Hauptwerte, Keys siehe README-KI.md",
+   "nebenwerte": "[{stat, min?, max?, richtwert?, optional?}] in Priorität. stat = Stat-Key. min = Mindestwert (z. B. Aufladerate 180), max = Obergrenze (z. B. KT 75), richtwert = Wert, ab dem es sich kaum noch lohnt (z. B. EK 800), optional = nur bei Bedarf. Werte als Gesamtwert im Charakterbildschirm.",
+   "talente": "[Normal, Skill, Burst] Zielstufen",
+   "hinweis": "freier Text, wird in der Karte nicht angezeigt, nur in den Auswahllisten",
+   "krit_wert": "Ziel für Krit-Wert (2 × KT + KSCH aus den Nebenwerten der 5 Artefakte), null für Supports",
+   "notiz": "kurzer Text unter den Nebenwerten in der Karte",
+   "gratis": "optional: Text zu einer gratis/schmiedbaren Waffen-Alternative (Detailansicht)",
+   "aufgaben": "optional: Liste {id,title,desc,tag?,show?} mit konkreten Farm-/Bau-Aufgaben (Notiz, derzeit nicht angezeigt)"
+  }
+ },
+ "stand": "7.3",
+ "quellen": [
+  "Meta-Abgleich v7.1/v7.2 vom 13.11.2026 (Meta-Quellen-v7.2.md)",
+  "7.3-Vorab-Guides Insider Gaming vom 03.12.2026 (Danica, Zarin Anastasya), noch vor Release; übrige Charaktere Stand 7.2",
+  "genshin-builds.com, Charakterseiten (Titel überwiegend v7.3, Kachina noch v7.2), abgerufen 15.–20.12.2026; Jean, Kachina, Kaeya, Kaveh am 20.12.2026 gegen die Seite geprüft; nicht abrufbar: Kamisato Ayaka, Hu Tao, Raiden Shogun, Kaedehara Kazuha, Kamisato Ayato"
+ ],
+ "chars": {
+  "Aino": {
+   "waffen": [
+    {
+     "key": "FlameForgedInsight",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "FavoniusGreatsword",
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "MakhairaAquamarine",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "MasterKey",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SacrificialGreatsword",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "Rainslasher",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "SilkenMoonsSerenade",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "Instructor",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "DeepwoodMemories",
+     "teile": 4,
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "eleMas",
+     "enerRech_"
+    ],
+    "goblet": [
+     "eleMas"
+    ],
+    "circlet": [
+     "eleMas",
+     "critRate_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 130
+    },
+    {
+     "stat": "eleMas",
+     "richtwert": 600
+    }
+   ],
+   "talente": [
+    1,
+    8,
+    8
+   ],
+   "hinweis": "Gratis/schmiedbar: Universalschlüssel (schmiedbar, Nod-Krai) oder Favonius-Großschwert",
+   "krit_wert": null,
+   "notiz": "Ihr eigener Schaden ist klein, EK verstärkt die Lunar-Reaktion. Talente haben niedrige Priorität."
+  },
+  "Albedo": {
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "PeakPatrolSong",
+     "notiz": "DEF% mit stapelbarem DEF-Buff und Elementar-Schaden-Bonus für das Team"
+    },
+    {
+     "rang": 2,
+     "key": "UrakuMisugiri",
+     "notiz": "KSCH mit Skill-DMG-Bonus, der in Geo-Teams dauerhaft aktiv ist"
+    },
+    {
+     "rang": 3,
+     "key": "LightbearingMoonshard",
+     "notiz": "Hoher Wert für Konstrukt-Schaden"
+    },
+    {
+     "rang": 4,
+     "key": "FluteOfEzpitzal",
+     "notiz": "Schmiedbar, DEF% mit stapelbarem DEF-Buff"
+    },
+    {
+     "rang": 5,
+     "key": "HarbingerOfDawn",
+     "notiz": "KT/ KSCH, solange HP über 90 %"
+    },
+    {
+     "rang": 6,
+     "key": "CinnabarSpindle",
+     "notiz": "DEF% mit Skill-DMG-Bonus, beste Wahl wenn Konstrukt Haupt-Schadensquelle"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "HuskOfOpulentDreams",
+     "notiz": "30 % DEF + Geo-Schaden pro Geo-Treffer",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "GoldenTroupe",
+     "notiz": "20 % Skill-DMG + 25 % wenn off-field (ideal für Konstrukt)",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "ArchaicPetra",
+     "notiz": "15 % Geo-Schaden + 35 % Elementar-Schaden für das Team nach Kristallisieren",
+     "teile": 4
+    },
+    {
+     "rang": 4,
+     "key": "TenacityOfTheMillelith",
+     "notiz": "20 % ANG + 30 % Schild für das Team",
+     "teile": 4
+    }
+   ],
+   "hauptwerte": {
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ],
+    "sands": [
+     "def_"
+    ],
+    "goblet": [
+     "geo_dmg_",
+     "def_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "def_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 140
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Flöte des Ezpitzal (DEF%, stapelbar)",
+   "krit_wert": 160,
+   "notiz": "Skill direkt auf Boss zaubern, damit Solar Isotoma erscheint. Warten bis DEF-Stacks voll sind (ca. 12s) oder Skill neu zaubern. Burst nur wenn 125 EK genutzt werden."
+  },
+  "Alhaitham": {
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "LightOfFoliarIncision",
+     "notiz": "KSCH + EK-skalierender Passiv, bester Schwert für Spread/Normal-Attacken"
+    },
+    {
+     "rang": 2,
+     "key": "UrakuMisugiri",
+     "notiz": "KSCH mit Skill/Normal-DMG-Buffs (16 %), in Geo-Teams dauerhaft"
+    },
+    {
+     "rang": 3,
+     "key": "PrimordialJadeCutter",
+     "notiz": "KT mit HP-zu-ANG-Passiv"
+    },
+    {
+     "rang": 4,
+     "key": "MistsplitterReforged",
+     "notiz": "KSCH + Dendro-Schaden + Stapel für Normal-Attacken"
+    },
+    {
+     "rang": 5,
+     "key": "HaranGeppakuFutsu",
+     "notiz": "KT + Normal-Attacken-DMG-Buffs"
+    },
+    {
+     "rang": 6,
+     "key": "FreedomSworn",
+     "notiz": "EK mit Reaktions-Trigger für ANG/Normal-DMG"
+    },
+    {
+     "rang": 7,
+     "key": "WolfFang",
+     "notiz": "Budget-KT, Skill/Burst-DMG-Buffs"
+    },
+    {
+     "rang": 8,
+     "key": "IronSting",
+     "notiz": "F2P-EK-Option"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "GildedDreams",
+     "notiz": "EK + ANG/EK nach Reaktionen, ideal für Spread-DPS",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "DeepwoodMemories",
+     "notiz": "Dendro-Schaden + 30 % Dendro-WDS-Shred",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "MarechausseeHunter",
+     "notiz": "Normal/Heavy-DMG + bis 36 % KT bei HP-Änderungen (mit Furina)",
+     "teile": 4
+    },
+    {
+     "rang": 4,
+     "key": "EmblemOfSeveredFate",
+     "notiz": "Burst-DMG + ER-zu-Burst-Konversion",
+     "teile": 4
+    }
+   ],
+   "hauptwerte": {
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ],
+    "sands": [
+     "eleMas",
+     "atk_"
+    ],
+    "goblet": [
+     "dendro_dmg_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "eleMas",
+     "richtwert": 800
+    },
+    {
+     "stat": "enerRech_",
+     "min": 140
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Eisenstich (EK)",
+   "krit_wert": 170,
+   "notiz": "Spread-DPS: Skill → N2D + 2N3D + N1C + 2N2C. EK-Sanduhr bei Quicken/Quickbloom, ANG% bei Bloom/Hyperbloom ohne Spread. Mit Furina: MarechausseeHunter 4er."
+  },
+  "Aloy": {
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "ThunderingPulse",
+     "notiz": "KSCH + hohe Basis-ANG für Burst-Schaden"
+    },
+    {
+     "rang": 2,
+     "key": "PolarStar",
+     "notiz": "KT mit stapelbarem ANG-Buff"
+    },
+    {
+     "rang": 3,
+     "key": "SkywardHarp",
+     "notiz": "KT + KSCH + AoE-Trigger"
+    },
+    {
+     "rang": 4,
+     "key": "TheStringless",
+     "notiz": "EK + Burst-DMG-Bonus, gut für Reverse-Melt"
+    },
+    {
+     "rang": 5,
+     "key": "AmosBow",
+     "notiz": "Hoher ANG + Stapel-Buff"
+    },
+    {
+     "rang": 6,
+     "key": "PrototypeCrescent",
+     "notiz": "Schmiedbar, ANG% bei Schwachpunkt-Treffer"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "BlizzardStrayer",
+     "notiz": "Kryo-Schaden + KT gegen gefrorene/gefrorene Gegner",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "NoblesseOblige",
+     "notiz": "20 % Burst-DMG + 20 % ANG für das Team nach Burst",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "EmblemOfSeveredFate",
+     "notiz": "Burst-DMG + ER-zu-Burst-Konversion",
+     "teile": 4
+    },
+    {
+     "rang": 4,
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "notiz": "Pyro-Schaden + Reaktions-Buffs",
+     "teile": 4
+    }
+   ],
+   "hauptwerte": {
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ],
+    "sands": [
+     "atk_",
+     "eleMas"
+    ],
+    "goblet": [
+     "cryo_dmg_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 140
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Prototyp-Mondsichel (ANG% bei Schwachpunkt)",
+   "krit_wert": 160,
+   "notiz": "Burst-Support: Kryo-Infusion ist unzuverlässig (4 Spulen, 1 pro 0,1s). In Freeze-Teams Batterie + Nuke, bei Reverse-Melt Melt-Burst. EK nur bei Reverse-Melt."
+  },
+  "Alyosha": {
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "EngulfingLightning",
+     "notiz": "ER-zu-ANG-Konversion, löst beide Hauptstat-Bedürfnisse"
+    },
+    {
+     "rang": 2,
+     "key": "FavoniusLance",
+     "notiz": "Beste F2P-Alternative, erzeugt Team-Energie bei KT-Treffern"
+    },
+    {
+     "rang": 3,
+     "key": "TamayurateiNoOhanashi",
+     "notiz": "Event-Stangenwaffe mit ER + ANG bei Skill"
+    },
+    {
+     "rang": 4,
+     "key": "SongOfTheVigil",
+     "notiz": "Schmiedbar, Stellar-Glimmer-DMG + ANG"
+    },
+    {
+     "rang": 5,
+     "key": "SkywardSpine",
+     "notiz": "ER + KT für Burst-Uptime"
+    },
+    {
+     "rang": 6,
+     "key": "TheCatch",
+     "notiz": "Gratis (Angeln), Burst-DMG + Burst-KT"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "NoblesseOblige",
+     "notiz": "Best-in-Slot: 20 % ANG für das Team nach Burst",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "HeartOfTheFurnace",
+     "notiz": "Stellar-Glimmer-DMG + ANG für Stellar-Conduct-Teams",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "GladiatorsFinale",
+     "notiz": "18 % ANG (als 2+2 mit anderem ANG-Set)",
+     "teile": 2
+    },
+    {
+     "rang": 3,
+     "key": "ADayCarvedFromRisingWinds",
+     "notiz": "18 % ANG (als 2+2 mit anderem ANG-Set)",
+     "teile": 2
+    }
+   ],
+   "hauptwerte": {
+    "circlet": [
+     "atk_",
+     "critRate_"
+    ],
+    "sands": [
+     "atk_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "atk_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 180
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "critRate_",
+     "max": 75
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis: \"Der Fang\" (Angeln, Inazuma)",
+   "krit_wert": null,
+   "notiz": "Support: 180–230 % ER, 2000–3000 ANG. Heilung skaliert mit ANG, zweiter Passiv konvertiert ER in Skill/Burst-DMG (0,35 % pro 1 % ER, max 70 %). C6-unabhängig schwächer."
+  },
+  "Amber": {
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "TheFirstGreatMagic",
+     "notiz": "KSCH + geladene Angriff-DMG + Stapel pro Element im Team"
+    },
+    {
+     "rang": 2,
+     "key": "AquaSimulacra",
+     "notiz": "KSCH + 20 % DMG wenn Gegner nah"
+    },
+    {
+     "rang": 3,
+     "key": "ThunderingPulse",
+     "notiz": "KSCH + stapelbarer ANG-Buff"
+    },
+    {
+     "rang": 4,
+     "key": "SkywardHarp",
+     "notiz": "KT/KSCH + AoE-Trigger"
+    },
+    {
+     "rang": 5,
+     "key": "PolarStar",
+     "notiz": "KT mit Stapel-ANG-Buff"
+    },
+    {
+     "rang": 6,
+     "key": "Slingshot",
+     "notiz": "Budget-KT + 60 % geladener DMG auf kurze Distanz"
+    },
+    {
+     "rang": 7,
+     "key": "AmosBow",
+     "notiz": "Hoher ANG + Verzögerungs-Buff für geladene Schüsse"
+    },
+    {
+     "rang": 8,
+     "key": "HuntersPath",
+     "notiz": "EK → KSCH für geladene Angriff, bucht für Melt-Bogen"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "ShimenawasReminiscence",
+     "notiz": "18 % ANG + 50 % geladener DMG nach 15 Energie (burst-light Rotation)",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "WanderersTroupe",
+     "notiz": "80 EK + 35 % geladener DMG für Bogen (Melt-DPS-Set)",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "CrimsonWitchOfFlames",
+     "notiz": "12 % Pyro-Schaden + 15 % Melt + Pyro-Bonus nach Reaktion",
+     "teile": 4
+    },
+    {
+     "rang": 4,
+     "key": "GildedDreams",
+     "notiz": "80 EK + ANG/EK nach Reaktionen",
+     "teile": 4
+    }
+   ],
+   "hauptwerte": {
+    "circlet": [
+     "critDMG_"
+    ],
+    "sands": [
+     "atk_",
+     "eleMas"
+    ],
+    "goblet": [
+     "pyro_dmg_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "eleMas",
+     "richtwert": 800
+    }
+   ],
+   "talente": [
+    10,
+    9,
+    9
+   ],
+   "hinweis": "Gratis/schmiedbar: Prototyp-Mondsichel (ANG% bei Schwachpunkt)",
+   "krit_wert": 150,
+   "notiz": "Melt-DPS: Geladene Angriff + Bennett. KT-Substat-Waffen verlieren Wert (Schwachpunkt-Treffer kritisieren immer). Amos' Bow auf kurze Distanz kann Aqua Simulacra outclassen."
+  },
+  "Anastasya": {
+   "waffen": [
+    {
+     "key": "Silverdawn",
+     "rang": 1,
+     "notiz": "Signatur"
+    },
+    {
+     "key": "TheFirstGreatMagic",
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "JadeVista",
+     "rang": 3,
+     "notiz": "beste 4★ als Haupt-DPS"
+    },
+    {
+     "key": "BreezeborneRefrain",
+     "rang": 4,
+     "notiz": "beste 4★ als Support"
+    },
+    {
+     "key": "KingsSquire",
+     "rang": 5,
+     "notiz": "schmiedbar"
+    }
+   ],
+   "sets": [
+    {
+     "key": "EpochalAdvent",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "langfristig beste Wahl"
+    },
+    {
+     "key": "DisenchantmentInDeepShadow",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Haupt-DPS"
+    },
+    {
+     "key": "HeartOfTheFurnace",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Support, nur wenn es niemand anderes trägt"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 120
+    }
+   ],
+   "krit_wert": 180,
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "notiz": "Vorab-Guide 7.3: Aufladerate 120–150 %, mit Favonius-Waffe oder weiteren Kryo-Figuren reichen etwa 120 %.",
+   "hinweis": "Schmiedbar: King's Squire (Sumeru)"
+  },
+  "AratakiItto": {
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "RedhornStonethresher",
+     "notiz": "Best-in-slot: DEF + KSCH, macht Normal/Charged zu Geo-Schaden"
+    },
+    {
+     "rang": 2,
+     "key": "SerpentSpine",
+     "notiz": "KT + DMG%-Stacks, stark bei R5 mit Schild"
+    },
+    {
+     "rang": 3,
+     "key": "BeaconOfTheReedSea",
+     "notiz": "KT + ANG%, HP-Trigger für ANG-Buff"
+    },
+    {
+     "rang": 4,
+     "key": "Verdict",
+     "notiz": "KT + Skill-KT/ANG%, aber weniger DEF-Synergie"
+    },
+    {
+     "rang": 5,
+     "key": "AThousandBlazingSuns",
+     "notiz": "KSCH + Elementar-Schaden-Bonus"
+    },
+    {
+     "rang": 6,
+     "key": "Whiteblind",
+     "notiz": "F2P: DEF% mit stapelbarem ANG/DEF-Buff"
+    },
+    {
+     "rang": 7,
+     "key": "SkywardPride",
+     "notiz": "ER + Vacuum-Klingen, für Burst-Uptime"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "HuskOfOpulentDreams",
+     "notiz": "DEF + Geo-Schaden pro Geo-Treffer, off-field leicht aufrechtzuerhalten",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "DesertPavilionChronicle",
+     "notiz": "Anemo-Boni nutzen nichts, nur als Platzhalter",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "RetracingBolide",
+     "notiz": "40 % Normal/Charged-DMG mit Schild (Zhongli/Diona)",
+     "teile": 4
+    },
+    {
+     "rang": 4,
+     "key": "ArchaicPetra",
+     "notiz": "15 % Geo-Schaden (als 2+2)",
+     "teile": 2
+    },
+    {
+     "rang": 4,
+     "key": "EmblemOfSeveredFate",
+     "notiz": "Burst-DMG (als 2+2)",
+     "teile": 2
+    }
+   ],
+   "hauptwerte": {
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ],
+    "sands": [
+     "def_"
+    ],
+    "goblet": [
+     "geo_dmg_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 140
+    },
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "def_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    10,
+    9,
+    9
+   ],
+   "hinweis": "Gratis/schmiedbar: Weißklinge (DEF%, stapelbar)",
+   "krit_wert": 160,
+   "notiz": "DPS: Burst → Ushi → Kesagiri-Stacks. Burst snapshotet DEF, also nach Gorou-Buff zaubern (0,3s warten). C2 senkt ER-Bedarf."
+  },
+  "Arlecchino": {
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "CrimsonMoonsSemblance",
+     "notiz": "KT + Charged-DMG + ATK-Stacks nach Skill"
+    },
+    {
+     "rang": 2,
+     "key": "PrimordialJadeWingedSpear",
+     "notiz": "KT + ATK/DMG-Stacks bei Treffern"
+    },
+    {
+     "rang": 3,
+     "key": "StaffOfTheScarletSands",
+     "notiz": "EM→ANG-Konversion, Charged-DMG für Vaporize/Melt"
+    },
+    {
+     "rang": 4,
+     "key": "StaffOfHoma",
+     "notiz": "KSCH + LP→ANG, mit Bennett"
+    },
+    {
+     "rang": 5,
+     "key": "LumidouceElegy",
+     "notiz": "EM + Reaktions-SCH-Verstärkung"
+    },
+    {
+     "rang": 6,
+     "key": "CalamityQueller",
+     "notiz": "ANG% + Pyro-SCH-Bonus + koordinierte Angriffe"
+    },
+    {
+     "rang": 7,
+     "key": "VortexVanquisher",
+     "notiz": "ANG% + SCH-Bonus, mit Schild"
+    },
+    {
+     "rang": 8,
+     "key": "Deathmatch",
+     "notiz": "KT + ANG/VTD je nach Gegnerzahl"
+    },
+    {
+     "rang": 9,
+     "key": "WhiteTassel",
+     "notiz": "KT + Normal-Attacken-DMG, günstig"
+    },
+    {
+     "rang": 10,
+     "key": "BalladOfTheFjords",
+     "notiz": "EM + ANG/EM nach Reaktionen"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "FragmentOfHarmonicWhimsy",
+     "notiz": "20 % ANG + Schwere-Angriff-DMG nach Fähigkeit",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "GladiatorsFinale",
+     "notiz": "35 % Normal-Attacken-DMG (N3D/N5D-Kombos)",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "DesertPavilionChronicle",
+     "notiz": "Normal/Charged-DMG, Heftiger Schlag nicht zu früh abbrechen",
+     "teile": 4
+    },
+    {
+     "rang": 4,
+     "key": "CrimsonWitchOfFlames",
+     "notiz": "Pyro-SCH (als 2+2)",
+     "teile": 2
+    },
+    {
+     "rang": 4,
+     "key": "MarechausseeHunter",
+     "notiz": "Normal/Charged-DMG + KT bei HP-Änderung (als 2+2)",
+     "teile": 2
+    },
+    {
+     "rang": 5,
+     "key": "EchoesOfAnOffering",
+     "notiz": "Normal-DMG basierend auf ANG, benötigt niedrigen Ping",
+     "teile": 4
+    }
+   ],
+   "hauptwerte": {
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ],
+    "sands": [
+     "atk_",
+     "eleMas"
+    ],
+    "goblet": [
+     "pyro_dmg_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "eleMas",
+     "richtwert": 800
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    10,
+    9,
+    9
+   ],
+   "hinweis": "Gratis/schmiedbar: Duelllanze (KT), Weiße Quaste (KT)",
+   "krit_wert": 170,
+   "notiz": "DPS: Bond of Life-Mechanik. Kann im Kampf nur durch Burst geheilt werden → Schild empfohlen. Skill → Team-Buffs → Charged → 6×(N3D) oder 3×(N5D). In Vaporize/Melt-Teams 6(N3D) bevorzugt."
+  },
+  "Baizhu": {
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "JadefallsSplendor",
+     "notiz": "LP% für Heilung, Reaktions-SCH-Bonus, Energie-Rueckerstattung"
+    },
+    {
+     "rang": 2,
+     "key": "PrototypeAmber",
+     "notiz": "Schmiedbar, LP%, Burst gibt 4 Energie zurueck"
+    },
+    {
+     "rang": 3,
+     "key": "FavoniusCodex",
+     "notiz": "ER + Partikel fuer das Team, erlaubt LP-Sanduhr"
+    },
+    {
+     "rang": 4,
+     "key": "HakushinRing",
+     "notiz": "ER + Elektro-SCH-Bonus fuer das Team (Hyperbloom/Aggravate)"
+    },
+    {
+     "rang": 5,
+     "key": "ThrillingTalesOfDragonSlayers",
+     "notiz": "3-Stern LP%, gibt 48 % ANG an den naechsten Charakter"
+    },
+    {
+     "rang": 6,
+     "key": "AThousandFloatingDreams",
+     "notiz": "EK, teamweiter EK-Bonus"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "DeepwoodMemories",
+     "notiz": "30 % Dendro-WDS-Shred (Standard, ausser ein Verbmuendeter traegt es)",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "OceanHuedClam",
+     "notiz": "Heilung wird zu Blasen-Schaden",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "Instructor",
+     "notiz": "120 EK fuer das Team nach Reaktion",
+     "teile": 4
+    },
+    {
+     "rang": 4,
+     "key": "NoblesseOblige",
+     "notiz": "20 % ANG fuer das Team nach Burst",
+     "teile": 4
+    },
+    {
+     "rang": 5,
+     "key": "TenacityOfTheMillelith",
+     "notiz": "LP% (als 2+2)",
+     "teile": 2
+    },
+    {
+     "rang": 5,
+     "key": "VourukashasGlow",
+     "notiz": "LP% (als 2+2)",
+     "teile": 2
+    },
+    {
+     "rang": 5,
+     "key": "EmblemOfSeveredFate",
+     "notiz": "LP% (als 2+2)",
+     "teile": 2
+    }
+   ],
+   "hauptwerte": {
+    "circlet": [
+     "hp_"
+    ],
+    "sands": [
+     "hp_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "hp_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "hp_"
+    },
+    {
+     "stat": "critRate_",
+     "optional": true
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Bernstein-Prototyp (schmiedbar, LP%, Burst gibt Energie zurueck)",
+   "krit_wert": null,
+   "notiz": "Heilung/Buff skaliert mit max. LP (bis 50.000 fuer vollen A4-Bonus). Skill heilt 2-3 s nach Wirken, nicht beim Swap. Kreiselt mit Heilungsbonus, wenn mehr Heilung hilft."
+  },
+  "Barbara": {
+   "waffen": [
+    {
+     "key": "ThrillingTalesOfDragonSlayers",
+     "rang": 1,
+     "notiz": "Guenstichtigste echte Option: HP%-Substat skaliert Heilung, 48 % ANG-Buff greift automatisch beim Swap"
+    },
+    {
+     "key": "EverlastingMoonglow",
+     "rang": 2,
+     "notiz": "Hoechste Obergrenze fuer reine Heilung: HP%-Substat + flacher Heilungsbonus-Passiv; Normal-Attacke erstattet Energie"
+    },
+    {
+     "key": "PrototypeAmber",
+     "rang": 3,
+     "notiz": "Schmiedbar und selbstversorgend: HP%-Substat, Passive erstattet 4 Energie + kleine Team-Heilung pro Burst"
+    },
+    {
+     "key": "AshGravenDrinkingHorn",
+     "rang": 4,
+     "notiz": "Nur wenn Heilung bereits uebercappt ist und man den Passiv-Bonus-Schaden will; fuer Support-Slot eine Verschlechterung"
+    },
+    {
+     "key": "FavoniusCodex",
+     "rang": 5,
+     "notiz": "Support-Wahl bei energiehungriem Team: ER-Substat + KT-ausgelöste Partikel; braucht ein paar KT-Rollen"
+    },
+    {
+     "key": "HakushinRing",
+     "rang": 6,
+     "notiz": "Nischenwahl fuer Elektro-Teams: ER-Substat, Passive gibt 10-20 % Element-Schaden nach Elektro-Reaktion"
+    }
+   ],
+   "sets": [
+    {
+     "key": "OceanHuedClam",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Standard 4er: Überheilung wird zu Seifenschaum-Blasen (Physisch-Schaden), jeder heilungstick traegt bei"
+    },
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Staerkste Wahl, wenn Hydro jede Rotation reagiert (12 % Element-Schaden fuer Verbündete)"
+    },
+    {
+     "key": "Instructor",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Budget 4er: +120 EK fuer alle nach jeder Reaktion; guenstig fuer Verdampfungs-/Bloom-Teams"
+    },
+    {
+     "key": "MaidenBeloved",
+     "teile": 2,
+     "rang": 4,
+     "notiz": "2er-Filler mit 15 % Heilungsbonus; mit HP%-Set oder ER-2er beim Farmen des 4er"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "hp_"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "heal_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "hp_"
+    },
+    {
+     "stat": "hp"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    9
+   ],
+   "krit_wert": null,
+   "notiz": "genshin-builds v7.3: Heil-Support. Skill heilt in Pausen alle 5 s und praegt Hydro (Reinigung). Burst als Notfall-Knopf. Talents: Skill > Burst > Normal.",
+   "hinweis": ""
+  },
+  "Beidou": {
+   "waffen": [
+    {
+     "key": "FavoniusGreatsword",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "BeaconOfTheReedSea",
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "Verdict",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "WolfsGravestone",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SerpentSpine",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "AThousandBlazingSuns",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "RedhornStonethresher",
+     "rang": 7,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 4,
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_",
+     "atk_"
+    ],
+    "goblet": [
+     "electro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 150
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    1,
+    8,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Klinge der Erlösung (schmiedbar, Snezhnaya)",
+   "krit_wert": null,
+   "notiz": "Im Sandrone-Team trägt sonst niemand Altes Hofritual (+20 % ANG für das Team)."
+  },
+  "Bennett": {
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "MistsplitterReforged",
+     "notiz": "Hoher Basis-ANG mit KSCH (nur bei eigenem Off-Field-Schaden)"
+    },
+    {
+     "rang": 2,
+     "key": "Absolution",
+     "notiz": "KSCH + ANG-Buff nach Skill"
+    },
+    {
+     "rang": 3,
+     "key": "Azurelight",
+     "notiz": "KT, ANG-Buff vor dem Buff-Fenster"
+    },
+    {
+     "rang": 4,
+     "key": "AquilaFavonia",
+     "notiz": "Sehr hoher Basis-ANG als reiner Stat-Stick"
+    },
+    {
+     "rang": 5,
+     "key": "TheAlleyFlash",
+     "notiz": "Hoechster 4-Stern-Basis-ANG mit EK"
+    },
+    {
+     "rang": 6,
+     "key": "FreedomSworn",
+     "notiz": "EK + 20 % ANG fuer das Team (staerkster Teambuffer)"
+    },
+    {
+     "rang": 7,
+     "key": "PeakPatrolSong",
+     "notiz": "VTD% -> Team-SCH-Bonus"
+    },
+    {
+     "rang": 8,
+     "key": "SkywardBlade",
+     "notiz": "ER fuer Burst-Verfuegbarkeit"
+    },
+    {
+     "rang": 9,
+     "key": "SapwoodBlade",
+     "notiz": "EK + 60 EK fuer das Team nach Reaktion"
+    },
+    {
+     "rang": 10,
+     "key": "PrototypeRancour",
+     "notiz": "Schmiedbar, ANG + Energie-Rueckerstattung"
+    },
+    {
+     "rang": 11,
+     "key": "CalamityOfEshu",
+     "notiz": "ANG% mit Schild (eher On-Field)"
+    },
+    {
+     "rang": 12,
+     "key": "FavoniusSword",
+     "notiz": "ER + Partikel fuer das Team (weniger Basis-ANG = schwaecherer Buff)"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "NoblesseOblige",
+     "notiz": "20 % ANG fuer das Team nach Burst (Standard)",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "Instructor",
+     "notiz": "120 EK fuer das Team nach Reaktion",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "notiz": "12 % Elementar-SCH-Bonus fuer das Team nach Reaktion",
+     "teile": 4
+    },
+    {
+     "rang": 4,
+     "key": "DeepwoodMemories",
+     "notiz": "30 % Dendro-WDS-Shred (Dendro-Teams)",
+     "teile": 4
+    }
+   ],
+   "hauptwerte": {
+    "circlet": [
+     "critRate_",
+     "hp_"
+    ],
+    "sands": [
+     "enerRech_",
+     "atk_",
+     "hp_"
+    ],
+    "goblet": [
+     "pyro_dmg_",
+     "hp_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "hp_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    1,
+    1,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Steinschneider-Prototyp (schmiedbar)",
+   "krit_wert": null,
+   "notiz": "Support: ANG-Buff skaliert nur mit Basis-ANG (externe ANG-Buffs wirken nicht darauf). Burst immer zuerst leveln. C6 verleiht Nahkampfwaffen im Feld Pyro."
+  },
+  "Candace": {
+   "waffen": [
+    {
+     "key": "FavoniusLance",
+     "rang": 1,
+     "notiz": "BiS: Partikel bei KT-Treffern erstatten Energie fuer das ganze Team; braucht etwas KT aus Substats"
+    },
+    {
+     "key": "EngulfingLightning",
+     "rang": 2,
+     "notiz": "Riesige ER wird nach Burst in ANG umgewandelt; staerkste Wahl, wenn das Team Energie abdeckt"
+    },
+    {
+     "key": "StaffOfHoma",
+     "rang": 3,
+     "notiz": "Nur wenn das Kit auf HP skaliert oder man schadensoffensiv spielen will"
+    },
+    {
+     "key": "Deathmatch",
+     "rang": 4,
+     "notiz": "Guenstige KT und ANG als Fuelloption fuer Favonius-Procs oder eigenen Schaden"
+    },
+    {
+     "key": "TheCatch",
+     "rang": 5,
+     "notiz": "Gratis-Option: ER plus Burst-Schaden und Burst-KT"
+    },
+    {
+     "key": "PrototypeStarglitter",
+     "rang": 6,
+     "notiz": "Schmiedbarer ER-Stick mit Skill-Ausgelöstem ANG-Buff"
+    },
+    {
+     "key": "SkywardSpine",
+     "rang": 7,
+     "notiz": "ER-Substat plus Passive-KT und Angriffsgeschwindigkeit"
+    },
+    {
+     "key": "BlackTassel",
+     "rang": 8,
+     "notiz": "Budget-HP-Stick, wenn nichts Besseres verfuegbar ist"
+    }
+   ],
+   "sets": [
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Gibt dem Team 12 % Element-Schaden und Traeger 28 % bei passender Hydro-Reaktion; groesster Einzelbuff eines Support-Sets"
+    },
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Nur wenn ihr Burst wirklich Schaden macht; rechnet ER in Burst-Schaden um statt Team-Buffs"
+    },
+    {
+     "key": "Instructor",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "+120 EK fuer die Partei nach jeder Reaktion; kompetitiv in Verdampfungs-/Hyperbloom-/Bloom-Teams"
+    },
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 2,
+     "rang": 4,
+     "notiz": "2+2-Fallback: 2er EoSF (20 % ER) + 2er Hydro-Schaden oder Noblesse"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_",
+     "hp_"
+    ],
+    "goblet": [
+     "hp_",
+     "hydro_dmg_"
+    ],
+    "circlet": [
+     "hp_",
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "hp_"
+    },
+    {
+     "stat": "hp"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    10
+   ],
+   "krit_wert": null,
+   "notiz": "genshin-builds v7.3: Buff-Support. Solo-Hydro braucht ~300 % ER; mit zweiter Hydro-Einheit 200-250 %. Jeder Favonius-Proc spart ~20 % davon. Talents: Burst > Skill > Normal.",
+   "hinweis": ""
+  },
+  "Charlotte": {
+   "hinweis": "",
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "PrototypeAmber",
+     "notiz": "ATK%-Unterwert speist Heilung; Refund alle 2s 4 Energie + Gruppen-HP-Regen"
+    },
+    {
+     "rang": 2,
+     "key": "FavoniusCodex",
+     "notiz": "KT erzeugt bei Treffern alle 12s 6 Partikel; Mehrfachtreffer-Faehigkeit loest oft aus"
+    },
+    {
+     "rang": 3,
+     "key": "ThrillingTalesOfDragonSlayers",
+     "notiz": "Beim Wechsel erhaelt naechste Figur 48% ANG fuer 10s; keine Aufladerate, also ER-Sands"
+    },
+    {
+     "rang": 4,
+     "key": "OathswornEye",
+     "notiz": "ATK%-Unterwert skaliert Heilung; Passiv fuegt nach Faehigkeit Energieaufladung hinzu"
+    },
+    {
+     "rang": 5,
+     "key": "WineAndSong",
+     "notiz": "Energieaufladung Unterwert + ATK-steigernder Passiv; kostenloser 4-Stern"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "NoblesseOblige",
+     "notiz": "4er-Set gewaehrt Gruppe +20% ANG fuer 12s nach Burst; Beste Allround-Wahl",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "TenacityOfTheMillelith",
+     "notiz": "Faehigkeit-Schaden loest 4er-Set-Bonus fuer 20% Gruppen-ANG + Schildstaerke aus",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "OceanHuedClam",
+     "notiz": "2-teiliger Heilungsbonus + Blase wandelt Ueberheilung in Hydro-Flaechenschaden um",
+     "teile": 4
+    },
+    {
+     "rang": 4,
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "notiz": "Loest Kryo-Reaktion aus, um Trupp 15s lang Kryo-SCH-Bonus von 12% zu gewaehren",
+     "teile": 4
+    },
+    {
+     "rang": 5,
+     "key": "SongOfDaysPast",
+     "notiz": "2er-Set Heilungsbonus; 4er-Set zeichnet Heilung auf und wandelt 8% in Bonusschaden um",
+     "teile": 4
+    }
+   ],
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "heal_"
+    }
+   ],
+   "notiz": "Charlotte ist ein Unterstuetzungs-Heiler mit geringem Schaden ausserhalb des Feldes. Trotz Heilungsskalierung auf ATK% ist ihr eigener Schaden gering; Unterstuetzungs-Artefakte und -Waffen werden empfohlen.",
+   "talente": [
+    9,
+    9,
+    6
+   ],
+   "krit_wert": null,
+   "hauptwerte": {
+    "circlet": [
+     "heal_",
+     "atk_",
+     "critRate_"
+    ],
+    "sands": [
+     "enerRech_",
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ]
+   }
+  },
+  "Chasca": {
+   "hinweis": "Kugeln feuern last-in, first-out. Benötigt 3 unterschiedliche Pyro/Hydro/Elektro/Kryo-Verbündete für Umrechnungssatz und DMG Bonus aus Bullet Trick.",
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "AstralVulturesCrimsonPlumage",
+     "notiz": "ANG% als Substatt + stapelbarer SCH-Bonus skaliert mit Pyro/Hydro/Elektro/Kryo-Verbündeten"
+    },
+    {
+     "rang": 2,
+     "key": "AquaSimulacra",
+     "notiz": "HP%-Unterwert ist totes Gewicht, aber grosser CRIT DMG-Wurf + bedingungsloser DMG Bonus"
+    },
+    {
+     "rang": 3,
+     "key": "TheFirstGreatMagic",
+     "notiz": "KSCH-SCHD Unterwert mit SCHD-Bonus fuer aufgeladene Angriffe, steigt bei jedem Schuss"
+    },
+    {
+     "rang": 4,
+     "key": "ThunderingPulse",
+     "notiz": "KSCH-SCHADEN Unterwert, ANG passiv + stapelbarer Standardangriffs-SCHADEN"
+    },
+    {
+     "rang": 5,
+     "key": "SkywardHarp",
+     "notiz": "KRIT-Rate als Unterwert + passives Talent gewaehrt kostenloses ANG als festen Wert"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "ObsidianCodex",
+     "notiz": "Best-in-Slot: Verbrauchen von Nightsoul-Punkten gewaehrt 40% SCHADENS-Bonus auf dem Feld",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "ViridescentVenerer",
+     "notiz": "2er-Set Anemo-SCHADENSbonus ist sauberer Fueller; 4er-Set WDS-Reduktion teamabhaengig",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "MarechausseeHunter",
+     "notiz": "Stapelt bis 36% CRIT-Rate durch HP-Aenderungen; kombinieren mit Furina oder HP-zehrendem Heiler",
+     "teile": 4
+    }
+   ],
+   "nebenwerte": [
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "enerRech_"
+    }
+   ],
+   "notiz": "Chasca DPS Schaden fliesst durch konvertierte Schattenjagd-Huellengeschosse; eigener Anemo-Schaden ist gering. Mehrere Pyro/Hydro/Elektro/Kryo-Verbündete einsetzen, damit mehr Geschosse konvertieren und Reaktionen ausloesen.",
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "hauptwerte": {
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ],
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ]
+   }
+  },
+  "Chevreuse": {
+   "waffen": [
+    {
+     "key": "BlackTassel",
+     "rang": 1,
+     "notiz": "Schwarze Quaste (R5) gibt LP%, darauf skaliert ihr Buff."
+    },
+    {
+     "key": "FavoniusLance",
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "SymphonistOfScents",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "DialoguesOfTheDesertSages",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "RightfulReward",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "PrototypeStarglitter",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "hp_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "hp_",
+     "heal_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 150
+    },
+    {
+     "stat": "hp_"
+    },
+    {
+     "stat": "hp"
+    }
+   ],
+   "talente": [
+    1,
+    8,
+    8
+   ],
+   "hinweis": "Gratis/schmiedbar: Rechtmäßige Belohnung (schmiedbar, Fontaine)",
+   "krit_wert": null,
+   "notiz": ""
+  },
+  "Chiori": {
+   "waffen": [
+    {
+     "key": "CinnabarSpindle",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "UrakuMisugiri",
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "LightbearingMoonshard",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "PrimordialJadeCutter",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "PeakPatrolSong",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "HarbingerOfDawn",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "GoldenTroupe",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "HuskOfOpulentDreams",
+     "teile": 4,
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "def_"
+    ],
+    "goblet": [
+     "geo_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "def_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    8
+   ],
+   "hinweis": "Gratis/schmiedbar: Schwert der Dämmerung (3★, braucht LP über 90 %)",
+   "krit_wert": null,
+   "notiz": "Meta 7.1: Das Schwert der Dämmerung (hast du, R5) wäre stärker, braucht aber dauerhaft über 90 % LP. Ohne Schildgeber im Zibai-Team bleibt die Zinnoberspindel. Die Serenade trägt Aino. Game8 (EN und JP) empfiehlt im Lunar-Crystallize-Team 4er Schale der üppigen Träume, das zählt ebenfalls."
+  },
+  "Chongyun": {
+   "hinweis": "Elementarer Ausbruch wird als Claymore-Schaden behandelt, wodurch Geo-Strukturen/Schilde schneller zerbrechen und Zersplittern ausgeloest werden kann.",
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "SerpentSpine",
+     "notiz": "KRIT-Rate als Substatt mit stapelbarem SCHADENS-Bonus, der auch ausserhalb des Feldes weiterläuft"
+    },
+    {
+     "rang": 2,
+     "key": "SacrificialGreatsword",
+     "notiz": "Zweiter Faehigkeit-Einsatz bedeutet zusaetzliche Kryo-Anwendung + mehr Partikel"
+    },
+    {
+     "rang": 3,
+     "key": "AThousandBlazingSuns",
+     "notiz": "CRIT DMG Nebenwert + ATK-Spike nach Skill-Wirkung, der genau ins Nuke-Fenster fällt"
+    },
+    {
+     "rang": 4,
+     "key": "RedhornStonethresher",
+     "notiz": "Höchster roher CRIT DMG in diesem Slot; VERT-basierter passiver Effekt ist hier nutzlos"
+    },
+    {
+     "rang": 5,
+     "key": "BeaconOfTheReedSea",
+     "notiz": "Hoher Basis-ANG mit KT-Rate; schildbedingte ANG-Stapel sind trivial aufrechtzuerhalten"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "NoblesseOblige",
+     "notiz": "4er-Set gewaehrt Gruppe nach Burst 20% ANG, was den gesamten Nuke vervielfacht",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "EmblemOfSeveredFate",
+     "notiz": "4er-Set wandelt Energieaufladung in bis zu 75% Spezialfähigkeit SCHADEN um",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "BlizzardStrayer",
+     "notiz": "2er-Set gibt 20% Burst SCH; sichere Fallback-Option",
+     "teile": 2
+    }
+   ],
+   "nebenwerte": [
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "enerRech_"
+    }
+   ],
+   "notiz": "Chongyun wird als Burst-Nuke gegenueber dem Haupt-DPS bevorzugt. Burst trifft bei späteren Sternbildern viel härter und deckt groesseren Anteil des Gesamtschadens ab.",
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "hauptwerte": {
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ],
+    "sands": [
+     "atk_",
+     "enerRech_",
+     "eleMas"
+    ],
+    "goblet": [
+     "cryo_dmg_"
+    ]
+   }
+  },
+  "Citlali": {
+   "hinweis": "Skill-Schild skaliert mit Elementarkunde. A1 Passive gewaehrt 20% Pyro/Hydro RES Shred bei Frozen oder Melt.",
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "StarcallersWatch",
+     "notiz": "Erhöht Energy Recharge für konstante Burst-Up-Time; passive kann extra DMG an Truppe verleihen"
+    },
+    {
+     "rang": 2,
+     "key": "ThrillingTalesOfDragonSlayers",
+     "notiz": "Nach Tausch nach Lohen erhält nächste Charakter massive ATK-Erhöhung; Rückgrat vieler Budget-Support-Builds"
+    },
+    {
+     "rang": 3,
+     "key": "FavoniusCodex",
+     "notiz": "Erzeugt weisse Partikel für gesamtes Team bei CRIT, senkt Energiebedarf und glättet Rotationen"
+    },
+    {
+     "rang": 4,
+     "key": "EtherlightSpindlelute",
+     "notiz": "Bietet offensive Boni für Teamkollegen, während Burst-Uptime optimiert wird; nischig, aber potent"
+    },
+    {
+     "rang": 5,
+     "key": "SacrificialFragments",
+     "notiz": "Skill zurücksetzen, sodass Lohen Unterstützungreaktionen zweimal auslöst und doppelt von Artefakt-Boni profitiert"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "notiz": "Nach Auslösen einer Reaktion verleiht Team grossen elementaren Schadenbonus; passt zu reaktionslastigen Teams",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "TenacityOfTheMillelith",
+     "notiz": "Beim Fähigkeits-Treffer verleiht 20% ATK für 3s allen Parteimitgliedern; nahe permanenter Buff",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "Instructor",
+     "notiz": "Auslösen einer Reaktion verleiht gesamtem Team 120 Elementarkunde; 4-Stern-Set, das Reaktionselementarschaden massiv verstärkt",
+     "teile": 4
+    }
+   ],
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    }
+   ],
+   "notiz": "Citlali ist ein Shield Support mit Pyro- und Hydro-RES-Shred durch 4pc Scroll of the Hero of Cinder City und unterstuetzenden Waffen wie TTDS. Bietet Off-Field-Cryo-Anwendung, die Melt für Pyro-Schadensdealer oder Freeze für Hydro-Schadensdealer ermöglicht.",
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": null,
+   "hauptwerte": {
+    "circlet": [
+     "eleMas",
+     "critRate_"
+    ],
+    "sands": [
+     "eleMas",
+     "enerRech_"
+    ],
+    "goblet": [
+     "eleMas"
+    ]
+   }
+  },
+  "Clorinde": {
+   "hinweis": "Fertigkeitenkombos: Mit Burst Q > E > E > 5N3E > N2 oder N3; Ohne Burst E > 6N3E. N = Normalangriff, E = Faehigkeit, Q = Burst.",
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "Absolution",
+     "notiz": "Hoch CRIT DMG Substat + passive Boni Skill und Normal Attack Schaden nach Cast von Skill"
+    },
+    {
+     "rang": 2,
+     "key": "LightOfFoliarIncision",
+     "notiz": "Verstärkt Elemental Mastery zu Normal Attack- und Skill-Schadensbonus nach Faehigkeitennutzung"
+    },
+    {
+     "rang": 3,
+     "key": "HaranGeppakuFutsu",
+     "notiz": "Verleiht Electro DMG Bonus aus Nutzung von Faehigkeiten ausserhalb des Feldes + konvertiert Stapel in Normal Attack DMG"
+    },
+    {
+     "rang": 4,
+     "key": "MistsplitterReforged",
+     "notiz": "Hohe CRIT DMG + passive Stapel Electro Schadensbonus, der Normal Attack und Skill Schaden steigert"
+    },
+    {
+     "rang": 5,
+     "key": "PrimordialJadeCutter",
+     "notiz": "Angebote Krit Rate + wandelt HP in ATK um; sichere Stat-Stick ohne Rotationsanforderung"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "FragmentOfHarmonicWhimsy",
+     "notiz": "Verstaerkt ATK und CRIT DMG, wenn sich HP ändert; harmoniert mit HP-verbrauchenden oder heilenden Supports wie Furina",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "GladiatorsFinale",
+     "notiz": "Erhöht direkt Normal Attack Schaden um 35%, ideal für N3E-Rotation",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "ThunderingFury",
+     "notiz": "Verleiht Electro DMG Bonus + reduziert Skill CD auf Reaktionen, ermöglicht häufige E-Casts",
+     "teile": 4
+    }
+   ],
+   "nebenwerte": [
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "enerRech_"
+    }
+   ],
+   "notiz": "Clorinde ist ein Electro-DPS, der primär durch Elementarfähigkeit Schaden verursacht und den Zustand Nachtwache betritt. Angriffe in diesem Zustand bauen Bund des Lebens auf, der durch erneutes Wirken der Elementarfähigkeit entfernt werden kann.",
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "hauptwerte": {
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ],
+    "sands": [
+     "atk_",
+     "eleMas"
+    ],
+    "goblet": [
+     "electro_dmg_"
+    ]
+   }
+  },
+  "Collei": {
+   "hinweis": "Mit Polar Star: Normal Attack > tippe auf Aufgeladener Angriff > Skill > Burst > Tauschen.",
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "ElegyForTheEnd",
+     "notiz": "Bester Unterstützungsbogen: Energieaufladung Unterwert + parteiweiter ANG%- und Elementarkunde-Buff nach vier Faehigkeit/Spezialfähigkeit-Treffern"
+    },
+    {
+     "rang": 2,
+     "key": "FavoniusWarbow",
+     "notiz": "Budget-Wahl, die Energie löst: Partikel bei CRIT ermöglichen ER-Sands gegen Elementarkunde zu tauschen"
+    },
+    {
+     "rang": 3,
+     "key": "PolarStar",
+     "notiz": "Höchste persönliche Schadensoption - CRIT-Rate Unterwert + Stapelung von ANG%, Faehigkeit und Spezialfähigkeit SCH"
+    },
+    {
+     "rang": 4,
+     "key": "SacrificialBow",
+     "notiz": "Chance, Abklingzeit von Faehigkeit für zweite Dendro-Anwendung zurückzusetzen + zusätzliche Partikel"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "DeepwoodMemories",
+     "notiz": "Standard in Dendro-Teams: 2-teilig Dendro-SCH, 4-teilig reduziert Dendro-RES bei jedem Skill/Burst-Treffer um 30%",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "NoblesseOblige",
+     "notiz": "Führe es nur aus, wenn niemand anderes es tut: 4er-Set gewährt Gruppe +20% ANG für 12s nach Burst",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "TenacityOfTheMillelith",
+     "notiz": "Funktioniert, wenn Faehigkeit Gegner ausserhalb des Feldes trifft: +20% ANG der Gruppe + 30% Schildstärke",
+     "teile": 4
+    },
+    {
+     "rang": 4,
+     "key": "Instructor",
+     "notiz": "Günstiges 4er-Set: Nach Auslösen einer Reaktion erhält Truppe 120 Elementarkunde",
+     "teile": 4
+    },
+    {
+     "rang": 5,
+     "key": "GildedDreams",
+     "notiz": "Selbstsüchtiges Setup - hohe Elementarkunde und ANG%, um eigene Streuungs-Treffer zu verstärken",
+     "teile": 4
+    }
+   ],
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "eleMas"
+    }
+   ],
+   "notiz": "Collei ist ein Reaktions-Support mit Off-Field-Dendro-Anwendung und -Schaden. Standard-Rotation: Skill > Burst > Tauschen.",
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": null,
+   "hauptwerte": {
+    "circlet": [
+     "critRate_",
+     "critDMG_",
+     "eleMas"
+    ],
+    "sands": [
+     "enerRech_",
+     "atk_",
+     "eleMas"
+    ],
+    "goblet": [
+     "dendro_dmg_",
+     "eleMas"
+    ]
+   }
+  },
+  "Columbina": {
+   "waffen": [
+    {
+     "key": "NocturnesCurtainCall",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "PrototypeAmber",
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SacrificialJade",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "FavoniusCodex",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "AubadeOfMorningstarAndMoon",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "SilkenMoonsSerenade",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "hp_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 180
+    },
+    {
+     "stat": "critRate_",
+     "max": 60
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "hp_"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Bernstein-Prototyp (schmiedbar, mehr eigener Schaden, aber weniger Team-Energie)",
+   "krit_wert": null,
+   "notiz": "Abgleich 7.1/7.2: Aufladerate eher 180–200 % (Game8, GameWith, KQM), damit der Burst im Nefer-Team jede Rotation bereit ist. LP-Ziel etwa 35.000. Ihr Bonus gibt im Kampf bis zu +15 % KT."
+  },
+  "Cyno": {
+   "hinweis": "Rotation: E N1 Q E 6[N4E] mit Thundering Fury, oder E N1 Q N2E 3[N5 N2E] ohne.",
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "StaffOfTheScarletSands",
+     "notiz": "Wandelt Elementarkunde in ATK und Kritische Rate um, direkt für Hyperbloom und Aggravate"
+    },
+    {
+     "rang": 2,
+     "key": "DisasterAndRemorse",
+     "notiz": "Bietet ATK und Elementarkunde nach Reaktionen, unterstützt Hyperbloom und Aggravate"
+    },
+    {
+     "rang": 3,
+     "key": "PrimordialJadeWingedSpear",
+     "notiz": "Hohe Kritische Rate und stapelbarer ATK-Buff, starke Generalistenoption, fehlt aber EM für Hyperbloom"
+    },
+    {
+     "rang": 4,
+     "key": "BalladOfTheFjords",
+     "notiz": "EM-Substat und Passiv, das Elementarkunde und ATK nach Reaktionen weiter steigert"
+    },
+    {
+     "rang": 5,
+     "key": "LumidouceElegy",
+     "notiz": "EM-Substat und Passiv, das ATK und Elementarkunde nach Skill-Nutzung erhöht"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "ThunderingFury",
+     "notiz": "4-teilig reduziert Skill-CD nach Reaktionen, ermöglicht häufigere Einsätze und mehr Aggravate/Hyperbloom-Uptime",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "GildedDreams",
+     "notiz": "Massive Elementarkunde und ATK-Buffs aus 4-teilig, erhöht direkt Hyperbloom und Aggravate Schaden",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "FlowerOfParadiseLost",
+     "notiz": "4-teilig erhöht Hyperbloom Schaden um bis zu 40% und gewährt Elementarkunde nach Reaktionen",
+     "teile": 4
+    }
+   ],
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "notiz": "Cyno ist ein Elektro-Haupt-DPS, der im Zustand Pactsworn Pathclearer Schaden durch Skills und Bursts verursacht. Er baut Elementarkunde auf und löst Hyperbloom oder Aggravate aus.",
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "hauptwerte": {
+    "circlet": [
+     "critRate_",
+     "critDMG_",
+     "eleMas"
+    ],
+    "sands": [
+     "eleMas"
+    ],
+    "goblet": [
+     "electro_dmg_",
+     "eleMas"
+    ]
+   }
+  },
+  "Dahlia": {
+   "hinweis": "A4-Passiv erreicht Maximum bei 40.000 HP, also HP stapeln bis zu diesem Limit.",
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "FavoniusSword",
+     "notiz": "Kritische Treffer erzeugen Partikel, speisen Burst für Schild-Auffrischung und Team-Energie"
+    },
+    {
+     "rang": 2,
+     "key": "KeyOfKhajNisut",
+     "notiz": "Massive HP%-Substat und Passiv-HP-Buff helfen, das 40.000-HP-A4-Limit zu erreichen"
+    },
+    {
+     "rang": 3,
+     "key": "TheDockhandsAssistant",
+     "notiz": "HP%-Substat skaliert direkt den Schild zum 40k-Limit, starke 4-Stern-HP-Statistik"
+    },
+    {
+     "rang": 4,
+     "key": "PeakPatrolSong",
+     "notiz": "Bietet DEF und Team-Schadensbuffs, aber keine HP – nur nutzen, wenn Schild auch DEF skaliert"
+    },
+    {
+     "rang": 5,
+     "key": "FreedomSworn",
+     "notiz": "Team-ATK und Elementarkunde-Buffs nach Reaktionen, läuft nur, wenn Schildlimit bereits durch Artefakte erreicht"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "NoblesseOblige",
+     "notiz": "4-teilig gewährt Partei ATK nach Burst, aber keine HP – nutzen, wenn Team-Schaden wichtiger ist als Schildgröße",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "notiz": "4-teilig buffed Partei Elementarschaden nach Reaktionen, stark in Elementarteams",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "TenacityOfTheMillelith",
+     "notiz": "Skill-Treffer gewähren 20% ATK für 3s allen Parteimitgliedern; nahe permanenter Buff",
+     "teile": 4
+    }
+   ],
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "hp_"
+    },
+    {
+     "stat": "critRate_"
+    }
+   ],
+   "notiz": "Dahlia ist ein Schild-Support mit ATK-SPD-Buff, beide skalieren mit HP%. Burst mit Energieaufladung funden, dann HP% stapeln für 40.000-HP-A4-Limit.",
+   "talente": [
+    9,
+    9,
+    6
+   ],
+   "krit_wert": null,
+   "hauptwerte": {
+    "circlet": [
+     "hp_",
+     "heal_"
+    ],
+    "sands": [
+     "enerRech_",
+     "hp_"
+    ],
+    "goblet": [
+     "hp_"
+    ]
+   }
+  },
+  "Danica": {
+   "waffen": [
+    {
+     "key": "TorrentsOfSpring",
+     "rang": 1,
+     "notiz": "Signatur"
+    },
+    {
+     "key": "AThousandBlazingSuns",
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "WolfsGravestone",
+     "rang": 3,
+     "notiz": ""
+    },
+    {
+     "key": "SkywardPride",
+     "rang": 4,
+     "notiz": ""
+    },
+    {
+     "key": "BlazingLionfang",
+     "rang": 5,
+     "notiz": "beste Gratis-Waffe (Event 7.3)"
+    },
+    {
+     "key": "BladeOfAtonement",
+     "rang": 6,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Support"
+    },
+    {
+     "key": "HeartOfTheFurnace",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "nur wenn es niemand anderes trägt"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "atk_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 200
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "krit_wert": null,
+   "talente": [
+    1,
+    9,
+    10
+   ],
+   "notiz": "Vorab-Guide 7.3: Danica als Stellar-Conduct-Support neben dem Haupt-DPS. Aufladerate bis etwa 200 %, solo Elektro mehr.",
+   "hinweis": "Gratis: Blazing Lionfang (Noelle-Event 7.3)"
+  },
+  "Dehya": {
+   "hinweis": "Dehyas Burst löst keine Normal Attack-basierten Effekte aus (z.B. Xingqiu, Beidou).",
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "BeaconOfTheReedSea",
+     "notiz": "Kritische Rate Substat plus ATK stapeln bei Skill-Wirkung und zweiter ATK-Buff außerhalb des Feldes"
+    },
+    {
+     "rang": 2,
+     "key": "RedhornStonethresher",
+     "notiz": "Kritischer Schaden Substat und DEF-skalierende Normal/Charged Attack Buffs"
+    },
+    {
+     "rang": 3,
+     "key": "Verdict",
+     "notiz": "Hohe Basis-ATK, Kritische Rate Substat und Schadensstapel, die mit Elementarschaden der Partei anwachsen"
+    },
+    {
+     "rang": 4,
+     "key": "WolfsGravestone",
+     "notiz": "Enorme ATK Substat mit Team-ATK-Buff bei Treffern – am besten, wenn Artefakte bereits Kritische Rate liefern"
+    },
+    {
+     "rang": 5,
+     "key": "FangOfTheMountainKing",
+     "notiz": "Kritischer Fokus 5-Stern, dessen Passiv ATK% stapelt, wenn Skill-Treffer landen"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "EmblemOfSeveredFate",
+     "notiz": "Wandelt Energieaufladung in Burst-Schaden um, bis zu 25% – Standard, wenn Burst die Hauptlast trägt",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "VourukashasGlow",
+     "notiz": "HP +20% mit Skill und Burst Schaden, der nach erlittenem Schaden wächst – natürliche Wahl für C1 HP%-Builds",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "CrimsonWitchOfFlames",
+     "notiz": "Pyro DMG plus stärkere Vaporize/Melt-Multiplikatoren und schnellerer Reaktionsstapel",
+     "teile": 4
+    }
+   ],
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "hp_"
+    }
+   ],
+   "notiz": "Dehya ist ein Pyro-Neben-DPS oder Support, der durch Skill und Burst Schaden verursacht. Bei C1 rivalisiert HP% mit ATK% und erhöht Überlebensfähigkeit.",
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "hauptwerte": {
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ],
+    "sands": [
+     "atk_",
+     "eleMas",
+     "enerRech_"
+    ],
+    "goblet": [
+     "pyro_dmg_"
+    ]
+   }
+  },
+  "Diluc": {
+   "hinweis": "Kombinations-Notation: N=Normal Attack, E=Skill, Q=Burst. Standard: Q N2 E N2 E N2 E.",
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "BeaconOfTheReedSea",
+     "notiz": "Kritische Rate Substat plus ATK bei Skill-Treffern und erneut bei erlittenem Schaden"
+    },
+    {
+     "rang": 2,
+     "key": "RedhornStonethresher",
+     "notiz": "Kritischer Schaden Substat und DEF-skalierende Normal/Charged Attack Buffs"
+    },
+    {
+     "rang": 3,
+     "key": "AThousandBlazingSuns",
+     "notiz": "Kritische Rate Substat mit Pyro DMG und stapelbarem ATK bei Skill-Wirkungen"
+    },
+    {
+     "rang": 4,
+     "key": "Verdict",
+     "notiz": "Hohe Basis-ATK und Kritische Rate, auch als reiner Statstick besser als die meisten 4-Sterne"
+    },
+    {
+     "rang": 5,
+     "key": "SerpentSpine",
+     "notiz": "Kritische Rate Substat und ansteigender All-Schadensbonus, der mit Feldzeit wächst"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "CrimsonWitchOfFlames",
+     "notiz": "4-teilig fügt Pyro DMG hinzu, verstärkt Vaporize/Melt-Multiplikatoren und stapelt weiteren Pyro DMG bei Skill-Wirkungen",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "GildedDreams",
+     "notiz": "Elementarkunde +80, dann mehr EM oder ATK nach 8s basierend auf Team-Elementen",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "GladiatorsFinale",
+     "notiz": "4-teilig gibt Normal Attack DMG +35% für Claymore-Nutzer ohne Bedingungen",
+     "teile": 4
+    }
+   ],
+   "nebenwerte": [
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "enerRech_"
+    }
+   ],
+   "notiz": "Diluc ist ein Pyro-Haupt-DPS, der durch Normal Attack Schaden mit Pyro-Infusion verursacht. Standard: Q N2 E N2 E N2 E für Team-Buff-Fenster.",
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "hauptwerte": {
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ],
+    "sands": [
+     "eleMas",
+     "atk_"
+    ],
+    "goblet": [
+     "pyro_dmg_"
+    ]
+   }
+  },
+  "Diona": {
+   "waffen": [
+    {
+     "key": "SacrificialBow",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "FavoniusWarbow",
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "ElegyForTheEnd",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SilvershowerHeartstrings",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "RecurveBow",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "MaidenBeloved",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "OceanHuedClam",
+     "teile": 4,
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "Instructor",
+     "teile": 4,
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "hp_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "hp_",
+     "heal_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 160
+    },
+    {
+     "stat": "hp_"
+    },
+    {
+     "stat": "hp"
+    }
+   ],
+   "talente": [
+    1,
+    8,
+    8
+   ],
+   "hinweis": "Gratis/schmiedbar: Favonius-Jagdbogen",
+   "krit_wert": null,
+   "notiz": "Schild und Heilung skalieren mit LP. Abgleich 7.1/7.2: Altes Hofritual (Game8 JP, GenshinBuilds). KQM empfiehlt Zähigkeit, die trägt aber schon Qiqi. Für die Vesna-Buffs braucht sie die Quest „Offenbarung der Hexe“."
+  },
+  "Dori": {
+   "hinweis": "Nutze 2 Elementar-Fähigkeiten pro Burst-Rotation, um ihre extreme Energieanforderungen zu allevieren.",
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "FavoniusGreatsword",
+     "notiz": "Erzeugt Energiepartikel bei kritischen Treffern, adressiert direkt ihre extreme Energieaufladungsbedürfnisse"
+    },
+    {
+     "rang": 2,
+     "key": "SacrificialGreatsword",
+     "notiz": "Setzt Elementar-Fähigkeiten-CD zurück, ermöglicht zwei Wirzungen pro Burst-Rotation ohne Warten"
+    },
+    {
+     "rang": 3,
+     "key": "KatsuragikiriNagamasa",
+     "notiz": "Stellt Energie nach Elementar-Fähigkeiten-Treffern wieder her, glättet die Doppel-Skill-Rotation"
+    },
+    {
+     "rang": 4,
+     "key": "ForestRegalia",
+     "notiz": "Lässt ein Blatt fallen, das Elementarkunde für das Team bufft, fördernd für Dendro-Reaktionen"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "NoblesseOblige",
+     "notiz": "4-teilig gewährt +20% ATK an das Team nach Burst, verwandelt Heilung in Schadensbuff",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "DeepwoodMemories",
+     "notiz": "4-teilig zerkleinert Dendro-RES bei Skill-Treffern, verstärkt Spread/Hyperbloom Schaden",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "Instructor",
+     "notiz": "4-teilig gibt +120 Elementarkunde an das Team nach Reaktionsauslösung, günstig und effektiv für Hyperbloom/Bloom",
+     "teile": 4
+    }
+   ],
+   "nebenwerte": [
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "hp_"
+    },
+    {
+     "stat": "eleMas"
+    }
+   ],
+   "notiz": "Dori ist ein Heil-Support mit Energie-Restaurierung für einen Verbündeten durch Burst. Verwendet zwei Elementar-Fähigkeiten pro Burst-Rotation, um extreme Energieanforderungen zu lindern.",
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": null,
+   "hauptwerte": {
+    "circlet": [
+     "heal_",
+     "hp_",
+     "eleMas"
+    ],
+    "sands": [
+     "enerRech_",
+     "hp_",
+     "eleMas"
+    ],
+    "goblet": [
+     "hp_",
+     "eleMas"
+    ]
+   }
+  },
+  "Durin": {
+   "hinweis": "Denial-Form aktiviert sich, wenn Durin Burst direkt nach E N1 nutzt. In Denial trifft Burst alle 1,25s und kann jeden zweiten Treffer Vaporize/Melt auslösen.",
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "AthameArtis",
+     "notiz": "Signature-tier für diese Rolle: kritischer Stat-Strang plus Reaktionsboni stapeln mit alternierenden Vaporize/Melt-Ticks"
+    },
+    {
+     "rang": 2,
+     "key": "PrimordialJadeCutter",
+     "notiz": "Hohe Basis-ATK, Kritische Rate und stapelbarer ATK-Passiv; reiner Statstick, der Sands frei für Elementarkunde lässt"
+    },
+    {
+     "rang": 3,
+     "key": "MistsplitterReforged",
+     "notiz": "Kritischer Schaden Substat und bedingungsloser Pyro DMG Bonus"
+    },
+    {
+     "rang": 4,
+     "key": "HaranGeppakuFutsu",
+     "notiz": "Wert liegt an Kritischer Rate und ATK%-Sekundärstat; Normal Attack DMG Passiv tut fast nichts für Burst-Rotation"
+    },
+    {
+     "rang": 5,
+     "key": "Absolution",
+     "notiz": "Großer kritischer Schaden mit stapelbarem DMG% Buff, der bei jedem Schaden ausgelöst wird"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "ADayCarvedFromRisingWinds",
+     "notiz": "Reaktionsausgelöste stapelnde Buffs zu DMG und Elementarkunde; Top-Wahl, wenn Bedingung über Off-Feld-Fenster lebendig gehalten werden kann",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "GildedDreams",
+     "notiz": "Schwere Elementarkunde plus ATK aus 4-teilig, egal welche Reaktion ausgelöst wird – sicherste generische Wahl",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "EmblemOfSeveredFate",
+     "notiz": "Wandelt Energieaufladung in Burst-DMG um, sodass man einen ER-Waffen- oder -Sands nutzen kann und Denial-Form jede Rotation aufrechterhält",
+     "teile": 4
+    }
+   ],
+   "nebenwerte": [
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "enerRech_"
+    }
+   ],
+   "notiz": "Durin ist ein Pyro-Neben-DPS oder Buff-Support, der durch Denial-Form Vaporize und Melt Schaden verstärkt. Verwendet E N1 (Skill + Normal Attack) für Denial-Aktivierung.",
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "hauptwerte": {
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ],
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "pyro_dmg_",
+     "atk_"
+    ]
+   }
+  },
+  "Emilie": {
+   "hinweis": "Emilie verursacht keinen Schaden durch Burning selbst – die Reaktion triggert nur kontinuierliche Dendro-Treffer.",
+   "waffen": [
+    {
+     "rang": 1,
+     "key": "LumidouceElegy",
+     "notiz": "ATK% Substat mit Schadenspassiv, der auch Off-Field wirkt – Skill- und Burst-Treffer bleiben stark"
+    },
+    {
+     "rang": 2,
+     "key": "CalamityQueller",
+     "notiz": "ATK% Substat, verdoppelt ATK-Bonus waehrend Off-Field-Zeit – perfekt fuer gewechselten DPS"
+    },
+    {
+     "rang": 3,
+     "key": "SymphonistOfScents",
+     "notiz": "Hoher CRIT-Wert und reaktionssteigernder Passiv, der anhaltenden Off-Field-Schaden belohnt"
+    },
+    {
+     "rang": 4,
+     "key": "StaffOfHoma",
+     "notiz": "CRIT DMG und wandelt HP in ATK um; mit etwas HP-Stacking schlaegt Nefer von ueberall hart zu"
+    },
+    {
+     "rang": 5,
+     "key": "Deathmatch",
+     "notiz": "CRIT Rate Substat; Passiv erhoebt ATK und Elementar-DMG basierend auf naechen Feinden"
+    }
+   ],
+   "sets": [
+    {
+     "rang": 1,
+     "key": "UnfinishedReverie",
+     "notiz": "Erhoebt ATK um 18% und 4-teilig verstarkt Schaden nach Reaktionen – flexibel fuer Off-Field-Burst-Fenster",
+     "teile": 4
+    },
+    {
+     "rang": 2,
+     "key": "DeepwoodMemories",
+     "notiz": "Boost Dendro DMG und shredded RES – Schluessel fuer Dendro-Off-Field-Carries",
+     "teile": 4
+    },
+    {
+     "rang": 3,
+     "key": "GoldenTroupe",
+     "notiz": "Top-Wahl fuer Off-Field-Skill-Schaden: 4-teilig gibt bis zu +70% Elemental Skill DMG waehrend Off-Field",
+     "teile": 4
+    }
+   ],
+   "nebenwerte": [
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "enerRech_"
+    }
+   ],
+   "notiz": "Emilie ist Off-Field-DPS, die durch Lumidouce Case Dendro-Schaden verursacht. Buildet ATK und CRIT statt Reaktions-Stats. Skill-Talent hat hoechste Prioritaet.",
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "hauptwerte": {
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ],
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "dendro_dmg_"
+    ]
+   }
+  },
+  "Escoffier": {
+   "waffen": [
+    {
+     "key": "MissiveWindspear",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "FavoniusLance",
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "SymphonistOfScents",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "EngulfingLightning",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "CalamityQueller",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "StaffOfHoma",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "FracturedHalo",
+     "rang": 7,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "LumidouceElegy",
+     "rang": 8,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "GoldenTroupe",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "BlizzardStrayer",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "cryo_dmg_",
+     "atk_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 180
+    },
+    {
+     "stat": "critRate_",
+     "max": 80
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Wächterlied (schmiedbar, Snezhnaya): Stangenwaffe, die bei Reaktionen Energie zurückgibt. Favonius-Lanze bei Energiemangel.",
+   "krit_wert": null,
+   "notiz": "Abgleich 7.1/7.2: Aufladerate-Ziel 180 % (Seiten nennen 150–200 %). KQM hält Support-Sets (Zähigkeit, Altes Hofritual) fürs Team für besser, Game8/GameWith/GenshinBuilds bleiben bei Goldtruppe."
+  },
+  "Eula": {
+   "waffen": [
+    {
+     "key": "SongOfBrokenPines",
+     "rang": 1,
+     "notiz": "Hohe Basis-ATK und Physical-Schadensbonus; Passiv gewaehrt Sigil of Whispers"
+    },
+    {
+     "key": "WolfsGravestone",
+     "rang": 2,
+     "notiz": "Massive ATK%-Substat und Passiv, der ATK und Team-ATK boostet"
+    },
+    {
+     "key": "BeaconOfTheReedSea",
+     "rang": 3,
+     "notiz": "CRIT-Rate-Substat und skill-getriggerte ATK-Buffs"
+    },
+    {
+     "key": "SkywardPride",
+     "rang": 4,
+     "notiz": "Energy-Recharge-Substat loest Burst-Uptime; Passiv fuegt DMG-Bonus und Vacuum Blades hinzu"
+    },
+    {
+     "key": "SerpentSpine",
+     "rang": 5,
+     "notiz": "CRIT-Rate-Substat und stapelnder DMG-Bonus; bei vollen Stapeln +30% DMG, Schild empfohlen"
+    }
+   ],
+   "sets": [
+    {
+     "key": "PaleFlame",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Optimales Set: 25% Physical DMG, 4-teilig +50% Physical DMG und 18% ATK nach Skill-Treffern"
+    },
+    {
+     "key": "BloodstainedChivalry",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "2-teilig Physical DMG +25%; kombiniert mit Pale Flame 2 fuer konsistente 50%"
+    },
+    {
+     "key": "GladiatorsFinale",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "2pc ATK +18%; 4pc Normalangriffs-DMG +35% fuer Claymore-Nutzer"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "physical_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "notiz": "Eula ist On-Field-Physical-DPS; viel ihres Schadens kommt aus dem Burst, bei niedriger Konstellation traegt auch der Normalangriff viel bei. Mindestens ~130% Energieaufladung anstreben.",
+   "hinweis": "Ohne Burst: NA-Spam mit getapptem Skill. Mit Burst: tap Skill, Burst, 4 NA, hold Skill, 4 NA. Hold-Skill erst fast am Ende des Lightfall Sword nutzen."
+  },
+  "Faruzan": {
+   "waffen": [
+    {
+     "key": "FavoniusWarbow",
+     "rang": 1,
+     "notiz": "Senkt ihren sehr hohen Energiebedarf deutlich. Du hast eine Kopie auf R4."
+    },
+    {
+     "key": "SacrificialBow",
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "ElegyForTheEnd",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SnareHook",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "EndOfTheLine",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "FadingTwilight",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "ViridescentVenerer",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_"
+    ],
+    "goblet": [
+     "anemo_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 240
+    },
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    }
+   ],
+   "talente": [
+    1,
+    6,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Opferbogen als zweite Wahl",
+   "krit_wert": null,
+   "notiz": "Abgleich 7.1/7.2: Grünlicher Schatten bringt Vesna nichts (Icy Veins, GameWith JP, Game8 JP). Vor C6 4er Schriftrolle des Helden der Glutstadt, sonst Altes Hofritual, falls Diona es nicht trägt. Aufladerate 225–250 % ohne C6. Mehrere Seiten empfehlen Faruzan für Vesna erst ab C6."
+  },
+  "Fischl": {
+   "waffen": [
+    {
+     "key": "PolarStar",
+     "rang": 1,
+     "notiz": "Elementar-Faehigkeits-Treffer stapeln ATK-Buff; bei 4 Stapeln kommt CRIT Rate dazu"
+    },
+    {
+     "key": "AquaSimulacra",
+     "rang": 2,
+     "notiz": "CRIT-DMG-Substat plus 20% DMG-Bonus waehrend Off-Field-Zeit"
+    },
+    {
+     "key": "ThunderingPulse",
+     "rang": 3,
+     "notiz": "CRIT-DMG-Substat mit stapelndem ATK aus Skill- und Burst-Wirkungen"
+    },
+    {
+     "key": "SkywardHarp",
+     "rang": 4,
+     "notiz": "Saubere CRIT-Rate-Substat und 20% CRIT DMG ohne Bedingungen"
+    },
+    {
+     "key": "TheStringless",
+     "rang": 5,
+     "notiz": "Elementarkunde-Substat plus 24% Skill- und Burst-DMG, die Oz direkt staerken"
+    }
+   ],
+   "sets": [
+    {
+     "key": "GoldenTroupe",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Standard: 2pc gibt 20% Elementar-Faehigkeits-DMG, 4pc noch einmal 25% waehrend Off-Field; Ozs koordinierte Angriffe zaehlen als Skill-Schaden"
+    },
+    {
+     "key": "ThunderingFury",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "4pc gibt 35% mehr Schaden gegen elektro-beeinflusste Feinde; Oz haelt den Aura fast permanent aufrecht"
+    },
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "4pc proct aus Oz' Skill-Treffern fuer teamweiten 20% ATK-Buff"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "electro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "eleMas"
+    }
+   ],
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "notiz": "Fischl ist Off-Field-DPS: Oz verursacht kontinuierlichen Elektro-Schaden. Skill und Burst beschwören beide Oz – fuer hohe Uptime abwechseln.",
+   "hinweis": "Polar Star: schnelle Normal- und Ladungsschüsse vor Oz-Beschwörung fuer mehr Stapel. Thundersoother funktioniert ohne konstanten Elektro-Aura deutlich schlechter."
+  },
+  "Flins": {
+   "waffen": [
+    {
+     "key": "BloodsoakedRuins",
+     "rang": 1,
+     "notiz": "Top-5-Stern-Peitsche fuer reaktionsskalierten Schaden; hoher Basiswert plus Schadensverstärkung, die seine Lunar-Charged-Fenster am staerksten pusht"
+    },
+    {
+     "key": "StaffOfTheScarletSands",
+     "rang": 2,
+     "notiz": "Wandelt Elementarkunde in flaches ATK um, jeder EM-Wurf tut doppelt so viel"
+    },
+    {
+     "key": "FracturedHalo",
+     "rang": 3,
+     "notiz": "Premium-Statstick, dessen Schadenspassiv mit seinem On-Field-Fenster synchron laeuft"
+    },
+    {
+     "key": "StaffOfHoma",
+     "rang": 4,
+     "notiz": "Massive CRIT DMG und HP-zu-ATK-Konversion; flaches ATK naehrt seine Multiplikatoren"
+    },
+    {
+     "key": "PrimordialJadeWingedSpear",
+     "rang": 5,
+     "notiz": "Steigende CRIT Rate und ATK-Stapel belohnen die lange ununterbrochene Feldzeit"
+    }
+   ],
+   "sets": [
+    {
+     "key": "NightOfTheSkysUnveiling",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Speziell fuer Moonsign-Reaktionen gebaut: boostet Elementarkunde und Reaktionsausgabe; Best in Slot mit zweitem Moonsign-Buendnis"
+    },
+    {
+     "key": "GildedDreams",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Kostenlose Elementarkunde im 2teiler; 4teiler wandelt Team-Vielfalt in ATK und mehr EM – staerkster Generalisten-Fallback"
+    },
+    {
+     "key": "GladiatorsFinale",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Flaches ATK% plus Normalangriffs-Schaden; nur lohnenswert, wenn ein grosser Teil des Outputs aus unbufften Normalangriffen kommt"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "eleMas"
+    }
+   ],
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "notiz": "Flins ist Elektro-On-Field-DPS, der Elektro-Charged in Lunar-Charged wandelt (ATK-Skalierung). A4 wandelt 8% seiner ATK in Elementarkunde (max. 160).",
+   "hinweis": "Flins benoetigt einen zweiten Moonsign-Charakter im Team, um einen grossen Teil seines Schadenspotenzials freizuschalten."
+  },
+  "Freminet": {
+   "waffen": [
+    {
+     "key": "SongOfBrokenPines",
+     "rang": 1,
+     "notiz": "Best in Slot fuer Physical: Physical-DMG-Bonus-Substat plus Team-ATK-Buff und Angriffsgeschwindigkeit nach Normalangriff-Treffern"
+    },
+    {
+     "key": "SkywardPride",
+     "rang": 2,
+     "notiz": "Hohe Basis-ATK und Energy Recharge glatten Burst-Uptime; Passiv fuegt All-DMG-Bonus und Vacuum Blades hinzu"
+    },
+    {
+     "key": "FangOfTheMountainKing",
+     "rang": 3,
+     "notiz": "Top-Basis-ATK und CRIT Rate; Pyro-Reaktionspassiv feuert selten in Mono-Physical, reiner Statstick"
+    },
+    {
+     "key": "Verdict",
+     "rang": 4,
+     "notiz": "Hohe Basis-ATK und CRIT Rate; Passiv boostet ATK und Skill-DMG, passt zur E-lastigen Rotation"
+    },
+    {
+     "key": "SerpentSpine",
+     "rang": 5,
+     "notiz": "Battle-Pass-Claymore mit CRIT Rate und stapelndem DMG-Bonus; eine der besten 4-Stern-Crit-Optionen"
+    }
+   ],
+   "sets": [
+    {
+     "key": "PaleFlame",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "4pc: 25% Physical DMG und nach Skill-Treffern 50% mehr – die E-lastige Rotation haelt das leicht; Default-Best-in-Slot"
+    },
+    {
+     "key": "GladiatorsFinale",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "4pc +35% Normalangriffs-DMG und 2pc ATK +18%; boostet direkt die Physical-Normal-Strings der Rotation"
+    },
+    {
+     "key": "MarechausseeHunter",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "4pc: CRIT Rate stapelt bei HP-Aenderung; mit Furina bis 36% CRIT Rate, allows CRIT DMG stacking"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "physical_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "notiz": "Freminet ist Cryo-Claymore-On-Field-DPS; sein Kit dreht sich um Pers-Timer-Stacks und Physical Shattering Pressure (Shatter/Physical).",
+   "hinweis": "Rotation: E, Q, N2, E, dann 3x [N1, E, N2]. Auf Druckstufe 4 kann ein Normalangriff den Skill ersetzen und beendet Pers-Timer."
+  },
+  "Furina": {
+   "waffen": [
+    {
+     "key": "FavoniusSword",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "SplendorOfTranquilWaters",
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "PrimordialJadeCutter",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "FesteringDesire",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "KeyOfKhajNisut",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "UrakuMisugiri",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "FleuveCendreFerryman",
+     "rang": 7,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "GoldenTroupe",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "hp_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "hp_",
+     "hydro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "hp_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 180
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Schiffer des Fleuve Cendré (Angeln, Fontaine)",
+   "krit_wert": null,
+   "notiz": "Abgleich 7.1/7.2: Aufladerate mindestens 180 %, laut Game8 JP etwa 220 %, wenn sie die einzige Hydro-Figur ist (im Skirk-Team der Fall). 4er Zähigkeit der Millelithen zählt ebenfalls (GenshinBuilds, Icy Veins)."
+  },
+  "Gaming": {
+   "waffen": [
+    {
+     "key": "GestOfTheMightyWolf",
+     "rang": 1,
+     "notiz": "ATK% und Passiv, der Normalangriffsschaden nach Sigil-Aufnahme boostet – starke On-Field-Wahl fuer anhaltende Claymore-Swings"
+    },
+    {
+     "key": "SerpentSpine",
+     "rang": 2,
+     "notiz": "CRIT Rate und stapelnder DMG-Bonus belohnen lange Feldzeit; Treffer vermeiden, um Stapel zu halten"
+    },
+    {
+     "key": "RedhornStonethresher",
+     "rang": 3,
+     "notiz": "CRIT-DMG-Substat; der hohe CRIT DMG-Wert funktioniert auch ohne DEF-Skalierung"
+    },
+    {
+     "key": "AThousandBlazingSuns",
+     "rang": 4,
+     "notiz": "Gibt Pyro-DMG-Bonus und CRIT Rate, verstaerkt direkt Gaming' Vaporize- und Melt-Output"
+    },
+    {
+     "key": "Rainslasher",
+     "rang": 5,
+     "notiz": "Elementarkunde und Bonus gegen Hydro/Pyro-beeinflusste Feinde – perfekt fuer Vaporize-Teams mit Xingqiu"
+    }
+   ],
+   "sets": [
+    {
+     "key": "CrimsonWitchOfFlames",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "2pc boostet Pyro DMG; 4pc verbessert Overloaded, Burning und Burgeon und staerkt Vaporize/Melt bei haeufigem Skill-Einsatz"
+    },
+    {
+     "key": "MarechausseeHunter",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "CRIT Rate aus HP-Aenderungen laesst CRIT DMG auf den Substats stapeln; synergisiert mit HP-drainenden Heilern"
+    },
+    {
+     "key": "GildedDreams",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Gibt Elementarkunde und wandelt Team-Vielfalt in ATK% – gut fuer reaktionsfokussierte Teams (Burgeon, Overloaded)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "eleMas",
+     "atk_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "pyro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "notiz": "Gaming ist Pyro-On-Field-DPS, der seinen Skill-Burst-Zustand (Wushou) fuer Sturzangriffe (Plunging Attacks) nutzt und dabei zuverlaessig Vaporize oder Melt ausloest.",
+   "hinweis": "Vaporize-DPS: Fruitful Hook ab R4+ ist seine beste Waffe. Rainslasher nur in Vaporize-Teams, bei R5 etwa auf Hoehe von Redhorn Stonethresher."
+  },
+  "Ganyu": {
+   "waffen": [
+    {
+     "key": "AstralVulturesCrimsonPlumage",
+     "rang": 1,
+     "notiz": "Chasca's signature: CRIT DMG, boostet direkt Ladungsangriffs-Schaden und Melt-Schaden"
+    },
+    {
+     "key": "HuntersPath",
+     "rang": 2,
+     "notiz": "CRIT Rate und Elementarkunde; Passiv erhoemt Ladungsangriffs-Schaden basierend auf EM"
+    },
+    {
+     "key": "TheFirstGreatMagic",
+     "rang": 3,
+     "notiz": "CRIT DMG mit ATK%-Buff und zusaetzlichem ATK nach Skill-Einsatz"
+    },
+    {
+     "key": "AquaSimulacra",
+     "rang": 4,
+     "notiz": "Hoher CRIT DMG-Wert; Passiv boostet Schaden wenn Feinde nahe sind"
+    },
+    {
+     "key": "AmosBow",
+     "rang": 5,
+     "notiz": "ATK% mit Ladungsangriffs-Buff; je weiter der Pfeil fliegt, desto staerker der Bonus"
+    }
+   ],
+   "sets": [
+    {
+     "key": "WanderersTroupe",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "4-teilig: +35% Ladungsangriffs-Schaden und +80 EM – Best in Slot fuer Melt"
+    },
+    {
+     "key": "ShimenawasReminiscence",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "4-teilig: +50% Ladungsangriffs-Schaden auf Kosten von 15 Energie; Burst wird in Melt-Teams nicht genutzt"
+    },
+    {
+     "key": "GildedDreams",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "4-teilig: bis zu +150 EM und +18% ATK basierend auf Team-Zusammensetzung"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "eleMas",
+     "atk_"
+    ],
+    "goblet": [
+     "cryo_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "notiz": "Ganyu ist Cryo-On-Field-DPS, die Ladungsangriffe (Level 2 Frostflake Arrow) fuer Melt oder Freeze nutzt. In Melt-Teams wird der Burst oft uebersprungen, um die Pyro-Aura nicht zu verbrauchen.",
+   "hinweis": "Melt: Ladungsangriff ohne ICD auf beiden Schuessen – beide koennen Melt ausloesen. Freeze: Burst ist Haupt-Schadensquelle. Talent-Prioritaet: Freeze NA >= Burst > Skill; Melt NA > Skill."
+  },
+  "Gorou": {
+   "waffen": [
+    {
+     "key": "FavoniusWarbow",
+     "rang": 1,
+     "notiz": "Energy Recharge Substat und Partikel-Generierung; deckt den meisten Energiebedarf fuer 60-80-Kosten-Carrys ab"
+    },
+    {
+     "key": "SnareHook",
+     "rang": 2,
+     "notiz": "Guenstige ER-Statstick-Option waehrend man auf Favonius wartet"
+    },
+    {
+     "key": "SacrificialBow",
+     "rang": 3,
+     "notiz": "Skill-Reset verdoppelt Partikel-Output und erlaubt Banner-Neuplatzierung ausserhalb der Cooldown"
+    },
+    {
+     "key": "ElegyForTheEnd",
+     "rang": 4,
+     "notiz": "Energy Recharge mit EM und ATK%-Buff fuer das Team nach Skill/Burst-Treffern"
+    },
+    {
+     "key": "TheStringless",
+     "rang": 5,
+     "notiz": "EM-Substat; nur in EM-skalierenden Teams relevant"
+    }
+   ],
+   "sets": [
+    {
+     "key": "TheExile",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "2-teilig +20% ER; 4-teilig gewaehrt 2 Energie an alle Teammitglieder nach Burst – guenstigste Battery fuer 60-80-Kosten-Carrys"
+    },
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "20% Team-ATK nach Burst; stapelt sich auf den Banner-DEF-Buff"
+    },
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Crystallize zaehlt als Reaktion, also gewaehren Shards 12% Geo-DMG-Bonus fuer 15s"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_"
+    ],
+    "goblet": [
+     "geo_dmg_",
+     "def_"
+    ],
+    "circlet": [
+     "critRate_",
+     "def_",
+     "heal_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "def_"
+    },
+    {
+     "stat": "critRate_"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    9
+   ],
+   "krit_wert": null,
+   "notiz": "Gorou ist Geo-Support, der DEF und Geo-DMG-Buffs gibt. Skill- und Burst-Buffs skalieren mit der Geo-Charakterzahl im Team (max. 3). C2 verlaengert Burst-Dauer von 9s auf 12s bei Crystallize-Shards.",
+   "hinweis": "Burst zulezt wirken bevor man zum DPS wechselt. ER% Substats sind meist wichtiger als korrekte Haupt-Stats: persoenlicher Schaden ist vernachlaessigbar, Burst-Uptime nicht."
+  },
+  "HuTao": {
+   "waffen": [
+    {
+     "key": "DragonsBane",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "CrimsonWitchOfFlames",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "hp_"
+    ],
+    "goblet": [
+     "pyro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "eleMas",
+     "richtwert": 150
+    },
+    {
+     "stat": "hp_"
+    }
+   ],
+   "talente": [
+    10,
+    10,
+    8
+   ],
+   "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist ihre beste 4★-Waffe für Verdampfen.",
+   "krit_wert": 180,
+   "notiz": ""
+  },
+  "Iansan": {
+   "waffen": [
+    {
+     "key": "EngulfingLightning",
+     "rang": 1,
+     "notiz": "Energy Recharge Substat deckt Burst-Kosten; Passiv konvertiert ueberschuessige ER in ATK%, was direkt in den Buff einfliesst"
+    },
+    {
+     "key": "SymphonistOfScents",
+     "rang": 2,
+     "notiz": "Enorme Basis-ATK plus Off-Field-Team-ATK-Buff; stapelt sich mit dem Kinetic Energy Scale Transfer"
+    },
+    {
+     "key": "CalamityQueller",
+     "rang": 3,
+     "notiz": "Grosse Basis-ATK und ATK%-Substat, die waehrend Off-Field-Zeit weiter steigt"
+    },
+    {
+     "key": "FavoniusLance",
+     "rang": 4,
+     "notiz": "Guenstigste zuverlaessige Option: Partikel von On-Field-CRIT-Treffern erstatten Energie an das ganze Team"
+    },
+    {
+     "key": "TamayurateiNoOhanashi",
+     "rang": 5,
+     "notiz": "Kostenloses Inazuma-Craft: ER-Substat und ATK%-Passiv nach Skill-Wirkung"
+    }
+   ],
+   "sets": [
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "2-teilig ER deckt Burst-Kosten; 4-teilig gibt teamweiten 28% Elementar-DMG-Bonus nach Reaktion – meist groesserer Team-Gewinn als rohes ATK"
+    },
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "2-teilig +20% ATK erhoemt den transferierten Buff; 4-teilig legt separaten 20% Team-ATK-Buff auf Burst"
+    },
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 2,
+     "rang": 3,
+     "notiz": "Nur der 2-teilige ER-Bonus zaehlt; der 4-teilige Burst-Schadens-Skalierung ist wertlos auf einem Build ohne persoenlichen Schaden"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "atk_",
+     "critRate_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "critRate_"
+    }
+   ],
+   "talente": [
+    1,
+    1,
+    9
+   ],
+   "krit_wert": null,
+   "notiz": "Iansan ist Elektro-Support, der einen Flaches-ATK-Buff gibt, der mit der Bewegung des On-Field-Charakters skaliert. Max. 54 Nightsoul Points; unter 42 faellt der Buff zurueck. Bewegung erhalten = Uptime halten.",
+   "hinweis": "Bewegung = jede Distanz, vertikal oder horizontal: Angriffe, Skill/Burst-Animationen, Spruenge. C1: 6 Nightsoul Points verbrauchen gewaehrt 15 Energie – senkt Burst-Kosten effektiv von 70 auf 55."
+  },
+  "Ifa": {
+   "waffen": [
+    {
+     "key": "SunnyMorningSleepIn",
+     "rang": 1,
+     "notiz": "Nach elementarem Treffer gewaehrt Stapel, die Elementar-DMG-Bonus und Elementarkunde erhoehen"
+    },
+    {
+     "key": "StarcallersWatch",
+     "rang": 2,
+     "notiz": "Gibt Bonus-ATK und Elementarkunde, die steigt wenn das Team Reaktionen ausloest"
+    },
+    {
+     "key": "AThousandFloatingDreams",
+     "rang": 3,
+     "notiz": "Erhoeht die Elementarkunde des ganzen Teams und gibt dem Traeger einen flachen Reaktions-Schadensbonus basierend auf Team-EM"
+    },
+    {
+     "key": "WanderingEvenstar",
+     "rang": 4,
+     "notiz": "Konvertiert einen Teil der Elementarkunde in ATK und teilt diesen Vorteil mit dem Team"
+    },
+    {
+     "key": "SacrificialFragments",
+     "rang": 5,
+     "notiz": "Grosse Elementarkunde und Chance auf Skill-Cooldown-Reset fuer haeufigere Reaktions-Sequences"
+    }
+   ],
+   "sets": [
+    {
+     "key": "ViridescentVenerer",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "2-teilig boostet Anemo-DMG; 4-teilig erhoeht Swirl-Schaden und zerkleinert den infundierten Element-Widerstand"
+    },
+    {
+     "key": "ObsidianCodex",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Während Nightsoul's Blessing: 15% CRIT Rate und 40% Elementar-DMG-Bonus nach Skill – bestes Schadens-Set fuer Natlan-Charaktere"
+    },
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Nach Reaktion: +28% Elementar-DMG-Bonus fuer das Team fuer 15s"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "eleMas",
+     "enerRech_"
+    ],
+    "goblet": [
+     "eleMas"
+    ],
+    "circlet": [
+     "eleMas"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    9
+   ],
+   "krit_wert": null,
+   "notiz": "Ifa ist Anemo-On-Field-DPS und Heiler. Skaliert auf Elementarkunde fuer teamweites Heilen waehrend er Reaktionen auf dem Feld antreibt. Buff Swirl und Electro-Charged basierend auf totalen Team-Nightsoul-Points – bis zu 150 (200 bei C2).",
+   "hinweis": "Kombination mit Ororon wird stark empfohlen. Alles unter Mappa Mare gibt kein Heilen. Thrilling Tales of Dragon Slayers erhoemt Off-Field-ATK%, insbesondere Fischl, Xingqiu, Ororon."
+  },
+  "Illuga": {
+   "waffen": [
+    {
+     "key": "FavoniusLance",
+     "rang": 1,
+     "notiz": "Gibt Energy Recharge und generiert Partikel bei CRIT-Treffern – finanziert Burst fuer das ganze Team"
+    },
+    {
+     "key": "DragonsBane",
+     "rang": 2,
+     "notiz": "Hohe Elementarkunde-Substat und 20% DMG-Bonus gegen Hydro/Pyro-beeinflusste Feinde"
+    },
+    {
+     "key": "KitainCrossSpear",
+     "rang": 3,
+     "notiz": "Elementarkunde-Substat und Energie-Rueckerstattung nach Skill; EM skaliert auch Crystallize-Shields und Moondrift-Output"
+    },
+    {
+     "key": "EngulfingLightning",
+     "rang": 4,
+     "notiz": "Massive Energy Recharge konvertiert zu ATK, stellt sicher dass Burst immer bereit ist"
+    },
+    {
+     "key": "SkywardSpine",
+     "rang": 5,
+     "notiz": "Energy Recharge Substat plus CRIT Rate und Angriffsgeschwindigkeit"
+    }
+   ],
+   "sets": [
+    {
+     "key": "SilkenMoonsSerenade",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "2-teilig +18% ATK; 4-teilig nach Skill gibt Team 20% ATK fuer 16s – buffed Team-Schaden waehrend Linnea Nightingale's Song aufbaut"
+    },
+    {
+     "key": "GildedDreams",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Taucht in den Showcase-Builds der Quelle auf (ca. 3 %), keine offizielle Empfehlung; 4er-Set steigert EM"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "eleMas",
+     "enerRech_"
+    ],
+    "goblet": [
+     "eleMas"
+    ],
+    "circlet": [
+     "eleMas"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "critRate_"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    9
+   ],
+   "krit_wert": null,
+   "notiz": "Illuga ist Geo-Off-Field-Buff-Support. Elemental Burst wendet Nightingale's Song an, buffed Geo-DMG und Lunar-Crystallize-DMG; skaliert mit Elementarkunde, A4 verstaerkt es pro Geo/Hydro-Verbündeten im Team.",
+   "hinweis": "Nightingale's Song startet bei 21 Stapeln; jeder Geo-Konstrukt auf dem Feld beim Burst-Wirkung – oder waehrenddesselben erstellt – gibt 5 Stapel, bis zu +15. Lunar-Crystallize-Moondrifts zaehlen als Geo-Konstrukte. Quelle nennt als Set nur Silken Moon's Serenade 4pc; die dort genannte „EM +80“-Zeile ist kein Set (frueher faelschlich als ElementalMasterySet gefuehrt)."
+  },
+  "Ineffa": {
+   "waffen": [
+    {
+     "key": "ProspectorsShovel",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "FracturedHalo",
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "StaffOfTheScarletSands",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "LumidouceElegy",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SymphonistOfScents",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "StaffOfHoma",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "BloodsoakedRuins",
+     "rang": 7,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "SilkenMoonsSerenade",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "AubadeOfMorningstarAndMoon",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "GildedDreams",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "ADayCarvedFromRisingWinds",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "eleMas"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist schmiedbar und ihre beste Gratis-Waffe.",
+   "krit_wert": null,
+   "notiz": "EK ist für sie etwa so gut wie ANG%. Aufladerate braucht sie vor C2 kaum."
+  },
+  "Jahoda": {
+   "waffen": [
+    {
+     "key": "FavoniusWarbow",
+     "rang": 1,
+     "notiz": "CRIT-Treffer erstatten 6 Energie alle 12s bei R5, decken den meisten Burst-Kosten und geben Partikel ans ganze Team"
+    },
+    {
+     "key": "ElegyForTheEnd",
+     "rang": 2,
+     "notiz": "Skill oder Burst geben dem Team 100 Elementarkunde und 20% ATK fuer 12s – direkter Schadens-Spike fuer Vaporize/Melt-Kerne"
+    },
+    {
+     "key": "RainbowSerpentsRainBow",
+     "rang": 3,
+     "notiz": "Hohe Basis-ATK mit Elementarkunde-Substat; stapelnder Schadensbuff belohnt die Off-Field-Rotation"
+    },
+    {
+     "key": "SnareHook",
+     "rang": 4,
+     "notiz": "Budget-Option wenn Favonius belegt ist; Passiv fuegt Extra-Treffer hinzu die Infusions-Fenster auffrischen"
+    },
+    {
+     "key": "SkywardHarp",
+     "rang": 5,
+     "notiz": "CRIT Rate Substat und 20% CRIT DMG ohne Bedingungen"
+    }
+   ],
+   "sets": [
+    {
+     "key": "ViridescentVenerer",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "4-teilig Swirl streift 40% Pyro, Hydro, Electro und Cryo Widerstand fuer 10s – der groesste Einzel-Multiplikator fuer dieses Infusions-Setup"
+    },
+    {
+     "key": "SilkenMoonsSerenade",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Sein Moonsign: Ascendant Gleam Bonus erhoemt Reaktions-Schaden und haelt den Stapel lebendig"
+    },
+    {
+     "key": "DeepwoodMemories",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Wechseln wenn der Schadenskern Spread, Hyperbloom oder Bloom ist: 4-teilig Dendro-Widerstand-Zerkleinerung ueberwiegt Viridescent in diesen Teams"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_",
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "heal_",
+     "atk_",
+     "critRate_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "eleMas"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    9
+   ],
+   "krit_wert": null,
+   "notiz": "Jahoda ist Anemo-Off-Field-Reaktions-DPS und Heil-Support. Will Moonsign: Ascendant Gleam aktiv fuer vollen Wert. Infusions-Prioritaet bei Skill und Burst: Pyro > Hydro > Electro > Cryo.",
+   "hinweis": "Wenn der aktive Charakter bei 70% HP oder mehr ist, heilt der Burst auch den Charakter mit den niedrigsten HP. C6 triggert nur wenn die Purr-Loined Treasure Flask voll ist."
+  },
+  "Jean": {
+   "waffen": [
+    {
+     "key": "PrimordialJadeCutter",
+     "rang": 1,
+     "notiz": "Hohe CRIT Rate und ATK aus HP-Boost – stat stick fuer Heilung und Schaden"
+    },
+    {
+     "key": "FreedomSworn",
+     "rang": 2,
+     "notiz": "Team-ATK- und Normal-Attack-DMG-Buff nach Swirl"
+    },
+    {
+     "key": "MistsplitterReforged",
+     "rang": 3,
+     "notiz": "Hohe CRIT DMG und Anemo-DMG-Bonus"
+    },
+    {
+     "key": "HaranGeppakuFutsu",
+     "rang": 4,
+     "notiz": "CRIT Rate und Normal-Attack-DMG-Buff"
+    },
+    {
+     "key": "SkywardBlade",
+     "rang": 5,
+     "notiz": "Energy Recharge plus Vacuum Blades nach Skill"
+    },
+    {
+     "key": "FavoniusSword",
+     "rang": 6,
+     "notiz": "Partikel-Generierung fuer das Team"
+    }
+   ],
+   "sets": [
+    {
+     "key": "ViridescentVenerer",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "40% RES shred nach Swirl – Standard fuer Anemo-Support"
+    },
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Team-ATK-Buff nach Burst"
+    },
+    {
+     "key": "OceanHuedClam",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Heilung wird zu zusaetzlichem Schaden"
+    },
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "Energy Recharge wird zu Burst-DMG"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "anemo_dmg_",
+     "atk_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_",
+     "heal_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "eleMas"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    9
+   ],
+   "krit_wert": null,
+   "notiz": "Jean ist Anemo-Heil-Support und Damage-Dealer. Skill schleudert kleine Gegner fuer Fall-Schaden; Heilung skaliert mit ATK.",
+   "hinweis": "Mit Furina ATK%-Goblet und Healing-Bonus-Circlet fuer Fanfare-Stacks. Favonius Sword will CRIT Rate Circlet fuer zuverlaessige Procs."
+  },
+  "Kachina": {
+   "waffen": [
+    {
+     "key": "FavoniusLance",
+     "rang": 1,
+     "notiz": "Standard-Pick: CRIT Rate Rolls auf Skill koennen Partikel-Passiv triggern"
+    },
+    {
+     "key": "FootprintOfTheRainbow",
+     "rang": 2,
+     "notiz": "Craftbare Natlan-Polearm mit DEF-Substat"
+    },
+    {
+     "key": "EngulfingLightning",
+     "rang": 3,
+     "notiz": "Energy Recharge-Substat plus ATK%-Konvertierung"
+    },
+    {
+     "key": "PrototypeStarglitter",
+     "rang": 4,
+     "notiz": "Budget-Option: Energy Recharge deckt Burst-Zyklus"
+    }
+   ],
+   "sets": [
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Geo-DMG-Bonus fuer das Team nach Geo-Reaktion"
+    },
+    {
+     "key": "ArchaicPetra",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "35% DMG-Bonus fuer das Element des aufgehobenen Shards"
+    },
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Team-ATK-Buff nach Burst"
+    },
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "Team-ATK- und Shield-Staerke-Buff"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "def_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "geo_dmg_",
+     "def_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "def_"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    9
+   ],
+   "krit_wert": null,
+   "notiz": "Kachina ist Geo-Off-Field-Support. Turbo Twirly appliziert Geo off-field; Burst weitet Shockwave-Radius aus.",
+   "hinweis": "C1 restored 3 Energy on picking up a Crystallize Shard. Mit Favonius Lance CRIT Rate fuer konsistente Procs priorisieren."
+  },
+  "KaedeharaKazuha": {
+   "waffen": [
+    {
+     "key": "FreedomSworn",
+     "rang": 1,
+     "notiz": "EM-Substat plus Team-ATK- und Normal/Skill/Burst-Buff nach 2 Reaktionen"
+    },
+    {
+     "key": "FavoniusSword",
+     "rang": 2,
+     "notiz": "Partikel-Generierung bei CRIT macht Burst loopable"
+    },
+    {
+     "key": "XiphosMoonlight",
+     "rang": 3,
+     "notiz": "Hoechste EM-Stat, konvertiert in Energy Recharge"
+    },
+    {
+     "key": "SacrificialSword",
+     "rang": 4,
+     "notiz": "Skill-Reset fuer zweite Plunge und Partikel"
+    },
+    {
+     "key": "FleuveCendreFerryman",
+     "rang": 5,
+     "notiz": "Energy Recharge Substat, laut genshin-builds als Alternative gelistet"
+    },
+    {
+     "key": "SkywardBlade",
+     "rang": 6,
+     "notiz": "Hohe Basis-ATK und Energy Recharge"
+    },
+    {
+     "key": "IronSting",
+     "rang": 7,
+     "notiz": "Craftbar: EM-Substat und 12% All-DMG-Bonus"
+    }
+   ],
+   "sets": [
+    {
+     "key": "ViridescentVenerer",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Swirl senkt RES um 40% – Kern-Set fuer Anemo-Support"
+    },
+    {
+     "key": "ThunderingFury",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Off-Meta fuer Electro-Teams mit Skill-CD-Reduktion"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "eleMas",
+     "enerRech_"
+    ],
+    "goblet": [
+     "eleMas"
+    ],
+    "circlet": [
+     "eleMas"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "critRate_"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    9
+   ],
+   "krit_wert": null,
+   "notiz": "Kazuha ist Anemo-Reaktions-DPS und Buff-Support. Burst-Absorption folgt Pyro > Hydro > Electro > Cryo.",
+   "hinweis": "4. Ascension Passive gibt Elementar-DMG-Bonus basierend auf EM. Favonius Sword will CRIT Rate fuer zuverlaessige Procs."
+  },
+  "Kaeya": {
+   "waffen": [
+    {
+     "key": "MistsplitterReforged",
+     "rang": 1,
+     "notiz": "Elementar-DMG-Bonus stapelt mit Normal/Charged/Skill-Triggern"
+    },
+    {
+     "key": "Absolution",
+     "rang": 2,
+     "notiz": "Hohe CRIT DMG plus Skill/Burst-DMG-Buff"
+    },
+    {
+     "key": "LightOfFoliarIncision",
+     "rang": 3,
+     "notiz": "CRIT DMG mit Skill-DMG-Bonus nach Reaktion"
+    },
+    {
+     "key": "HaranGeppakuFutsu",
+     "rang": 4,
+     "notiz": "CRIT Rate plus Team-Normal-Attack-DMG-Buff"
+    },
+    {
+     "key": "PrimordialJadeCutter",
+     "rang": 5,
+     "notiz": "CRIT Rate-Mainstat mit HP-zu-ATK-Konvertierung"
+    },
+    {
+     "key": "FavoniusSword",
+     "rang": 6,
+     "notiz": "Energy Recharge-Substat fuer Team-Energie"
+    }
+   ],
+   "sets": [
+    {
+     "key": "BlizzardStrayer",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "CRIT Rate-Bonus gegen Cryo-afflicted und Frozen Feinde"
+    },
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Energy Recharge wird zu Burst-DMG"
+    },
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Team-ATK-Buff nach Burst"
+    },
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "Elementar-DMG-Bonus nach Reaktion"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "cryo_dmg_"
+    ],
+    "circlet": [
+     "critDMG_",
+     "critRate_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "critRate_"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "notiz": "Kaeya ist Cryo-DPS fuer Freeze/Mono-Cryo-Teams. Burst-Anwendungen sind seine staerkste Attacke.",
+   "hinweis": "Freeze: Blizzard Strayer 4-teilig. Reverse Melt: Instructor oder Noblesse Oblige fuer Team-Buffs."
+  },
+  "KamisatoAyaka": {
+   "waffen": [
+    {
+     "key": "AmenomaKageuchi",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "BlizzardStrayer",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "cryo_dmg_"
+    ],
+    "circlet": [
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "critRate_",
+     "max": 40
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 130
+    }
+   ],
+   "talente": [
+    10,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist schmiedbar. Alternative: Finale in der Tiefe (schmiedbar, braucht Heiler).",
+   "krit_wert": 180,
+   "notiz": "Im Freeze-Team bekommt sie viel Krit-Rate aus dem Set, daher Krit-Schaden-Krone."
+  },
+  "KamisatoAyato": {
+   "waffen": [
+    {
+     "key": "HaranGeppakuFutsu",
+     "rang": 1,
+     "notiz": "Signature-tier: Elementar-DMG-Bonus plus Wavespike-Stapel"
+    },
+    {
+     "key": "PrimordialJadeCutter",
+     "rang": 2,
+     "notiz": "Grosse CRIT Rate-Substat und HP-zu-ATK-Konvertierung"
+    },
+    {
+     "key": "MistsplitterReforged",
+     "rang": 3,
+     "notiz": "Hoechste Basis-ATK mit CRIT DMG und Elementar-DMG-Bonus"
+    },
+    {
+     "key": "LightOfFoliarIncision",
+     "rang": 4,
+     "notiz": "DMG-Bonus-Stapel und EM-Skalierung"
+    },
+    {
+     "key": "SkywardBlade",
+     "rang": 5,
+     "notiz": "Energy Recharge deckt Solo-Anforderung 160%+"
+    },
+    {
+     "key": "TheBlackSword",
+     "rang": 6,
+     "notiz": "CRIT Rate plus 20% Normal-Attack-DMG"
+    }
+   ],
+   "sets": [
+    {
+     "key": "HeartOfDepth",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "30% Normal-Attack-DMG nach Skill – passt zur Infusions-Fenster"
+    },
+    {
+     "key": "GladiatorsFinale",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "35% Normal-Attack-DMG ohne Bedingung"
+    },
+    {
+     "key": "NymphsDream",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Hydro-DMG plus ATK- und Hydro-DMG-Stapel"
+    },
+    {
+     "key": "MarechausseeHunter",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "CRIT Rate pro HP-Aenderung, bis zu 36%"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "hydro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "hp_"
+    },
+    {
+     "stat": "eleMas"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "notiz": "Ayato ist Hydro-On-Field-DPS. Skill und Burst applizieren Hydro kontextlich.",
+   "hinweis": "Burst vor Skill casten fuer mehr Normal-Attack-DMG. Energy Recharge variiert je nach Team. Quelle: genshin-builds Seite steht noch auf v7.2 (geprueft 20.12.2026), Reihenfolge der Waffen und Sets stimmt mit der Seite ueberein."
+  },
+  "Kaveh": {
+   "waffen": [
+    {
+     "key": "FlameForgedInsight",
+     "rang": 1,
+     "notiz": "genshin-builds: EM-Substat, Reaktions-Passiv stapelt EM pro Rotation (R5)"
+    },
+    {
+     "key": "FavoniusGreatsword",
+     "rang": 2,
+     "notiz": "N3-CRITs generieren Partikel, deckt Aufladerate fuer den Infusions-Burst"
+    },
+    {
+     "key": "SacrificialGreatsword",
+     "rang": 3,
+     "notiz": "Skill-Reset verdoppelt die Kern-Zahl pro Rotation"
+    },
+    {
+     "key": "MailedFlower",
+     "rang": 4,
+     "notiz": "EM-Hauptstat, ATK- und EM-Buff nach Skill-Treffern (R5)"
+    },
+    {
+     "key": "WolfsGravestone",
+     "rang": 5,
+     "notiz": "Nur als CRIT-Hybrid-Statstick, ATK% wirkt kaum auf die Kerne"
+    },
+    {
+     "key": "Rainslasher",
+     "rang": 6,
+     "notiz": "EM-Substat plus Bonus gegen Hydro/Pyro-affectierte Gegner (Burgeon-Aura)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "DeepwoodMemories",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Dendro-Widerstand-Zerkleinerung erhoemt den Schaden aller Kerne – nicht tragen, wenn ein Teammitglied sie traegt"
+    },
+    {
+     "key": "OceanHuedClam",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Heilung wird zu Blasenschaden; besser als Deepwood, wenn ein Alliiertes das Set tragen kann (ab C1 stark)"
+    },
+    {
+     "key": "FlowerOfParadiseLost",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Bloom/Hyperbloom/Burgeon-Bonus; besser als Ocean-Hued, wenn er die meisten Kerne ausloest"
+    },
+    {
+     "key": "Instructor",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "Team-weit 120 EM nach Reaktion – wenn jemand anderes die Zerkleinerung traegt"
+    },
+    {
+     "key": "GildedDreams",
+     "teile": 4,
+     "rang": 5,
+     "notiz": "Bis zu 150 EM plus ATK – flexibel bei wechselnden Team-Elementen"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_",
+     "eleMas"
+    ],
+    "goblet": [
+     "eleMas"
+    ],
+    "circlet": [
+     "eleMas",
+     "critRate_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "critRate_"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    9
+   ],
+   "krit_wert": null,
+   "notiz": "Kaveh ist Dendro-On-Field-Driver fuer Bloom/Burgeon. Burst boostert Kern-Schaden und heilt sich selbst; Combo N3D (3 Normal, dann Dash).",
+   "hinweis": "Circlet CRIT Rate nur mit Favonius Greatsword. Deepwood nicht auf ihm, wenn ein Alliiertes es traegt."
+  },
+  "Lauma": {
+   "waffen": [
+    {
+     "key": "EtherlightSpindlelute",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "NightweaversLookingGlass",
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "AThousandFloatingDreams",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "StarcallersWatch",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SunnyMorningSleepIn",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "FruitOfFulfillment",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "DeepwoodMemories",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "GildedDreams",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "FlowerOfParadiseLost",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "WanderersTroupe",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "NightOfTheSkysUnveiling",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "AubadeOfMorningstarAndMoon",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "SilkenMoonsSerenade",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "eleMas",
+     "enerRech_"
+    ],
+    "goblet": [
+     "eleMas"
+    ],
+    "circlet": [
+     "eleMas"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 180
+    },
+    {
+     "stat": "eleMas",
+     "richtwert": 1000
+    },
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Laterne des schwarzen Marks (schmiedbar, viel EK). Die empfohlene Waffe war ein Event-Geschenk.",
+   "krit_wert": null,
+   "notiz": "Aufladerate zuerst (ab 180 %), danach so viel EK wie möglich. Die Serenade trägt in diesem Team Ineffa, deshalb hier Tiefwald oder 2+2 aus EK-Sets."
+  },
+  "Linnea": {
+   "waffen": [
+    {
+     "key": "Slingshot",
+     "rang": 1,
+     "notiz": "Steinschleuder (R5) bringt ihr viel Krit-Rate und mehr Schaden. Netzhaken nur, wenn du ihren Burst für Heilung jede Rotation brauchst."
+    },
+    {
+     "key": "SnareHook",
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "GoldenFrostboundOath",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "ElegyForTheEnd",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "AquaSimulacra",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "HuntersPath",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "AubadeOfMorningstarAndMoon",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "HuskOfOpulentDreams",
+     "teile": 4,
+     "rang": 2,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "def_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "def_"
+    ],
+    "circlet": [
+     "critDMG_",
+     "critRate_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "def_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 160
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Die Steinschleuder (3★) ist die beste leicht erhältliche Waffe. Frostschneeschwur (schmiedbar, Snezhnaya) liegt laut einem 7.1-Guide knapp hinter der Signaturwaffe, andere 7.x-Guides nennen weiter die Steinschleuder.",
+   "krit_wert": null,
+   "notiz": "Steinschleuder und Aufstieg geben schon viel KT, deshalb eher eine Krit-Schaden-Krone. Meta 7.1: Auch 4er Schale der üppigen Träume ist gleichwertig."
+  },
+  "Nahida": {
+   "waffen": [
+    {
+     "key": "SacrificialFragments",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "AThousandFloatingDreams",
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SunnyMorningSleepIn",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "KagurasVerity",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "EtherlightSpindlelute",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "WanderingEvenstar",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "DeepwoodMemories",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "GildedDreams",
+     "teile": 4,
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "GoldenTroupe",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "FlowerOfParadiseLost",
+     "teile": 4,
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "eleMas"
+    ],
+    "goblet": [
+     "eleMas",
+     "dendro_dmg_"
+    ],
+    "circlet": [
+     "eleMas",
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "eleMas",
+     "richtwert": 1000
+    },
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 120
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Illustrationen von Landen und Wassern oder Laterne des schwarzen Marks (beide schmiedbar)",
+   "krit_wert": null,
+   "notiz": ""
+  },
+  "Nefer": {
+   "waffen": [
+    {
+     "key": "BlackmarrowLantern",
+     "rang": 1,
+     "notiz": "Meta 7.2: Die Laterne des schwarzen Marks (hast du, Lv 80) steht in allen geprüften 7.1/7.2-Guides direkt hinter den Signaturwaffen (221 EK plus Lunar-Bloom-Bonus). Gebete der Vier Winde taucht in keiner 7.2-Liste mehr auf, ihr Bonus wirkt nicht auf Lunar-Bloom. Guides rechnen meist mit R5, deine Laterne ist R1."
+    },
+    {
+     "key": "LostPrayerToTheSacredWinds",
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "ReliquaryOfTruth",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "NocturnesCurtainCall",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "NightweaversLookingGlass",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SunnyMorningSleepIn",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "StarcallersWatch",
+     "rang": 7,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "AThousandFloatingDreams",
+     "rang": 8,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "TomeOfTheEternalFlow",
+     "rang": 9,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SurfsUp",
+     "rang": 10,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "DawningFrost",
+     "rang": 11,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "TheWidsith",
+     "rang": 12,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "NightOfTheSkysUnveiling",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "eleMas"
+    ],
+    "goblet": [
+     "eleMas"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 65
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "eleMas",
+     "richtwert": 800
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist schmiedbar (Nod-Krai). Weitere Kopien schmieden erhöht die Veredelung.",
+   "krit_wert": 150,
+   "notiz": "Ohne die KT der Gebete muss die Krit-Rate jetzt aus Artefakten kommen: Krone je nach Bedarf KT oder KSCH. EK-Ziel etwa 800 (mit der Laterne leichter). Aufladerate braucht sie nicht. Das 5. Teil darf aus jedem Set sein. Game8/GameWith JP: Team-Buffs liefern viel KT, eigene KT also nicht übertreiben."
+  },
+  "Nicole": {
+   "waffen": [
+    {
+     "key": "OathswornEye",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "ThrillingTalesOfDragonSlayers",
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "AngelosHeptades",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "MemoryOfDust",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "CranesEchoingCall",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SkywardAtlas",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "StarcallersWatch",
+     "rang": 7,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "CelestialGift",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "GladiatorsFinale",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "ShimenawasReminiscence",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "NoblesseOblige",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "VermillionHereafter",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "EchoesOfAnOffering",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "ADayCarvedFromRisingWinds",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "LongNightsOath",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "ScarletProof",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "DisenchantmentInDeepShadow",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "HeartOfTheFurnace",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "atk_",
+     "critRate_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "enerRech_",
+     "optional": true
+    },
+    {
+     "stat": "atk"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    8
+   ],
+   "hinweis": "Gratis/schmiedbar: Fließende Reinheit (schmiedbar, Fontaine): laut Guides ihre beste Gratis-Waffe, etwas schwächer als das Auge des Gelöbnisses.",
+   "krit_wert": null,
+   "notiz": "Ihr Team-Buff ist bei 4.000 ANG maximal. Im Sandrone-Team bringt der 4er-Effekt nichts, 2+2 aus ANG-Sets ist dort gleich gut."
+  },
+  "Nilou": {
+   "waffen": [
+    {
+     "key": "IronSting",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "VourukashasGlow",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "hp_"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "hp_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "hp_"
+    },
+    {
+     "stat": "hp"
+    },
+    {
+     "stat": "enerRech_",
+     "optional": true
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist schmiedbar.",
+   "krit_wert": null,
+   "notiz": "Ihr Bloom-Buff skaliert nur mit LP. 2+2 aus LP-Sets ist genauso gut wie das 4er-Set."
+  },
+  "Qiqi": {
+   "waffen": [
+    {
+     "key": "SacrificialSword",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "FavoniusSword",
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "PeakPatrolSong",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SkywardBlade",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SapwoodBlade",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "FleuveCendreFerryman",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "OceanHuedClam",
+     "teile": 4,
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SongOfDaysPast",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "atk_",
+     "heal_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 130
+    },
+    {
+     "stat": "atk"
+    }
+   ],
+   "talente": [
+    1,
+    8,
+    8
+   ],
+   "hinweis": "Gratis/schmiedbar: Favonius-Schwert (laut Game8 JP sogar vor dem Opferschwert)",
+   "krit_wert": null,
+   "notiz": "Abgleich 7.1/7.2: Nach der Quest „Offenbarung der Hexe“ verstärkt Qiqi Stellar-Swirl. Game8 und GameWith (JP und EN) empfehlen dafür 4er Zähigkeit der Millelithen mit ANG/ANG/ANG. Meeresmuschel nur noch Übergang."
+  },
+  "RaidenShogun": {
+   "waffen": [
+    {
+     "key": "TheCatch",
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "sets": [
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_",
+     "atk_"
+    ],
+    "goblet": [
+     "electro_dmg_",
+     "atk_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 250
+    },
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe gibt es gratis beim Angeln (Inazuma).",
+   "krit_wert": null,
+   "notiz": ""
+  },
+  "Sandrone": {
+   "waffen": [
+    {
+     "key": "WolfsGravestone",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "MailedFlower",
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "ATeaspoonOfTranscendence",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "AThousandBlazingSuns",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "RedhornStonethresher",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "Verdict",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "TidalShadow",
+     "rang": 7,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "DisenchantmentInDeepShadow",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "GildedDreams",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_",
+     "eleMas"
+    ],
+    "goblet": [
+     "atk_",
+     "eleMas"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 140
+    },
+    {
+     "stat": "critRate_",
+     "max": 65
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    10,
+    8,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Gezeitenschatten (schmiedbar, Fontaine, braucht Heiler wie Qiqi): laut Guides ihre beste Gratis-Waffe. Auch Klinge der Erlösung (schmiedbar, Snezhnaya).",
+   "krit_wert": 180,
+   "notiz": "Aufladerate zuerst (etwa 140 %), ihr Burst macht viel Schaden. Set und Kryo-Resonanz geben im Kampf +31 % KT."
+  },
+  "Shenhe": {
+   "waffen": [
+    {
+     "key": "FavoniusLance",
+     "rang": 1,
+     "notiz": "Die Favonius-Lanze deckt ihren hohen Energiebedarf. Du hast eine zweite, unbenutzte Kopie. Schmiedbare Alternative für mehr ANG: Schaufel des Goldgräbers."
+    },
+    {
+     "key": "ProspectorsShovel",
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "CalamityQueller",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "EngulfingLightning",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "VortexVanquisher",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SymphonistOfScents",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SkywardSpine",
+     "rang": 7,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "GladiatorsFinale",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "ShimenawasReminiscence",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "VermillionHereafter",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "EchoesOfAnOffering",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "ADayCarvedFromRisingWinds",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "LongNightsOath",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "ScarletProof",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "DisenchantmentInDeepShadow",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "HeartOfTheFurnace",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "als 2+2 kombinierbar"
+    },
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "atk_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 190
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "critRate_",
+     "max": 75
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Schaufel des Goldgräbers (schmiedbar, mehr ANG) oder Wächterlied (schmiedbar, Snezhnaya)",
+   "krit_wert": null,
+   "notiz": "Ihr Kryo-Buff skaliert mit ANG. 2+2 aus ANG-Sets ist fast so gut wie 4er Altes Hofritual. Abgleich 7.1/7.2: Für zwei Skills pro Rotation braucht sie etwa 190–200 % Aufladerate (KQM, GameWith)."
+  },
+  "Skirk": {
+   "waffen": [
+    {
+     "key": "FinaleOfTheDeep",
+     "rang": 1,
+     "notiz": "Bestes 4★-Schwert ohne Schild (alle 7.1/7.2-Seiten). Unheil von Eshu (R5, hast du) ist laut KQM und GenshinBuilds nur mit dauerhaftem Schild besser. Kagotsurube Isshin steht in keinem aktuellen Ranking. Hast du schon auf R5 und Level 90."
+    },
+    {
+     "key": "CalamityOfEshu",
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "Azurelight",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "HaranGeppakuFutsu",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "MistsplitterReforged",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "PrimordialJadeCutter",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "UrakuMisugiri",
+     "rang": 7,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "FinaleOfTheDeepGalleries",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "DesertPavilionChronicle",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "GladiatorsFinale",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "BlizzardStrayer",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "MarechausseeHunter",
+     "teile": 4,
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "cryo_dmg_",
+     "atk_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist schmiedbar und ohne Schildgeber ihr bestes 4★-Schwert. Mit Schildgeber: Unheil von Eshu.",
+   "krit_wert": 180,
+   "notiz": "Der normale Angriff muss nicht gelevelt werden, ihr Schaden läuft über die Skill-Stufe. Aufladerate bringt ihr nichts."
+  },
+  "TravelerAnemo": {
+   "waffen": [
+    {
+     "key": "FreedomSworn",
+     "rang": 1,
+     "notiz": "EK erhoht Swirl-Schaden; Passive gibt ANG und Normal-/Charged-DMG nach Reaktionen"
+    },
+    {
+     "key": "PrimordialJadeCutter",
+     "rang": 2,
+     "notiz": "Hohe KT und ANG-Bonus nach HP; bedingungslose Rohstats fuer On-Field-DPS"
+    },
+    {
+     "key": "MistsplitterReforged",
+     "rang": 3,
+     "notiz": "Riesiger KSCH + stapelnder Element-Schaden; bei ständigen Anemo-Angriffen volle Stapel"
+    },
+    {
+     "key": "SacrificialSword",
+     "rang": 4,
+     "notiz": "ER verbessert Burst-Uptime; Passive setzt Skill zurueck (zusaetzlicher Anemo-Schaden + Partikel)"
+    },
+    {
+     "key": "IronSting",
+     "rang": 5,
+     "notiz": "EK erhoht Swirl; Passive gibt DMG-Bonus nach Element-Schaden, stapelnd auf dem Feld"
+    },
+    {
+     "key": "SummitShaper",
+     "rang": 6,
+     "notiz": "ANG%-Substat + Passive gibt ANG unter Schild; mit Schild-Support starke bedingungslose DPS-Klinge"
+    },
+    {
+     "key": "SkywardBlade",
+     "rang": 7,
+     "notiz": "ER fuer Burst-Konsistenz; Vacuum-Blatt gibt Bonus-Schaden"
+    },
+    {
+     "key": "FesteringDesire",
+     "rang": 8,
+     "notiz": "Erhoht Skill-Schaden und Skill-KT, dazu ER; fuer skill-zentrierte Anemo-DPS-Rotation"
+    },
+    {
+     "key": "AquilaFavonia",
+     "rang": 9,
+     "notiz": "Hoechste Basis-ANG unter Schwertern + Heilungs-/Extra-Schaden-Passiv; auch mit verschenktem Physisch-Bonus"
+    },
+    {
+     "key": "LionsRoar",
+     "rang": 10,
+     "notiz": "ANG% + Bonus-Schaden gegen Pyro/Elektro-affected Gegner; gut bei regularer Swirl-Anwendung"
+    },
+    {
+     "key": "AmenomaKageuchi",
+     "rang": 11,
+     "notiz": "ANG% fuer Rohschaden; Passive regeneriert Energie ueber Skill-Nutzung"
+    },
+    {
+     "key": "FavoniusSword",
+     "rang": 12,
+     "notiz": "ER fuer Burst-Uptime + Team-Energie; oekonomische DPS-Option, eher Utility"
+    },
+    {
+     "key": "DarkIronSword",
+     "rang": 13,
+     "notiz": "Budget 3-Stern mit EK und ANG-Bonus nach Reaktionen; Einstieg fuer Reaktions-Anemo-DPS"
+    }
+   ],
+   "sets": [
+    {
+     "key": "ViridescentVenerer",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "2er: +15 % Anemo-Schaden; 4er: erhoht Swirl-Schaden und senkt RES"
+    },
+    {
+     "key": "ViridescentVenerer",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "2er Anemo-DMG + 2er +80 EK oder 2er Noblesse (ANG +18 %)"
+    },
+    {
+     "key": "NoblesseOblige",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "2er Anemo-DMG + 2er +80 EK oder 2er Noblesse (ANG +18 %)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "eleMas",
+     "atk_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "eleMas",
+     "anemo_dmg_"
+    ],
+    "circlet": [
+     "eleMas",
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    }
+   ],
+   "talente": [
+    9,
+    9,
+    8
+   ],
+   "krit_wert": 160,
+   "notiz": "genshin-builds v7.3: Anemo-DPS. EK- und ANG/KRIT-Builds verursachen aehnlichen Schaden. Amenoma R5 schlaegt Sacrificial Sword. Talents: Skill > Burst > Normal.",
+   "hinweis": ""
+  },
+  "TravelerCryo": {
+   "waffen": [
+    {
+     "key": "ExaiphanesBlade",
+     "rang": 1,
+     "notiz": "Gratis-Quest-Schwert mit KT und Stellar-Glimmer-Bonus; hohe Verfeinerung staerker"
+    },
+    {
+     "key": "PrimordialJadeCutter",
+     "rang": 2,
+     "notiz": "Stat-Stick mit 44 % KT + ANG; erlaubt KSCH-Stacking"
+    },
+    {
+     "key": "MistsplitterReforged",
+     "rang": 3,
+     "notiz": "Hohe Basis-ANG + Kryo-Bonus; Premium-Option ohne das Gratis-Schwert"
+    },
+    {
+     "key": "Emberwell",
+     "rang": 4,
+     "notiz": "Schmiedbar: EK, ANG und Stellar-Glimmer-Bonus in einem Paket"
+    },
+    {
+     "key": "WolfFang",
+     "rang": 5,
+     "notiz": "BP-Schwert mit KT; verbessert Skill-Leistung, guter Generalist"
+    },
+    {
+     "key": "HarbingerOfDawn",
+     "rang": 6,
+     "notiz": "3-Stern mit KSCH; nuetzlich bei hohem HP, fuellt die F2P-Luecke"
+    }
+   ],
+   "sets": [
+    {
+     "key": "DisenchantmentInDeepShadow",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Stellar-Conduct-Spezifisch; gut mit Elektro-Trigger"
+    },
+    {
+     "key": "ScarletProof",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Stellar-Swirl-Set; macht den Reiser zum staerkeren On-Field-DPS (braucht Anemo- + Kryo-Anwendung)"
+    },
+    {
+     "key": "HeartOfTheFurnace",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Buffs allen anderen Stellar-Glimmer-Schaden; nur wenn kein Verbündeter es traegt"
+    },
+    {
+     "key": "Gambler",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "4-Stern-Option: +20 % Skill-Schaden,Cooldown-Reset moeglich"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "critDMG_",
+     "critRate_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "enerRech_"
+    }
+   ],
+   "talente": [
+    9,
+    9,
+    8
+   ],
+   "krit_wert": 170,
+   "notiz": "genshin-builds v7.3: Ziel ~2400 ANG, 125-145 % ER, 70 % KT, 140 %+ KSCH (Verhaeltnis 1:2). Talents: Skill > Burst > Normal. Konstellationen derzeit auf C2 gedeckelt.",
+   "hinweis": ""
+  },
+  "TravelerDendro": {
+   "waffen": [
+    {
+     "key": "FreedomSworn",
+     "rang": 1,
+     "notiz": "Erhoht ANG und Normal-/Charged-/Plunge-Schaden aller nach Reaktionen; beste offensive Support-Wahl"
+    },
+    {
+     "key": "FavoniusSword",
+     "rang": 2,
+     "notiz": "Weisse Partikel bei Krit; hilft dem ganzen Team bei den Burst-Kosten"
+    },
+    {
+     "key": "SacrificialSword",
+     "rang": 3,
+     "notiz": "Setzt Skill-CD zurueck: mehr Reaktions-Trigger + schnellere ER-Aufladung"
+    },
+    {
+     "key": "SapwoodBlade",
+     "rang": 4,
+     "notiz": "Schmiedbar mit ER; erzeugt ein Blatt des Bewusstseins, das Verbündeten EK gibt"
+    }
+   ],
+   "sets": [
+    {
+     "key": "DeepwoodMemories",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Senkt Dendro-RES um 30 %; laesst Spread- und Hyperbloom-Teams viel haerter treffen"
+    },
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "+20 % Partei-ANG nach Burst; einfacher Buff fuer allen Reaktions-Schaden"
+    },
+    {
+     "key": "Instructor",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "+120 EK fuer 8 s nach Reaktion; verstärkt Verdampfungs-/Schmelz-Schaden"
+    },
+    {
+     "key": "GildedDreams",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "EK je nach Team-Elementvielfalt + ANG%; flexibel fuer Reaktions-Support"
+    },
+    {
+     "key": "TheExile",
+     "teile": 4,
+     "rang": 5,
+     "notiz": "Stellt 2 Energie an alle nach Burst wieder her; erleichtert ER in Reaktions-Spam-Teams"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_",
+     "atk_",
+     "eleMas"
+    ],
+    "goblet": [
+     "dendro_dmg_",
+     "eleMas"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_",
+     "eleMas"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    9,
+    9,
+    8
+   ],
+   "krit_wert": null,
+   "notiz": "genshin-builds v7.3: Reaktions-Support. ER fuer Burst-Uptime, hoeher als alleiniger Dendro. Sacrificial Sword > Sapwood Blade. Noblesse > Deepwood auf Aggravate. The Exile mit Cyno fuer ER. Talents: Burst > Skill > Normal.",
+   "hinweis": ""
+  },
+  "TravelerElectro": {
+   "waffen": [
+    {
+     "key": "FavoniusSword",
+     "rang": 1,
+     "notiz": "KT-Treffer erzeugen 6 Energienpartikel; KT bauen fuer zuverlaessige Procs; niedrige Basis-ANG ist als Support ok"
+    },
+    {
+     "key": "FreedomSworn",
+     "rang": 2,
+     "notiz": "EK + Buffs nach Reaktionen (teamweite ANG und DMG); grossartig bei haeufigen Reaktionen"
+    },
+    {
+     "key": "SacrificialSword",
+     "rang": 3,
+     "notiz": "Setzt Skill-CD zurueck, verdoppelt Partikelgenerierung; ideal bei langer Skill-CD"
+    },
+    {
+     "key": "SkywardBlade",
+     "rang": 4,
+     "notiz": "Hoher ER-Substat; Burst gibt ANG-SPD- und DMG-Buff"
+    },
+    {
+     "key": "FesteringDesire",
+     "rang": 5,
+     "notiz": "Event-Waffe mit ER; verbessert Skill-KT und -Schaden, zuverlaessigere Partikelgenerierung"
+    },
+    {
+     "key": "SkyriderSword",
+     "rang": 6,
+     "notiz": "Budget 3-Stern mit ER-Substat; fruehes Spiel oder wenn nichts Besseres"
+    }
+   ],
+   "sets": [
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "+20 % Partei-ANG nach Burst; ideal wenn Burst haeufig fuer universellen Boost"
+    },
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "12 % Element-Schaden-Bonus fuer das Team nach Pyro/Hydro/Elektro/Kryo-Reaktion"
+    },
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "2er gibt ER; 4er Burst-Schaden nach ER; wenn Energie gebraucht wird und Burst-Schaden zaehlt"
+    },
+    {
+     "key": "Instructor",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "+120 EK fuer das Team nach Reaktion; ausgezeichnet in Verdampfungs-/Schmelz-Teams"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_"
+    ],
+    "goblet": [
+     "electro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    }
+   ],
+   "talente": [
+    7,
+    7,
+    7
+   ],
+   "krit_wert": null,
+   "notiz": "genshin-builds v7.3: Energie-Support. Talentlevel ueber 7 bei Skill/Burst nicht noetig (Energie steigt nicht weiter). ER stapeln zum Batttern. Talents: Skill > Burst > Normal.",
+   "hinweis": ""
+  },
+  "TravelerGeo": {
+   "waffen": [
+    {
+     "key": "UrakuMisugiri",
+     "rang": 1,
+     "notiz": "Erhoht Normal- und Skill-Schaden, gibt KSCH; Passive staerkt Geo-Schaden, wenn Verbündete Geo einsetzen"
+    },
+    {
+     "key": "PrimordialJadeCutter",
+     "rang": 2,
+     "notiz": "Riesiger KT-Stat-Stick, wandelt HP in ANG; ohne schwere Bedingungen"
+    },
+    {
+     "key": "MistsplitterReforged",
+     "rang": 3,
+     "notiz": "KSCH + bis zu 12 % Element-Schaden-Bonus; braucht Normal-Attacken-Combos fuer volle Stapel"
+    },
+    {
+     "key": "HaranGeppakuFutsu",
+     "rang": 4,
+     "notiz": "KT + erhoht Normal-Attacken-Schaden ueber Wavespike-Passiv"
+    },
+    {
+     "key": "Absolution",
+     "rang": 5,
+     "notiz": "Fokussiert Burst-Schaden + KSCH; gut fuer Quickswap-Burst-Setups"
+    },
+    {
+     "key": "LightOfFoliarIncision",
+     "rang": 6,
+     "notiz": "KSCH + flache ANG aus EK; nuetzlich bei Crystallize-Schilden"
+    },
+    {
+     "key": "SplendorOfTranquilWaters",
+     "rang": 7,
+     "notiz": "Skaliert mit HP-Aenderungen; bis zu 12 % Element-Schaden-Bonus + KSCH"
+    },
+    {
+     "key": "SummitShaper",
+     "rang": 8,
+     "notiz": "Schildstaerke-Bonus + ANG unter Schild; grossartig mit Zhongli oder Geo-Resonanz-Schild"
+    },
+    {
+     "key": "WolfFang",
+     "rang": 9,
+     "notiz": "BP-Schwert mit KT; stapelnder ANG-Buff bei Treffern"
+    },
+    {
+     "key": "FinaleOfTheDeep",
+     "rang": 10,
+     "notiz": "ANG%-Stat + Skill-Schaden nach Charged Attack; zieht HP ab, gut mit Heilern"
+    },
+    {
+     "key": "FesteringDesire",
+     "rang": 11,
+     "notiz": "Event-Schwert: Skill-Schaden + Skill-KT; fuer Support-Dealer mit niedrigen CDs"
+    },
+    {
+     "key": "AmenomaKageuchi",
+     "rang": 12,
+     "notiz": "ANG%-Schwert, stellt nach Burst Energie wieder her"
+    },
+    {
+     "key": "SkywardBlade",
+     "rang": 13,
+     "notiz": "Hohe Basis-ANG + ER; fuer anhaltende Feldzeit"
+    },
+    {
+     "key": "FleuveCendreFerryman",
+     "rang": 14,
+     "notiz": "F2P-ER-Schwert: Skill-KT + Energie bei Skill-Treffern"
+    }
+   ],
+   "sets": [
+    {
+     "key": "NighttimeWhispersInTheEchoingWoods",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "18 % ANG + 24 % Geo-Schaden nach Burst-Treffer; ideal fuer On-Field-Geo-DPS (vorausgesetzt Crystallize-Schild)"
+    },
+    {
+     "key": "GoldenTroupe",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "2er +20 % Skill-Schaden, 4er +25 % Skill-Schaden auch off-field; fuer skill-lastige Rotationen"
+    },
+    {
+     "key": "ArchaicPetra",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "15 % Geo-Schaden; Crystallize-Split gibt der Partei 35 % Geo-Schaden; ausgezeichnet in Mono-Geo"
+    },
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "+20 % ER, Burst-Schaden nach ER; besser als 2er-Mix bei hohem ER-Bedarf"
+    },
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 5,
+     "notiz": "2er +20 % Burst-Schaden, 4er teamweiter ANG-Buff nach Burst"
+    },
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 6,
+     "notiz": "Element-Schaden-Bonus fuer das Team nach Reaktion; weniger fuer reine DPS-Builds geeignet"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "geo_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "enerRech_"
+    }
+   ],
+   "talente": [
+    9,
+    9,
+    8
+   ],
+   "krit_wert": 170,
+   "notiz": "genshin-builds v7.3: Geo-DPS / Quickswap. Summit Shaper setzt einen Schild voraus; Wolf-Fang R5 aehnlich Haran. Talents: Skill > Burst > Normal.",
+   "hinweis": ""
+  },
+  "TravelerHydro": {
+   "waffen": [
+    {
+     "key": "FavoniusSword",
+     "rang": 1,
+     "notiz": "Partikel bei KT-Treffern; erleichtert Burst-Uptime fuer das ganze Team"
+    },
+    {
+     "key": "FleuveCendreFerryman",
+     "rang": 2,
+     "notiz": "R5: erhoht HP und gibt ER nach Skill; synergisiert mit HP-skalierenden Schildern/Heilung"
+    },
+    {
+     "key": "SkywardBlade",
+     "rang": 3,
+     "notiz": "Hohe Basis-ANG + ER-Substat; Passive gibt KT und Bewegungsgeschwindigkeit"
+    },
+    {
+     "key": "FreedomSworn",
+     "rang": 4,
+     "notiz": "EK + teamweiter ANG- und Normal-Attacken-Buff nach Reaktionen; gut bei Elektro-Kette/Swirl"
+    },
+    {
+     "key": "SacrificialSword",
+     "rang": 5,
+     "notiz": "Setzt Skill-CD zurueck: haeufigere Hydro-Anwendung + Partikel; fuer energiehungrige Teams"
+    },
+    {
+     "key": "AmenomaKageuchi",
+     "rang": 6,
+     "notiz": "Stellt nach Burst Energie wieder her; schmiedbar und F2P-zugaenglich"
+    }
+   ],
+   "sets": [
+    {
+     "key": "Instructor",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Gibt der ganzen Partei EK nach Reaktion; ideal wenn das Team auf Verdampfung/Hyperbloom setzt"
+    },
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "+20 % Partei-ANG nach Burst; Standard-Support-Set fuer burst-abhaengige Teams"
+    },
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "2er gibt ER; 4er bufft Partei-DMG um 12 % nach Hydro-Reaktion"
+    },
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "2er +HP, 4er gibt Partei-ANG + Schildstaerke nach Skill-Treffern; nur mit gehaltenem Skill"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_",
+     "atk_"
+    ],
+    "goblet": [
+     "hydro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_",
+     "heal_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    9,
+    9,
+    8
+   ],
+   "krit_wert": 150,
+   "notiz": "genshin-builds v7.3: Support. Ueberspringen, solange Pneuma-Mechanik nicht noetig ist und kein Schwert von Narzissenkreuz vorhanden. On-Field-DPS nur mit Furina + Bennett + Flex. Talents: Skill > Burst > Normal.",
+   "hinweis": ""
+  },
+  "TravelerPyro": {
+   "waffen": [
+    {
+     "key": "FavoniusSword",
+     "rang": 1,
+     "notiz": "Partikel bei KT-Treffern finanzieren den Burst, der das Buff-Fenster traegt; am besten wenn niemand sonst battert"
+    },
+    {
+     "key": "PeakPatrolSong",
+     "rang": 2,
+     "notiz": "Passiv gibt nahe Verbündeten Element-Schaden-Bonus; zweite Schicht ueber dem Set-Buff"
+    },
+    {
+     "key": "FreedomSworn",
+     "rang": 3,
+     "notiz": "Sigils aus Reaktionen erhoehen Partei-ANG% und Reaktions-Schaden; EK-Substat fuer Reaktions-Teams"
+    },
+    {
+     "key": "KeyOfKhajNisut",
+     "rang": 4,
+     "notiz": "HP%-Substat wird zu teamweiter EK; guenstig zu stapeln, am besten wenn Reaktionen den Schaden tragen"
+    },
+    {
+     "key": "SacrificialSword",
+     "rang": 5,
+     "notiz": "Skill-Reset verdoppelt das Ring-/verbundene-Angriffs-Fenster pro Rotation; ER-Substat erleichtert Burst"
+    }
+   ],
+   "sets": [
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Reaktionen geben nahe Verbündeten 12 % Element-Schaden-Bonus fuer das reagierende Element; breitester Partei-Buff"
+    },
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Skill-Treffer geben Partei 20 % ANG + 30 % Schildstaerke; zulaessig, da Ring/verbundene Angriffe off-field treffen"
+    },
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Burst setzt Partei-ANG +20 % fuer 12 s; nur wenn der Burst-Zyklus schnell genug ist"
+    },
+    {
+     "key": "Instructor",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "+120 EK fuer 8 s nach Reaktion; guenstigste Wahl fuer Hyperbloom- oder Verdampfungsteams"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_",
+     "atk_"
+    ],
+    "goblet": [
+     "pyro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    9,
+    9,
+    8
+   ],
+   "krit_wert": 150,
+   "notiz": "genshin-builds v7.3: Buff-Support (Pyro-Anwendung + Support-Set). Kein Natlan-Urspruengling, also kein Nightsoul-Burst-CD-Reduktion. C6 gibt Pyro-Infusion + 40 % KSCH fuer DPS. Talents: Skill > Burst > Normal.",
+   "hinweis": ""
+  },
+  "Varesa": {
+   "waffen": [
+    {
+     "key": "TheWidsith",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "VividNotions",
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "ReliquaryOfTruth",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "KagurasVerity",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "LostPrayerToTheSacredWinds",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "TomeOfTheEternalFlow",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SurfsUp",
+     "rang": 7,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "LongNightsOath",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "ObsidianCodex",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "electro_dmg_",
+     "atk_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 125
+    },
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    10,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Fließende Reinheit (schmiedbar, Fontaine, braucht Heiler) oder Echo des Herzens (schmiedbar, Snezhnaya)",
+   "krit_wert": 180,
+   "notiz": "Etwa 125 % Aufladerate. Der Obsidiankodex ist als Set fast gleich gut."
+  },
+  "Vesna": {
+   "waffen": [
+    {
+     "key": "ExaiphanesBlade",
+     "rang": 1,
+     "notiz": "Abgleich 7.1/7.2: Die Exaiphanes-Klinge (Lv 90, R3, trägt sie schon) steht bei 米游社 (Platz 6, „solide Gratis-5★“) und Game8 JP (Kompromiss) vor bzw. gleichauf mit Silberlampe und Flammenquelle. GameWith JP gibt allen drei ★3. Silberlampe R5 ist die Alternative."
+    },
+    {
+     "key": "SilverLight",
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "BeyondTheChrysalis",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "WhitelakeFrostfeather",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "Azurelight",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "Emberwell",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "HereticsMoltenBlade",
+     "rang": 7,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "Absolution",
+     "rang": 8,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "ScarletProof",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "ViridescentVenerer",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "critDMG_",
+     "critRate_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 68
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "eleMas",
+     "richtwert": 150
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Flammenquelle (schmiedbar, Snezhnaya) und Silberlampe (Event, hast du R5) liegen laut 7.1/7.2-Seiten etwa gleichauf, knapp hinter oder gleich mit der Exaiphanes-Klinge.",
+   "krit_wert": 180,
+   "notiz": "Set (+16 %) und Kryo-Resonanz geben im Kampf KT dazu, deshalb reichen etwa 68 % im Charakterbildschirm, Krone eher Krit-Schaden. Ziel ANG mindestens 2.000. Kein Anemo-Kelch."
+  },
+  "Xiangling": {
+   "waffen": [
+    {
+     "key": "FavoniusLance",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "StaffOfTheScarletSands",
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "LumidouceElegy",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "FracturedHalo",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "StaffOfHoma",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "EngulfingLightning",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "PrimordialJadeWingedSpear",
+     "rang": 7,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "CrimsonWitchOfFlames",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "GildedDreams",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_",
+     "atk_",
+     "eleMas"
+    ],
+    "goblet": [
+     "pyro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_",
+     "min": 180
+    },
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "eleMas",
+     "richtwert": 200
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: „Der Fang“ (Angeln) oder Kitain-Kreuzlanze (schmiedbar, Inazuma)",
+   "krit_wert": null,
+   "notiz": ""
+  },
+  "Xingqiu": {
+   "waffen": [
+    {
+     "key": "SacrificialSword",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "FavoniusSword",
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SkywardBlade",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "AmenomaKageuchi",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "FleuveCendreFerryman",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "AthameArtis",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "BlizzardStrayer",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "hydro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 150
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Favonius-Schwert",
+   "krit_wert": null,
+   "notiz": ""
+  },
+  "Yelan": {
+   "waffen": [
+    {
+     "key": "TheStringless",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "FavoniusWarbow",
+     "rang": 2,
+     "notiz": ""
+    },
+    {
+     "key": "ElegyForTheEnd",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "AquaSimulacra",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SacrificialBow",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "MarechausseeHunter",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "hp_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "hydro_dmg_",
+     "hp_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_",
+     "hp_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 75
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 150
+    },
+    {
+     "stat": "hp_"
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Favonius-Jagdbogen bei Energiemangel",
+   "krit_wert": null,
+   "notiz": ""
+  },
+  "Zibai": {
+   "waffen": [
+    {
+     "key": "LightbearingMoonshard",
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "UrakuMisugiri",
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "LightOfFoliarIncision",
+     "rang": 3,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "HarbingerOfDawn",
+     "rang": 4,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "PeakPatrolSong",
+     "rang": 5,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    },
+    {
+     "key": "SplendorOfTranquilWaters",
+     "rang": 6,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "NightOfTheSkysUnveiling",
+     "teile": 4,
+     "rang": 1,
+     "notiz": ""
+    },
+    {
+     "key": "HuskOfOpulentDreams",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "def_"
+    ],
+    "goblet": [
+     "def_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_",
+     "max": 65
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "def_"
+    },
+    {
+     "stat": "enerRech_",
+     "min": 110
+    }
+   ],
+   "talente": [
+    1,
+    10,
+    10
+   ],
+   "hinweis": "Gratis/schmiedbar: Ezpitzal-Flöte (schmiedbar, Natlan), falls die Signaturwaffe woanders gebraucht wird",
+   "krit_wert": 150,
+   "notiz": "Das 4er-Set gibt im Kampf bis zu +30 % KT, deshalb reichen etwa 65 % im Charakterbildschirm."
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "_info": "ERZEUGTE DATEI, NICHT VON HAND ÄNDERN. Quelle der Wahrheit sind die Einzeldateien in meta-quellen/<quelle>/<version>/ (eine Datei je Charakter). Änderungen dort machen, danach im Projektordner `go run ./tools/metawerk alle` ausführen; das baut diese Datei neu. Anleitung: app/KI-Vorlage-Meta.md. GameWith Meta-Empfehlungen für Version 7.3. Quelle: https://gamewith.net/genshin-impact/ (Stand 19.12.2026). Alle Daten verifiziert von den offiziellen Charakter-Guides.",
+ "_quelle": "gamewith",
+ "_version": "7.3",
+ "_datum": "2026-12-19",
+ "stand": "7.3",
+ "quellen": [
+  "GameWith, offizielle Charakter-Guides (gamewith.net/genshin-impact), Stand 19.12.2026"
+ ]
+}

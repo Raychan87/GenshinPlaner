@@ -1,0 +1,54 @@
+{
+ "waffen": [
+  {
+   "key": "IronSting",
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "VourukashasGlow",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "als 2+2 kombinierbar"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "hp_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "hp"
+  },
+  {
+   "stat": "enerRech_",
+   "optional": true
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist schmiedbar.",
+ "krit_wert": null,
+ "notiz": "Ihr Bloom-Buff skaliert nur mit LP. 2+2 aus LP-Sets ist genauso gut wie das 4er-Set."
+}

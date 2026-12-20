@@ -1,0 +1,59 @@
+{
+ "waffen": [
+  {
+   "key": "TheStringless",
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "FavoniusWarbow",
+   "rang": 2,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_"
+  ],
+  "goblet": [
+   "hydro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "enerRech_",
+   "min": 150
+  },
+  {
+   "stat": "hp_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Favonius-Jagdbogen bei Energiemangel",
+ "krit_wert": null,
+ "notiz": "",
+ "gratis": "Favonius-Jagdbogen bei Energiemangel"
+}

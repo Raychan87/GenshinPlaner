@@ -1,0 +1,61 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusWarbow",
+   "rang": 1,
+   "notiz": "Senkt ihren sehr hohen Energiebedarf deutlich. Du hast eine Kopie auf R4."
+  },
+  {
+   "key": "SacrificialBow",
+   "rang": 2,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_"
+  ],
+  "goblet": [
+   "anemo_dmg_"
+  ],
+  "circlet": [
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 240
+  },
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  1,
+  6,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Opferbogen als zweite Wahl",
+ "krit_wert": null,
+ "notiz": "Abgleich 7.1/7.2: Grünlicher Schatten bringt Vesna nichts (Icy Veins, GameWith JP, Game8 JP). Vor C6 4er Schriftrolle des Helden der Glutstadt, sonst Altes Hofritual, falls Diona es nicht trägt. Aufladerate 225–250 % ohne C6. Mehrere Seiten empfehlen Faruzan für Vesna erst ab C6.",
+ "gratis": "Opferbogen als zweite Wahl"
+}

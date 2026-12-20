@@ -1,0 +1,85 @@
+{
+ "waffen": [
+  {
+   "key": "Silverdawn",
+   "rang": 1,
+   "notiz": "Signatur"
+  },
+  {
+   "key": "TheFirstGreatMagic",
+   "rang": 2,
+   "notiz": ""
+  },
+  {
+   "key": "JadeVista",
+   "rang": 3,
+   "notiz": "beste 4★ als Haupt-DPS"
+  },
+  {
+   "key": "BreezeborneRefrain",
+   "rang": 4,
+   "notiz": "beste 4★ als Support"
+  },
+  {
+   "key": "KingsSquire",
+   "rang": 5,
+   "notiz": "schmiedbar"
+  }
+ ],
+ "sets": [
+  {
+   "key": "EpochalAdvent",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "langfristig beste Wahl"
+  },
+  {
+   "key": "DisenchantmentInDeepShadow",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Haupt-DPS"
+  },
+  {
+   "key": "HeartOfTheFurnace",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Support, nur wenn es niemand anderes trägt"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_",
+   "min": 120
+  }
+ ],
+ "krit_wert": 180,
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "notiz": "Vorab-Guide 7.3: Aufladerate 120–150 %, mit Favonius-Waffe oder weiteren Kryo-Figuren reichen etwa 120 %.",
+ "hinweis": "Schmiedbar: King's Squire (Sumeru)"
+}

@@ -1,0 +1,93 @@
+{
+ "waffen": [
+  {
+   "key": "SacrificialSword",
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 2,
+   "notiz": ""
+  },
+  {
+   "key": "PeakPatrolSong",
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "SkywardBlade",
+   "rang": 4,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "SapwoodBlade",
+   "rang": 5,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "FleuveCendreFerryman",
+   "rang": 6,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
+   "rang": 2,
+   "notiz": ""
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "SongOfDaysPast",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "atk_",
+   "heal_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_",
+   "min": 130
+  },
+  {
+   "stat": "atk"
+  }
+ ],
+ "talente": [
+  1,
+  8,
+  8
+ ],
+ "hinweis": "Gratis/schmiedbar: Favonius-Schwert (laut Game8 JP sogar vor dem Opferschwert)",
+ "krit_wert": null,
+ "notiz": "Abgleich 7.1/7.2: Nach der Quest „Offenbarung der Hexe“ verstärkt Qiqi Stellar-Swirl. Game8 und GameWith (JP und EN) empfehlen dafür 4er Zähigkeit der Millelithen mit ANG/ANG/ANG. Meeresmuschel nur noch Übergang."
+}

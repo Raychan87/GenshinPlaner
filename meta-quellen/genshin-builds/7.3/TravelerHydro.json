@@ -1,0 +1,96 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusSword",
+   "rang": 1,
+   "notiz": "Partikel bei KT-Treffern; erleichtert Burst-Uptime fuer das ganze Team"
+  },
+  {
+   "key": "FleuveCendreFerryman",
+   "rang": 2,
+   "notiz": "R5: erhoht HP und gibt ER nach Skill; synergisiert mit HP-skalierenden Schildern/Heilung"
+  },
+  {
+   "key": "SkywardBlade",
+   "rang": 3,
+   "notiz": "Hohe Basis-ANG + ER-Substat; Passive gibt KT und Bewegungsgeschwindigkeit"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 4,
+   "notiz": "EK + teamweiter ANG- und Normal-Attacken-Buff nach Reaktionen; gut bei Elektro-Kette/Swirl"
+  },
+  {
+   "key": "SacrificialSword",
+   "rang": 5,
+   "notiz": "Setzt Skill-CD zurueck: haeufigere Hydro-Anwendung + Partikel; fuer energiehungrige Teams"
+  },
+  {
+   "key": "AmenomaKageuchi",
+   "rang": 6,
+   "notiz": "Stellt nach Burst Energie wieder her; schmiedbar und F2P-zugaenglich"
+  }
+ ],
+ "sets": [
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Gibt der ganzen Partei EK nach Reaktion; ideal wenn das Team auf Verdampfung/Hyperbloom setzt"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "+20 % Partei-ANG nach Burst; Standard-Support-Set fuer burst-abhaengige Teams"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "2er gibt ER; 4er bufft Partei-DMG um 12 % nach Hydro-Reaktion"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "2er +HP, 4er gibt Partei-ANG + Schildstaerke nach Skill-Treffern; nur mit gehaltenem Skill"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "atk_"
+  ],
+  "goblet": [
+   "hydro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_",
+   "heal_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  8
+ ],
+ "krit_wert": 150,
+ "notiz": "genshin-builds v7.3: Support. Ueberspringen, solange Pneuma-Mechanik nicht noetig ist und kein Schwert von Narzissenkreuz vorhanden. On-Field-DPS nur mit Furina + Bennett + Flex. Talents: Skill > Burst > Normal.",
+ "hinweis": ""
+}

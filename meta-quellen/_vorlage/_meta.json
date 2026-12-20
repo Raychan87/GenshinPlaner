@@ -1,0 +1,7 @@
+{
+ "_info": "LEERE VORLAGE fuer _meta.json einer neuen Version. Kopieren nach meta-quellen/<quelle>/<version>/_meta.json, stand und quellen anpassen, in daten/meta/index.json eintragen. Pro Charakter eine Datei <Key>.json im selben Ordner (siehe Nahida.json). Fallback: Fehlt ein Charakter oder ein einzelnes Feld, nimmt der Planer den Wert aus der naechstaelteren Meta-Datei (laut index.json). Eine neue Version muss also nur geaenderte oder neue Charaktere enthalten.",
+ "stand": "7.4",
+ "quellen": [
+  "Quelle, Seite, Abrufdatum (z. B. game8.co, Nahida-Build, 20.01.2027)"
+ ]
+}

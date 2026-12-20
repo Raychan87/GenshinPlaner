@@ -1,0 +1,83 @@
+{
+ "waffen": [
+  {
+   "key": "CinnabarSpindle",
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "UrakuMisugiri",
+   "rang": 2,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "LightbearingMoonshard",
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 4,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "PeakPatrolSong",
+   "rang": 5,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "HarbingerOfDawn",
+   "rang": 6,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "HuskOfOpulentDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "def_"
+  ],
+  "goblet": [
+   "geo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "def_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  8
+ ],
+ "hinweis": "Gratis/schmiedbar: Schwert der Dämmerung (3★, braucht LP über 90 %)",
+ "krit_wert": null,
+ "notiz": "Meta 7.1: Das Schwert der Dämmerung (hast du, R5) wäre stärker, braucht aber dauerhaft über 90 % LP. Ohne Schildgeber im Zibai-Team bleibt die Zinnoberspindel. Die Serenade trägt Aino. Game8 (EN und JP) empfiehlt im Lunar-Crystallize-Team 4er Schale der üppigen Träume, das zählt ebenfalls."
+}

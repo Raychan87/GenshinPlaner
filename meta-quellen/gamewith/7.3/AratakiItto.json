@@ -1,0 +1,86 @@
+{
+ "waffen": [
+  {
+   "key": "RedhornStonethresher",
+   "rang": 1,
+   "notiz": "Ittos Signatur-Waffe mit CRIT DMG Substat und DEF-Boost"
+  },
+  {
+   "key": "AThousandBlazingSuns",
+   "rang": 2,
+   "notiz": "CRIT Stats mit ATK-Bonus"
+  },
+  {
+   "key": "BeaconOfTheReedSea",
+   "rang": 3,
+   "notiz": "ATK% und CRIT Rate Substats"
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 4,
+   "notiz": "ATK% mit Team-ATK-Buff nach Burst"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 5,
+   "notiz": "CRIT Rate mit DMG-Boost nach Treffer"
+  }
+ ],
+ "sets": [
+  {
+   "key": "HuskOfOpulentDreams",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "DEF%-Boost und Geo-DMG-Bonus – Best in Slot für Itto"
+  },
+  {
+   "key": "ArchaicPetra",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Geo-DMG-Bonus nach Skill"
+  },
+  {
+   "key": "RetracingBolide",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "CRIT Rate bei über 15 Energie"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "def_"
+  ],
+  "goblet": [
+   "geo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "def_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Arataki Itto ist Geo-On-Field-DPS der Charged Attacks nutzt. Burst konvertiert seine Angriffe zu Geo und boostet Stats basierend auf DEF.",
+ "hinweis": "Stat Goals: DEF 2000+, CRIT Rate 80%, CRIT DMG 200%, ER 130%+ (Mono-Geo). Burst hat hohe Energie-Kosten und braucht 2. Geo-Charakter für Partikel-Funneling. Raging Oni King state wird abgebrochen wenn Itto gewechselt wird."
+}

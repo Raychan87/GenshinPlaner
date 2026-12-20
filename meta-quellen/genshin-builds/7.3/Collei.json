@@ -1,0 +1,97 @@
+{
+ "hinweis": "Mit Polar Star: Normal Attack > tippe auf Aufgeladener Angriff > Skill > Burst > Tauschen.",
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "ElegyForTheEnd",
+   "notiz": "Bester Unterstützungsbogen: Energieaufladung Unterwert + parteiweiter ANG%- und Elementarkunde-Buff nach vier Faehigkeit/Spezialfähigkeit-Treffern"
+  },
+  {
+   "rang": 2,
+   "key": "FavoniusWarbow",
+   "notiz": "Budget-Wahl, die Energie löst: Partikel bei CRIT ermöglichen ER-Sands gegen Elementarkunde zu tauschen"
+  },
+  {
+   "rang": 3,
+   "key": "PolarStar",
+   "notiz": "Höchste persönliche Schadensoption - CRIT-Rate Unterwert + Stapelung von ANG%, Faehigkeit und Spezialfähigkeit SCH"
+  },
+  {
+   "rang": 4,
+   "key": "SacrificialBow",
+   "notiz": "Chance, Abklingzeit von Faehigkeit für zweite Dendro-Anwendung zurückzusetzen + zusätzliche Partikel"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "DeepwoodMemories",
+   "notiz": "Standard in Dendro-Teams: 2-teilig Dendro-SCH, 4-teilig reduziert Dendro-RES bei jedem Skill/Burst-Treffer um 30%",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "NoblesseOblige",
+   "notiz": "Führe es nur aus, wenn niemand anderes es tut: 4er-Set gewährt Gruppe +20% ANG für 12s nach Burst",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "TenacityOfTheMillelith",
+   "notiz": "Funktioniert, wenn Faehigkeit Gegner ausserhalb des Feldes trifft: +20% ANG der Gruppe + 30% Schildstärke",
+   "teile": 4
+  },
+  {
+   "rang": 4,
+   "key": "Instructor",
+   "notiz": "Günstiges 4er-Set: Nach Auslösen einer Reaktion erhält Truppe 120 Elementarkunde",
+   "teile": 4
+  },
+  {
+   "rang": 5,
+   "key": "GildedDreams",
+   "notiz": "Selbstsüchtiges Setup - hohe Elementarkunde und ANG%, um eigene Streuungs-Treffer zu verstärken",
+   "teile": 4
+  }
+ ],
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "notiz": "Collei ist ein Reaktions-Support mit Off-Field-Dendro-Anwendung und -Schaden. Standard-Rotation: Skill > Burst > Tauschen.",
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "hauptwerte": {
+  "circlet": [
+   "critRate_",
+   "critDMG_",
+   "eleMas"
+  ],
+  "sands": [
+   "enerRech_",
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "dendro_dmg_",
+   "eleMas"
+  ]
+ }
+}

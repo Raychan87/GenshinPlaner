@@ -2610,6 +2610,31 @@
    "Makelloses Mond-Eisen",
    4,
    112145
+  ],
+  "BrilliantDiamondSliver": [
+   "Brillantsplitter",
+   2,
+   104101
+  ],
+  "BrilliantDiamondFragment": [
+   "Brillantbruchstück",
+   3,
+   104102
+  ],
+  "BrilliantDiamondChunk": [
+   "Brillantbrocken",
+   4,
+   104103
+  ],
+  "BrilliantDiamondGemstone": [
+   "Brillant",
+   5,
+   104104
+  ],
+  "CornerstoneOfStarsAndFlames": [
+   "Grundstein der Sterne und des Feuers",
+   5,
+   113063
   ]
  },
  "chains": [
@@ -3230,6 +3255,12 @@
    "FracturedLunarIron",
    "DepletedLunarIron",
    "UnblemishedLunarIron"
+  ],
+  [
+   "BrilliantDiamondSliver",
+   "BrilliantDiamondFragment",
+   "BrilliantDiamondChunk",
+   "BrilliantDiamondGemstone"
   ]
  ],
  "weekly": [
@@ -5387,6 +5418,26 @@
   "Pyroculus": {
    "art": "Sammelitem",
    "text": "Überall in der jeweiligen Region (für die Statuen der Sieben bzw. das regionale Opfer)"
+  },
+  "BrilliantDiamondSliver": {
+   "art": "Sonstiges",
+   "text": "Abenteurerrang-Belohnung"
+  },
+  "BrilliantDiamondFragment": {
+   "art": "Sonstiges",
+   "text": "Abenteurerrang-Belohnung, Herstellung aus Splittern"
+  },
+  "BrilliantDiamondChunk": {
+   "art": "Sonstiges",
+   "text": "Abenteurerrang-Belohnung, Herstellung aus Bruchstücken"
+  },
+  "BrilliantDiamondGemstone": {
+   "art": "Sonstiges",
+   "text": "Abenteurerrang-Belohnung, Herstellung aus Brocken"
+  },
+  "CornerstoneOfStarsAndFlames": {
+   "art": "Sonstiges",
+   "text": "Natlan – Archon-Quests (Kapitel V), Chascas Geschichtsquest, Weltquest „Lost Traveler in the Ashen“"
   }
  },
  "_info_herkunft": "herkunft: key -> {art: Monster | Bossmonster | Gebietssäuberung | Domäne | Sammelitem | Sonstiges, text: Name/Ort}. Quelle: gi.yatta.moe /api/v2/de/material/<ID> (source, droppedBy)."

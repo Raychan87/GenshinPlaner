@@ -1,0 +1,96 @@
+{
+ "waffen": [
+  {
+   "key": "WolfsGravestone",
+   "rang": 1,
+   "notiz": "ATK% mit Team-ATK-Buff bei Niederlage eines Feindes unter 30% HP"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 2,
+   "notiz": "CRIT Rate mit gestapeltem DMG-Bonus"
+  },
+  {
+   "key": "SkywardPride",
+   "rang": 3,
+   "notiz": "ER-Substat für Burst-Uptime"
+  },
+  {
+   "key": "LuxuriousSeaLord",
+   "rang": 4,
+   "notiz": "F2P: hohe ATK%, Burst-DMG-Bonus, eventuell leicht auf R5"
+  },
+  {
+   "key": "SacrificialGreatsword",
+   "rang": 5,
+   "notiz": "ER-Substat, Chance auf Skill-Reset"
+  },
+  {
+   "key": "Akuoumaru",
+   "rang": 6,
+   "notiz": "ATK% und Burst-DMG-Bonus basierend auf Team-Energie"
+  },
+  {
+   "key": "LithicBlade",
+   "rang": 7,
+   "notiz": "ATK% mit Bonus für Liyue-Teams"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Burst-DMG-Bonus und Team-ATK-Buff – beste Quickswap-Option"
+  },
+  {
+   "key": "BlizzardStrayer",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "Cryo-DMG-Bonus gegen eingefrorene Feinde"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "Normal-Attack-DMG-Bonus für On-Field-Builds"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "cryo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Chongyun ist Cryo-Quickswap-DPS (Tier C): Skill gibt Nahkampfwaffen Cryo-Infusion, Burst hat nur 40 Energie-Kosten. Spielt gut im National-Team mit Xiangling/Xingqiu/Bennett.",
+ "hinweis": "Talent-Priorität: Burst > Skill > Normal. C6 von Bennett kann seine Cryo-Infusion überschreiben. Stat-Subs: CRIT Rate/DMG > ATK% > ER > EM."
+}

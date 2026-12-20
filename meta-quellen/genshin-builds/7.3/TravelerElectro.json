@@ -1,0 +1,94 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusSword",
+   "rang": 1,
+   "notiz": "KT-Treffer erzeugen 6 Energienpartikel; KT bauen fuer zuverlaessige Procs; niedrige Basis-ANG ist als Support ok"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 2,
+   "notiz": "EK + Buffs nach Reaktionen (teamweite ANG und DMG); grossartig bei haeufigen Reaktionen"
+  },
+  {
+   "key": "SacrificialSword",
+   "rang": 3,
+   "notiz": "Setzt Skill-CD zurueck, verdoppelt Partikelgenerierung; ideal bei langer Skill-CD"
+  },
+  {
+   "key": "SkywardBlade",
+   "rang": 4,
+   "notiz": "Hoher ER-Substat; Burst gibt ANG-SPD- und DMG-Buff"
+  },
+  {
+   "key": "FesteringDesire",
+   "rang": 5,
+   "notiz": "Event-Waffe mit ER; verbessert Skill-KT und -Schaden, zuverlaessigere Partikelgenerierung"
+  },
+  {
+   "key": "SkyriderSword",
+   "rang": 6,
+   "notiz": "Budget 3-Stern mit ER-Substat; fruehes Spiel oder wenn nichts Besseres"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "+20 % Partei-ANG nach Burst; ideal wenn Burst haeufig fuer universellen Boost"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "12 % Element-Schaden-Bonus fuer das Team nach Pyro/Hydro/Elektro/Kryo-Reaktion"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "2er gibt ER; 4er Burst-Schaden nach ER; wenn Energie gebraucht wird und Burst-Schaden zaehlt"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "+120 EK fuer das Team nach Reaktion; ausgezeichnet in Verdampfungs-/Schmelz-Teams"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_"
+  ],
+  "goblet": [
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  7,
+  7,
+  7
+ ],
+ "krit_wert": null,
+ "notiz": "genshin-builds v7.3: Energie-Support. Talentlevel ueber 7 bei Skill/Burst nicht noetig (Energie steigt nicht weiter). ER stapeln zum Batttern. Talents: Skill > Burst > Normal.",
+ "hinweis": ""
+}

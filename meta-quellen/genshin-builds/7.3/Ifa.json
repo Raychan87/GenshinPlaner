@@ -1,0 +1,86 @@
+{
+ "waffen": [
+  {
+   "key": "SunnyMorningSleepIn",
+   "rang": 1,
+   "notiz": "Nach elementarem Treffer gewaehrt Stapel, die Elementar-DMG-Bonus und Elementarkunde erhoehen"
+  },
+  {
+   "key": "StarcallersWatch",
+   "rang": 2,
+   "notiz": "Gibt Bonus-ATK und Elementarkunde, die steigt wenn das Team Reaktionen ausloest"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 3,
+   "notiz": "Erhoeht die Elementarkunde des ganzen Teams und gibt dem Traeger einen flachen Reaktions-Schadensbonus basierend auf Team-EM"
+  },
+  {
+   "key": "WanderingEvenstar",
+   "rang": 4,
+   "notiz": "Konvertiert einen Teil der Elementarkunde in ATK und teilt diesen Vorteil mit dem Team"
+  },
+  {
+   "key": "SacrificialFragments",
+   "rang": 5,
+   "notiz": "Grosse Elementarkunde und Chance auf Skill-Cooldown-Reset fuer haeufigere Reaktions-Sequences"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "2-teilig boostet Anemo-DMG; 4-teilig erhoeht Swirl-Schaden und zerkleinert den infundierten Element-Widerstand"
+  },
+  {
+   "key": "ObsidianCodex",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Während Nightsoul's Blessing: 15% CRIT Rate und 40% Elementar-DMG-Bonus nach Skill – bestes Schadens-Set fuer Natlan-Charaktere"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Nach Reaktion: +28% Elementar-DMG-Bonus fuer das Team fuer 15s"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Ifa ist Anemo-On-Field-DPS und Heiler. Skaliert auf Elementarkunde fuer teamweites Heilen waehrend er Reaktionen auf dem Feld antreibt. Buff Swirl und Electro-Charged basierend auf totalen Team-Nightsoul-Points – bis zu 150 (200 bei C2).",
+ "hinweis": "Kombination mit Ororon wird stark empfohlen. Alles unter Mappa Mare gibt kein Heilen. Thrilling Tales of Dragon Slayers erhoemt Off-Field-ATK%, insbesondere Fischl, Xingqiu, Ororon."
+}

@@ -1,0 +1,61 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusGreatsword",
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 2,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "atk_"
+  ],
+  "goblet": [
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "enerRech_",
+   "min": 150
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  8,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Klinge der Erlösung (schmiedbar, Snezhnaya)",
+ "krit_wert": null,
+ "notiz": "Im Sandrone-Team trägt sonst niemand Altes Hofritual (+20 % ANG für das Team).",
+ "gratis": "Klinge der Erlösung (schmiedbar, Snezhnaya)"
+}

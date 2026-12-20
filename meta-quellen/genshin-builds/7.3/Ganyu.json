@@ -1,0 +1,84 @@
+{
+ "waffen": [
+  {
+   "key": "AstralVulturesCrimsonPlumage",
+   "rang": 1,
+   "notiz": "Chasca's signature: CRIT DMG, boostet direkt Ladungsangriffs-Schaden und Melt-Schaden"
+  },
+  {
+   "key": "HuntersPath",
+   "rang": 2,
+   "notiz": "CRIT Rate und Elementarkunde; Passiv erhoemt Ladungsangriffs-Schaden basierend auf EM"
+  },
+  {
+   "key": "TheFirstGreatMagic",
+   "rang": 3,
+   "notiz": "CRIT DMG mit ATK%-Buff und zusaetzlichem ATK nach Skill-Einsatz"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 4,
+   "notiz": "Hoher CRIT DMG-Wert; Passiv boostet Schaden wenn Feinde nahe sind"
+  },
+  {
+   "key": "AmosBow",
+   "rang": 5,
+   "notiz": "ATK% mit Ladungsangriffs-Buff; je weiter der Pfeil fliegt, desto staerker der Bonus"
+  }
+ ],
+ "sets": [
+  {
+   "key": "WanderersTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "4-teilig: +35% Ladungsangriffs-Schaden und +80 EM – Best in Slot fuer Melt"
+  },
+  {
+   "key": "ShimenawasReminiscence",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "4-teilig: +50% Ladungsangriffs-Schaden auf Kosten von 15 Energie; Burst wird in Melt-Teams nicht genutzt"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "4-teilig: bis zu +150 EM und +18% ATK basierend auf Team-Zusammensetzung"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "atk_"
+  ],
+  "goblet": [
+   "cryo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Ganyu ist Cryo-On-Field-DPS, die Ladungsangriffe (Level 2 Frostflake Arrow) fuer Melt oder Freeze nutzt. In Melt-Teams wird der Burst oft uebersprungen, um die Pyro-Aura nicht zu verbrauchen.",
+ "hinweis": "Melt: Ladungsangriff ohne ICD auf beiden Schuessen – beide koennen Melt ausloesen. Freeze: Burst ist Haupt-Schadensquelle. Talent-Prioritaet: Freeze NA >= Burst > Skill; Melt NA > Skill."
+}

@@ -1,0 +1,110 @@
+{
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "JadefallsSplendor",
+   "notiz": "LP% für Heilung, Reaktions-SCH-Bonus, Energie-Rueckerstattung"
+  },
+  {
+   "rang": 2,
+   "key": "PrototypeAmber",
+   "notiz": "Schmiedbar, LP%, Burst gibt 4 Energie zurueck"
+  },
+  {
+   "rang": 3,
+   "key": "FavoniusCodex",
+   "notiz": "ER + Partikel fuer das Team, erlaubt LP-Sanduhr"
+  },
+  {
+   "rang": 4,
+   "key": "HakushinRing",
+   "notiz": "ER + Elektro-SCH-Bonus fuer das Team (Hyperbloom/Aggravate)"
+  },
+  {
+   "rang": 5,
+   "key": "ThrillingTalesOfDragonSlayers",
+   "notiz": "3-Stern LP%, gibt 48 % ANG an den naechsten Charakter"
+  },
+  {
+   "rang": 6,
+   "key": "AThousandFloatingDreams",
+   "notiz": "EK, teamweiter EK-Bonus"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "DeepwoodMemories",
+   "notiz": "30 % Dendro-WDS-Shred (Standard, ausser ein Verbmuendeter traegt es)",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "OceanHuedClam",
+   "notiz": "Heilung wird zu Blasen-Schaden",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "Instructor",
+   "notiz": "120 EK fuer das Team nach Reaktion",
+   "teile": 4
+  },
+  {
+   "rang": 4,
+   "key": "NoblesseOblige",
+   "notiz": "20 % ANG fuer das Team nach Burst",
+   "teile": 4
+  },
+  {
+   "rang": 5,
+   "key": "TenacityOfTheMillelith",
+   "notiz": "LP% (als 2+2)",
+   "teile": 2
+  },
+  {
+   "rang": 5,
+   "key": "VourukashasGlow",
+   "notiz": "LP% (als 2+2)",
+   "teile": 2
+  },
+  {
+   "rang": 5,
+   "key": "EmblemOfSeveredFate",
+   "notiz": "LP% (als 2+2)",
+   "teile": 2
+  }
+ ],
+ "hauptwerte": {
+  "circlet": [
+   "hp_"
+  ],
+  "sands": [
+   "hp_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hp_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "critRate_",
+   "optional": true
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Bernstein-Prototyp (schmiedbar, LP%, Burst gibt Energie zurueck)",
+ "krit_wert": null,
+ "notiz": "Heilung/Buff skaliert mit max. LP (bis 50.000 fuer vollen A4-Bonus). Skill heilt 2-3 s nach Wirken, nicht beim Swap. Kreiselt mit Heilungsbonus, wenn mehr Heilung hilft."
+}

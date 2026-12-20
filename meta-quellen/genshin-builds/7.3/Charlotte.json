@@ -1,0 +1,100 @@
+{
+ "hinweis": "",
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "PrototypeAmber",
+   "notiz": "ATK%-Unterwert speist Heilung; Refund alle 2s 4 Energie + Gruppen-HP-Regen"
+  },
+  {
+   "rang": 2,
+   "key": "FavoniusCodex",
+   "notiz": "KT erzeugt bei Treffern alle 12s 6 Partikel; Mehrfachtreffer-Faehigkeit loest oft aus"
+  },
+  {
+   "rang": 3,
+   "key": "ThrillingTalesOfDragonSlayers",
+   "notiz": "Beim Wechsel erhaelt naechste Figur 48% ANG fuer 10s; keine Aufladerate, also ER-Sands"
+  },
+  {
+   "rang": 4,
+   "key": "OathswornEye",
+   "notiz": "ATK%-Unterwert skaliert Heilung; Passiv fuegt nach Faehigkeit Energieaufladung hinzu"
+  },
+  {
+   "rang": 5,
+   "key": "WineAndSong",
+   "notiz": "Energieaufladung Unterwert + ATK-steigernder Passiv; kostenloser 4-Stern"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "NoblesseOblige",
+   "notiz": "4er-Set gewaehrt Gruppe +20% ANG fuer 12s nach Burst; Beste Allround-Wahl",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "TenacityOfTheMillelith",
+   "notiz": "Faehigkeit-Schaden loest 4er-Set-Bonus fuer 20% Gruppen-ANG + Schildstaerke aus",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "OceanHuedClam",
+   "notiz": "2-teiliger Heilungsbonus + Blase wandelt Ueberheilung in Hydro-Flaechenschaden um",
+   "teile": 4
+  },
+  {
+   "rang": 4,
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "notiz": "Loest Kryo-Reaktion aus, um Trupp 15s lang Kryo-SCH-Bonus von 12% zu gewaehren",
+   "teile": 4
+  },
+  {
+   "rang": 5,
+   "key": "SongOfDaysPast",
+   "notiz": "2er-Set Heilungsbonus; 4er-Set zeichnet Heilung auf und wandelt 8% in Bonusschaden um",
+   "teile": 4
+  }
+ ],
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "heal_"
+  }
+ ],
+ "notiz": "Charlotte ist ein Unterstuetzungs-Heiler mit geringem Schaden ausserhalb des Feldes. Trotz Heilungsskalierung auf ATK% ist ihr eigener Schaden gering; Unterstuetzungs-Artefakte und -Waffen werden empfohlen.",
+ "talente": [
+  9,
+  9,
+  6
+ ],
+ "krit_wert": null,
+ "hauptwerte": {
+  "circlet": [
+   "heal_",
+   "atk_",
+   "critRate_"
+  ],
+  "sands": [
+   "enerRech_",
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ]
+ }
+}

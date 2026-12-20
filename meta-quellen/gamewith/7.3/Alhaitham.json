@@ -1,0 +1,84 @@
+{
+ "waffen": [
+  {
+   "key": "LightOfFoliarIncision",
+   "rang": 1,
+   "notiz": "Alhaithams Signatur-Waffe mit CRIT DMG Substat und Skill-DMG-Bonus"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 2,
+   "notiz": "CRIT Rate mit ATK%-Substat und ATK-Buff"
+  },
+  {
+   "key": "UrakuMisugiri",
+   "rang": 3,
+   "notiz": "CRIT DMG mit Skill-DMG-Bonus"
+  },
+  {
+   "key": "MistsplitterReforged",
+   "rang": 4,
+   "notiz": "CRIT DMG mit Elementar-DMG-Bonus"
+  },
+  {
+   "key": "HaranGeppakuFutsu",
+   "rang": 5,
+   "notiz": "CRIT Rate mit ATK-Boost und Dendro-Synergie"
+  }
+ ],
+ "sets": [
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Dendro-DMG-Bonus und Team-Dendro-Support"
+  },
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Dendro-DMG-Bonus und Dendro-RES-Reduktion"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "EM-Boost für Dendro-Reaktionen"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "dendro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Alhaitham ist Dendro-On-Field-DPS der über Normalangriffe mit Master of Weapon's Ending Dendro DMG verursacht. Skaliert auf Elementarkunde und CRIT.",
+ "hinweis": "Skill generiert Chisel-Light Mirrors die Projection Attacks auslösen. Burst heilt und generiert weitere Stacks. Stat Goals: EM 300-400, CRIT Rate 70%, CRIT DMG 140%, ER 120-130% mit Nahida."
+}

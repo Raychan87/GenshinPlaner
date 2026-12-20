@@ -1,0 +1,67 @@
+{
+ "waffen": [
+  {
+   "key": "ExaiphanesBlade",
+   "rang": 1,
+   "notiz": "Abgleich 7.1/7.2: Die Exaiphanes-Klinge (Lv 90, R3, trägt sie schon) steht bei 米游社 (Platz 6, „solide Gratis-5★“) und Game8 JP (Kompromiss) vor bzw. gleichauf mit Silberlampe und Flammenquelle. GameWith JP gibt allen drei ★3. Silberlampe R5 ist die Alternative."
+  },
+  {
+   "key": "SilverLight",
+   "rang": 2,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "ScarletProof",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "critDMG_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 68
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas",
+   "richtwert": 150
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Flammenquelle (schmiedbar, Snezhnaya) und Silberlampe (Event, hast du R5) liegen laut 7.1/7.2-Seiten etwa gleichauf, knapp hinter oder gleich mit der Exaiphanes-Klinge.",
+ "krit_wert": 180,
+ "notiz": "Set (+16 %) und Kryo-Resonanz geben im Kampf KT dazu, deshalb reichen etwa 68 % im Charakterbildschirm, Krone eher Krit-Schaden. Ziel ANG mindestens 2.000. Kein Anemo-Kelch.",
+ "gratis": "Flammenquelle (schmiedbar, Snezhnaya) und Silberlampe (Event, hast du R5) liegen laut 7.1/7.2-Seiten etwa gleichauf, knapp hinter oder gleich mit der Exaiphanes-Klinge.",
+ "aufgaben": [
+  {
+   "id": "vesna-circlet",
+   "show": "cv",
+   "title": "Vesna: Krit-Nebenwerte verbessern",
+   "desc": "Blutroter Beweis farmen."
+  }
+ ]
+}

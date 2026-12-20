@@ -1,0 +1,53 @@
+{
+ "waffen": [
+  {
+   "key": "DragonsBane",
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "eleMas",
+   "richtwert": 150
+  },
+  {
+   "stat": "hp_"
+  }
+ ],
+ "talente": [
+  10,
+  10,
+  8
+ ],
+ "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist ihre beste 4★-Waffe für Verdampfen.",
+ "krit_wert": 180,
+ "notiz": ""
+}

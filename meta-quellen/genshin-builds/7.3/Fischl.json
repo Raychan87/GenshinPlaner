@@ -1,0 +1,86 @@
+{
+ "waffen": [
+  {
+   "key": "PolarStar",
+   "rang": 1,
+   "notiz": "Elementar-Faehigkeits-Treffer stapeln ATK-Buff; bei 4 Stapeln kommt CRIT Rate dazu"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 2,
+   "notiz": "CRIT-DMG-Substat plus 20% DMG-Bonus waehrend Off-Field-Zeit"
+  },
+  {
+   "key": "ThunderingPulse",
+   "rang": 3,
+   "notiz": "CRIT-DMG-Substat mit stapelndem ATK aus Skill- und Burst-Wirkungen"
+  },
+  {
+   "key": "SkywardHarp",
+   "rang": 4,
+   "notiz": "Saubere CRIT-Rate-Substat und 20% CRIT DMG ohne Bedingungen"
+  },
+  {
+   "key": "TheStringless",
+   "rang": 5,
+   "notiz": "Elementarkunde-Substat plus 24% Skill- und Burst-DMG, die Oz direkt staerken"
+  }
+ ],
+ "sets": [
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Standard: 2pc gibt 20% Elementar-Faehigkeits-DMG, 4pc noch einmal 25% waehrend Off-Field; Ozs koordinierte Angriffe zaehlen als Skill-Schaden"
+  },
+  {
+   "key": "ThunderingFury",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "4pc gibt 35% mehr Schaden gegen elektro-beeinflusste Feinde; Oz haelt den Aura fast permanent aufrecht"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "4pc proct aus Oz' Skill-Treffern fuer teamweiten 20% ATK-Buff"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Fischl ist Off-Field-DPS: Oz verursacht kontinuierlichen Elektro-Schaden. Skill und Burst beschwören beide Oz – fuer hohe Uptime abwechseln.",
+ "hinweis": "Polar Star: schnelle Normal- und Ladungsschüsse vor Oz-Beschwörung fuer mehr Stapel. Thundersoother funktioniert ohne konstanten Elektro-Aura deutlich schlechter."
+}

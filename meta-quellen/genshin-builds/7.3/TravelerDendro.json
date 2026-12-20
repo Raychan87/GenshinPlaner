@@ -1,0 +1,94 @@
+{
+ "waffen": [
+  {
+   "key": "FreedomSworn",
+   "rang": 1,
+   "notiz": "Erhoht ANG und Normal-/Charged-/Plunge-Schaden aller nach Reaktionen; beste offensive Support-Wahl"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 2,
+   "notiz": "Weisse Partikel bei Krit; hilft dem ganzen Team bei den Burst-Kosten"
+  },
+  {
+   "key": "SacrificialSword",
+   "rang": 3,
+   "notiz": "Setzt Skill-CD zurueck: mehr Reaktions-Trigger + schnellere ER-Aufladung"
+  },
+  {
+   "key": "SapwoodBlade",
+   "rang": 4,
+   "notiz": "Schmiedbar mit ER; erzeugt ein Blatt des Bewusstseins, das Verbündeten EK gibt"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Senkt Dendro-RES um 30 %; laesst Spread- und Hyperbloom-Teams viel haerter treffen"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "+20 % Partei-ANG nach Burst; einfacher Buff fuer allen Reaktions-Schaden"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "+120 EK fuer 8 s nach Reaktion; verstärkt Verdampfungs-/Schmelz-Schaden"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "EK je nach Team-Elementvielfalt + ANG%; flexibel fuer Reaktions-Support"
+  },
+  {
+   "key": "TheExile",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Stellt 2 Energie an alle nach Burst wieder her; erleichtert ER in Reaktions-Spam-Teams"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "dendro_dmg_",
+   "eleMas"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_",
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  8
+ ],
+ "krit_wert": null,
+ "notiz": "genshin-builds v7.3: Reaktions-Support. ER fuer Burst-Uptime, hoeher als alleiniger Dendro. Sacrificial Sword > Sapwood Blade. Noblesse > Deepwood auf Aggravate. The Exile mit Cyno fuer ER. Talents: Burst > Skill > Normal.",
+ "hinweis": ""
+}

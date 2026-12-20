@@ -1,0 +1,85 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusWarbow",
+   "rang": 1,
+   "notiz": "CRIT-Treffer erstatten 6 Energie alle 12s bei R5, decken den meisten Burst-Kosten und geben Partikel ans ganze Team"
+  },
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 2,
+   "notiz": "Skill oder Burst geben dem Team 100 Elementarkunde und 20% ATK fuer 12s – direkter Schadens-Spike fuer Vaporize/Melt-Kerne"
+  },
+  {
+   "key": "RainbowSerpentsRainBow",
+   "rang": 3,
+   "notiz": "Hohe Basis-ATK mit Elementarkunde-Substat; stapelnder Schadensbuff belohnt die Off-Field-Rotation"
+  },
+  {
+   "key": "SnareHook",
+   "rang": 4,
+   "notiz": "Budget-Option wenn Favonius belegt ist; Passiv fuegt Extra-Treffer hinzu die Infusions-Fenster auffrischen"
+  },
+  {
+   "key": "SkywardHarp",
+   "rang": 5,
+   "notiz": "CRIT Rate Substat und 20% CRIT DMG ohne Bedingungen"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "4-teilig Swirl streift 40% Pyro, Hydro, Electro und Cryo Widerstand fuer 10s – der groesste Einzel-Multiplikator fuer dieses Infusions-Setup"
+  },
+  {
+   "key": "SilkenMoonsSerenade",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Sein Moonsign: Ascendant Gleam Bonus erhoemt Reaktions-Schaden und haelt den Stapel lebendig"
+  },
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Wechseln wenn der Schadenskern Spread, Hyperbloom oder Bloom ist: 4-teilig Dendro-Widerstand-Zerkleinerung ueberwiegt Viridescent in diesen Teams"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "heal_",
+   "atk_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Jahoda ist Anemo-Off-Field-Reaktions-DPS und Heil-Support. Will Moonsign: Ascendant Gleam aktiv fuer vollen Wert. Infusions-Prioritaet bei Skill und Burst: Pyro > Hydro > Electro > Cryo.",
+ "hinweis": "Wenn der aktive Charakter bei 70% HP oder mehr ist, heilt der Burst auch den Charakter mit den niedrigsten HP. C6 triggert nur wenn die Purr-Loined Treasure Flask voll ist."
+}

@@ -1,0 +1,81 @@
+{
+ "hinweis": "A4-Passiv erreicht Maximum bei 40.000 HP, also HP stapeln bis zu diesem Limit.",
+ "waffen": [
+  {
+   "rang": 1,
+   "key": "FavoniusSword",
+   "notiz": "Kritische Treffer erzeugen Partikel, speisen Burst für Schild-Auffrischung und Team-Energie"
+  },
+  {
+   "rang": 2,
+   "key": "KeyOfKhajNisut",
+   "notiz": "Massive HP%-Substat und Passiv-HP-Buff helfen, das 40.000-HP-A4-Limit zu erreichen"
+  },
+  {
+   "rang": 3,
+   "key": "TheDockhandsAssistant",
+   "notiz": "HP%-Substat skaliert direkt den Schild zum 40k-Limit, starke 4-Stern-HP-Statistik"
+  },
+  {
+   "rang": 4,
+   "key": "PeakPatrolSong",
+   "notiz": "Bietet DEF und Team-Schadensbuffs, aber keine HP – nur nutzen, wenn Schild auch DEF skaliert"
+  },
+  {
+   "rang": 5,
+   "key": "FreedomSworn",
+   "notiz": "Team-ATK und Elementarkunde-Buffs nach Reaktionen, läuft nur, wenn Schildlimit bereits durch Artefakte erreicht"
+  }
+ ],
+ "sets": [
+  {
+   "rang": 1,
+   "key": "NoblesseOblige",
+   "notiz": "4-teilig gewährt Partei ATK nach Burst, aber keine HP – nutzen, wenn Team-Schaden wichtiger ist als Schildgröße",
+   "teile": 4
+  },
+  {
+   "rang": 2,
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "notiz": "4-teilig buffed Partei Elementarschaden nach Reaktionen, stark in Elementarteams",
+   "teile": 4
+  },
+  {
+   "rang": 3,
+   "key": "TenacityOfTheMillelith",
+   "notiz": "Skill-Treffer gewähren 20% ATK für 3s allen Parteimitgliedern; nahe permanenter Buff",
+   "teile": 4
+  }
+ ],
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "notiz": "Dahlia ist ein Schild-Support mit ATK-SPD-Buff, beide skalieren mit HP%. Burst mit Energieaufladung funden, dann HP% stapeln für 40.000-HP-A4-Limit.",
+ "talente": [
+  9,
+  9,
+  6
+ ],
+ "krit_wert": null,
+ "hauptwerte": {
+  "circlet": [
+   "hp_",
+   "heal_"
+  ],
+  "sands": [
+   "enerRech_",
+   "hp_"
+  ],
+  "goblet": [
+   "hp_"
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusSword",
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 2,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "enerRech_",
+   "min": 180
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Schiffer des Fleuve Cendré (Angeln, Fontaine)",
+ "krit_wert": null,
+ "notiz": "Abgleich 7.1/7.2: Aufladerate mindestens 180 %, laut Game8 JP etwa 220 %, wenn sie die einzige Hydro-Figur ist (im Skirk-Team der Fall). 4er Zähigkeit der Millelithen zählt ebenfalls (GenshinBuilds, Icy Veins).",
+ "gratis": "Schiffer des Fleuve Cendré (Angeln, Fontaine)"
+}

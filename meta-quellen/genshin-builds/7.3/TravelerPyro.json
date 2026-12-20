@@ -1,0 +1,90 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusSword",
+   "rang": 1,
+   "notiz": "Partikel bei KT-Treffern finanzieren den Burst, der das Buff-Fenster traegt; am besten wenn niemand sonst battert"
+  },
+  {
+   "key": "PeakPatrolSong",
+   "rang": 2,
+   "notiz": "Passiv gibt nahe Verbündeten Element-Schaden-Bonus; zweite Schicht ueber dem Set-Buff"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 3,
+   "notiz": "Sigils aus Reaktionen erhoehen Partei-ANG% und Reaktions-Schaden; EK-Substat fuer Reaktions-Teams"
+  },
+  {
+   "key": "KeyOfKhajNisut",
+   "rang": 4,
+   "notiz": "HP%-Substat wird zu teamweiter EK; guenstig zu stapeln, am besten wenn Reaktionen den Schaden tragen"
+  },
+  {
+   "key": "SacrificialSword",
+   "rang": 5,
+   "notiz": "Skill-Reset verdoppelt das Ring-/verbundene-Angriffs-Fenster pro Rotation; ER-Substat erleichtert Burst"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Reaktionen geben nahe Verbündeten 12 % Element-Schaden-Bonus fuer das reagierende Element; breitester Partei-Buff"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Skill-Treffer geben Partei 20 % ANG + 30 % Schildstaerke; zulaessig, da Ring/verbundene Angriffe off-field treffen"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Burst setzt Partei-ANG +20 % fuer 12 s; nur wenn der Burst-Zyklus schnell genug ist"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "+120 EK fuer 8 s nach Reaktion; guenstigste Wahl fuer Hyperbloom- oder Verdampfungsteams"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "atk_"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  8
+ ],
+ "krit_wert": 150,
+ "notiz": "genshin-builds v7.3: Buff-Support (Pyro-Anwendung + Support-Set). Kein Natlan-Urspruengling, also kein Nightsoul-Burst-CD-Reduktion. C6 gibt Pyro-Infusion + 40 % KSCH fuer DPS. Talents: Skill > Burst > Normal.",
+ "hinweis": ""
+}

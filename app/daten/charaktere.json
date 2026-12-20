@@ -871,13 +871,6 @@
    "k3": "skill",
    "k5": "burst"
   },
-  "Aether": {
-   "de": "Leer",
-   "el": "None",
-   "icon": "UI_AvatarIcon_PlayerBoy",
-   "wt": "S",
-   "rar": 5
-  },
   "Albedo": {
    "de": "Albedo",
    "el": "Geo",
@@ -2406,13 +2399,6 @@
     ]
    }
   },
-  "Lumine": {
-   "de": "Lumine",
-   "el": "None",
-   "icon": "UI_AvatarIcon_PlayerGirl",
-   "wt": "S",
-   "rar": 5
-  },
   "Lynette": {
    "de": "Lynette",
    "el": "Anemo",
@@ -3720,7 +3706,49 @@
    "wt": "S",
    "rar": 5,
    "k3": "burst",
-   "k5": "skill"
+   "k5": "skill",
+   "prof": {
+    "spec": "WindwheelAster",
+    "weekly": "DvalinsSigh",
+    "gem": [
+     "BrilliantDiamondSliver",
+     "BrilliantDiamondFragment",
+     "BrilliantDiamondChunk",
+     "BrilliantDiamondGemstone"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ],
+    "book": [
+     "TeachingsOfFreedom",
+     "GuideToFreedom",
+     "PhilosophiesOfFreedom"
+    ],
+    "books": [
+     [
+      "TeachingsOfFreedom",
+      "GuideToFreedom",
+      "PhilosophiesOfFreedom"
+     ],
+     [
+      "TeachingsOfResistance",
+      "GuideToResistance",
+      "PhilosophiesOfResistance"
+     ],
+     [
+      "TeachingsOfBallad",
+      "GuideToBallad",
+      "PhilosophiesOfBallad"
+     ]
+    ],
+    "tcom": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
   },
   "TravelerGeo": {
    "de": "Reisende/r (Geo)",
@@ -3729,7 +3757,49 @@
    "wt": "S",
    "rar": 5,
    "k3": "burst",
-   "k5": "skill"
+   "k5": "skill",
+   "prof": {
+    "spec": "WindwheelAster",
+    "weekly": "DvalinsSigh",
+    "gem": [
+     "BrilliantDiamondSliver",
+     "BrilliantDiamondFragment",
+     "BrilliantDiamondChunk",
+     "BrilliantDiamondGemstone"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ],
+    "book": [
+     "TeachingsOfFreedom",
+     "GuideToFreedom",
+     "PhilosophiesOfFreedom"
+    ],
+    "books": [
+     [
+      "TeachingsOfFreedom",
+      "GuideToFreedom",
+      "PhilosophiesOfFreedom"
+     ],
+     [
+      "TeachingsOfResistance",
+      "GuideToResistance",
+      "PhilosophiesOfResistance"
+     ],
+     [
+      "TeachingsOfBallad",
+      "GuideToBallad",
+      "PhilosophiesOfBallad"
+     ]
+    ],
+    "tcom": [
+     "DiviningScroll",
+     "SealedScroll",
+     "ForbiddenCurseScroll"
+    ]
+   }
   },
   "TravelerElectro": {
    "de": "Reisende/r (Elektro)",
@@ -3738,7 +3808,49 @@
    "wt": "S",
    "rar": 5,
    "k3": "burst",
-   "k5": "skill"
+   "k5": "skill",
+   "prof": {
+    "spec": "WindwheelAster",
+    "weekly": "GildedScale",
+    "gem": [
+     "BrilliantDiamondSliver",
+     "BrilliantDiamondFragment",
+     "BrilliantDiamondChunk",
+     "BrilliantDiamondGemstone"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ],
+    "book": [
+     "TeachingsOfTransience",
+     "GuideToTransience",
+     "PhilosophiesOfTransience"
+    ],
+    "books": [
+     [
+      "TeachingsOfTransience",
+      "GuideToTransience",
+      "PhilosophiesOfTransience"
+     ],
+     [
+      "TeachingsOfElegance",
+      "GuideToElegance",
+      "PhilosophiesOfElegance"
+     ],
+     [
+      "TeachingsOfLight",
+      "GuideToLight",
+      "PhilosophiesOfLight"
+     ]
+    ],
+    "tcom": [
+     "OldHandguard",
+     "KageuchiHandguard",
+     "FamedHandguard"
+    ]
+   }
   },
   "TravelerDendro": {
    "de": "Reisende/r (Dendro)",
@@ -3747,7 +3859,49 @@
    "wt": "S",
    "rar": 5,
    "k3": "skill",
-   "k5": "burst"
+   "k5": "burst",
+   "prof": {
+    "spec": "WindwheelAster",
+    "weekly": "MudraOfTheMaleficGeneral",
+    "gem": [
+     "BrilliantDiamondSliver",
+     "BrilliantDiamondFragment",
+     "BrilliantDiamondChunk",
+     "BrilliantDiamondGemstone"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ],
+    "book": [
+     "TeachingsOfAdmonition",
+     "GuideToAdmonition",
+     "PhilosophiesOfAdmonition"
+    ],
+    "books": [
+     [
+      "TeachingsOfAdmonition",
+      "GuideToAdmonition",
+      "PhilosophiesOfAdmonition"
+     ],
+     [
+      "TeachingsOfIngenuity",
+      "GuideToIngenuity",
+      "PhilosophiesOfIngenuity"
+     ],
+     [
+      "TeachingsOfPraxis",
+      "GuideToPraxis",
+      "PhilosophiesOfPraxis"
+     ]
+    ],
+    "tcom": [
+     "FungalSpores",
+     "LuminescentPollen",
+     "CrystallineCystDust"
+    ]
+   }
   },
   "TravelerHydro": {
    "de": "Reisende/r (Hydro)",
@@ -3756,7 +3910,49 @@
    "wt": "S",
    "rar": 5,
    "k3": "skill",
-   "k5": "burst"
+   "k5": "burst",
+   "prof": {
+    "spec": "WindwheelAster",
+    "weekly": "WorldspanFern",
+    "gem": [
+     "BrilliantDiamondSliver",
+     "BrilliantDiamondFragment",
+     "BrilliantDiamondChunk",
+     "BrilliantDiamondGemstone"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ],
+    "book": [
+     "TeachingsOfEquity",
+     "GuideToEquity",
+     "PhilosophiesOfEquity"
+    ],
+    "books": [
+     [
+      "TeachingsOfEquity",
+      "GuideToEquity",
+      "PhilosophiesOfEquity"
+     ],
+     [
+      "TeachingsOfJustice",
+      "GuideToJustice",
+      "PhilosophiesOfJustice"
+     ],
+     [
+      "TeachingsOfOrder",
+      "GuideToOrder",
+      "PhilosophiesOfOrder"
+     ]
+    ],
+    "tcom": [
+     "TransoceanicPearl",
+     "TransoceanicChunk",
+     "XenochromaticCrystal"
+    ]
+   }
   },
   "TravelerPyro": {
    "de": "Reisende/r (Pyro)",
@@ -3765,7 +3961,55 @@
    "wt": "S",
    "rar": 5,
    "k3": "skill",
-   "k5": "burst"
+   "k5": "burst",
+   "prof": {
+    "spec": "WindwheelAster",
+    "weekly": "CornerstoneOfStarsAndFlames",
+    "gem": [
+     "BrilliantDiamondSliver",
+     "BrilliantDiamondFragment",
+     "BrilliantDiamondChunk",
+     "BrilliantDiamondGemstone"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ],
+    "book": [
+     "TeachingsOfContention",
+     "GuideToContention",
+     "PhilosophiesOfContention"
+    ],
+    "books": [
+     [
+      "TeachingsOfContention",
+      "GuideToContention",
+      "PhilosophiesOfContention"
+     ],
+     [
+      "TeachingsOfKindling",
+      "GuideToKindling",
+      "PhilosophiesOfKindling"
+     ],
+     [
+      "TeachingsOfConflict",
+      "GuideToConflict",
+      "PhilosophiesOfConflict"
+     ]
+    ],
+    "tcom": [
+     "SentrysWoodenWhistle",
+     "WarriorsMetalWhistle",
+     "SaurianCrownedWarriorsGoldenWhistle"
+    ],
+    "wn": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
   },
   "TravelerCryo": {
    "de": "Reisende/r (Kryo)",
@@ -3774,7 +4018,49 @@
    "wt": "S",
    "rar": 5,
    "k3": "burst",
-   "k5": "skill"
+   "k5": "skill",
+   "prof": {
+    "spec": "WindwheelAster",
+    "weekly": "AscendedSampleQueen",
+    "gem": [
+     "BrilliantDiamondSliver",
+     "BrilliantDiamondFragment",
+     "BrilliantDiamondChunk",
+     "BrilliantDiamondGemstone"
+    ],
+    "com": [
+     "DamagedMask",
+     "StainedMask",
+     "OminousMask"
+    ],
+    "book": [
+     "TeachingsOfCharity",
+     "GuideToCharity",
+     "PhilosophiesOfCharity"
+    ],
+    "books": [
+     [
+      "TeachingsOfCharity",
+      "GuideToCharity",
+      "PhilosophiesOfCharity"
+     ],
+     [
+      "TeachingsOfFortitude",
+      "GuideToFortitude",
+      "PhilosophiesOfFortitude"
+     ],
+     [
+      "TeachingsOfGlory",
+      "GuideToGlory",
+      "PhilosophiesOfGlory"
+     ]
+    ],
+    "tcom": [
+     "ChimericCore",
+     "SymbioticChimericNucleus",
+     "PrimeChimericNexus"
+    ]
+   }
   },
   "Danica": {
    "de": "Danica",

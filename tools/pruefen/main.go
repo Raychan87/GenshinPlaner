@@ -123,8 +123,24 @@ func main() {
 		if _, ok := c["rar"]; !ok {
 			w("%s: „rar“ fehlt", wo)
 		}
-		if strings.HasPrefix(k, "Traveler") || k == "Aether" || k == "Lumine" {
-			continue // Reisende haben kein Farm-Profil und keine Talentdaten
+		if strings.HasPrefix(k, "Traveler") {
+			// Reisende: Farm-Profil ohne Boss; Talentbuecher wechseln nach Stufe zwischen 3 Serien (books), eigene Talent-Commons (tcom)
+			if p := sub(c, "prof"); len(p) == 0 {
+				w("%s: „prof“ fehlt, die ToDo-Liste rechnet für den Reisenden nichts", wo)
+			} else {
+				checkProf(wo, p, []string{"spec", "weekly"}, []string{"gem", "com", "book"})
+				if bs := list(p["books"]); len(bs) != 3 {
+					e("%s: prof.books braucht genau 3 Buchserien", wo)
+				} else {
+					for _, b := range bs {
+						checkProf(wo, M{"x": b}, nil, []string{"x"})
+					}
+				}
+				if len(list(p["tcom"])) != 3 {
+					e("%s: prof.tcom braucht genau 3 Items (Talent-Commons)", wo)
+				}
+			}
+			continue
 		}
 		if p := sub(c, "prof"); len(p) == 0 {
 			e("%s: „prof“ (Farm-Profil) fehlt, die ToDo-Liste kann nicht rechnen", wo)
@@ -214,38 +230,32 @@ func main() {
 	}
 	// Meta
 	idx := load("meta/index.json")
-	std := str(idx, "standard")
-	found := false
-	for _, v := range list(idx["versionen"]) {
-		vm, _ := v.(map[string]any)
-		id, f := str(vm, "id"), str(vm, "datei")
-		if id == std {
-			found = true
+	for _, qv := range list(idx["quellen"]) {
+		qm, _ := qv.(map[string]any)
+		qid, qdir := str(qm, "id"), str(qm, "ordner")
+		if qid == "" {
+			qid = qdir
 		}
-		if f == "" || !exists("meta/"+f) {
-			e("meta/index.json: Datei „%s“ der Version %s fehlt", f, id)
-			continue
+		if qdir == "" {
+			qdir = qid
 		}
-		mc := sub(load("meta/"+f), "chars")
-		for _, k := range keys(mc) {
-			if _, ok := chars[k]; !ok {
-				e("meta/%s: Charakter „%s“ gibt es nicht in charaktere.json", f, k)
+		qstd := str(qm, "standard")
+		qfound := false
+		for _, v := range list(qm["versionen"]) {
+			vm, _ := v.(map[string]any)
+			id, f := str(vm, "id"), str(vm, "datei")
+			if id == qstd {
+				qfound = true
 			}
-			m := sub(mc, k)
-			for _, x := range list(m["waffen"]) {
-				if k2 := str(x.(map[string]any), "key"); weps[k2] == nil {
-					e("meta/%s: %s → Waffe „%s“ unbekannt", f, k, k2)
-				}
+			if f == "" || !exists("meta/"+qdir+"/"+f) {
+				e("meta/index.json: Datei „%s/%s“ der Quelle %s Version %s fehlt", qdir, f, qid, id)
+				continue
 			}
-			for _, x := range list(m["sets"]) {
-				if k2 := str(x.(map[string]any), "key"); sets[k2] == nil {
-					e("meta/%s: %s → Set „%s“ unbekannt", f, k, k2)
-				}
-			}
+			pruefeMetaDatei("meta/"+qdir+"/"+f, chars, weps, sets, werte)
 		}
-	}
-	if !found {
-		e("meta/index.json: „standard“ (%s) steht nicht in der Versionsliste", std)
+		if qstd != "" && !qfound {
+			e("meta/index.json: „standard“ (%s) der Quelle %s steht nicht in der Versionsliste", qstd, qid)
+		}
 	}
 	// KI-Teams
 	kt := load("../ki-teams.json")
@@ -269,4 +279,141 @@ func main() {
 	if len(errs) > 0 {
 		os.Exit(1)
 	}
+}
+
+// Erlaubte Hauptwerte je Slot (wie in app/KI-Vorlage-Meta.md). Element-Schaden: <element>_dmg_ mit englischem Elementnamen.
+var slotErlaubt = map[string][]string{
+	"sands":   {"atk_", "hp_", "def_", "eleMas", "enerRech_"},
+	"goblet":  {"pyro_dmg_", "hydro_dmg_", "cryo_dmg_", "electro_dmg_", "anemo_dmg_", "geo_dmg_", "dendro_dmg_", "physical_dmg_", "atk_", "hp_", "def_", "eleMas"},
+	"circlet": {"critRate_", "critDMG_", "heal_", "atk_", "hp_", "def_", "eleMas"},
+}
+
+var metaCharFelder = map[string]bool{"waffen": true, "sets": true, "hauptwerte": true, "nebenwerte": true, "talente": true,
+	"krit_wert": true, "hinweis": true, "notiz": true, "gratis": true, "aufgaben": true}
+
+// pruefeMetaDatei prueft eine Meta-Datei streng: Aufbau, Keys, Stat-Namen, Rang, Waffentyp, kaputte Umlaute.
+func pruefeMetaDatei(rel string, chars, weps, sets, werte M) {
+	roh, err := os.ReadFile(filepath.Join(data, rel))
+	if err != nil {
+		e("%s: nicht lesbar (%v)", rel, err)
+		return
+	}
+	if len(roh) >= 3 && roh[0] == 0xEF && roh[1] == 0xBB && roh[2] == 0xBF {
+		e("%s: beginnt mit BOM (UTF-8 ohne BOM speichern)", rel)
+	}
+	if strings.Contains(string(roh), "Ã") || strings.Contains(string(roh), "â€") {
+		e("%s: kaputte Umlaute (UTF-8 als Windows-1252 gelesen, Ã…/â€… im Text). Datei neu aus der Quelle erzeugen", rel)
+	}
+	var m M
+	if err := json.Unmarshal(roh, &m); err != nil {
+		e("%s: kein gültiges JSON (%v)", rel, err)
+		return
+	}
+	for k := range m {
+		if chars[k] != nil {
+			e("%s: Charakter „%s“ steht auf oberster Ebene. Er gehört unter \"chars\"", rel, k)
+		} else if k != "stand" && k != "quellen" && k != "chars" && k != "schema" && !strings.HasPrefix(k, "_") && k != "abgleich" {
+			w("%s: unbekanntes Feld „%s“ auf oberster Ebene", rel, k)
+		}
+	}
+	if str(m, "stand") == "" {
+		e("%s: „stand“ fehlt", rel)
+	}
+	if len(list(m["quellen"])) == 0 {
+		w("%s: „quellen“ ist leer", rel)
+	}
+	stats := map[string]bool{}
+	for _, slot := range slotErlaubt {
+		for _, x := range slot {
+			stats[x] = true
+		}
+	}
+	for _, x := range []string{"hp", "atk"} {
+		stats[x] = true
+	}
+	mc := sub(m, "chars")
+	if len(mc) == 0 {
+		e("%s: „chars“ fehlt oder ist leer", rel)
+	}
+	for _, k := range keys(mc) {
+		c := sub(mc, k)
+		wo := rel + ": " + k
+		if chars[k] == nil {
+			e("%s: Charakter gibt es nicht in charaktere.json", wo)
+		}
+		for fk := range c {
+			if !metaCharFelder[fk] {
+				e("%s: unbekanntes Feld „%s“ (Doppelt verschachtelt? Erlaubt: waffen, sets, hauptwerte, nebenwerte, talente, krit_wert, hinweis, notiz, gratis, aufgaben)", wo, fk)
+			}
+		}
+		wt := str(sub(chars, k), "wt")
+		hat1 := 0
+		for _, x := range list(c["waffen"]) {
+			xm, _ := x.(map[string]any)
+			k2 := str(xm, "key")
+			if weps[k2] == nil {
+				e("%s: Waffe „%s“ unbekannt", wo, k2)
+			} else if t := str(sub(weps, k2), "type"); wt != "" && t != "" && t != wt {
+				w("%s: Waffe „%s“ hat Typ %s, der Charakter trägt %s", wo, k2, t, wt)
+			}
+			if r, ok := xm["rang"].(float64); !ok {
+				e("%s: Waffe „%s“ ohne Zahl „rang“", wo, k2)
+			} else if r == 1 {
+				hat1++
+			}
+		}
+		if len(list(c["waffen"])) > 0 && hat1 != 1 {
+			w("%s: waffen hat %d Einträge mit rang 1 (genau 1 erwartet)", wo, hat1)
+		}
+		hat1 = 0
+		for _, x := range list(c["sets"]) {
+			xm, _ := x.(map[string]any)
+			k2 := str(xm, "key")
+			if sets[k2] == nil {
+				e("%s: Set „%s“ unbekannt", wo, k2)
+			}
+			if t, _ := xm["teile"].(float64); t != 2 && t != 4 {
+				e("%s: Set „%s“: teile muss 2 oder 4 sein", wo, k2)
+			}
+			if r, ok := xm["rang"].(float64); !ok {
+				e("%s: Set „%s“ ohne Zahl „rang“", wo, k2)
+			} else if r == 1 {
+				hat1++
+			}
+		}
+		if len(list(c["sets"])) > 0 && hat1 == 0 {
+			w("%s: sets hat keinen Eintrag mit rang 1", wo)
+		}
+		hw := sub(c, "hauptwerte")
+		for slot, erl := range slotErlaubt {
+			ok := map[string]bool{}
+			for _, x := range erl {
+				ok[x] = true
+			}
+			for _, x := range list(hw[slot]) {
+				if s, _ := x.(string); !ok[s] {
+					e("%s: hauptwerte.%s: „%v“ ist hier nicht erlaubt (erlaubt: %s)", wo, slot, x, strings.Join(erl, " "))
+				}
+			}
+		}
+		if _, vorhanden := c["hauptwerte"]; vorhanden {
+			for _, slot := range []string{"sands", "goblet", "circlet"} {
+				if len(list(hw[slot])) == 0 {
+					e("%s: hauptwerte.%s fehlt oder ist leer", wo, slot)
+				}
+			}
+		}
+		for _, x := range list(c["nebenwerte"]) {
+			xm, _ := x.(map[string]any)
+			if s := str(xm, "stat"); !stats[s] {
+				e("%s: nebenwerte: Stat „%s“ unbekannt", wo, s)
+			}
+		}
+		if t, ok := c["talente"]; ok {
+			if l := list(t); len(l) != 3 {
+				e("%s: talente muss [Normal, Skill, Burst] sein (3 Zahlen)", wo)
+			}
+		}
+	}
+	_ = werte
 }

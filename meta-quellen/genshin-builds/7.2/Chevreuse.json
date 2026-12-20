@@ -1,0 +1,55 @@
+{
+ "waffen": [
+  {
+   "key": "BlackTassel",
+   "rang": 1,
+   "notiz": "Schwarze Quaste (R5) gibt LP%, darauf skaliert ihr Buff."
+  },
+  {
+   "key": "FavoniusLance",
+   "rang": 2,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "hp_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 150
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "hp"
+  }
+ ],
+ "talente": [
+  1,
+  8,
+  8
+ ],
+ "hinweis": "Gratis/schmiedbar: Rechtmäßige Belohnung (schmiedbar, Fontaine)",
+ "krit_wert": null,
+ "notiz": "",
+ "gratis": "Rechtmäßige Belohnung (schmiedbar, Fontaine)"
+}

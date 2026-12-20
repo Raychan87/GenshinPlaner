@@ -1,0 +1,52 @@
+{
+ "waffen": [
+  {
+   "key": "AmenomaKageuchi",
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "BlizzardStrayer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "cryo_dmg_"
+  ],
+  "circlet": [
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "critRate_",
+   "max": 40
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_",
+   "min": 130
+  }
+ ],
+ "talente": [
+  10,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Die empfohlene Waffe ist schmiedbar. Alternative: Finale in der Tiefe (schmiedbar, braucht Heiler).",
+ "krit_wert": 180,
+ "notiz": "Im Freeze-Team bekommt sie viel Krit-Rate aus dem Set, daher Krit-Schaden-Krone."
+}

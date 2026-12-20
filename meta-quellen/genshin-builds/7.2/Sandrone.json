@@ -1,0 +1,59 @@
+{
+ "waffen": [
+  {
+   "key": "WolfsGravestone",
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "MailedFlower",
+   "rang": 2,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "DisenchantmentInDeepShadow",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 140
+  },
+  {
+   "stat": "critRate_",
+   "max": 65
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  10,
+  8,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Gezeitenschatten (schmiedbar, Fontaine, braucht Heiler wie Qiqi): laut Guides ihre beste Gratis-Waffe. Auch Klinge der Erlösung (schmiedbar, Snezhnaya).",
+ "krit_wert": 180,
+ "notiz": "Aufladerate zuerst (etwa 140 %), ihr Burst macht viel Schaden. Set und Kryo-Resonanz geben im Kampf +31 % KT.",
+ "gratis": "Gezeitenschatten (schmiedbar, Fontaine, braucht Heiler wie Qiqi): laut Guides ihre beste Gratis-Waffe. Auch Klinge der Erlösung (schmiedbar, Snezhnaya)."
+}

@@ -1,0 +1,88 @@
+{
+ "waffen": [
+  {
+   "key": "GestOfTheMightyWolf",
+   "rang": 1,
+   "notiz": "ATK% und Passiv, der Normalangriffsschaden nach Sigil-Aufnahme boostet – starke On-Field-Wahl fuer anhaltende Claymore-Swings"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 2,
+   "notiz": "CRIT Rate und stapelnder DMG-Bonus belohnen lange Feldzeit; Treffer vermeiden, um Stapel zu halten"
+  },
+  {
+   "key": "RedhornStonethresher",
+   "rang": 3,
+   "notiz": "CRIT-DMG-Substat; der hohe CRIT DMG-Wert funktioniert auch ohne DEF-Skalierung"
+  },
+  {
+   "key": "AThousandBlazingSuns",
+   "rang": 4,
+   "notiz": "Gibt Pyro-DMG-Bonus und CRIT Rate, verstaerkt direkt Gaming' Vaporize- und Melt-Output"
+  },
+  {
+   "key": "Rainslasher",
+   "rang": 5,
+   "notiz": "Elementarkunde und Bonus gegen Hydro/Pyro-beeinflusste Feinde – perfekt fuer Vaporize-Teams mit Xingqiu"
+  }
+ ],
+ "sets": [
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "2pc boostet Pyro DMG; 4pc verbessert Overloaded, Burning und Burgeon und staerkt Vaporize/Melt bei haeufigem Skill-Einsatz"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "CRIT Rate aus HP-Aenderungen laesst CRIT DMG auf den Substats stapeln; synergisiert mit HP-drainenden Heilern"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Gibt Elementarkunde und wandelt Team-Vielfalt in ATK% – gut fuer reaktionsfokussierte Teams (Burgeon, Overloaded)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Gaming ist Pyro-On-Field-DPS, der seinen Skill-Burst-Zustand (Wushou) fuer Sturzangriffe (Plunging Attacks) nutzt und dabei zuverlaessig Vaporize oder Melt ausloest.",
+ "hinweis": "Vaporize-DPS: Fruitful Hook ab R4+ ist seine beste Waffe. Rainslasher nur in Vaporize-Teams, bei R5 etwa auf Hoehe von Redhorn Stonethresher."
+}

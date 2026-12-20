@@ -1,6 +1,6 @@
 # Vorlage für die KI: Datenbank nach einem Spielpatch aktualisieren
 
-Fertiger Auftrag. Kopiere alles ab „AUFTRAG“ in eine KI mit Internetzugang und Dateizugriff auf das Projekt (oder lass die KI direkt im Projektordner arbeiten). Zusätzlich lesen lassen: `README-KI.md` (Dateiübersicht), `KI-Vorlage-Meta.md` und `KI-Vorlage-Meta-Teambuild.md`.
+Fertiger Auftrag. Kopiere alles ab „AUFTRAG“ in eine KI mit Internetzugang und Dateizugriff auf das Projekt (oder lass die KI direkt im Projektordner arbeiten). **Zuerst `KI-Rezepte.md` lesen** (fertige Rezepte und Werkzeuge: `tools/einspielen`, `tools/metawerk`; damit werden Charaktere, Waffen, Sets, Items und Meta ohne Handarbeit in den großen Dateien eingepflegt). Zusätzlich lesen lassen: `README-KI.md` (Dateiübersicht), `KI-Vorlage-Meta.md` und `KI-Vorlage-Meta-Teambuild.md`.
 
 Dieses Dokument ist der Ablauf für **neue Spielinhalte**: neue Charaktere, Waffen, Artefakt-Sets, Materialien, Talente und der neue Meta-Stand. Der Planer selbst (HTML) wird dafür **nicht** geändert.
 
@@ -14,7 +14,8 @@ Du pflegst die Datenbank des Genshin-Planers. Es ist ein neuer Spielpatch `<VERS
 3. **Nichts erfinden.** Ist ein Wert unbekannt (z. B. Grundwerte eines Vorab-Charakters), lass das Feld oder den Eintrag weg und nenne es im Bericht. Geschätzte Rollen: `geprueft:false`.
 4. **Fremden Code nie ausführen.** Datenquellen (yatta, genshin-db, Wikis, Meta-Seiten) nur als JSON/Text lesen. Ein npm-/pip-Paket von dort nicht starten.
 5. **Keys = GOOD-Keys:** englischer Name, jedes Wort groß, ohne Leerzeichen, Bindestriche, Apostrophe und Satzzeichen. Beispiele: „Hu Tao“ → `HuTao`, „Sword of Descension“ → `SwordOfDescension`, „Mistsplitter Reforged“ → `MistsplitterReforged`, „Gilded Dreams“ → `GildedDreams`. Es gibt Ausnahmen. Prüfe den Key nach Möglichkeit an einem echten Scanner-Export (Irminsul, Inventory Kamera) und nenne unsichere Keys im Bericht.
-6. **Meta: neue Version = neue Datei.** Alte `meta-*.json` nie überschreiben.
+6. **Meta: neue Version = neuer Ordner in `meta-quellen/`.** Alte Versionen nie überschreiben. Erzeugte `app/daten/meta/*/meta-*.json` nie von Hand ändern (`go run ./tools/metawerk alle`).
+7. **Neue Charaktere/Waffen/Sets/Items nur mit `go run ./tools/einspielen`** (Rezepte A bis D), nicht von Hand in `charaktere.json`, `waffen.json` usw.
 7. Deutsche Namen und Texte (`de`, Talente) kommen aus der deutschen Quelle (`/api/v2/de/…`).
 8. Gültiges JSON, UTF-8, vorhandene Einrückung und Struktur beibehalten.
 
@@ -64,7 +65,7 @@ Für jeden neuen Charakter diese Dateien (Key = GOOD-Key). Die Spalte „Pflicht
 | Bilder | `bilder/artefakte/UI_RelicIcon_<id>_1…5.png` (holt `go run ./tools/bilder`) |
 
 ### Schritt 6: Meta-Stand
-Folge `KI-Vorlage-Meta.md`: neue Datei `daten/meta/meta-<VERSION>.json`, Eintrag in `daten/meta/index.json`, `standard` auf die neue Version. Alle Empfehlungen stehen nur in den Meta-Dateien. Fehlt ein Charakter oder Feld in der neuen Datei, nimmt der Planer automatisch den Wert aus der nächstälteren Version; neue Charaktere müssen also mindestens in der neuen Datei stehen, unveränderte dürfen fehlen. Neue Charaktere/Waffen/Sets dort zuerst aufnehmen (Schritte 3–5), dann empfehlen. Waffen und Sets, die du in der Meta nennst, müssen in den Stammdaten existieren.
+Folge `KI-Rezepte.md` Rezept E und F und `KI-Vorlage-Meta.md`: `metawerk neueversion`, Charaktere in `meta-quellen/`, `metawerk alle`, Eintrag in `app/daten/meta/index.json`, `standard` auf die neue Version. Alle Empfehlungen stehen nur in den Meta-Dateien. Fehlt ein Charakter oder Feld in der neuen Datei, nimmt der Planer automatisch den Wert aus der nächstälteren Version; neue Charaktere müssen also mindestens in der neuen Datei stehen, unveränderte dürfen fehlen. Neue Charaktere/Waffen/Sets dort zuerst aufnehmen (Schritte 3–5), dann empfehlen. Waffen und Sets, die du in der Meta nennst, müssen in den Stammdaten existieren.
 
 ### Schritt 7: KI-Teams
 Optional nach `KI-Vorlage-Meta-Teambuild.md`: neue Teams in `ki-teams.json`. Mitglieder-Keys müssen in `charaktere.json` stehen.
@@ -73,7 +74,7 @@ Optional nach `KI-Vorlage-Meta-Teambuild.md`: neue Teams in `ki-teams.json`. Mit
 Im Projektordner: `go run ./tools/bilder`. Das lädt alle fehlenden Bilder nach `app/daten/bilder/`. Ein 404 für ein einzelnes Bild ist ein Hinweis, kein Fehler (der Planer zeigt dann einen Platzhalter).
 
 ### Schritt 9: Prüfen
-Im Projektordner: `go run ./tools/pruefen`. Das Programm prüft JSON-Gültigkeit, Pflichtfelder, Material-Verweise, Meta-Keys und KI-Team-Mitglieder.
+Im Projektordner: `go run ./tools/pruefen`. Das Programm prüft JSON-Gültigkeit, Pflichtfelder, Material-Verweise, Meta-Dateien (Aufbau, Keys, Stat-Namen je Slot, Rang, kaputte Umlaute) und KI-Team-Mitglieder.
 - **Fehler** (Rückgabe 1) müssen weg sein.
 - **Warnungen** durchgehen: Betreffen sie deine neuen Einträge, behebe sie oder nenne den Grund im Bericht. Alte Warnungen (z. B. fehlende Herkunft älterer 4★-Waffen) sind bekannt.
 Zusätzlich einmal den Planer starten (`PLANER_APP=./app PLANER_DATEN=./spielstand go run .`), einen neuen Charakter in „Charakter-Planer“ öffnen und das Talent-Fenster aufrufen.

@@ -1,0 +1,87 @@
+{
+ "waffen": [
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 1,
+   "notiz": "Guenstichtigste echte Option: HP%-Substat skaliert Heilung, 48 % ANG-Buff greift automatisch beim Swap"
+  },
+  {
+   "key": "EverlastingMoonglow",
+   "rang": 2,
+   "notiz": "Hoechste Obergrenze fuer reine Heilung: HP%-Substat + flacher Heilungsbonus-Passiv; Normal-Attacke erstattet Energie"
+  },
+  {
+   "key": "PrototypeAmber",
+   "rang": 3,
+   "notiz": "Schmiedbar und selbstversorgend: HP%-Substat, Passive erstattet 4 Energie + kleine Team-Heilung pro Burst"
+  },
+  {
+   "key": "AshGravenDrinkingHorn",
+   "rang": 4,
+   "notiz": "Nur wenn Heilung bereits uebercappt ist und man den Passiv-Bonus-Schaden will; fuer Support-Slot eine Verschlechterung"
+  },
+  {
+   "key": "FavoniusCodex",
+   "rang": 5,
+   "notiz": "Support-Wahl bei energiehungriem Team: ER-Substat + KT-ausgelöste Partikel; braucht ein paar KT-Rollen"
+  },
+  {
+   "key": "HakushinRing",
+   "rang": 6,
+   "notiz": "Nischenwahl fuer Elektro-Teams: ER-Substat, Passive gibt 10-20 % Element-Schaden nach Elektro-Reaktion"
+  }
+ ],
+ "sets": [
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Standard 4er: Überheilung wird zu Seifenschaum-Blasen (Physisch-Schaden), jeder heilungstick traegt bei"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Staerkste Wahl, wenn Hydro jede Rotation reagiert (12 % Element-Schaden fuer Verbündete)"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Budget 4er: +120 EK fuer alle nach jeder Reaktion; guenstig fuer Verdampfungs-/Bloom-Teams"
+  },
+  {
+   "key": "MaidenBeloved",
+   "teile": 2,
+   "rang": 4,
+   "notiz": "2er-Filler mit 15 % Heilungsbonus; mit HP%-Set oder ER-2er beim Farmen des 4er"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "heal_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "hp"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "genshin-builds v7.3: Heil-Support. Skill heilt in Pausen alle 5 s und praegt Hydro (Reinigung). Burst als Notfall-Knopf. Talents: Skill > Burst > Normal.",
+ "hinweis": ""
+}

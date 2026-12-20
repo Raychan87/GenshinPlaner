@@ -1,0 +1,1119 @@
+{
+ "_info": "ERZEUGTE DATEI, NICHT VON HAND ÄNDERN. Quelle der Wahrheit sind die Einzeldateien in meta-quellen/<quelle>/<version>/ (eine Datei je Charakter). Änderungen dort machen, danach im Projektordner `go run ./tools/metawerk alle` ausführen; das baut diese Datei neu. Anleitung: app/KI-Vorlage-Meta.md. GameWith Meta-Empfehlungen für Version 7.3. Quelle: https://gamewith.net/genshin-impact/ (Stand 19.12.2026). Alle Daten verifiziert von den offiziellen Charakter-Guides.",
+ "_quelle": "gamewith",
+ "_version": "7.3",
+ "_datum": "2026-12-19",
+ "stand": "7.3",
+ "quellen": [
+  "GameWith, offizielle Charakter-Guides (gamewith.net/genshin-impact), Stand 19.12.2026"
+ ],
+ "chars": {
+  "Albedo": {
+   "waffen": [
+    {
+     "key": "UrakuMisugiri",
+     "rang": 1,
+     "notiz": "Albedos Signatur-Waffe mit CRIT DMG Substat und Skill-DMG-Bonus"
+    }
+   ],
+   "sets": [
+    {
+     "key": "HuskOfOpulentDreams",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "DEF%-Boost und Geo-DMG-Bonus – Best in Slot für Albedo"
+    },
+    {
+     "key": "ArchaicPetra",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Geo-DMG-Bonus nach Skill"
+    },
+    {
+     "key": "RetracingBolide",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "CRIT Rate bei über 15 Energie"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "def_"
+    ],
+    "goblet": [
+     "def_",
+     "geo_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "def_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "eleMas"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    6
+   ],
+   "krit_wert": 160,
+   "notiz": "Albedo ist Geo-Off-Field-DPS und Sub-DPS. Skaliert auf DEF für seinen Transient Bloom Schaden. Als Hexerei-Charakter buff er das Team wenn Secret Rite aktiv ist.",
+   "hinweis": "Skill-Bloom skaliert mit DEF. Burst heilt und generiert Transient Blossoms. C6 bufft Team CRIT Rate und ATK. Stat Goals: DEF 3000, CRIT Rate 75%+, CRIT DMG 180%+."
+  },
+  "Alhaitham": {
+   "waffen": [
+    {
+     "key": "LightOfFoliarIncision",
+     "rang": 1,
+     "notiz": "Alhaithams Signatur-Waffe mit CRIT DMG Substat und Skill-DMG-Bonus"
+    },
+    {
+     "key": "PrimordialJadeCutter",
+     "rang": 2,
+     "notiz": "CRIT Rate mit ATK%-Substat und ATK-Buff"
+    },
+    {
+     "key": "UrakuMisugiri",
+     "rang": 3,
+     "notiz": "CRIT DMG mit Skill-DMG-Bonus"
+    },
+    {
+     "key": "MistsplitterReforged",
+     "rang": 4,
+     "notiz": "CRIT DMG mit Elementar-DMG-Bonus"
+    },
+    {
+     "key": "HaranGeppakuFutsu",
+     "rang": 5,
+     "notiz": "CRIT Rate mit ATK-Boost und Dendro-Synergie"
+    }
+   ],
+   "sets": [
+    {
+     "key": "GoldenTroupe",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Dendro-DMG-Bonus und Team-Dendro-Support"
+    },
+    {
+     "key": "DeepwoodMemories",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Dendro-DMG-Bonus und Dendro-RES-Reduktion"
+    },
+    {
+     "key": "GildedDreams",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "EM-Boost für Dendro-Reaktionen"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "eleMas",
+     "enerRech_"
+    ],
+    "goblet": [
+     "dendro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    }
+   ],
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "notiz": "Alhaitham ist Dendro-On-Field-DPS der über Normalangriffe mit Master of Weapon's Ending Dendro DMG verursacht. Skaliert auf Elementarkunde und CRIT.",
+   "hinweis": "Skill generiert Chisel-Light Mirrors die Projection Attacks auslösen. Burst heilt und generiert weitere Stacks. Stat Goals: EM 300-400, CRIT Rate 70%, CRIT DMG 140%, ER 120-130% mit Nahida."
+  },
+  "Aloy": {
+   "waffen": [
+    {
+     "key": "AquaSimulacra",
+     "rang": 1,
+     "notiz": "CRIT DMG Substat mit bedingungslosem DMG-Bonus wenn Feinde nahe sind"
+    },
+    {
+     "key": "PolarStar",
+     "rang": 2,
+     "notiz": "CRIT Rate Substat mit ATK-Boost und Skill/Burst-DMG-Bonus"
+    },
+    {
+     "key": "MouunsMoon",
+     "rang": 3,
+     "notiz": "ATK% Substat mit Burst-DMG-Bonus basierend auf Team-Energiekosten"
+    },
+    {
+     "key": "SacrificialBow",
+     "rang": 4,
+     "notiz": "Energy Recharge Substat mit Skill-Cooldown-Reset"
+    },
+    {
+     "key": "ChainBreaker",
+     "rang": 5,
+     "notiz": "F2P-Option mit ATK% und EM-Bonus wenn Team-Elemente unterschiedlich sind"
+    }
+   ],
+   "sets": [
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Energy Recharge und Burst-DMG-Bonus – Best in Slot für Burst-DPS Aloy"
+    },
+    {
+     "key": "BlizzardStrayer",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Cryo-DMG-Bonus und CRIT Rate gegen gefrorene Gegner"
+    },
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Team-ATK-Buff nach Burst"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_",
+     "atk_"
+    ],
+    "goblet": [
+     "cryo_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "enerRech_"
+    }
+   ],
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "notiz": "Aloy ist Cryo-On-Field-DPS die Burst für Melt oder Freeze nutzt. Hat niedrigen Energie-Kosten-Burst und kann als DPS oder Sub-DPS spielen.",
+   "hinweis": "Burst ist ihre stärkste Angriff. Braucht Coil Stacks um Normalangriffe von Physical zu Cryo zu konvertieren. Talent-Priorität: Burst > Skill > Normalangriff."
+  },
+  "Alyosha": {
+   "waffen": [
+    {
+     "key": "EngulfingLightning",
+     "rang": 1,
+     "notiz": "Energy Recharge Substat mit ATK-Bonus – deckt Alyoshas hohen Energiebedarf"
+    },
+    {
+     "key": "FavoniusLance",
+     "rang": 2,
+     "notiz": "Energy Recharge mit Partikel-Generierung bei CRIT-Treffern"
+    },
+    {
+     "key": "DragonsBane",
+     "rang": 3,
+     "notiz": "EM-Substat mit 20% DMG-Bonus gegen Hydro/Pyro-beeinflusste Feinde"
+    },
+    {
+     "key": "KitainCrossSpear",
+     "rang": 4,
+     "notiz": "EM-Substat und Energie-Rückerstattung nach Skill"
+    },
+    {
+     "key": "LithicSpear",
+     "rang": 5,
+     "notiz": "ATK%-Substat mit DEF-Bonus für Liyue-Charaktere"
+    }
+   ],
+   "sets": [
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Team-ATK-Buff nach Burst – passt zu Alyoshas Buff-Rolle"
+    },
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Energy Recharge und Burst-DMG-Bonus"
+    },
+    {
+     "key": "TheExile",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Energie-Rückerstattung für das Team"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "heal_",
+     "atk_",
+     "critRate_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "enerRech_"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    9
+   ],
+   "krit_wert": null,
+   "notiz": "Alyosha ist Elektro-Off-Field-Support und Heiler für Stellar-Conduct-Teams. Buff ATK% und Stellar-Conduct-DMG% mit seinem Burst.",
+   "hinweis": "Stat Goals: ATK 2000+, ER 180-200%, CRIT Rate 65%+ (mit Favonius Lance). Burst hat 70 Energie-Kosten und heilt den aktiven Charakter. Passive konvertiert 1% ER in 0.35% Skill/Burst-DMG (max 70% bei 200% ER)."
+  },
+  "Amber": {
+   "waffen": [
+    {
+     "key": "ElegyForTheEnd",
+     "rang": 1,
+     "notiz": "Energy Recharge mit EM und ATK%-Buff für das Team nach Skill/Burst-Treffern"
+    },
+    {
+     "key": "TheStringless",
+     "rang": 2,
+     "notiz": "EM-Substat für Reaktions-Support"
+    },
+    {
+     "key": "Slingshot",
+     "rang": 3,
+     "notiz": "CRIT Rate mit Charged-Attack-Bonus"
+    },
+    {
+     "key": "Rust",
+     "rang": 4,
+     "notiz": "ATK% mit Charged-Attack-Bonus und Normal-Attack-Malus"
+    },
+    {
+     "key": "SharpshootersOath",
+     "rang": 5,
+     "notiz": "ATK% Substat für reine Schadens Builds"
+    }
+   ],
+   "sets": [
+    {
+     "key": "Instructor",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "EM-Buff für das Team nach Critical Hits – Best in Slot für Support Amber"
+    },
+    {
+     "key": "CrimsonWitchOfFlames",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Pyro-DMG-Bonus und Reaktions-Bonus – für Main DPS Amber"
+    },
+    {
+     "key": "GladiatorsFinale",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Normal-Attack-Bonus für On-Field DPS"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_",
+     "eleMas"
+    ],
+    "goblet": [
+     "pyro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "enerRech_"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    9
+   ],
+   "krit_wert": null,
+   "notiz": "Amber ist Pyro-Off-Field-DPS oder Charged-Attack-Melt-DPS (ab C2). Kann als Support oder Main DPS spielen. Burst hat nur 40 Energie-Kosten.",
+   "hinweis": "Support: ATK 1500+, EM 150-250. Main DPS (C2+): ATK 1800-2000, CRIT Rate 60%+, CRIT DMG 120%+. Baron Bunny ab C2 manuell mit Charged Attack detonieren für 200% extra DMG."
+  },
+  "AratakiItto": {
+   "waffen": [
+    {
+     "key": "RedhornStonethresher",
+     "rang": 1,
+     "notiz": "Ittos Signatur-Waffe mit CRIT DMG Substat und DEF-Boost"
+    },
+    {
+     "key": "AThousandBlazingSuns",
+     "rang": 2,
+     "notiz": "CRIT Stats mit ATK-Bonus"
+    },
+    {
+     "key": "BeaconOfTheReedSea",
+     "rang": 3,
+     "notiz": "ATK% und CRIT Rate Substats"
+    },
+    {
+     "key": "WolfsGravestone",
+     "rang": 4,
+     "notiz": "ATK% mit Team-ATK-Buff nach Burst"
+    },
+    {
+     "key": "SerpentSpine",
+     "rang": 5,
+     "notiz": "CRIT Rate mit DMG-Boost nach Treffer"
+    }
+   ],
+   "sets": [
+    {
+     "key": "HuskOfOpulentDreams",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "DEF%-Boost und Geo-DMG-Bonus – Best in Slot für Itto"
+    },
+    {
+     "key": "ArchaicPetra",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Geo-DMG-Bonus nach Skill"
+    },
+    {
+     "key": "RetracingBolide",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "CRIT Rate bei über 15 Energie"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "def_"
+    ],
+    "goblet": [
+     "geo_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "def_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "notiz": "Arataki Itto ist Geo-On-Field-DPS der Charged Attacks nutzt. Burst konvertiert seine Angriffe zu Geo und boostet Stats basierend auf DEF.",
+   "hinweis": "Stat Goals: DEF 2000+, CRIT Rate 80%, CRIT DMG 200%, ER 130%+ (Mono-Geo). Burst hat hohe Energie-Kosten und braucht 2. Geo-Charakter für Partikel-Funneling. Raging Oni King state wird abgebrochen wenn Itto gewechselt wird."
+  },
+  "Bennett": {
+   "waffen": [
+    {
+     "key": "SkywardBlade",
+     "rang": 1,
+     "notiz": "Hohe Basis-ATK (boostet seinen Buff) und ER-Substat für den Energiebedarf"
+    },
+    {
+     "key": "MistsplitterReforged",
+     "rang": 2,
+     "notiz": "5★-Option mit hoher Basis-ATK"
+    },
+    {
+     "key": "AquilaFavonia",
+     "rang": 3,
+     "notiz": "Höchste Basis-ATK unter den Standard-5★; braucht viel ER aus Artefakten"
+    },
+    {
+     "key": "FreedomSworn",
+     "rang": 4,
+     "notiz": "Hohe Basis-ATK; bester Buff-Wert, wenn 2 Reaktionen pro Rotation ausgelöst werden"
+    },
+    {
+     "key": "PeakPatrolSong",
+     "rang": 5,
+     "notiz": "Buff-Waffe mit vielen DEF%-Rolls"
+    },
+    {
+     "key": "TheAlleyFlash",
+     "rang": 6,
+     "notiz": "Höchste Basis-ATK unter den 4★-Schwertern"
+    },
+    {
+     "key": "FavoniusSword",
+     "rang": 7,
+     "notiz": "ER-Substat; CRIT Rate 80%+ für zuverlässigen Partikel-Passiv"
+    },
+    {
+     "key": "SapwoodBlade",
+     "rang": 8,
+     "notiz": "Beste F2P-Option (Sumeru-Schmiede): hohe Basis-ATK, ER-Substat, R5"
+    },
+    {
+     "key": "PrototypeRancour",
+     "rang": 9,
+     "notiz": "Tempo-Option bis Sapwood Blade fertig ist (kostenlos ab AR 10)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Team-ATK-Buff nach Burst – Standard für ATK-skalierende DPS"
+    },
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "12% Elementar-DMG-Bonus für das Team, wenn er eine Reaktion auslöst; nur 1x im Team"
+    },
+    {
+     "key": "Instructor",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "EM-Buff fürs Team nach Reaktion – für Melt/Vape-Teams"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "hp_",
+     "enerRech_"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "hp_",
+     "critRate_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "hp_"
+    },
+    {
+     "stat": "critRate_"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    9
+   ],
+   "krit_wert": null,
+   "notiz": "Bennett ist Pyro-Off-Field-Support (Tier SS): Burst heilt und gibt ATK-Buff, der nur mit seiner Basis-ATK skaliert – ATK% auf Artefakten wirkt nicht auf den Buff.",
+   "hinweis": "Stat Goals: ER 200-250% ohne weiteren Pyro-Teammate, 180-220% mit 1, 165-190% mit 2 Pyro-Charakteren; CRIT Rate 80%+ nur mit Favonius Sword. Circlet HP oder CRIT Rate (bei Favonius Sword). Rotation: Skill (Tap) → Burst. Vorsicht: Pyro am aktiven Charakter kann mit Hydro/Cryo tödlich sein."
+  },
+  "Candace": {
+   "waffen": [
+    {
+     "key": "FavoniusLance",
+     "rang": 1,
+     "notiz": "ER-Substat und Partikel für das ganze Team; braucht CRIT Rate"
+    },
+    {
+     "key": "EngulfingLightning",
+     "rang": 2,
+     "notiz": "Viel ER – Burst auch als einziger Hydro-Charakter zuverlässig"
+    },
+    {
+     "key": "StaffOfTheScarletSands",
+     "rang": 3,
+     "notiz": "5★-Stat-Stick für persönlichen Schaden"
+    },
+    {
+     "key": "StaffOfHoma",
+     "rang": 4,
+     "notiz": "5★-Stat-Stick für persönlichen Schaden"
+    },
+    {
+     "key": "SkywardSpine",
+     "rang": 5,
+     "notiz": "ER-Substat, leichter Schadensboost"
+    },
+    {
+     "key": "TheCatch",
+     "rang": 6,
+     "notiz": "Beste F2P-Option (Fischen): ER, Burst-DMG und CRIT Rate-Buff, R5"
+    },
+    {
+     "key": "RightfulReward",
+     "rang": 7,
+     "notiz": "Fontaine-Schmiede: Energie bei Heilung, R5"
+    },
+    {
+     "key": "PrototypeStarglitter",
+     "rang": 8,
+     "notiz": "Liyue-Schmiede: ER-Substat"
+    },
+    {
+     "key": "BlackTassel",
+     "rang": 9,
+     "notiz": "HP%-Substat für ihren HP-Skalings-Passiv"
+    }
+   ],
+   "sets": [
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Team-ATK-Buff nach Burst – gut, wenn niemand sonst Noblesse trägt"
+    },
+    {
+     "key": "EmblemOfSeveredFate",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "ER und Burst-DMG-Bonus"
+    },
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 2,
+     "rang": 3,
+     "notiz": "Alternative in Kombination (z. B. Emblem 2 + Tenacity 2)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_"
+    ],
+    "goblet": [
+     "hydro_dmg_",
+     "hp_"
+    ],
+    "circlet": [
+     "critRate_",
+     "hp_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "hp_"
+    },
+    {
+     "stat": "critDMG_"
+    }
+   ],
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": null,
+   "notiz": "Candace ist Hydro-Off-Field-Support (Tier B): Burst gibt Nahkampfwaffen Hydro-Infusion. Ihr Buff skaliert mit HP. C6 macht sie mit AoE-Hydro-Anwendung relevant.",
+   "hinweis": "Stat Goals: HP 30.000-40.000, CRIT Rate 50%+ (mit Favonius Lance), CRIT DMG 100%+, ER 260%+ ohne weiteren Hydro-Teammate bzw. 220%+ mit. Nilou-Bloom-Variante: Flower of Paradise Lost x4, EM-Sands/Goblet/Circlet, EM ~800, ER 180-200%; dann Kitain Cross Spear als beste F2P-Waffe."
+  },
+  "Charlotte": {
+   "waffen": [
+    {
+     "key": "FavoniusCodex",
+     "rang": 1,
+     "notiz": "ER-Substat und Partikel bei CRIT-Treffer – beste Premium-Option (R5)"
+    },
+    {
+     "key": "PrototypeAmber",
+     "rang": 2,
+     "notiz": "Beste F2P-Option (Liyue-Schmiede): Energie und Heilung nach Burst, R5"
+    },
+    {
+     "key": "ThrillingTalesOfDragonSlayers",
+     "rang": 3,
+     "notiz": "ATK%-Buff für den Swap-Charakter, wenn ER aus Artefakten kommt (R5)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Team-ATK-Buff nach Burst – stärkste Generalisten-Option"
+    },
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "12% Elementar-DMG-Bonus fürs Team nach Reaktion"
+    },
+    {
+     "key": "SongOfDaysPast",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Heilungs-Bonus und DMG-Buff für den aktiven Charakter"
+    },
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "Team-ATK-Buff; Hold-Skill für maximale Dauer"
+    },
+    {
+     "key": "OceanHuedClam",
+     "teile": 2,
+     "rang": 5,
+     "notiz": "Heilungs-Bonus und Off-Field-Schaden aus der Heilung"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "critRate_",
+     "heal_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "atk_"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    9
+   ],
+   "krit_wert": null,
+   "notiz": "Charlotte ist Cryo-Off-Field-Heilerin (Tier B, Sustain A): Burst heilt die ganze Gruppe und appliziert Cryo. Burst-Kosten 80 Energie, daher ER-Priorität.",
+   "hinweis": "Stat Goals: ER 240%+ ohne Cryo-Teammate, 200%+ mit 1, 160-180% mit 2 Cryo-Charakteren; CRIT Rate 50-80% mit Favonius Codex. C4 senkt den ER-Bedarf um ~25-30%. Circlet CRIT Rate (bei Favonius Codex) oder Heilungsbonus."
+  },
+  "Chongyun": {
+   "waffen": [
+    {
+     "key": "WolfsGravestone",
+     "rang": 1,
+     "notiz": "ATK% mit Team-ATK-Buff bei Niederlage eines Feindes unter 30% HP"
+    },
+    {
+     "key": "SerpentSpine",
+     "rang": 2,
+     "notiz": "CRIT Rate mit gestapeltem DMG-Bonus"
+    },
+    {
+     "key": "SkywardPride",
+     "rang": 3,
+     "notiz": "ER-Substat für Burst-Uptime"
+    },
+    {
+     "key": "LuxuriousSeaLord",
+     "rang": 4,
+     "notiz": "F2P: hohe ATK%, Burst-DMG-Bonus, eventuell leicht auf R5"
+    },
+    {
+     "key": "SacrificialGreatsword",
+     "rang": 5,
+     "notiz": "ER-Substat, Chance auf Skill-Reset"
+    },
+    {
+     "key": "Akuoumaru",
+     "rang": 6,
+     "notiz": "ATK% und Burst-DMG-Bonus basierend auf Team-Energie"
+    },
+    {
+     "key": "LithicBlade",
+     "rang": 7,
+     "notiz": "ATK% mit Bonus für Liyue-Teams"
+    }
+   ],
+   "sets": [
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Burst-DMG-Bonus und Team-ATK-Buff – beste Quickswap-Option"
+    },
+    {
+     "key": "BlizzardStrayer",
+     "teile": 2,
+     "rang": 2,
+     "notiz": "Cryo-DMG-Bonus gegen eingefrorene Feinde"
+    },
+    {
+     "key": "GladiatorsFinale",
+     "teile": 2,
+     "rang": 3,
+     "notiz": "Normal-Attack-DMG-Bonus für On-Field-Builds"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "cryo_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "eleMas"
+    }
+   ],
+   "talente": [
+    9,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "notiz": "Chongyun ist Cryo-Quickswap-DPS (Tier C): Skill gibt Nahkampfwaffen Cryo-Infusion, Burst hat nur 40 Energie-Kosten. Spielt gut im National-Team mit Xiangling/Xingqiu/Bennett.",
+   "hinweis": "Talent-Priorität: Burst > Skill > Normal. C6 von Bennett kann seine Cryo-Infusion überschreiben. Stat-Subs: CRIT Rate/DMG > ATK% > ER > EM."
+  },
+  "Citlali": {
+   "waffen": [
+    {
+     "key": "StarcallersWatch",
+     "rang": 1,
+     "notiz": "Signatur-Waffe: EM-Substat, Shield-Stärke und DMG-Buff für den aktiven Charakter"
+    },
+    {
+     "key": "AThousandFloatingDreams",
+     "rang": 2,
+     "notiz": "EM-Substat mit EM- oder DMG-Bonus"
+    },
+    {
+     "key": "WanderingEvenstar",
+     "rang": 3,
+     "notiz": "EM-Substat, konvertiert EM in ATK; am besten auf R5"
+    },
+    {
+     "key": "FavoniusCodex",
+     "rang": 4,
+     "notiz": "ER-Substat und Partikel für das Team; braucht CRIT Rate"
+    },
+    {
+     "key": "SacrificialFragments",
+     "rang": 5,
+     "notiz": "EM-Substat als Platzhalter"
+    },
+    {
+     "key": "ThrillingTalesOfDragonSlayers",
+     "rang": 6,
+     "notiz": "Beste F2P-Option: ATK%-Buff für den Swap-Charakter (R5)"
+    }
+   ],
+   "sets": [
+    {
+     "key": "ScrollOfTheHeroOfCinderCity",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Volle Team-Buffs als Natlan-Charakter; Citlali sollte die Trägerin sein"
+    },
+    {
+     "key": "ArchaicPetra",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "Alternative, gut mit Xilonen (Crystallize-Splitter)"
+    },
+    {
+     "key": "TenacityOfTheMillelith",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Alternative ohne Xilonen"
+    },
+    {
+     "key": "NoblesseOblige",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "Alternative, wenn Cinder City von Bennett getragen wird"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "enerRech_",
+     "eleMas"
+    ],
+    "goblet": [
+     "eleMas",
+     "cryo_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "eleMas"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "eleMas"
+    },
+    {
+     "stat": "critRate_"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    9
+   ],
+   "krit_wert": null,
+   "notiz": "Citlali ist Cryo-Off-Field-Support (Tier SS): Shield, Cryo-Anwendung um den aktiven Charakter und Pyro/Hydro-RES-Shred. Mavuikas ideale Partnerin.",
+   "hinweis": "Stat Goals: ER 180-195% als einziger Cryo-Charakter, 170-185% mit weiterem Cryo, 145-150% mit mind. 2 weiteren Natlan-Charakteren; EM ~700 für stabilere Shields. Talent-Prio: Skill > Burst. Skill + Burst geben ~50 Nightsoul-Punkte, damit Itzpapa Cryo-Stürme erzeugt."
+  },
+  "Clorinde": {
+   "waffen": [
+    {
+     "key": "Absolution",
+     "rang": 1,
+     "notiz": "Signatur-Waffe: CRIT DMG mit zusätzlichem CRIT DMG-Passiv – erlaubt CRIT-Rate-Fokus auf Artefakten"
+    },
+    {
+     "key": "BeyondTheChrysalis",
+     "rang": 2,
+     "notiz": "CRIT DMG mit gestaffelten Buffs nach Skill/Burst"
+    },
+    {
+     "key": "HaranGeppakuFutsu",
+     "rang": 3,
+     "notiz": "CRIT Rate mit Elementar- und Normal-Attack-DMG-Bonus"
+    },
+    {
+     "key": "MistsplitterReforged",
+     "rang": 4,
+     "notiz": "CRIT Rate mit Elementar-DMG-Bonus"
+    },
+    {
+     "key": "Azurelight",
+     "rang": 5,
+     "notiz": "CRIT Rate mit hoher Basis-ATK"
+    },
+    {
+     "key": "UrakuMisugiri",
+     "rang": 6,
+     "notiz": "CRIT Rate mit Normal-Attack-DMG-Bonus"
+    },
+    {
+     "key": "LightOfFoliarIncision",
+     "rang": 7,
+     "notiz": "CRIT Rate, EM-Passiv für Reaktions-Teams"
+    },
+    {
+     "key": "PrimordialJadeCutter",
+     "rang": 8,
+     "notiz": "CRIT Rate mit ATK%-Buff basierend auf HP"
+    },
+    {
+     "key": "SummitShaper",
+     "rang": 9,
+     "notiz": "CRIT Rate mit ATK%-Buff bei Shield"
+    },
+    {
+     "key": "TheBlackSword",
+     "rang": 10,
+     "notiz": "CRIT Rate mit Normal-Attack-DMG und Heilung → Bond of Life"
+    },
+    {
+     "key": "FinaleOfTheDeep",
+     "rang": 11,
+     "notiz": "Beste F2P-Option (Fontaine-Schmiede): ATK%, Bond-of-Life-Synergie, R5"
+    },
+    {
+     "key": "CalamityOfEshu",
+     "rang": 12,
+     "notiz": "Event-Waffe: CRIT Rate und Normal-Attack-DMG mit Shield"
+    },
+    {
+     "key": "ExaiphanesBlade",
+     "rang": 13,
+     "notiz": "CRIT Rate und hohe Basis-ATK als Stat-Stick"
+    },
+    {
+     "key": "LionsRoar",
+     "rang": 14,
+     "notiz": "ATK% mit Bonus gegen Electro/Pyro-beeinflusste Feinde"
+    },
+    {
+     "key": "HarbingerOfDawn",
+     "rang": 15,
+     "notiz": "3★ mit großem CRIT-Bonus; Self-Healing hält die Bedingung"
+    }
+   ],
+   "sets": [
+    {
+     "key": "FragmentOfHarmonicWhimsy",
+     "teile": 4,
+     "rang": 1,
+     "notiz": "Aktiviert sich bei jeder Bond-of-Life-Änderung – passt perfekt zu ihrem Kit"
+    },
+    {
+     "key": "EchoesOfAnOffering",
+     "teile": 4,
+     "rang": 2,
+     "notiz": "ATK-basierter Bonus auf Normal-Angriffe"
+    },
+    {
+     "key": "ThunderingFury",
+     "teile": 4,
+     "rang": 3,
+     "notiz": "Electro-DMG und Reaktions-Bonus; Skill-CD-Reduktion"
+    },
+    {
+     "key": "GladiatorsFinale",
+     "teile": 4,
+     "rang": 4,
+     "notiz": "Statischer 35% Normal-Attack-DMG-Bonus (Schwert)"
+    }
+   ],
+   "hauptwerte": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "electro_dmg_"
+    ],
+    "circlet": [
+     "critRate_",
+     "critDMG_"
+    ]
+   },
+   "nebenwerte": [
+    {
+     "stat": "enerRech_"
+    },
+    {
+     "stat": "critRate_"
+    },
+    {
+     "stat": "critDMG_"
+    },
+    {
+     "stat": "atk_"
+    },
+    {
+     "stat": "eleMas"
+    }
+   ],
+   "talente": [
+    1,
+    9,
+    9
+   ],
+   "krit_wert": 160,
+   "notiz": "Clorinde ist Electro-On-Field-DPS (Tier S): Im Night-Vigil-Zustand werden Normal-Angriffe zu Electro-Pistolen-Schüssen; Bond of Life wird aufgebaut und mit Impale the Night verbraucht.",
+   "hinweis": "Stat Goals: ATK ~2000, ER 140%+ (Burst jede 2. Rotation) bzw. 200%+ (jede Rotation, mit weiterem Electro-Charakter 30-40% weniger), CRIT 70%/140%, EM 100-200 nur bei Aggravate/Hyperbloom. Talent-Prio: Skill > Burst (mind. Lv. 7 für >100% Bond of Life). Combos: N3E (3 Normal-Angriffe → Skill)."
+  }
+ }
+}

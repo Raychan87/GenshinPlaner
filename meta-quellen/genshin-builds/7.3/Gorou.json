@@ -1,0 +1,82 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusWarbow",
+   "rang": 1,
+   "notiz": "Energy Recharge Substat und Partikel-Generierung; deckt den meisten Energiebedarf fuer 60-80-Kosten-Carrys ab"
+  },
+  {
+   "key": "SnareHook",
+   "rang": 2,
+   "notiz": "Guenstige ER-Statstick-Option waehrend man auf Favonius wartet"
+  },
+  {
+   "key": "SacrificialBow",
+   "rang": 3,
+   "notiz": "Skill-Reset verdoppelt Partikel-Output und erlaubt Banner-Neuplatzierung ausserhalb der Cooldown"
+  },
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 4,
+   "notiz": "Energy Recharge mit EM und ATK%-Buff fuer das Team nach Skill/Burst-Treffern"
+  },
+  {
+   "key": "TheStringless",
+   "rang": 5,
+   "notiz": "EM-Substat; nur in EM-skalierenden Teams relevant"
+  }
+ ],
+ "sets": [
+  {
+   "key": "TheExile",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "2-teilig +20% ER; 4-teilig gewaehrt 2 Energie an alle Teammitglieder nach Burst – guenstigste Battery fuer 60-80-Kosten-Carrys"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "20% Team-ATK nach Burst; stapelt sich auf den Banner-DEF-Buff"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Crystallize zaehlt als Reaktion, also gewaehren Shards 12% Geo-DMG-Bonus fuer 15s"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_"
+  ],
+  "goblet": [
+   "geo_dmg_",
+   "def_"
+  ],
+  "circlet": [
+   "critRate_",
+   "def_",
+   "heal_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "def_"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Gorou ist Geo-Support, der DEF und Geo-DMG-Buffs gibt. Skill- und Burst-Buffs skalieren mit der Geo-Charakterzahl im Team (max. 3). C2 verlaengert Burst-Dauer von 9s auf 12s bei Crystallize-Shards.",
+ "hinweis": "Burst zulezt wirken bevor man zum DPS wechselt. ER% Substats sind meist wichtiger als korrekte Haupt-Stats: persoenlicher Schaden ist vernachlaessigbar, Burst-Uptime nicht."
+}

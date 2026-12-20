@@ -1,0 +1,94 @@
+{
+ "waffen": [
+  {
+   "key": "MistsplitterReforged",
+   "rang": 1,
+   "notiz": "Elementar-DMG-Bonus stapelt mit Normal/Charged/Skill-Triggern"
+  },
+  {
+   "key": "Absolution",
+   "rang": 2,
+   "notiz": "Hohe CRIT DMG plus Skill/Burst-DMG-Buff"
+  },
+  {
+   "key": "LightOfFoliarIncision",
+   "rang": 3,
+   "notiz": "CRIT DMG mit Skill-DMG-Bonus nach Reaktion"
+  },
+  {
+   "key": "HaranGeppakuFutsu",
+   "rang": 4,
+   "notiz": "CRIT Rate plus Team-Normal-Attack-DMG-Buff"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 5,
+   "notiz": "CRIT Rate-Mainstat mit HP-zu-ATK-Konvertierung"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 6,
+   "notiz": "Energy Recharge-Substat fuer Team-Energie"
+  }
+ ],
+ "sets": [
+  {
+   "key": "BlizzardStrayer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "CRIT Rate-Bonus gegen Cryo-afflicted und Frozen Feinde"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Energy Recharge wird zu Burst-DMG"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Team-ATK-Buff nach Burst"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Elementar-DMG-Bonus nach Reaktion"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "cryo_dmg_"
+  ],
+  "circlet": [
+   "critDMG_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Kaeya ist Cryo-DPS fuer Freeze/Mono-Cryo-Teams. Burst-Anwendungen sind seine staerkste Attacke.",
+ "hinweis": "Freeze: Blizzard Strayer 4-teilig. Reverse Melt: Instructor oder Noblesse Oblige fuer Team-Buffs."
+}

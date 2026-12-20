@@ -1,0 +1,60 @@
+{
+ "waffen": [
+  {
+   "key": "SacrificialFragments",
+   "rang": 1,
+   "notiz": ""
+  }
+ ],
+ "sets": [
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": ""
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "eleMas",
+   "richtwert": 1000
+  },
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "enerRech_",
+   "min": 120
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Illustrationen von Landen und Wassern oder Laterne des schwarzen Marks (beide schmiedbar)",
+ "krit_wert": null,
+ "notiz": "",
+ "gratis": "Illustrationen von Landen und Wassern oder Laterne des schwarzen Marks (beide schmiedbar)"
+}

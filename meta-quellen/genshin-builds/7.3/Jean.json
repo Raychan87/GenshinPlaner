@@ -1,0 +1,100 @@
+{
+ "waffen": [
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 1,
+   "notiz": "Hohe CRIT Rate und ATK aus HP-Boost – stat stick fuer Heilung und Schaden"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 2,
+   "notiz": "Team-ATK- und Normal-Attack-DMG-Buff nach Swirl"
+  },
+  {
+   "key": "MistsplitterReforged",
+   "rang": 3,
+   "notiz": "Hohe CRIT DMG und Anemo-DMG-Bonus"
+  },
+  {
+   "key": "HaranGeppakuFutsu",
+   "rang": 4,
+   "notiz": "CRIT Rate und Normal-Attack-DMG-Buff"
+  },
+  {
+   "key": "SkywardBlade",
+   "rang": 5,
+   "notiz": "Energy Recharge plus Vacuum Blades nach Skill"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 6,
+   "notiz": "Partikel-Generierung fuer das Team"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "40% RES shred nach Swirl – Standard fuer Anemo-Support"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Team-ATK-Buff nach Burst"
+  },
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Heilung wird zu zusaetzlichem Schaden"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Energy Recharge wird zu Burst-DMG"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "anemo_dmg_",
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_",
+   "heal_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Jean ist Anemo-Heil-Support und Damage-Dealer. Skill schleudert kleine Gegner fuer Fall-Schaden; Heilung skaliert mit ATK.",
+ "hinweis": "Mit Furina ATK%-Goblet und Healing-Bonus-Circlet fuer Fanfare-Stacks. Favonius Sword will CRIT Rate Circlet fuer zuverlaessige Procs."
+}

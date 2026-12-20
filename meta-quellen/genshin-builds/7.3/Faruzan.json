@@ -1,0 +1,93 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusWarbow",
+   "rang": 1,
+   "notiz": "Senkt ihren sehr hohen Energiebedarf deutlich. Du hast eine Kopie auf R4."
+  },
+  {
+   "key": "SacrificialBow",
+   "rang": 2,
+   "notiz": ""
+  },
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "SnareHook",
+   "rang": 4,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "EndOfTheLine",
+   "rang": 5,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "FadingTwilight",
+   "rang": 6,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 1,
+   "notiz": ""
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": ""
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  },
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Alternative laut genshin-builds (Seite v7.2, 16.12.2026)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_"
+  ],
+  "goblet": [
+   "anemo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 240
+  },
+  {
+   "stat": "critRate_",
+   "max": 75
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  1,
+  6,
+  10
+ ],
+ "hinweis": "Gratis/schmiedbar: Opferbogen als zweite Wahl",
+ "krit_wert": null,
+ "notiz": "Abgleich 7.1/7.2: Grünlicher Schatten bringt Vesna nichts (Icy Veins, GameWith JP, Game8 JP). Vor C6 4er Schriftrolle des Helden der Glutstadt, sonst Altes Hofritual, falls Diona es nicht trägt. Aufladerate 225–250 % ohne C6. Mehrere Seiten empfehlen Faruzan für Vesna erst ab C6."
+}
