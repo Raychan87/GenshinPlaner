@@ -1,0 +1,89 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusSword",
+   "rang": 1,
+   "notiz": "Bestes: ER-Substat ideal wenn Team Burst will; Passiv erzeugt Energie-Partikel bei KT-Treffern; braucht KT-Rate; best bei R5"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 2,
+   "notiz": "EM-Substat plus Team-ANG%- und Normal/Heftiger-Schlag-Buff; Passiv leichter auslösbar durch abgestimmte Angriffe des Frostbringers"
+  },
+  {
+   "key": "AquilaFavonia",
+   "rang": 3,
+   "notiz": "Hoher Basis-ANG; Passiv unimpactvoll für Qiqi; besser für DPS auf Account"
+  },
+  {
+   "key": "SkywardBlade",
+   "rang": 3,
+   "notiz": "ER-Substat ermöglicht öfteren Burst-Einsatz; weniger nützlich wenn Burst nicht nötig"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 4,
+   "notiz": "ANG%-Buff basierend auf LP; machbar wenn kein anderer es will; besser für On-Field-DPS wegen KT-Substat"
+  },
+  {
+   "key": "SacrificialSword",
+   "rang": 5,
+   "notiz": "ER-Substat für öfteren Burst; Passiv (Skill-CD-Reset) nicht mehr gefragt da Skill jetzt 15 s CD hat"
+  },
+  {
+   "key": "FinaleOfTheDeep",
+   "rang": 2,
+   "notiz": "Beste F2P Schmiede: ANG%-Substat für bessere Heilung und Schaden; offensives Weapon mit anderen Verwendungszwecken"
+  },
+  {
+   "key": "KagotsurubeIsshin",
+   "rang": 3,
+   "notiz": "F2P Quest: ANG%-Substat; Passiv wenig nützlich in typischen Teams; früher erhältlich"
+  }
+ ],
+ "sets": [
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: Team-ANG%-Buff wenn Skill Treffer landet; synergistisch mit abgestimmten Angriffen des Frostbringers"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Team-ANG%-Buff an Burst gekoppelt; gut wenn Team Burst jede Rotation will oder anderer schon Tenacity hat"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "heal_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  7,
+  10,
+  8
+ ],
+ "krit_wert": null,
+ "notiz": "Qiqi ist eine 5-Sterne-Kryo-Schwertkämpferin (Tier S; Off-Field S, Support S, Sustain S), die als Off-Field Kryo-Support mit Fokus auf Heilung spielt. Skill (Adeptenkunst – Frostbringer) beschwört Frostbringer der bei Treffern LP basierend auf ANG für Team stellt, der aktiven Figur periodisch heilt und Kryo-Schaden verursacht; nach Witch's-Revelation-Quest gibt Skill auch Teamwide +50 % Supraleiter- und Stellar-Supraleiter-Schaden und abgestimmte Angriffe bei jedem Treffer der aktiven Figur. Burst (Adeptenkunst – Befreiung vom Leid, 80 Energie) markiert Gegner mit Leidbefreiungs-Talisman der bei Schaden LP für den schädigenden Charakter stellt; nach Quest verursacht Burst Stellar-Supraleiter-Schaden im Leuchten-Zustand. Passive Technik der Langlebigkeit: +20 % eingehender Heilungsbonus für 8 s nach Elementarreaktion unter Frostbringer. Passive Sieben Heilige Schätze: Skill-CD auf 15 s reduziert; Leuchten-Stellar-Supraleiter: Supraleiter und Stellar-Supraleiter-Schaden +50 %; Leuchten-Stellar-Verwirbelung: Kryo-Verwirbelung und Stellar-Verwirbelung-Schaden +50 %. Schwächen: kann Stellar-Reaktionen nicht selbst auslösen; braucht Enabler wie Sandrone, Odette oder Kryo-Reisende; DPS ist unterdurchschnittlich.",
+ "hinweis": "Build: Off-Field Support für Stellar-Supraleiter-Teams. Hauptwerte: ANG% Sands / ANG% Goblet / KT oder Heilungsbonus Kreis. Nebenwerte: ER > KT (mit Favonius-Schwert) > ANG% oder ER%. Zielwerte: KT mindestens 80 % (für Favonius-Schwert Passiv); ER 100 % wenn Burst nicht nötig, 200 % für Burst jede Rotation. ANG nicht viel fokussieren da Stellar-Supraleiter-Buff flacher Prozentwert ist. Sets: Zähigkeit der Millelithen 4 (bestes, Team-ANG%-Buff bei Skill-Treffer), Altes Hofritual 4 (Team-ANG%-Buff an Burst; Alternative wenn anderer Tenacity hat). Waffen: Favonius-Schwert (bestes, ER plus Team-Energie bei KT; braucht KT-Rate; best bei R5), Blasser Schwur der Freiheit (EM plus Team-ANG und Angriff-Buff; abgestimmte Angriffe machen Passiv leichter auslösbar), Windfalke/Himmelsklinge (hoher Basis-ANG; Himmelsklinge mit ER), Moosgrüner Fels (ANG%-Buff basierend auf LP), Opferschwert (ER für Burst; Passiv nicht mehr gefragt), Finale in der Tiefe (beste F2P Schmiede, ANG%), Kagotsurube Isshin (F2P Quest, ANG%). Rotation: Supports mit längeren Dauern zuerst, zu Qiqi wechseln, Skill platzieren (Burst optional), andere Supports mit kürzeren Dauern, dann DPS für Combo; wiederholen. Teams: bestes Team Qiqi/Sandrone/Yae Miko/Odette (Stellar-Supraleiter mit Heilung und +50 % SCH-Buff); Qiqi/Anastasya/Kryo-Reisende/Vesna (Stellar-Verwirbelung Healer); Qiqi/Danica/Kryo-Reisende/Alyosha (Stellar-Supraleiter mit Danica); Qiqi/Furina/Lynette/Mavuika (Kryo-Applikator für Melt/Freeze). Konstellationen: C1 (Winterliche Ernte) 2 Energie beim Frostbringer-Treffer auf markierten Gegner; Leuchten: 6 Energie pro Treffer (6 s CD); C2 (Fröstelnde Glieder) +15 % Schaden gegen Kryo-betroffene; Leuchten: +50 % ANG; C3 (Lobpreisung des Himmels) +3 Burst-Stufen; C4 (Stärke des Himmels) -20 % ANG auf markierte Ziele plus 180 % ANG Heilung an niedrigsten LP%; C5 (Blüte des roten Lotos) +3 Skill-Stufen; C6 (Auferstehung) Burst belebt alle besiegten Figuren und stellt 50 % LP wieder her (15 min CD); zusätzlich 4 Stapel die Stellar-Supraleiter-Schaden der aktiven Figur um 600 % von Qiqis ANG erhöhen (12 s Dauer)."
+}

@@ -1,0 +1,81 @@
+{
+ "waffen": [
+  {
+   "key": "SkywardAtlas",
+   "rang": 1,
+   "notiz": "Bestes: hoher Basis-ANG hilft Prune 4000 ANG-Ziel zu erreichen; ER kann auf Artefakten fokussiert werden"
+  },
+  {
+   "key": "FavoniusCodex",
+   "rang": 2,
+   "notiz": "ER-Substat und Team-Energie-Partikel bei KT; braucht KT-Rate um Passiv auszulösen; gut mit Nicole im Team"
+  },
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 3,
+   "notiz": "Support-Weapon: ANG-Buff für ATK-skalierende DPS; HP-Substat nützt nicht; bei C6 größerer ANG-Buff"
+  },
+  {
+   "key": "OathswornEye",
+   "rang": 4,
+   "notiz": "Beste F2P: ANG-Substat plus ER-Buff nach Skill; best wenn Nicole nicht im Team"
+  },
+  {
+   "key": "EtherlightSpindlelute",
+   "rang": 5,
+   "notiz": "F2P Event: ER-Stat-Stick; EM-Buff vom Passiv nützt Prune nicht"
+  }
+ ],
+ "sets": [
+  {
+   "key": "CelestialGift",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: Elementar-SCH-Buff für Team und ER für sich selbst; nur wenn niemand sonst im Team dasselbe Set trägt"
+  },
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Gute Support-Alternative; voller Buff braucht nicht 2 Hexerei-Charaktere im Team"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Support-Set wenn anderer schon Elementar-SCH-Buff stellt; ANG-Buff kann zu viel ANG stapeln mit anderen Support"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "atk_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  7,
+  8,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Prune ist eine 4-Sterne-Anemo-Katalysatorin (Tier S; Off-Field S, Support S), die als Off-Field Swirl-Support und Damage/ATK-Buffer für Hexerei-Teams spielt. Ihr Burst (Glockenläuten! Die Jagd ist eröffnet!, 70 Energie) beschwört das Köderglöckchen, das Anemo-Flächenschaden verursacht und der aktiven Figur folgt; wenn seine Angriffe eine Verwirbelung auslösen, beschwört der Hammer des Jagdschwurs einen Damage-Buff für 5 s. Passive Herzschlag in Eintracht: Trommelwirbel-Buff skaliert mit Prunes ANG über 2.000 (pro Punkt +0,025 % SCH, max. 50 % bei 4000 ANG). Passive Geschenk der Hexennacht: nach Hexerei-Quest wird Prune Hexerei-Figur; Hexerei – Geheimes Ritual (2+ Hexerei) gibt Prune +60 % ANG für 5 s wenn Hexerei-Figur Reaktion auslöst; +30 % zusätzlich für die Figur wenn Verwirbelung. Schwächen: braucht häufige Pyro/Elektro/Kryo/Hydro-Applikation für Swirl; hoher ANG-Bedarf (4000 für max. Buff, 2500 mit Nicole-Buff).",
+ "hinweis": "Build: ANG und ER fokussieren. Hauptwerte: ANG% oder ER% Sands / ANG% Goblet / ANG% oder KT Kreis (KT nur mit Favonius-Kodex). Nebenwerte: KT (mit Favonius-Kodex) > ANG% = ER%. Zielwerte: ANG 2500–4000 (4000 für max. 50 % Damage-Buff; 2500 mit Nicole+Secret Rite), ER 200 % (niedriger mit zweitem Anemo). Sets: Gabe des Himmels 4 (bestes Set, Elementar-SCH-Buff für Team plus ER für sich), Grünlicher Schatten 4 (Support-Alternative ohne 2-Hexerei-Bedingung), Altes Hofritual 4 (wenn anderer schon Elementar-SCH-Buff). Waffen: Himmelsatlas (bestes, hoher Basis-ANG), Favonius-Kodex (ER plus Team-Energie, braucht KT), Von den Heldentaten der Drachenbezwinger (Support, ANG-Buff), Auge des Gelöbnisses (beste F2P, ANG plus ER nach Skill), Laute des Himmelslichts (F2P Event, ER-Stat-Stick). Rotation: Supports/Sub-DPS anwenden um Elemente für Swirl zu applizieren, zu Prune wechseln, Skill zweimal, Burst für Glocke, zu Main-DPS wechseln. Teams: bestes Team Prune/Varka/Durin/Nicole (Hexerei Anemo mit Varka als DPS); Prune/Lohen/Durin/Nicole (Non-Anemo Hexerei); F2P Prune/Razor/Pyro-Reisende/Fischl. Konstellationen: C1 (Mit dem Rettungsschwur) 2 Energie nach Hammer-Treffer (1,8 s CD); C2 (Mit Elementarkraft) +10 % ANG plus +5 % pro Treffer (max. +40 %); C3 (Die Karawane) +3 Burst-Stufen; C4 (Im Wind) Hammer prallt ab für 80 % ANG Elementar-Schaden; C5 (Einhundert Niederlagen) +3 Skill-Stufen; C6 (Das war’s) +4 s Jagdsuche-Dauer und +350 flacher ANG für Prune und aktive Figur für 5 s."
+}

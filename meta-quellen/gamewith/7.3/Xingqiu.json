@@ -1,0 +1,101 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusSword",
+   "rang": 1,
+   "notiz": "Bestes: hohes ER-Stat gut für Burst-Uptime und Burst-Schaden mit Emblem Set; KT-Treffer erzeugen universelle Energie-Partikel für Team; Passiv leicht zu aktivieren mit Multi-Hit Skill"
+  },
+  {
+   "key": "SacrificialSword",
+   "rang": 2,
+   "notiz": "ER-Substat bequem für Burst-Uptime; hat Chance Skill-CD bei Treffern zurückzusetzen; gibt mehr Energie für Burst-Uptime"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 3,
+   "notiz": "Kann Team periodisch buffen; zusätzlicher Normal, Heftiger und Sturz-Schaden plus ANG%; EM-Substat verstärkt Elementar-Reaktionsschaden"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 4,
+   "notiz": "KT-Rate macht gutes KT-Verhältnis bequem; höchstes KT-Rate für Schwert; zusätzlicher ANG basierend auf HP; HP-Stat kann HP-Regeneration bei Skill und Burst-Ende erhöhen"
+  },
+  {
+   "key": "TheAlleyFlash",
+   "rang": 5,
+   "notiz": "EM-Substat verstärkt Elementar-Reaktionsschaden; höchstes Basis-ANG für 4-Sterne Schwert; erhöht Schaden aber deaktiviert für Periode wenn Xingqiu getroffen wird"
+  },
+  {
+   "key": "SkyriderSword",
+   "rang": 2,
+   "notiz": "Beste F2P: höchstes ER-Substat unter allen F2P Schwertern; bei R5 gibt 24% ANG-Buff nach Burst; leicht zu maximieren wegen Chests"
+  },
+  {
+   "key": "SapwoodBlade",
+   "rang": 3,
+   "notiz": "Beste F2P Schmiede für Dendro-Teams: 30% ER-Substat gut für Burst-Uptime; spawnt EM-Buff der von anderen Charaktern bei Dendro-Reaktion aufgenommen werden kann"
+  },
+  {
+   "key": "FleuveCendreFerryman",
+   "rang": 4,
+   "notiz": "F2P Fischerei: höheres ER-Stat im Vergleich zu Sapwood aber Waffen-Fähigkeit schlecht auf Xingqiu; best als ER-Stat-Stick wenn kein Skyrider Sword"
+  }
+ ],
+ "sets": [
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: erhöht sowohl ER als auch Elementar-Burst-Schaden; Burst-Schaden-Buff basiert auf ER also mehr ER bauen ist gut"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Support-Set: bufft Teammates ANG nach Elementar-Burst; verwenden wenn niemand anderes Noblesse hält und DPS auf ANG skaliert"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er plus Herz der Tiefe 2er: gutes schadensorientiertes 2er-Set Effekte beim Farmen für komplettes Set"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "atk_"
+  ],
+  "goblet": [
+   "hydro_dmg_"
+  ],
+  "circlet": [
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  2,
+  4,
+  5
+ ],
+ "krit_wert": 180,
+ "notiz": "Xingqiu ist eine 4-Sterne-Hydro-Schwertkämpfer (Tier S; Off-Field SS, DPS S, Sustain D), die als Off-Field Sub-DPS und Hydro Enabler spielt. Skill 'Guhua Sword: Fatal Rainscreen' schlägt Gegner mit dualen Schwert-Hieben und erzeugt 'Rain Swords' die eingehenden Schaden reduzieren und Unterbrechungsfestigkeit erhöhen. Burst 'Guhua Sword: Raincutter' beschwört Schwertregen-Angriffe die den normalen Angriffen des aktiven Charakters folgen, was konstante Hydro-Applikation und kraftvolle Reaktionen wie Verdampfung und Elektro-geladen ermöglicht. Passive: Unterbrechungsfestigkeit erhöhen und Schaden reduzieren; Multi-Hit Skill macht ihn großartig für Energie-Partikel-Generierung mit Favonius oder Opfer-Schwert; große Hydro-Applikation als 4-Sterne. Schwächen: im Vergleich zu Yelan kann Melee-Skill verfehlen wenn Gegner sich aus Reichweite bewegt.",
+ "hinweis": "Build: Off-Field DPS mit Fokus auf KT, ER und ANG. Hauptwerte: ER% oder ANG% Sands / Hydro-SCH% Goblet / KT-Rate Kreis. Nebenwerte: KT = KSCH > ER > ANG% > EK. Zielwerte: KT 85%+, KSCH 200%+, ER 200%+, ANG 1500+, EK 150+. Sets: Wappen des getrennten Schicksals 4 (bestes Set für Burst-Schaden und ER), Altes Hofritual 4 (Support-Set für Team-ANG-Buff), Altes Hofritual 2er plus Herz der Tiefe 2er (schadensorientiert). Waffen: Favonius-Schwert (bestes, ER plus Team-Energie-Partikel), Opfer-Schwert (ER plus Skill-Reset), Freiheitsschwur (EM plus Team-Buffs), Urzeitlicher Jade-Schnitter (KT-Rate plus ANG basierend auf HP), Gassenblitz (EM plus höchstes 4-Sterne Basis-ANG), Himmelsreiter-Schwert (beste F2P, ER plus ANG-Buff bei R5), Sapwood-Klinge (beste F2P Schmiede für Dendro-Teams), Fließender Cendre-Fährmann (F2P Fischerei, ER-Stat-Stick). Rotation: Off-Field Burst für Hydro-Applikation und koordinierte Angriffe; Skill für Unterbrechungsfestigkeit und Schaden-Reduzierung; als Hydro Enabler für Verdampfung und Elektro-geladen. Teams: bestes Team Xingqiu/Arlecchino/Zhongli/Kazuha (Vaporize mit Zhongli Schilden); Xingqiu/Furina/Zhongli/Bennett; F2P Xingqiu/Xiangling/Barbara/Kaeya. Konstellationen: C1-C6 verbessern Schaden und Hydro-Applikation."
+}

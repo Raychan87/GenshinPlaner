@@ -1,0 +1,86 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusGreatsword",
+   "rang": 1,
+   "notiz": "Beste: ER-Substat 61.3% plus Team-Energie-Partikel bei KT; braucht KT-Rate für Passiv"
+  },
+  {
+   "key": "SkywardPride",
+   "rang": 2,
+   "notiz": "ER-Substat 36.8% plus hohes Basis-ANG; perfekt für Heilung"
+  },
+  {
+   "key": "MakhairaAquamarine",
+   "rang": 3,
+   "notiz": "EM-Substat 165; erhöht Heilung und Schaden bei hohen Konstellationen; Team-ANG-Buff"
+  },
+  {
+   "key": "MailedFlower",
+   "rang": 4,
+   "notiz": "Beste F2P: EM-Substat 110; Skill-Treffer buffen ANG und EM"
+  },
+  {
+   "key": "KatsuragikiriNagamasa",
+   "rang": 5,
+   "notiz": "F2P: ER-Substat 45.9%; Skill kann Energie für Burst liefern"
+  },
+  {
+   "key": "SacrificialGreatsword",
+   "rang": 6,
+   "notiz": "ER-Substat 30.6%; Skill-CD-Reset aber nur letzter Tritt kann auslösen"
+  },
+  {
+   "key": "Rainslasher",
+   "rang": 7,
+   "notiz": "EM-Substat 165; gut für Sayu's Schaden und Heilung; limitiert Team auf Hydro/Elektro"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: reduziert Elementar-WDS für Team; gut für On-Field und Heiler Sayu"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Erhöht Heilung mit ANG- und EM-Buff; ATK-Buff hängt von anderem Anemo-Charakter ab"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "eleMas"
+  ],
+  "goblet": [
+   "eleMas",
+   "atk_"
+  ],
+  "circlet": [
+   "eleMas",
+   "heal_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Sayu ist eine 4-Sterne-Anemo-Zweihänderin (Tier B; Off-Field B, Sustain B), die als Anemo Swirl-Heilerin und On-Field Reaktionstreiber spielt. Skill (Mu ji Karaburn) rollt sie rum und verursacht Anemo-Schaden; kann für Exploration genutzt werden. Burst (Mu ji Jaranga: letztes Gebet) heilt das Team basierend auf ANG und EM. Passive: Heilung skaliert mit ANG und EM; bei Konstellationen kann fully EM-Build. Schwächen: hoher Energie-Kosten für Burst; wenige Vorteile gegenüber Konkurrenz.",
+ "hinweis": "Build: Fokus auf ER und EM für Swirl-Schaden und Heilung. Hauptwerte: ER% oder EM Sands / EM oder ANG% Goblet / EM oder Heilungsbonus Kreis. Nebenwerte: ER > ANG% > EM. Sets: Grünlicher Schatten 4 (bestes, reduziert WDS für Team), Vergoldeter Traum 4 (erhöht Heilung mit ANG und EM). Waffen: Favonius-Großschwert (bestes, ER plus Team-Energie), Himmelsstolz (ER plus hohes ANG), Machaira-Aquamarin (EM plus Team-ANG), Gefiederte Blume (beste F2P, EM plus ANG/EM-Buff), Katsuragikiri Nagamasa (F2P, ER), Opfer-Großschwert (ER plus Skill-Reset), Regenbrecher (EM). Rotation: On-Field Swirl für Schaden und Heilung, oder Off-Field Heilung mit Burst. Teams: bestes Team Sayu/Arlecchino/Zhongli/Yelan (PECH mit Swirl-Support); F2P Sayu/Ororon/Fischl/Barbara (Electro-Charged). Konstellationen: C1-C6 verbessern Heilung und EM-Skalierung."
+}

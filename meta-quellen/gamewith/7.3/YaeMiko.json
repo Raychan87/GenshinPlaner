@@ -1,0 +1,146 @@
+{
+ "waffen": [
+  {
+   "key": "KagurasVerity",
+   "rang": 1,
+   "notiz": "Signaturwaffe: KT-SCH-Hauptstat macht KT-Rate Aufbau einfacher; Elementar-Skill-Schaden und Elementar-SCH-Bonus werden immer geschätzt für jeden Skill-basierten DPS; neue Stellar-Conduct Buffs gaben auch additional Stellar-Conduct SCH%-Bonus"
+  },
+  {
+   "key": "ReliquaryOfTruth",
+   "rang": 2,
+   "notiz": "Hohe KT-SCH-Hauptstat Waffe die auch KT-Rate und EK-Buff hat; enge zweite Option für Miko über viele Team-Setup wegen der Menge an KT-Wert; kann andere Hälfte des Passivs nicht zugreifen da kein Lunar-Bloom Schaden"
+  },
+  {
+   "key": "CashflowSupervision",
+   "rang": 3,
+   "notiz": "KT-Hauptstat kann Stat-Ziele einfacher erreichen; Miko hat noch Nutzen für ANG%-Buffs unabhängig von Comp aber besonders gut in Stellar-Conduct Teams; guter Pick-up wenn andere Charaktere sie auch nutzen können"
+  },
+  {
+   "key": "VividNotions",
+   "rang": 4,
+   "notiz": "KT-Hauptstat kann 1:2 KT-Verhältnis einfacher erreichen; kann guter Stat-Stick sein aber Miko kann normalerweise nicht voll von Passiv profitieren"
+  },
+  {
+   "key": "TomeOfTheEternalFlow",
+   "rang": 5,
+   "notiz": "KT-Hauptstat kann 1:2 KT-Verhältnis einfacher erreichen; kann guter Stat-Stick sein aber Miko kann normalerweise nicht voll von Passiv profitieren"
+  },
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 6,
+   "notiz": "Kann KT-Verhältnis erreichen einfacher machen aber Passiv ist nicht sehr stark für Miko; ähnliche Leistung wie Himmelss Atlante"
+  },
+  {
+   "key": "SkywardAtlas",
+   "rang": 7,
+   "notiz": "Gibt einfachen Zugang zu modest ANG% und SCH%-Buff aber kein KT also auf Artefakt-Rolls verlassen; ähnliche Leistung wie Gebet zu den heiligen Winden"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 8,
+   "notiz": "Decent für Teams die auf stark EK-basierte Reaktionen wie Aggravate und Hyperbloom fokussieren wegen EK-Buff; weniger wünschenswert in anderen Teams; EK ist keine hohe Priorität für Stellar-Conduct Teams also Passiv nicht sehr impactful"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 9,
+   "notiz": "KT-Hauptstat hilft KT-Verhältnis erreichen; Miko kann alle Widsith Buffs nutzen aber Uptime ist immer ein Problem; sollte stärkste 4-Sterne Option sein sogar in Stellar-Conduct Teams; best bei R5"
+  },
+  {
+   "key": "SolarPearl",
+   "rang": 10,
+   "notiz": "KT-Hauptstat hilft KT-Verhältnis erreichen; erfordert normale Attacke (nach Skill und vor Burst) für Passiv; best bei R5"
+  },
+  {
+   "key": "OathswornEye",
+   "rang": 2,
+   "notiz": "Beste F2P Schmiede: ANG%-Substat plus starke ER nach Skill; repariert Burst-Uptime an kostenloser Waffe"
+  },
+  {
+   "key": "HakushinRing",
+   "rang": 3,
+   "notiz": "Beste F2P: ER und bis 20% Elektro-SCH-Bonus für Team nach Reaktionen; kann off-field nicht auslösen also potenziell mehr Wert als Eigen-Schaden"
+  },
+  {
+   "key": "MappaMare",
+   "rang": 4,
+   "notiz": "F2P Schmiede: EK-Substat und 16% Elementar-SCH-Bonus nach Reaktionen; billige Statstange für Quicken-Teams"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DisenchantmentInDeepShadow",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für Stellar-Conduct: dediziertes Set das Stellar-Conduct-Schaden erhöht; Stellar-Conduct Yae Miko wird immer Deep Shadow Set bevorzugen"
+  },
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2er Skill-SCH +20% und 4er weitere 25% off-field; zusammen 45% auf Toems die on-field nie angreifen; am besten in Einzelzielen; bevorzugt wenn sie nicht burstet"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "20% ER und Burst-SCH skaliert aus ER; wenn Burst-Uptime wichtiger ist als Turm-SCH; am besten in Multiziel wenn Burst mehrere Gegner trifft und jede Rotation burstet"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 2,
+   "rang": 4,
+   "notiz": "Doppelter 2er-ANG%-Schritt für 36% ANG; Rückfall wenn Substat-Qualität jeden kompletten Set-Bonus überwiegt"
+  },
+  {
+   "key": "Thundersoother",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Gibt 35% SCH gegen elektro-affizierte Gegner; zuverlässig in Mono-Elektro wo Aura nie abfällt; unter 100% Uptime konkurrenzfähiges BiS; am besten in Electro-Charged-Teams"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "2er HP% ist verschwendet aber Skill-Treffer zünden 4er-20% Team-ANG-Buff; support-lastiger Kompromiss"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "atk_",
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  5,
+  4
+ ],
+ "krit_wert": 180,
+ "notiz": "Yae Miko ist eine 5-Sterne-Elektro-Katalysatorin (Tier SS; Off-Field SS, DPS SS), die als Off-Field Electro Sub-DPS spielt. Skill 'Yakan Evocation: Sesshou Sakura' beschwört fuchsähnliche Totems die kontinuierliche Elektro-Applikation verursachen, perfekt für reaktionsbasierte Teams wie Stellar-Conduct oder Overload. Burst 'Great Secret Art: Tenko Kenshin' verursacht decent chunk Schaden aber mit teuren Energie-Kosten. Passive: einfach zu spielen; zufälliges Targeting macht sie viable in sowohl Einzel- als auch Multi-Ziel-Szenarien; Burst kann jede andere Rotation statt jeder Rotation verwendet werden also ER braucht kein schwerer Fokus; seit Version 7.2 passt sie in Mityas Stellar-Conduct Team wo Mitya und Valeriy ihr Elektro-Partikel füttern. Schwächen: Skill-Setup ist zeitaufwendig und kann mitten in Animation unterbrochen werden; Fischl kann vergleichbaren Schaden in nicht-Stellar-Conduct Teams mit weniger Feldzeit-Verpflichtung verursachen; Burst verursacht viel Schaden aber hohe Energie-Kosten macht es schwierig konstant ohne offensive Stats auf Artefakten aufrechtzuerhalten.",
+ "hinweis": "Build: Off-Field Sub-DPS mit Fokus auf Skill-Schaden zuerst. Hauptwerte: ANG% oder EK Sands / ANG% Goblet (Stellar-Conduct) oder Elektro-SCH% Goblet (andere Teams) / KT oder KSCH Kreis. Nebenwerte: KT = KSCH > ANG% > EK oder ER. Zielwerte: ANG 2000~, KT 70-80%+, KSCH 140-200%+, EK 100-300~, ER 100% (Burst überspringen) bis 120-190% (zwei andere Elektro-Teammates wie Mitya und Valeriy) oder 160-220% (ein anderer Elektro-Teammate) oder 220-260% (kein anderer Elektro-Teammate). Sets: Disenchantment in Deep Shadow 4 (bestes für Stellar-Conduct), Goldenes Orchester 4 (Skill-SCH plus off-field SCH; am besten in Einzelzielen; bevorzugt wenn nicht burstet), Wappen des getrennten Schicksals 4 (ER plus Burst-SCH; am besten in Multiziel mit Burst jeder Rotation), Ruhm des Gladiators 2er (doppelter ANG%-Schritt), Donnerdämpfer 4 (35% SCH gegen elektro-affizierte; am besten in Electro-Charged), Beharrlichkeit der Millelith 4 (Skill-Treffer zünden Team-ANG-Buff). Waffen: Kaguras Veritas (Signatur, best, KT-SCH plus Skill-Schaden plus Stellar-Conduct-Buff), Reliquary of Truth (2., KT-SCH plus KT-Rate und EK-Buff), Cashflow Supervision (3., KT plus ANG%-Buff; besonders gut in Stellar-Conduct), Vivid Notions/Weltfluss-Tome (KT-Hauptstat Stat-Sticks), Gebet zu den heiligen Winden/Himmelss Atlante (Standard Katalysatoren), Ein Tausend schwebende Träume (EK-Buff für Aggravate/Hyperbloom), Die Weite/Sonnenperle (4-Sterne Optionen, best R5), Eidgeschworenes Auge (beste F2P Schmiede, ANG plus ER nach Skill), Hakushin-Ring (beste F2P, ER plus Team-Elektro-SCH), Mappa Mare (F2P Schmiede, EK plus Elementar-SCH nach Reaktionen). Rotation: Skill x3 für Sesshou Sakura Stapeln und Burst-SCH heben; Combo: Skill x3 > Burst > Skill x3; nach erstem EEE auswechseln für Buffs dann zurück für Burst; Burst kann jede andere Rotation verwendet werden. Teams: bestes Stellar-Conduct Team YaeMiko/Sandrone/Anastasya/Danica; YaeMiko/Mitya/Odette/Valeriy (Mitya Team mit zwei Elektro-Teammates); Electro-Charged Teams mit Hydro; Overload Teams mit Pyro; Aggravate/Spread Teams mit Dendro. Konstellationen: C1-C6 verbessern Schaden und Sakura-Applikation."
+}

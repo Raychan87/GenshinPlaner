@@ -1,0 +1,86 @@
+{
+ "waffen": [
+  {
+   "key": "SkywardAtlas",
+   "rang": 1,
+   "notiz": "Beste: ANG-Substat 33.1% plus Elementar-SCH-Buff vom Weapon Skill; großer ANG-Buff vom Passiv"
+  },
+  {
+   "key": "KagurasVerity",
+   "rang": 2,
+   "notiz": "KT-SCH-Substat 66.2%; erhöht Schaden bei Skill-Nutzung"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 3,
+   "notiz": "KT-SCH-Substat 55.1%; alle Buffs vom Passiv (ANG, Elementar-SCH, EM) nützen Heizou; best als Sub-DPS"
+  },
+  {
+   "key": "MappaMare",
+   "rang": 4,
+   "notiz": "Beste F2P: EM-Substat 110; EM ist groß für Verwirbelungen"
+  },
+  {
+   "key": "SolarPearl",
+   "rang": 5,
+   "notiz": "KT-Rate-Substat 27.6%; erhöht Normalangriff, Skill und Burst-Schaden"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: reduziert Elementar-WDS für Team; Standard für Swirl-DPS"
+  },
+  {
+   "key": "DesertPavilionChronicle",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative: erhöht Normalangriffs-Tempo und -SCH nach Verwirbelung"
+  },
+  {
+   "key": "ViridescentVenerer",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "2er plus anderes Set als Alternative"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "anemo_dmg_",
+   "eleMas"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_",
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  4,
+  5,
+  4
+ ],
+ "krit_wert": 180,
+ "notiz": "Shikanoin Heizou ist eine 4-Sterne-Anemo-Katalysator (Tier C; On-Field C, DPS D), die als Swirl-DPS spielt. Skill (Heartstopper Strike) verursacht Anemo-Schaden und sammelt Stapel für EM-Buff. Burst (Windmuster Kick) verursacht AoE-Anemo-Schaden. Passive: EM-Buff durch Verwirbelungen. Schwächen: Normalangriffe schwach ohne Verwirbelung; langer Skill-Cooldown.",
+ "hinweis": "Build: Swirl-DPS mit Fokus auf ANG, Anemo-SCH und KT. Hauptwerte: ANG% oder EM Sands / Anemo-SCH% oder EM Goblet / KT oder KSCH oder EM Kreis. Nebenwerte: KSCH > KT > EM > ANG%. Zielwerte: KT 80%+, KSCH 160%+, EM 200+. Sets: Grünlicher Schatten 4 (bestes, reduziert WDS für Team), Wüstenpavillon-Chronik 4 (Alternative). Waffen: Himmelsatlas (bestes, ANG plus Elementar-SCH-Buff), Kagura's Veritas (KT-SCH plus Skill-Schaden), Die Weite (KT-SCH plus alle Buffs nützlich), Mappa Mare (beste F2P, EM), Sonnenperle (KT-Rate). Rotation: Skill für Stapel, Verwirbelungen auslösen, Burst für AoE. Teams: bestes Team Heizou/Yae Miko/Xingqiu/Bennett; F2P Heizou/Fischl/Xiangling/Barbara. Konstellationen: C1-C6 verbessern Schaden und Stapel."
+}

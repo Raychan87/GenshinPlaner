@@ -1,0 +1,79 @@
+{
+ "waffen": [
+  {
+   "key": "KeyOfKhajNisut",
+   "rang": 1,
+   "notiz": "Signaturwaffe: 80 % LP plus EM skaliert mit LP; erlaubt 75.000 LP ohne 2er HP-Set; EM-Buff wird an Teammitglieder weitergegeben"
+  },
+  {
+   "key": "IronSting",
+   "rang": 2,
+   "notiz": "Beste F2P Schmiede: EM-Substat; erhöht Reaktionsschaden; kein LP-Substat wie Signaturwaffe"
+  },
+  {
+   "key": "ToukabouShigure",
+   "rang": 3,
+   "notiz": "F2P Event: EM-Stat-Stick; erhöht Reaktionsschaden; ER-Regeneration für Burst"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 4,
+   "notiz": "EM-Substat plus Team-ATK-Buff; Team-Buff hilft wenig in Bloom-Teams"
+  },
+  {
+   "key": "DarkIronSword",
+   "rang": 5,
+   "notiz": "F2P Loot: EM-Stat-Stick; ATK ist egal, da nur LP und EM zählen"
+  }
+ ],
+ "sets": [
+  {
+   "key": "VourukashasGlow",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Verbessert Bloom-Schaden; nur mit guten LP-Nebensteats und Signaturwaffe für 70.000 LP"
+  },
+  {
+   "key": "WanderersTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "EM-Boost-Set; als Alternative wenn LP-Ziel bereits erreicht"
+  },
+  {
+   "key": "FlowerOfParadiseLost",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "LP-Boost-Set; 2er HP plus 2er EM wenn Signaturwaffe 75.000 LP erreicht"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "hp_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  7,
+  10,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Nilou ist eine 5-Sterne-Hydro-Schwertkämpferin (Tier S; Off-Field S, DPS S, Support S), die als Off-Field Bloom-Support spielt. Ihr Skill (Haftkarsvar-Tanz) wechselt in den Pirouetten-Modus und verursacht Hydro-Schaden basierend auf max. LP; drei Tanzschritte hintereinander aktivieren das Passive. Ihr Burst (Abzendegi-Tanz) verursacht AoE Hydro-Schaden und markiert Gegner mit Fließende Äonen. Passive Hof der wirbelnden Blüten: nur bei Hydro und Dendro im Team wird nach dem dritten Tanzschritt Kerne der Fülle statt Dendro-Kernen erschaffen (größeres AoE, schneller explodierend) und EM-Buff für Team. Passive Äonischer Traumtanz: jeder 1.000 LP über 30.000 erhöhen Kerne-der-Fülle-Schaden um 9 % (max. 400 %). Schwächen: braucht Dendro mit guter Applikation; Team braucht Heiler; keine Anemo für Enemy-Gathering erlaubt.",
+ "hinweis": "Build: full HP mit LP-Waffe und LP-Set; keine CRIT nötig da Bloom nicht von CRIT betroffen; ER niedrig priorisiert da nur Skill benötigt. Hauptwerte: HP% Sands / HP% Goblet / HP% Kreis; Nebenwerte: HP% > EM > ER > festes LP. Zielwerte: 75.000 LP für max. Passive (jeder 1.000 LP über 30.000 = +9 % Kerne-der-Fülle-Schaden, Cap 400 %); danach EM statt LP. Sets: Vourukasha-Oase 4 (Bloom-Schaden, nur mit guten LP-Nebenwerten und Signatur für 70k LP), Wanderorchester 4 (EM-Boost), Blumen des verlorenen Paradieses 4 (2er HP plus 2er EM wenn Signatur 75k LP erreicht). Waffen: Khaj-Nisut-Schlüssel Signatur (80 % LP plus EM skaliert mit LP, Team-EM-Buff), Eisenstich (beste F2P Schmiede, EM), Toukabou Shigure (F2P Event, EM plus ER), Blasser Schwur der Freiheit (EM plus Team-ATK, Team-Buff schwächer in Bloom), Dunkle Eisenklinge (F2P Loot, EM). Rotation: Dendro-Applikation durch Sub-DPS, optional Burst, Skill (Tippen) dreimal für Passive, dann zu Bloom-Treiber wechseln. Teams: bestes Team Nilou/Kokomi/Collei/Nahida (Bloom mit Hydro-Resonanz und EM-Buff); F2P Nilou/Barbara/Dendro-Reisende/Collei. Konstellationen: C1 (Tanz des abnehmenden Mondes) erhöht Wassermond-Schaden um 65 % und verlängert Gelassenheits-Aura um 6 s; C2 (Blumenregen des Sternenhimmels) senkt Hydro-WDS um 35 % nach Hydro-Schaden und Dendro-WDS um 35 % nach Bloom; C3 (Schattenschritt des Lotos) +3 Burst-Stufen; C4 (Ruckender Rhythmus) 15 Energie beim dritten Tanzschritt plus 50 % Burst-Schaden für 8 s; C5 (Glanz der Pirouette) +3 Skill-Stufen; C6 (Melodie des Frostbrechers) jeder 1.000 LP über 30.000 +0,6 % KT und +1,2 % KSCH (max. 30 %/60 %)."
+}

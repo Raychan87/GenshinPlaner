@@ -1,0 +1,124 @@
+{
+ "waffen": [
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 1,
+   "notiz": "Bestes: hohes KT-Rate-Substat macht KT/KSCH Aufbau einfach; Bewegungsgeschwindigkeit-Buff nützlich; Elementar-SCH-Bonus kann bis 32% stapeln aber braucht lange Feldzeit"
+  },
+  {
+   "key": "SkywardAtlas",
+   "rang": 2,
+   "notiz": "Elementar-SCH-Bonus nützt allen Angriffen von Yanfei; großes Basis-ANG und ANG%-Substat erhöhen greatly ihren Schaden"
+  },
+  {
+   "key": "MemoryOfDust",
+   "rang": 3,
+   "notiz": "ANG%-Stat erhöht greatly Schaden; funktioniert gut mit C4 Yanfei wegen Schilden"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 4,
+   "notiz": "KT-SCH-Substat macht KT/KSCH Aufbau einfach; alle Waffen-Fähigkeits-Effekte nützen Yanfei besonders mit Reaktionen"
+  },
+  {
+   "key": "SolarPearl",
+   "rang": 5,
+   "notiz": "KT-Rate-Substat macht KT/KSCH Aufbau einfacher; erfordert präzise Rotation um Waffeneffekt zu nutzen"
+  },
+  {
+   "key": "DodocoTales",
+   "rang": 6,
+   "notiz": "Beste F2P: Klee Signaturwaffe; ANG-Stat; Waffeneffekt bufft präzise Heftige Angriffe-Schaden; derzeit nicht mehr erhältlich"
+  },
+  {
+   "key": "ReliquaryOfTruth",
+   "rang": 7,
+   "notiz": "Höchste Obergrenze: KT-Stat plus schadensteigernder Passiv; nimm wenn Passiv-Bedingung zur Rotation passt; nimmt 80 EK aus Passiv an"
+  },
+  {
+   "key": "TomeOfTheEternalFlow",
+   "rang": 8,
+   "notiz": "KT-SCH-Substat plus HP-skalierender Passiv der auch Verwüstungs-Angriffe stärkt; HP-Trigger zündet natürlich in jedem Team"
+  },
+  {
+   "key": "CashflowSupervision",
+   "rang": 9,
+   "notiz": "Bündelt flache ATK mit Verwüstungs-SCH in Passiv der bei HP-Änderung ausgelöst wird; mit zuverlässigem Stacken gerechnet (z.B. Furina)"
+  },
+  {
+   "key": "FlowingPurity",
+   "rang": 2,
+   "notiz": "Beste F2P Schmiede: ANG%-Substat und Elementar-SCH-Bonus der an Skill-Nutzung hängt; Uptime praktisch permanent; ohne beständigen Heiler wertlos"
+  }
+ ],
+ "sets": [
+  {
+   "key": "WanderersTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: 2er EK plus sauberes +35% Verwüstungs-SCH beim 4er; direktester Buff auf Nur-Verwüstungs-Rotation"
+  },
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative: fügt Pyro-SCH und flachen Schub auf Vaporize-Multiplikatoren hinzu plus Skill-CD-Erleichterung"
+  },
+  {
+   "key": "RetracingBolide",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Alternative bei C4: gut für Schild-Support Builds"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "EK 2er plus ANG-Bonus aus EK konvertiert; mit zwei gleich ausgerichteten Verbündeten bleibt 4er-Buff fast permanent"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Stapelt Richtung +36% KT-Rate solange HP sich ändert; einfachster Weg zu funktionierendem 3:4-Verhältnis; BiS mit Furina"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  10,
+  8,
+  9
+ ],
+ "krit_wert": 200,
+ "notiz": "Yanfei ist eine 4-Sterne-Pyro-Katalysatorin (Tier C; On-Field C, DPS C), die als Pyro Main DPS spielt. Alle Angriffe verursachen Pyro-Schaden was sie großartig für Reaktionen macht. Heftiger Angriff verbraucht keine Ausdauer solange sie Stapel von Scharlach-Meer hat. Passive: konsistenter und starker Pyro-Schaden; Heftiger Angriff verbraucht keine Ausdauer mit Scharlach-Meer Stapeln. Schwächen: Energie-Management für Burst-Uptime; Heftiger Angriff kann unterbrochen werden wegen ziemlich langer Animation.",
+ "hinweis": "Build: Pyro Main DPS mit Fokus auf Heftige Angriffe und Elementar-Reaktionen. Hauptwerte: ANG% oder EK Sands / Pyro-SCH% Goblet / KT oder KSCH Kreis. Nebenwerte: KT = KSCH > ANG% > EK > ER. Sets: Wanderers Troupe 4 (bestes Set, EK plus +35% Verwüstungs-SCH), Rote Hexe der Flammen 4 (Alternative, Pyro-SCH plus Vaporize-Multiplikatoren), Retracing Bolide 4 (Alternative bei C4), Goldene Träume 4 (EK plus ANG-Bonus), Jäger der Marechaussee 4 (KT-Rate-Buff). Waffen: Gebet zu den heiligen Winden (bestes, KT-Rate plus Elementar-SCH-Bonus), Himmelss Atlante (2., Elementar-SCH plus großes Basis-ANG), Staub der Erinnerung (3., ANG% plus funktioniert mit C4 Schilden), Die Weite (4., KT-SCH plus alle Buffs nützlich), Sonnenperle (5., KT-Rate plus präzise Rotation), Dodoco Tales (beste F2P, Klee Signatur, ANG plus Heftiger Angriff Buff), Reliquary of Truth (höchste Obergrenze, KT plus schadensteigernder Passiv), Weltfluss-Tome (HP-skalierender Passiv), Cashflow Supervision (flache ATK plus Verwüstungs-SCH), Fließende Reinheit (beste F2P Schmiede, ANG plus Elementar-SCH). Rotation: Heftige Angriffe für Schaden; N2C maximiert Schaden besonders im Burst-Zustand; mit zwei Hydro-Einheiten konstantes Verdampfen; mit nur einer ist N3C vielleicht besser. A4 verlangt KT-Treffer also KT-Verhältnis 3:4 oder 3:5 statt üblicher 1:2 anpeilen. Teams: bestes Team Yanfei/Xingqiu/Zhongli/Bennett (Xingqiu für konstante Hydro-Applikation); Yanfei/Furina/Zhongli/Bennett; F2P Yanfei/Xiangling/Barbara/Kaeya (Melt mit Kaeya). Konstellationen: C4 Schild-Support buildet um ihren C4-Schild; Burst ab Abklingzeit heißt hoher Energiebedarf."
+}

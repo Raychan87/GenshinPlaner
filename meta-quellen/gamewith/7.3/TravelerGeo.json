@@ -1,0 +1,99 @@
+{
+ "waffen": [
+  {
+   "key": "MistsplitterReforged",
+   "rang": 1,
+   "notiz": "Bestes: KT-SCH-Substat 44.1% plus Elementar-SCH-Buff; gut für Skill und Burst"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 2,
+   "notiz": "KT-Rate-Substat 44.1%; höchstes KT-Rate für Schwert; zusätzlicher ANG basierend auf HP"
+  },
+  {
+   "key": "AmenomaKageuchi",
+   "rang": 3,
+   "notiz": "Beste F2P Schmiede: ANG-Substat 55.1%; Skill-Stapel für Energie (max. 3); leicht zu verfeinern"
+  },
+  {
+   "key": "FesteringDesire",
+   "rang": 4,
+   "notiz": "F2P Event: ER-Substat 45.9%; hilfreich für Burst-Uptime; erhöht Skill-Schaden; leicht auf R5"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 5,
+   "notiz": "ER-Substat 61.3% für Burst-Uptime; kann bei KT-Treffer Energie für Team erzeugen"
+  },
+  {
+   "key": "SwordOfDescension",
+   "rang": 6,
+   "notiz": "F2P PlayStation: ANG-Substat 35.2%; zusätzliche ANG für Reisenden; kleiner AoE bei Normal/Heftigen Schlägen (nur PlayStation)"
+  },
+  {
+   "key": "UrakuMisugiri",
+   "rang": 7,
+   "notiz": "KT-SCH-Substat 88.2%; erhöht Normal- und Skill-Schaden; Passive stärkt Geo-Schaden wenn Verbündete Geo einsetzen"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ArchaicPetra",
+   "teile": 2,
+   "rang": 1,
+   "notiz": "Bestes 2er-Set: +15% Geo-Schaden; Crystallize-Split gibt der Partei 35% Geo-Schaden"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 2,
+   "rang": 1,
+   "notiz": "Bestes 2er-Set: kombiniert mit Archaic Petra 2er für DPS-Build"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative: gibt ER und erhöht Burst-Schaden"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Alternative: Team-ANG%-Buff nach Burst; nur wenn niemand anderes es im Team nutzt"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "geo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  8
+ ],
+ "krit_wert": 170,
+ "notiz": "Geo Reisender ist eine 5-Sterne-Geo-Schwertkämpfer (Tier D; Off-Field D), die als Quickswap-DPS spielt. Skill (Starfall Sweep) erschafft Geo-Konstrukte die Geo-Schaden verursachen und Gegner-Projekte blockieren. Burst (Wake of Fate) gibt KT-Rate-Bonus und erhöhte Unterbrechungsresistenz innerhalb des Radius. Passive: Konstellationen können durch Archon-Quests und Sieben-Statuen-Level gratis erhalten werden. Schwächen: Skill kann als Hindernis wirken da er auch eigene Projekte blockiert; geteilte Schaden-Skalierung zwischen physisch und Geo.",
+ "hinweis": "Build: Geo DPS mit Fokus auf KT und Schaden-Multiplikatoren. Hauptwerte: ANG% Sands / Geo-SCH% Goblet / KT oder KSCH Kreis. Nebenwerte: KT = KSCH > ANG% > ER > flach ANG. Zielwerte: KT 80%+, KSCH 160%+, ER für Burst-Uptime. Sets: Archaische Petra 2er plus Altes Hofritual 2er (bestes für DPS), Wappen des getrennten Schicksals 4 (Alternative mit ER), Altes Hofritual 4 (Alternative für Buffer). Waffen: Mistsplitter Reforged (bestes, KT-SCH plus Elementar-SCH), Urzeitlicher Jade-Schnitter (KT-Rate plus ANG basierend auf HP), Amenoma Kageuchi (beste F2P Schmiede, ANG plus Energie-Stapel), Scherbendes Verlangen (F2P Event, ER plus Skill-Schaden), Favonius-Schwert (ER plus Team-Energie), Schwert der Niederkunft (F2P PlayStation, ANG), Uraku Misugiri (KT-SCH plus Geo-Schaden-Buff). Rotation: Quickswap - Skill für Geo-Konstrukte, Burst für KT-Buff und Unterbrechungsresistenz, rauswechseln. Teams: bestes Team Geo Reisender/Zhongli/Kachina/Bennett (Microwave mit Geo-Resonanz); Geo Reisender/Chiori/Kachina/Bennett; F2P Geo Reisender/Kachina/Noelle/Bennett (Triple Geo). Konstellationen: Alle Konstellationen können gratis durch Archon-Quests erhalten werden."
+}

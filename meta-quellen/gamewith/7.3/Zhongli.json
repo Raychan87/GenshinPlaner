@@ -1,0 +1,91 @@
+{
+ "waffen": [
+  {
+   "key": "BlackTassel",
+   "rang": 1,
+   "notiz": "Bestes: höchstes HP-Substat unter allen Stangenwaffen; Passiv irrelevant aber rohe HP macht sie zur besten Gratis-Option für robustere Schilde; von NPC Dialog in Mondstadt erhältlich"
+  },
+  {
+   "key": "FavoniusLance",
+   "rang": 2,
+   "notiz": "Erzeugt mit Passiv Teamenergie und hält so Burst oben; KT-Rate-Substat erleichtert Proc aber kostet etwas HP am Schild; vor Black Tassel wenn Team Energie braucht"
+  },
+  {
+   "key": "StaffOfHoma",
+   "rang": 3,
+   "notiz": "Hu Tao Signatur: Waffeneffekt gibt 20% HP und KT-SCH-Stat die mehr Schaden erlaubt; schlechter als Black Tassel wenn nicht mit KT-Stats für Schaden gebaut"
+  },
+  {
+   "key": "VortexVanquisher",
+   "rang": 4,
+   "notiz": "Zhongli Signatur: erhöht Schildstärke und ANG; ANG-Stat nützt Zhongli nicht; nur erhältlich wenn Banner aktiv"
+  },
+  {
+   "key": "DialoguesOfTheDesertSages",
+   "rang": 2,
+   "notiz": "Beste F2P Event (Version 4.5 Flagship): HP-Substat hilft HP zu boosten; Heilungs-Effekt im Passiv kann nicht ausgelöst werden außer Zhongli C6"
+  },
+  {
+   "key": "RightfulReward",
+   "rang": 3,
+   "notiz": "Beste F2P Schmiede: Energie-Regeneration im Passiv; gibt kleinen Prozentsatz HP-Erhöhung"
+  }
+ ],
+ "sets": [
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: funktioniert am besten für Schildstärke und gibt zusätzliche ANG für Team; Zhongli kann konsistent über Off-Field Skill aktivieren"
+  },
+  {
+   "key": "ArchaicPetra",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Erlaubt Zhongli einen bestimmten Element-Schaden zu boosten; Set ist inkonsistent und schwerer zu nutzen; decent erhöht Zhonglis Schaden"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Arbeitet amazing mit hohem Schaden und niedrigem Energie-Kosten von Zhonglis Burst; gute Option wenn keine anderen Noblesse-Holder im Team"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 2,
+   "rang": 4,
+   "notiz": "2er HP% plus beliebiges Geo-SCH 2er: gute Balance von Schaden und Schilden; Option wenn noch farmend für komplettes Set"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "hp_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "hp"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  3,
+  5,
+  4
+ ],
+ "krit_wert": null,
+ "notiz": "Zhongli ist eine 5-Sterne-Geo-Stangenwaffen (Tier S; Off-Field S, Support S, Sustain SS), die als Schild-Support spielt. Skill 'Dominus Lapidis' hat Tap und Hold Versionen; Hold Version wird mehr verwendet da sie sowohl Schild als auch Geo-Konstrukt (Stone Stele) erstellt. Schild kann Resistenzen nahe Gegner shredden (inklusive physischer Schaden). Burst 'Planet Befall' hat einzigartiges Crowd-Control Effekt ähnlich wie Frozen. Passive: stärkster Schild im Spiel; RES-Shred includes physischer Schaden; Petrify-Effekt allows non-Freeze Teams Gegner zu stoppen. Schwächen: Geo-Säule kann manchmal in Elementar-Reaktionen interferieren.",
+ "hinweis": "Build: Schild-Support mit Fokus auf HP. Hauptwerte: HP% Sands / HP% Goblet / HP% oder KT-Rate Kreis (KT-Rate nur bei Favonius Lance für Passiv). Nebenwerte: HP% > flach HP > ER. Zielwerte: Max-HP 50.000~; nur HP wird für Schild benötigt; ER kann danach gebaut werden wenn Burst für Crowd-Control genutzt werden soll. Sets: Beharrlichkeit der Millelith 4 (bestes Set für Schildstärke plus Team-ANG-Buff), Archaische Petra 4 (boostet bestimmten Element-Schaden aber inkonsistent), Altes Hofritual 4 (gute Option mit hohem Schaden und niedrigem Energie-Kosten von Burst), Beharrlichkeit 2er plus Geo-SCH 2er (Balance von Schaden und Schilden). Waffen: Schwarze Quaste (bestes, höchstes HP-Substat, F2P NPC Dialog), Favonius-Lanze (Team-Energie plus ER, vor Black Tassel wenn Energie gebraucht), Stab der Homa (Hu Tao Signatur, 20% HP plus KT-SCH aber schlechter als Black Tassel), Vortex Vanquisher (Zhongli Signatur, Schildstärke plus ANG aber ANG nützt nicht), Dialoge der Wüstensenioren (beste F2P Event, HP-Substat), Rechtmäßiger Lohn (beste F2P Schmiede, Energie plus kleine HP-Erhöhung). Rotation: Skill (Hold) verwenden; optional Burst; zu anderen Charakteren wechseln; nur Schild wird benötigt also kurz und einfach. Teams: bestes Mono Geo Team Zhongli/AratakiItto/Chiori/Gorou (Itto DPS mit Geo-Konstruktionen und Schild); PECH Team Zhongli/Arlecchino/Bennett/Yelan (Vaporize mit Arlecchino); F2P Team Zhongli/Yanfei/Bennett/Xingqiu. Konstellationen: C1-C6 verbessern Schild und Geo-Konstruktionen."
+}

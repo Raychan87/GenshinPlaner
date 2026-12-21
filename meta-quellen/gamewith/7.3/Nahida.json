@@ -1,0 +1,100 @@
+{
+ "waffen": [
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 1,
+   "notiz": "Signaturwaffe: amazing EM-Stat plus Team-EM-Buff; stärkt auch Nahida selbst und ermöglicht starke Reaktionen"
+  },
+  {
+   "key": "WanderingEvenstar",
+   "rang": 2,
+   "notiz": "EM-Substat plus Team-ATK-Buff; schwächer als A Thousand Floating Dreams, aber solide Support-Option"
+  },
+  {
+   "key": "SacrificialFragments",
+   "rang": 3,
+   "notiz": "Größter EM-verstärkt unter den 4-Sterne-Waffen; Passiv-Effekt ist auf Nahida verschwendet (100 % Skill-Up time)"
+  },
+  {
+   "key": "MappaMare",
+   "rang": 4,
+   "notiz": "Beste F2P Schmiede: EM-Substat plus Reaktions-SCH-Buff; braucht oft On-Field-Zeit"
+  },
+  {
+   "key": "MagicGuide",
+   "rang": 5,
+   "notiz": "F2P Wish: EM-Substat; einfach auf R5 zu refinieren, aber Passiv-Effekt kann Team-Comp einschränken"
+  },
+  {
+   "key": "FruitOfFulfillment",
+   "rang": 6,
+   "notiz": "F2P Schmiede: EM-Substat (auf Kosten von ATK) plus sehr hohe ER; gut für Energie"
+  },
+  {
+   "key": "KagurasVerity",
+   "rang": 2,
+   "notiz": "Sub-DPS: riesiger CRIT-DMG-Substat plus Reaktions-SCH-Buff; großartig für jeden Dendro-Charakter"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 3,
+   "notiz": "Sub-DPS: CRIT-DMG-Substat; für reaktionsbasierte Charaktere gut, aber Buffs sind zufällig"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set als Support: Dendro-SCH-Buff und Dendro-Widerstands-Senkung; stärkt auch Dendro-DPS sowie Bloom und Hyperbloom"
+  },
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für Sub-DPS: erhöht Elementarfähigkeits-SCH der Off-Field-Angriffe"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "EM-Stat-Stick; je mehr EM sie hat, desto höher der EM-Buff für den aktiven Charakter während des Burst"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas"
+  ],
+  "goblet": [
+   "eleMas",
+   "dendro_dmg_"
+  ],
+  "circlet": [
+   "eleMas",
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Nahida ist eine 5-Sterne-Dendro-Katalysatorin (Tier SS; Off-Field SS, DPS S, Support SS), die als Dendro-Sub-DPS mit Off-Field-Dendro-Auftragung spielt. Sie kann auch die Elementarkunde des aktiven Charakters buffen und als On-Field-Reaktions-Treiberin Dendro anwenden. Ihr Skill (Kennerin aller Tricks) entsendet karmische Bünde aus Pflanzen, die Dendro-Fächenschaden verursachen und bis zu 8 getroffene Gegner mit dem Samen von Skandha markieren; gedrückt gehalten startet der Zielmodus (bis zu 8 Ziele, 5 s Dauer). Der Samen von Skandha verkettet Gegner; bei Elementarreaktionen oder Dendro-Kern-Schaden wird die dreifache Karma-Läuterung ausgelöst (basierend auf ANG und EM). Ihr Burst (Illusorisches Herz, 50 Energie) entfaltet den Schrein von Maya: Pyro erhöht den SCH-Bonus der dreifachen Karma-Läuterung, Elektro verringert das Auslöseintervall, Hydro verlängert die Dauer des Schreins. Passiv Illuminiertes Mitgefühl: im Schrein erhöht die aktuelle Figur die EM um 25 % der EM der Figur mit der höchsten EM (max. 250 Punkte). Schwächen: Burst verursacht keinen Schaden; sehr abhängig von Reaktionen und andere Elemente.",
+ "hinweis": "Support-Bau: Hauptwerte EM Sands / EM Goblet / EM Kreis; Nebenwerte EM > CRIT Rate = CRIT DMG > ER. Zielwerte: EM 1000 (Cap für 250 EM-Buff auf aktiven Charakter), ER ca. 120 % (Burst hat niedrige Kosten und lässt sich leicht füllen). Sub-DPS-Bau: Hauptwerte EM Sands / Dendro-SCH% oder EM Goblet / CRIT Rate oder DMG oder EM Kreis; Nebenwerte EM > CRIT Rate = CRIT DMG > ER. Zielwerte: CRIT Rate 70 %, CRIT DMG ca. 200 %, EM 800, ER ca. 140 %. Sets: Deepwood Memories 4 als Support (Dendro-SCH-Buff plus WDS-Senkung für Bloom/Hyperbloom), Golden Troupe 4 als Sub-DPS (erhöht Skill-SCH der Off-Field-Angriffe), Gilded Dreams 4 als EM-Stat-Stick. Waffen: Support – A Thousand Floating Dreams Signatur (EM plus Team-EM-Buff), Wandering Evenstar (EM plus Team-ATK), Sacrificial Fragments (größter 4-Sterne-EM-Boost), Mappa Mare (beste F2P Schmiede), Magic Guide (F2P Wish), Fruit of Fulfillment (F2P Schmiede, EM plus hohe ER); Sub-DPS – A Thousand Floating Dreams, Kagura's Verity (CRIT DMG plus Reaktions-SCH), The Widsith (CRIT DMG). Rotation: Skill zum Markieren (Samen von Skandha), dann Reaktionen auslösen für dreifache Karma-Läuterung, Burst für Schrein von Maya (Pyro/Elektro/Hydro-Effekte je nach Team). Teams: bestes Team Nahida/Nilou/Kokomi/Collei (Bloom); Nahida/Cyno/Ororon/Baizhu (Sub-DPS); auch für Hyperbloom, Spread, Aggravate, Burgeon. Konstellationen: C1 (Samen des bewahrten Wissens) erhöht Anzahl der Pyro/Elektro/Hydro-Figuren im Schrein um je 1; C2 (Wurzel der Erfülltheit) erlaubt KT auf markierten Gegnern bei In Flammen/Sprießen/Supraspross/Flammenspross (KT 20 %, KSCH 100 %), senkt VTD bei Urwuchs/Suprawuchs/Rankenwuchs um 30 % für 8 s, erhöht Mondspross-KT um 10 % und KSCH um 20 %; C3 (Spross des bewussten Erlangens) +3 Skill-Stufen; C4 (Stiel der manifesten Inferenz) +100/120/140/160 EM pro betroffenem Gegner (1/2/3/4+); C5 (Blätter der erleuchtenden Rede) +3 Burst-Stufen; C6 (Frucht der Kulmination der Vernunft) Standardangriff/heftiger Schlag auf markierten Gegner löst Dreifache Karma-Läuterung – karmisches Vergessen aus (200 % ANG + 400 % EM Dendro-SCH, gilt als Skill-SCH, 0,2 s Abklingzeit, max. 6-mal in 10 s)."
+}

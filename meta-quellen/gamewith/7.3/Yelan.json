@@ -1,0 +1,100 @@
+{
+ "waffen": [
+  {
+   "key": "AquaSimulacra",
+   "rang": 1,
+   "notiz": "Signaturwaffe: mehr schadensorientiert da sie SCH%-Buff gibt auch wenn sie nicht on-field ist; best Option wenn man fehlende Energie-Unterstützung mit hohen ER-Rolls auf Artefakten ergänzen kann; Rang fällt wenn Burst nicht jede Rotation verwendet werden kann"
+  },
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 2,
+   "notiz": "ER-Substat hilft Yelan Burst konsistenter aufzuladen; gibt EK und ANG%-Buff für alle im Team nach Skill oder Burst-Treffer (auch off-field); kann besser sein als Signaturwaffe wenn Energie-Anforderungen nicht erreicht werden"
+  },
+  {
+   "key": "FavoniusWarbow",
+   "rang": 3,
+   "notiz": "ER-Substat hilft Yelan Energie-Bedürfnisse viel einfacher zu erfüllen; Passiv erzeugt Elementar-Partikel der 6 Energie für den Charakter der das Partikel fängt generates; braucht substanzielles KT-Rate um Passiv zuverlässig auszulösen; best bei R5"
+  },
+  {
+   "key": "PolarStar",
+   "rang": 4,
+   "notiz": "KT-Rate-Substat erhöht persönlichen Schaden; keine Energie-Generierung von Passiv oder Substat also gute ER von Substats oder Hauptstats ist notwendig; kann schwierig sein wenn Yelan einziger Hydro-Charakter; bufft Skill und Burst-Schaden um 12%"
+  },
+  {
+   "key": "TheFirstGreatMagic",
+   "rang": 5,
+   "notiz": "Stat-Stick Option für Yelan"
+  },
+  {
+   "key": "ThunderingPulse",
+   "rang": 6,
+   "notiz": "Stat-Stick Option für Yelan"
+  },
+  {
+   "key": "MouunsMoon",
+   "rang": 7,
+   "notiz": "Erhöht Elementar-Burst-Schaden basierend auf maximale Energie-Kosten des Teams kombiniert; keine Energie-Unterstützung von Passiv oder Substat also sehr gute ER-Artefakte und Substats notwendig; best bei R5"
+  },
+  {
+   "key": "FadingTwilight",
+   "rang": 2,
+   "notiz": "F2P Event: ER-Substat erlaubt Yelan Burst oft aufzuladen; erhöht SCH%-Schaden vom Charakter in Intervallen; nicht mehr erhältlich wenn Event nicht teilgenommen"
+  },
+  {
+   "key": "Slingshot",
+   "rang": 3,
+   "notiz": "3-Sterne: gibt KT-Rate die Yelans SchadenPotenzial erhöht; niedriges Basis-ANG ist kein Problem da Yelan nicht auf ANG achtet; SCH%-Buff vom Passiv ist leicht zu erfüllen; best bei R5"
+  }
+ ],
+ "sets": [
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: erhöht ER und Burst-Schaden; Burst-Schaden-Buff basiert auf ER"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative: gibt bei HP-Änderung großen KT-Rate-Buff"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hydro_dmg_",
+   "hp_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_",
+   "hp_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  2,
+  4,
+  5
+ ],
+ "krit_wert": 180,
+ "notiz": "Yelan ist eine 5-Sterne-Hydro-Bogenschützin (Tier SS; Off-Field SS, DPS SS), die als Off-Field Hydro Sub-DPS und Support spielt. Skill 'Lingering Lifeline' erlaubt schnelle Bewegung und Energie-Generierung; markiert Gegner die sie durchquert und verursacht Schaden danach. Burst 'Depth-Clarion Dice' verursacht konstanten Hydro-Schaden durch koordinierte Angriffe die mit Max-HP skalieren. Burst benötigt normale Angriffe des aktiven Charakters um Hydro-Applikation auszulösen. Passive: skaliert nur mit Max-HP was Aufbau einfacher macht da sie nicht auf ANG achtet; SCH%-Buff ist äquivalent zu extra elementarem SCH-Goblet; Skill kann für Exploration verwendet werden. Schwächen: hoher Energie-Kosten auf Burst führt zu ähnlich hohem ER-Stat-Anforderung; Burst ist rein Einzelziel; Burst wird nur mit normalen Angriffen ausgelöst was Yelans Nutzbarkeit für DPSes die nicht oft normale Angriffe verwenden senkt.",
+ "hinweis": "Build: Off-Field Support mit Fokus auf Burst-Uptime und HP. Hauptwerte: HP% oder ER% Sands / Hydro-SCH% oder HP% Goblet / KT oder HP% Kreis. Nebenwerte: ER > HP% > KT = KSCH. Zielwerte: ER 220-230% mit anderem Hydro-Teammate oder 260-300% ohne anderen Hydro-Teammate; Max-HP etwa 30.000~; KT/KSCH 60/120 oder 70/140 oder 80/200~. Sets: Wappen des getrennten Schicksals 4 (bestes Set für ER und Burst-Schaden), Jäger der Marechaussee 4 (Alternative mit KT-Rate-Buff bei HP-Änderung). Waffen: Aquasimulacra (Signatur, schadensorientiert mit SCH%-Buff auch off-field), Elegy für das Ende (ER plus EK und ANG%-Buff für Team), Favonius-Jagdbogen (ER plus Energie-Partikel bei KT-Treffer, best R5), Polarstern (KT-Rate plus Skill und Burst-Schaden-Buff), Erster Großer Magie/Pfeil des Donners/Astrals Vultures Purpurgefieder (Stat-Stick Optionen), Mouun's Mond (Burst-Schaden basierend auf Team-Energie-Kosten), Fading Twilight (F2P Event, ER plus SCH%-Buff), Slingshot (3-Sterne, KT-Rate plus SCH%-Buff). Rotation: Burst für konstante Hydro-Applikation und SCH%-Buff; Skill für Bewegung und Energie-Generierung; als Hydro Enabler für Verdampfung, Freeze, Hyperbloom, Bloom Teams. Teams: bestes Team Yelan/Skirk/Furina/Escoffier (Freeze); Yelan mit Pyro DPS für Verdampfung; Yelan mit Dendro für Bloom/Hyperbloom; F2P Yelan mit Barbara. Konstellationen: C1 extra Skill-Nutzung senkt ER-Anforderungen um durchschnittlich 50%; C2 erhöht Skill-Nutzung; C6 verbessert Schaden."
+}

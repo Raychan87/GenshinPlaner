@@ -1,0 +1,94 @@
+{
+ "waffen": [
+  {
+   "key": "RedhornStonethresher",
+   "rang": 1,
+   "notiz": "Bestes: KSCH-Substat plus VTD-Buff; erleichtert ideales CRIT-Verhältnis; Signaturwaffe von Itto ist auch Noelles bis-in-slot"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 2,
+   "notiz": "KT-Substat; erhöht verursachten und erlittenen Schaden durch Stapel; Schild hält 3–4 Stapel leicht"
+  },
+  {
+   "key": "Verdict",
+   "rang": 3,
+   "notiz": "ANG-Substat plus Skill-SCH; funktioniert mainly als KT-Stat-Stick, Passiv nicht besonders nützlich"
+  },
+  {
+   "key": "SkywardPride",
+   "rang": 4,
+   "notiz": "ER-Substat hilft Energie-Anforderungen; zusätzlicher Schaden nicht impactvoll"
+  },
+  {
+   "key": "Whiteblind",
+   "rang": 5,
+   "notiz": "Beste F2P Schmiede: VTD-Substat plus Stapel-VTD und ANG-Buff bei Treffern; früh schmiedbar"
+  },
+  {
+   "key": "TidalShadow",
+   "rang": 2,
+   "notiz": "F2P Schmiede: ANG-Buff nach Heilung; Noelle heilt aktiv während Burst"
+  }
+ ],
+ "sets": [
+  {
+   "key": "HuskOfOpulentDreams",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Generalist-Set: viel VTD% vom 4er; Stapel passieren auch wenn nicht on-field"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes mit Furina: LP-Änderungen geben viel KT; synergistisch mit Noelles Burst-Heilung"
+  },
+  {
+   "key": "NighttimeWhispersInTheEchoingWoods",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "ANG% 2er ist noch machbar da Noelle VTD in ANG umwandelt; viel Geo-SCH besonders mit Kristallisieren"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "ANG%-basiertes Set; gutes Übergangs-Set bis gute 4er farmen"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "def_"
+  ],
+  "goblet": [
+   "geo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "def_"
+  }
+ ],
+ "talente": [
+  9,
+  7,
+  10
+ ],
+ "krit_wert": 160,
+ "notiz": "Noelle ist eine 4-Sterne-Geo-Großschwerter (Tier B; On-Field B, DPS B, Support B), die als On-Field Geo DPS mit Heilung spielt. Burst (Großreinigung, 60 Energie) ist Haupt-Schadensquelle, wandelt Schaden in Geo um, erhöht Reichweite und ANG basierend auf VTD; Heilung für Team während Burst-Zustand. Skill (Brustpanzer) erstellt Geo-Schaden plus Schild basierend auf VTD mit Heilungs-Chance bei Treffern. Passive Ernsthaftigkeit: Schild für aktive Figur unter 30 % LP wenn Noelle inaktiv. Passive Sauber und geschwind: alle 4 Treffer reduzieren Skill-Abklingzeit um 1 s. Schwächen: C6 für vernünftigen Schaden notwendig; braucht Rothorn-Steinbrecher für beste Leistung; hohe ER-Anforderungen wegen schlechter Energie-Partikel-Generierung.",
+ "hinweis": "Build: Hauptwerte VTD% Sands / Geo-SCH% Goblet / KT oder KSCH Kreis; Nebenwerte ER > KT oder KSCH > VTD%. Zielwerte: ANG% 1.000+, VTD% 2.000+, KT/KSCH 70/140+ oder 80/160–200 (1:2 Verhältnis), ER 200–245 % ohne anderen Geo, 120–150 % mit 1 Geo, 110–140 % mit 2 Geo. ER zuerst, dann offensive Stats. Sets: Schale der üppigen Träume 4 (bestes Generalist-Set, viel VTD%, Stapel auch off-field), Schattenjäger 4 (bestes mit Furina, LP-Änderungen geben viel KT), Nachtliches Geflüster 4 (ANG% 2er machbar, viel Geo-SCH mit Kristallisieren), Verbeugung des Gladiators 4 (Übergangs-Set). Waffen: Rothorn-Steinbrecher Signatur (KSCH plus VTD-Buff), Knochenschwert (KT plus Stapel-Schaden), Urteilsspruch (ANG plus Skill-SCH, mainly KT-Stat-Stick), Stolz des Himmels (ER plus Schaden), Weißer Schatten (beste F2P Schmiede, VTD plus Stapel-VTD/ANG), Gezeiten-Schatten (F2P Schmiede, ANG nach Heilung). Rotation: Off-Field-Supports zuerst (längste Dauer zu kürzeste), Noelle Skill dann Burst, 3-mal Normalangriff dann Dash um Animation zu canceln oder gedrückter Normalangriff für drehenden heftigen Schlag; wiederholen. Teams: bestes Team Noelle/Columbina/Ineffa/Linnea (Lunar-Reaktion mit Heilung); Noelle/Furina/Columbina/Linnea (Lunar-Kristallisieren); F2P Noelle/Gorou/Yun Jin/Fischl. Konstellationen: C1 (Fürsorgliche Unterstützung) Heilungs-Chance 100 % wenn beide Burst und Skill aktiv; C2 (Wirbelnde Magd) -20 % Ausdauer und +15 % heftiger Schlag-Schaden; C3 (Unverletzliche Magd) +3 Skill-Stufen; C4 (Zur Säuberung vorgesehen) 400 % ANG Geo-Schaden nach Skill-Ende oder Schild-Zerstörung; C5 (Säuberungsexpertin des Ordens) +3 Burst-Stufen; C6 (Putzfimmel) Burst erhöht ANG zusätzlich um 50 % VTD und verlängert Dauer pro besiegtem Gegner um 1 s (max. 10 s)."
+}

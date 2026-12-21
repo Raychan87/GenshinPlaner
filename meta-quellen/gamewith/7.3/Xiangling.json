@@ -1,0 +1,113 @@
+{
+ "waffen": [
+  {
+   "key": "StaffOfTheScarletSands",
+   "rang": 1,
+   "notiz": "Bestes: großer Stat-Stick für KT-Rate; erlaubt EM zu bauen da es ANG-Buff basierend auf EM gibt"
+  },
+  {
+   "key": "EngulfingLightning",
+   "rang": 2,
+   "notiz": "Obwohl kein KT-Stat, gibt 2 der gewünschte Stats von Xiangling; greatly boostet ANG mit ER für smoother Rotationen"
+  },
+  {
+   "key": "SymphonistOfScents",
+   "rang": 3,
+   "notiz": "Großer Stat-Stick für KT-SCH und ANG; kann Heilungs-Effekt nicht auslösen aber erhöhter ANG-Buff während off-field funktioniert gut"
+  },
+  {
+   "key": "StaffOfHoma",
+   "rang": 4,
+   "notiz": "KT-SCH macht gutes KT-Verhältnis bequem; boostet ANG basierend auf Max-HP; zusätzlicher ANG-Buff wenn HP unter 50%"
+  },
+  {
+   "key": "WavebreakersFin",
+   "rang": 5,
+   "notiz": "Guter Stat-Stick für ANG; boostet auch Elementar-Burst-Schaden basierend auf gesamte Energie-Kosten des Teams"
+  },
+  {
+   "key": "BalladOfTheFjords",
+   "rang": 6,
+   "notiz": "Battle Pass: guter Stat-Stick für KT-Rate und EK; da Team Hydro und Geo/Anemo enthält, EK-Buff wird aktiviert; best bei R5"
+  },
+  {
+   "key": "DragonspineSpear",
+   "rang": 7,
+   "notiz": "EK-Stat erhöht Elementar-Reaktionsschaden; stärkerer Schaden bei Auslösen von Verdampfung"
+  },
+  {
+   "key": "TheCatch",
+   "rang": 2,
+   "notiz": "Beste F2P: ER-Substat bequem für Burst-Uptime; erhöht Elementar-Burst-Schaden und dessen KT-Rate; Angeln-exklusiv which makes guaranteed R5"
+  },
+  {
+   "key": "TamayurateiNoOhanashi",
+   "rang": 3,
+   "notiz": "F2P Event (Version 5.4 Flagship): boostet ANG und ER, beide Stats die Xiangling bevorzugt"
+  },
+  {
+   "key": "MissiveWindspear",
+   "rang": 4,
+   "notiz": "F2P Event (Version 3.1 Flagship): ANG% erhöht overall Schaden; zusätzlicher ANG% und EK% bei Elementar-Reaktion"
+  }
+ ],
+ "sets": [
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: boostet Elementar-Burst-Schaden und ER; mehr ER für Schaden bedeutet auch bessere Burst-Uptime"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Decent Set für boosting sowohl EK als auch ANG von Xiangling; kann mindestens einen Stack ANG-Buff und 2 Stacks EK-Buff bekommen da 2. Pyro nötig ist"
+  },
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Gut für boosting Pyro-Schaden und Elementar-Reaktionsschaden; kann nicht voll 3 Stacks aktivieren da Skill-CD länger als Buff-Dauer"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  3,
+  4,
+  5
+ ],
+ "krit_wert": 180,
+ "notiz": "Xiangling ist eine 4-Sterne-Pyro-Stangenwaffen (Tier S; Off-Field SS, DPS S), die als Off-Field Pyro Sub-DPS spielt. Elementar-Burst kann häufiges Pyro zu Gegnern in weitem Bereich anwenden; deals kraftvollen Schaden besonders bei Verdampfungs-Reaktion. Works gut in sowohl early als auch end-game und ist eine der besten Pyro Sub-DPS im Spiel. Passive: eine ihrer besten Waffen ist F2P und makes amazing für Elementar-Burst-Schaden; jedes Hydro-Katalysator kann als Hydro-Treiber verwendet werden (Barbara ist gratis). Schwächen: hoher Energie-Kosten in Elementar-Burst erfordert hohe ER und Particle-Funneling; etwas erleichtert durch BiS equipment aber schwierig zu meistern in Rotationen; best mit Nahkampf oder Mittel-range Hydro/Kryo Charakteren.",
+ "hinweis": "Build: Off-Field DPS mit Fokus auf KT, ER und EK. Hauptwerte: ANG% / EK / ER% Sands / Pyro-SCH% Goblet / KT oder KSCH Kreis. Nebenwerte: KT = KSCH > ER > ANG% = EK. Zielwerte: KT 85%+, KSCH 200%+, ER 200%+, ANG 1500+, EK 150+. Sets: Wappen des getrennten Schicksals 4 (bestes Set für Burst-Schaden und ER), Goldene Träume 4 (Decent für EK und ANG), Rote Hexe der Flammen 4 (Gut für Pyro-Schaden und Reaktionsschaden). Waffen: Stab der scharlachroten Sande (bestes, KT-Rate plus ANG-Buff basierend auf EK), Umhüllendes Blitz (2., ANG plus ER), Symphonist der Düfte (3., KT-SCH plus ANG), Stab der Homa (4., KT-SCH plus ANG basierend auf HP), Wellenbrecher-Finale (5., ANG plus Burst-Schaden basierend auf Team-Energie), Ballade der Fjords (6., Battle Pass, KT-Rate plus EK), Drachengrat-Speer (7., EK für Reaktionsschaden), Der Fang (beste F2P, ER plus Burst-Schaden plus KT-Rate, Angeln-exklusiv), Tamayuratei's Erzählung (F2P Event 5.4, ANG plus ER), Missive Windspear (F2P Event 3.1, ANG plus EK). Rotation: Off-Field Burst für häufiges Pyro-Applikation und Schaden; als Hydro-Treiber mit Hydro Charakter on-field für Verdampfung/Schmelzen. Teams: bestes Team Xiangling/Bennett/Tartaglia/Kazuha (Vaporize mit Childe als DPS); Overload Team mit Pyro Resonanz; National Team mit Xingqiu; Freeze Teams. Konstellationen: C1-C6 verbessern Schaden und Pyro-Applikation."
+}

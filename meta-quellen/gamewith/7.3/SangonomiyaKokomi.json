@@ -1,0 +1,117 @@
+{
+ "waffen": [
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 1,
+   "notiz": "Beste Heiler-Kokomi: HP-Substat erhöht Heilung und Schaden; Passiv gibt ANG-Buff an nächsten Charakter"
+  },
+  {
+   "key": "EverlastingMoonglow",
+   "rang": 2,
+   "notiz": "Signaturwaffe: HP-Substat plus Heilungsbonus; ER nur während Burst; beste für On-Field Treiber"
+  },
+  {
+   "key": "WaveridingWhirl",
+   "rang": 3,
+   "notiz": "ER-Substat plus Max-HP; ER hilft Energie-Anforderungen; better mit mehr Hydro-Charakteren"
+  },
+  {
+   "key": "SacrificialFragments",
+   "rang": 4,
+   "notiz": "EM-Substat; Skill-Reset für 100% Uptime; gut für Bloom-Teams"
+  },
+  {
+   "key": "PrototypeAmber",
+   "rang": 2,
+   "notiz": "Beste F2P: HP-Substat plus Energie-Regeneration nach Burst"
+  },
+  {
+   "key": "HakushinRing",
+   "rang": 3,
+   "notiz": "F2P Schmiede: ER-Substat; best in Electro-Charged Teams"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 3,
+   "notiz": "Nur für Bloom-Treiber: EM-Substat plus Elementar-SCH-Buff"
+  },
+  {
+   "key": "RingOfYaxche",
+   "rang": 2,
+   "notiz": "Beste F2P Schmiede: HP plus Normalangriff-SCH; gut für Burst-Modus"
+  },
+  {
+   "key": "AshGravenDrinkingHorn",
+   "rang": 3,
+   "notiz": "F2P Event: HP-Substat plus SCH basierend auf Max-HP"
+  },
+  {
+   "key": "MappaMare",
+   "rang": 4,
+   "notiz": "F2P Schmiede: EM-Substat plus Elementar-SCH-Buff; für Bloom-Treiber"
+  }
+ ],
+ "sets": [
+  {
+   "key": "SongOfDaysPast",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für Heiler-Kokomi: konvertiert Heilung in SCH-Buff für Team; erhöht Heilungsbonus"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Erhöht HP; gibt Team-ANG- und Schildstärken-Buff nach Skill-Treffern"
+  },
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Für On-Field Treiber: konvertiert Heilung in AoE-SCH; 2er Heilungsbonus"
+  },
+  {
+   "key": "FlowerOfParadiseLost",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Beste für Bloom-Treiber: erhöht EM und Bloom-Schaden"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hp_",
+   "hydro_dmg_",
+   "eleMas"
+  ],
+  "circlet": [
+   "heal_",
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "heal_"
+  }
+ ],
+ "talente": [
+  6,
+  8,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Kokomi ist eine 5-Sterne-Hydro-Katalysatorin (Tier A; Off-Field A, Support A, Sustain S), die als Off-Field Heilerin und On-Field Reaktionstreiber spielt. Skill (Nereid's Ascension) beschwört einen Quallen-Begleiter der Hydro appliziert und heilt. Burst (Lunging Light) verändert den Skill-Schaden dynamisch und heilt das Team. Passive: Heilung skaliert mit HP; kann Bloom-Treiber sein. Schwächen: wenig KT, braucht Energie-Management für konsistenten Burst.",
+ "hinweis": "Heiler Build: Hauptwerte HP% Sands / HP% Goblet / Heilungsbonus Kreis; Nebenwerte HP% > ER > EM. Zielwerte: HP 35000+, ER 200%+. Sets: Lied vergangener Tage 4 (bestes für Heiler), Beharrlichkeit der Millelith 4 (HP plus Team-ANG-Buff), Meereshort-Klammer 4 (für On-Field Treiber). On-Field Treiber Build: Hauptwerte HP% Sands / Hydro-SCH% Goblet / Heilungsbonus Kreis; Nebenwerte HP% > ER > Heilungsbonus. Zielwerte: HP 30000+, ER 130%+. Bloom-Treiber: EM als Fokus, Blumen des verlorenen Paradieses 4. Waffen Heiler: Von den Heldentaten der Drachenbezwinger (bestes, HP plus ANG-Buff), Ewiges Mondlicht (Signatur, HP plus Heilungsbonus), Wellenreitender Wirbel (ER plus Max-HP), Opferschnitta (EM plus Skill-Reset). F2P: Prototyp-Bernstein (HP plus Energie), Hakushin-Ring (ER für Electro-Charged). Waffen On-Field: Ewiges Mondlicht (bestes), Wellenreitender Wirbel (ER plus HP), Tausend schwebende Träume (nur Bloom, EM), Opferschnitta (Bloom). F2P: Ring von Yaxche (HP plus Normalangriff-SCH), Aschgraben-Trinkhorn (HP plus SCH), Mappa Mare (EM für Bloom). Rotation: Off-Field Skill für Heilung und Hydro, Burst für Team-Heilung; On-Field Burst für Schaden, Skill für Hydro. Teams: Heiler Kokomi/Mizuki/Fischl/Furina; On-Field Kokomi/Citlali/Furina/Escoffier; Bloom Kokomi mit Dendro-Teams. Konstellationen: C1-C6 verbessern Heilung und Schaden."
+}

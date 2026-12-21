@@ -1,0 +1,109 @@
+{
+ "waffen": [
+  {
+   "key": "PolarStar",
+   "rang": 1,
+   "notiz": "Signaturwaffe: KT-Rate-Hauptstat 33.1%; Weapon Skill gibt bis zu 48% Schaden-Buff; beste Wahl für beide Builds"
+  },
+  {
+   "key": "SkywardHarp",
+   "rang": 2,
+   "notiz": "KT-Rate-Hauptstat 22.1%; KT-SCH vom Weapon Skill; hohes Basis-ANG"
+  },
+  {
+   "key": "ThunderingPulse",
+   "rang": 3,
+   "notiz": "KT-SCH-Substat 66.2%; erhöht Normalangriff-Schaden; leicht KT zu bauen"
+  },
+  {
+   "key": "TheStringless",
+   "rang": 3,
+   "notiz": "EM-Substat 165; Weapon Skill erhöht Skill und Burst-Schaden; EM für Vaporize"
+  },
+  {
+   "key": "Rust",
+   "rang": 4,
+   "notiz": "ANG-Hauptstat 41.3%; erhöht Normalangriff-Schaden; ANG-Substat erhöht Gesamtschaden"
+  },
+  {
+   "key": "KingsSquire",
+   "rang": 5,
+   "notiz": "Beste F2P Schmiede: ANG-Hauptstat 55.1%; Weapon Skill gibt EM"
+  },
+  {
+   "key": "Hamayumi",
+   "rang": 6,
+   "notiz": "Beste F2P: ANG-Hauptstat 55.1%; erhöht Normal und Heftige Schläge; mehr bei 100% Energie"
+  }
+ ],
+ "sets": [
+  {
+   "key": "HeartOfDepth",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für On-Field DPS/Enabler: erhöht Hydro-Schaden"
+  },
+  {
+   "key": "HeartOfDepth",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "2er plus Wanderers Troupe 2er oder Noblesse Oblige 2er als Alternative"
+  },
+  {
+   "key": "WanderersTroupe",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "2er plus Heart of Depth 2er als Alternative"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "2er plus Heart of Depth 2er für Burst-Nuke Build"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Alternative für Burst-Nuke: erhöht Burst-Schaden und ER"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "hydro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  6,
+  8,
+  10
+ ],
+ "krit_wert": 180,
+ "notiz": "Tartaglia (Childe) ist eine 5-Sterne-Hydro-Bogenschützin (Tier A; On-Field A, DPS A), die als On-Field DPS/Enabler oder Burst-Nuke spielt. Skill (Riptide Slash) verursacht Hydro-Schaden und hat bedingten Cooldown. Burst (Haunt of a Storm) hat zwei Modi: Riptide (On-Field) und Melee (Off-Field). Passive: kann mehrere Gegner gleichzeitig treffen; guter Hydro-Applikator. Schwächen: Skill hat bedingten Cooldown was präzises Management erfordert; kann durch Konstellationen reduziert werden.",
+ "hinweis": "On-Field DPS/Enabler Build: Hauptwerte ANG% oder EM Sands / Hydro-SCH% Goblet / KT oder KSCH Kreis. Nebenwerte: KT = KSCH > ANG% > EM > ER. Zielwerte: KT 80%+, KSCH 160%+. Sets: Herz der Tiefe 4 (bestes), Herz der Tiefe 2 plus Wanderers Troupe 2 oder Noblesse Oblige 2. Waffen: Polarstern (Signatur, bestes, KT-Rate plus bis zu 48% Schaden-Buff), Himmelssyna (KT-Rate plus KT-SCH), Donnerimpuls (KT-SCH plus Normalangriffs-Buff), Der Sehnenlose (EM für Vaporize), Rost (ANG plus Normalangriffs-Buff), Gefolgsfrau des Königs (beste F2P Schmiede, ANG plus EM), Hamayumi (beste F2P, ANG plus Normal/Heftige Schläge). Burst-Nuke Build: Hauptwerte ANG% Sands / Hydro-SCH% Goblet / KT oder KSCH Kreis. Nebenwerte: KT = KSCH > EM > ER > ANG%. Sets: Herz der Tiefe 2 plus Noblesse Oblige 2, Emblem des getrennten Schicksals 4. Waffen: Polarstern, Himmelssyna, Der Sehnenlose (EM für Vaporize), Gefolgsfrau des Königs. Rotation On-Field: Skill für Hydro-Applikation und Schaden, Burst für Riptide-Modus; Off-Field: Burst für Melee-Modus. Teams: bestes Team Tartaglia/Fischl/Beidou/Sucrose (Taser mit Sucrose RES-Shred); F2P Tartaglia/Xiangling/Sucrose/Bennett (Vaporize mit Xiangling als Main DPS). Konstellationen: C1-C6 reduzieren Skill-Cooldown und verbessern Schaden."
+}

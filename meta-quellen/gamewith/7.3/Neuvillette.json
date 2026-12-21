@@ -1,0 +1,115 @@
+{
+ "waffen": [
+  {
+   "key": "TomeOfTheEternalFlow",
+   "rang": 1,
+   "notiz": "Signaturwaffe: amazing HP plus heftiger Schlag-SCH-Buff; CRIT DMG ist auch großartig für den Build"
+  },
+  {
+   "key": "SurfsUp",
+   "rang": 2,
+   "notiz": "Signaturwaffe von Mualani: CRIT DMG-Substat plus HP-Boost; ähnlich wie Columbina's Signatur, aber 4 % weniger HP"
+  },
+  {
+   "key": "JadefallsSplendor",
+   "rang": 3,
+   "notiz": "Signaturwaffe von Baizhu: HP-Stat-Stick plus Elementar-SCH-Buff bei Burst-Einsatz"
+  },
+  {
+   "key": "EverlastingMoonglow",
+   "rang": 4,
+   "notiz": "Signaturwaffe von Kokomi: HP-Stat-Stick ohne SCH-Buff"
+  },
+  {
+   "key": "CashflowSupervision",
+   "rang": 5,
+   "notiz": "Signaturwaffe von Wriothesley: CRIT Rate-Substat (schlechter als CRIT DMG oder HP), aber verstärkt heftigen Schlag-SCH"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 6,
+   "notiz": "CRIT DMG-Substat; zufällige Buffs; nur Elementar-SCH und EM sind gut für Neuvillette; kann 2. beste Waffe auf R5 mit Elementar-SCH-Buff übertreffen"
+  },
+  {
+   "key": "WaveridingWhirl",
+   "rang": 7,
+   "notiz": "4-Sterne Rate-Up: kann HP besser als Jadefall verstärkten, braucht mindestens 1 anderen Hydro-Charakter; ER-Substat gut, aber nicht besser als CRIT DMG-Waffen"
+  },
+  {
+   "key": "PrototypeAmber",
+   "rang": 2,
+   "notiz": "Beste F2P Schmiede: HP-Stat-Stick plus Energie-Regeneration für Neuvillette; kann auch Team heilen (Synergie mit Furina)"
+  },
+  {
+   "key": "AshGravenDrinkingHorn",
+   "rang": 3,
+   "notiz": "F2P Event: HP-Stat-Stick plus AoE physischer SCH basierend auf HP"
+  },
+  {
+   "key": "RingOfYaxche",
+   "rang": 3,
+   "notiz": "F2P Schmiede: HP-Stat-Stick wie Ash-Graven"
+  },
+  {
+   "key": "MappaMare",
+   "rang": 4,
+   "notiz": "F2P Schmiede: EM-Stat-Stick plus Elementar-SCH-Buff; performt schlechter als Waffen mit mehr als 40 % HP-Boost"
+  }
+ ],
+ "sets": [
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: verstärkt heftigen Schlag-SCH und CRIT Rate; erlaubt Fokus auf CRIT DMG und HP"
+  },
+  {
+   "key": "HeartOfDepth",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2. bestes Set: verstärkt Hydro-SCH und heftigen Schlag-SCH"
+  },
+  {
+   "key": "WanderersTroupe",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Größerer heftiger Schlag-SCH-Buff plus 80 EM; EM-Buff nützlich für Reaktionen"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_"
+  ],
+  "goblet": [
+   "hydro_dmg_"
+  ],
+  "circlet": [
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  10,
+  8,
+  9
+ ],
+ "krit_wert": 180,
+ "notiz": "Neuvillette ist ein 5-Sterne-Hydro-Katalysator (Tier S; On-Field S, DPS S), der als On-Field-Main-DPS mit starken heftigen Schlägen spielt, die auf HP skalieren. Er erzeugt Quellwassertropfen, um seine starken heftigen Schläge zu beschleunigen (auf Kosten von HP). Skill (O Tränen, ich werd's vergelten) beschwört einen tosenden Wasserfall based auf max. LP plus 3 Quellwassertropfen; Arkhe: Pneuma erzeugt Geisterstachel. Burst (O Gezeiten, ich bin zurückgekehrt, 70 Energie) entfesselt berstende Welle plus zwei Wasserfälle mit 6 Quellwassertropfen. Der aufgeladene heftige Schlag (Richterliche Prüfung) sammelt Quellwassertropfen (beschleunigt Siegel-Bildung, heilt LP); bei vollständigem Siegel wird Gerechter Vorstoß entfesselt (kein Ausdauerverbrauch, 3 s Dauer, verbraucht HP über 50 %). Passiv Erbe des Relikts der uralten See: bei Hydro-Reaktionen außer Verdampfen erhält 30 s Glorie längst vergangener Drachen (max. 3 Stapel); 1/2/3 Stapel erhöht Gerechter Vorstoß-SCH auf 110/125/160 %. Passiv Disziplin oberster Gerichtsbarkeit: pro 1 % LP über 30 % max. LP +0,6 % Hydro-SCH (max. +30 %). Alle Hydro-Reaktionen außer Verdampfen können den Gerechter-Vorstoß-SCH auf 160 % erhöhen. Schwächen: anfällig für Unterbrechungen ohne C1 (Schild kann helfen); HP-Mechanik kann schwer zu gewöhnen sein (Schild oder Sustain-Support hilft).",
+ "hinweis": "HP-Bau: Hauptwerte HP% Sands / Hydro-SCH% Goblet / CRIT DMG Kreis; Nebenwerte CRIT DMG > HP% > CRIT Rate > ER = EM. Zielwerte: HP 30.000+, CRIT Rate 49 % (Marechaussee-Set gibt 36 %), CRIT DMG 300 %+, ER 180 %+. Da Marechaussee Hunter 36 % CRIT Rate mit hoher Up time gibt, kann auf CRIT DMG und HP fokussiert werden. Sets: Marechaussee Hunter 4 (bestes Set, heftiger Schlag-SCH plus CRIT Rate); Heart of Depth 4 (Hydro-SCH plus heftiger Schlag-SCH); Wanderer's Troupe 4 (größerer heftiger Schlag-SCH-Buff plus 80 EM); 2er Marechaussee plus 2er Tenacity als Übergang. Waffen: Tome of the Eternal Flow Signatur (HP plus heftiger Schlag-SCH plus CRIT DMG); Surf's Up oder Columbina's Signature (CRIT DMG plus HP); Jadefall's Splendor (HP plus Elementar-SCH bei Burst); Everlasting Moonglow (HP); Cashflow Supervision (CRIT Rate plus heftiger Schlag-SCH); The Widsith (CRIT DMG plus zufällige Buffs); Waveriding Whirl (HP plus ER, braucht anderen Hydro-Charakter); Prototype Amber (beste F2P Schmiede, HP plus Energie plus Team-Heilung); Ash-Graven Drinking Horn oder Ring of Yaxche (F2P HP-Stat-Sticks); Mappa Mare (F2P EM plus Elementar-SCH). Rotation: Skill für Wasserfall plus Quellwassertropfen, Burst für Welle plus weitere Tropfen, aufgeladener heftiger Schlag für Siegel-Bildung (Tropfen absorbieren für schnelleres Aufladen plus Heilung), dann Gerechter Vorstoß für starken SCH. Teams: Hypercarry Team Neuvillette/Furina/Ineffa/Xilonen; flexible Team-Comp-Optionen. Konstellationen: C1 (Erschaffung von Amt und Würde) gives 1 Glorie-Stapel beim Einwechseln, erhöht Unterbrechungs-WDS bei aufgeladenem heftigem Schlag und Gerechter Vorstoß; C2 (Das Gesetz gebietet) +14 % KSCH pro Glorie-Stapel für Gerechter Vorstoß (max. +42 %); C3 (Uralte Gebote) +3 Normal-Stufen; C4 (Gekrönt in Gnade) erzeugt Quellwassertropfen bei Heilung als aktive Figur (4 s Abklingzeit); C5 (Axiomatisches Urteil) +3 Burst-Stufen; C6 (Wütende Vergeltung) absorbiert Quellwassertropfen bei Gerechter Vorstoß (verlängert Dauer um 1 s pro Tropfen), alle 2 s zwei zusätzliche Ströme bei Treffern (je 10 % max. LP Hydro-SCH, gilt als Gerechter-Vorstoß-SCH)."
+}

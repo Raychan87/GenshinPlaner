@@ -1,0 +1,99 @@
+{
+ "waffen": [
+  {
+   "key": "VividNotions",
+   "rang": 1,
+   "notiz": "Signaturwaffe: KT-SCH-Substat plus Passiv requires konsistente Plunge-Angriffe; memberikan lots KT-SCH; signifikanter Boost (mind. 25%)"
+  },
+  {
+   "key": "KagurasVerity",
+   "rang": 2,
+   "notiz": "KT-SCH-Substat 66.2%; Reisender kann Passiv einfach stapeln (Skill 3x); Elementar-SCH-Buff nützlich"
+  },
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 3,
+   "notiz": "KT-Rate-Substat plus Elementar-SCH-Buff stapelnd über Zeit; auf KT-Übercap achten mit Obsidiankodex"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 4,
+   "notiz": "KT-SCH-Substat; Passiv hat Zufalls-Buff nach Wechsel (30s CD); Reisender kann nur ANG% und Elementar-SCH nutzen; best bei R5"
+  },
+  {
+   "key": "CashflowSupervision",
+   "rang": 5,
+   "notiz": "Erhöht KT-Rate und ANG; Effekt tut wenig für Varesa; KT kann übercapen mit Obsidiankodex"
+  },
+  {
+   "key": "CranesEchoingCall",
+   "rang": 6,
+   "notiz": "Eines der höchsten Basis-ANG Katalysatoren; Plunge-Schaden-Buff passt zu Varesa; Energie-Regeneration für speziellen Burst"
+  },
+  {
+   "key": "FlowingPurity",
+   "rang": 2,
+   "notiz": "Beste F2P Schmiede: ANG-Substat (Varesa skaliert mit ANG%); Bond of Life Mechanik erfordert Heiler; Elementar-SCH%-Buff vom Passiv"
+  },
+  {
+   "key": "Frostbearer",
+   "rang": 3,
+   "notiz": "F2P Frostbearing Tree Level 10: ANG-Substat höher als Flowing Purity aber Passiv schlechter da Varesa nicht Normal/Heftige Schläge spamt; nur Early-Game Option"
+  }
+ ],
+ "sets": [
+  {
+   "key": "LongNightsOath",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: dediziertes Plunge-Set das Plunge-Schaden erhöht; Reisender kann leicht max. Stapel bekommen; höchstes Schadenspotenzial"
+  },
+  {
+   "key": "ObsidianCodex",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Natlan-exklusives Set: 2er erhöht Schaden nach Nightsoul-Burst, 4er gibt viel KT-Rate nach Nightsoul-Stapel-Verbrauch; 60% unbuffed KT für 100% mit Passiv"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Alternative: 2er KT-Rate plus 4er Verwüstungs-Schaden-Buff"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_",
+   "min": 130
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  4,
+  3,
+  5
+ ],
+ "krit_wert": 180,
+ "notiz": "Varesa ist eine 5-Sterne-Elektro-Katalysatorin (Tier S; On-Field S, DPS S), die als On-Field Plunge-DPS spielt. Skill (Riding the Night-Rainbow) und Heftige Schläge lassen sie in die Luft fliegen und füllen Nightsoul-Leiste; bei max. Leiste enters 'Fiery Passion' für größeren Plunge. Spezieller Burst (Guardian Vent!) kostet nur 30 Energie und ignoriert Cooldown, kann also zweimal pro Rotation genutzt werden. Passive: sehr hoher Plunge-Schaden, Long Night's Oath und Xianyun boosten noch mehr. Schwächen: stärkstes Team relies auf Chevreuse und Iansan; Skill-Dash kann awkward sein gegen mobile Gegner; Combo braucht Übung um nicht versehentlich normalen Burst zu nutzen.",
+ "hinweis": "Build: On-Field Plunge-DPS mit Fokus auf offensive Stats. Hauptwerte: ANG% Sands / Elektro-SCH% Goblet / KT oder KSCH Kreis. Nebenwerte: ER > KT = KSCH > ANG%. Zielwerte: ANG 2000~, KT 80-90%+, KSCH 160-200%+, ER 130-150% mit Elektro Nightsoul-Teammate (Iansan oder Ororon empfohlen). Sets: Lange Nacht-Schwur 4 (bestes Plunge-Set, erhöht Plunge-Schaden), Obsidiankodex 4 (Natlan-Set, KT-Rate nach Nightsoul-Stapel), Marechaussee-Jäger 4 (Alternative). Waffen: Vivid Notions (Signatur, bestes, KT-SCH plus Plunge-Synergie), Kagura's Veritas (KT-SCH plus Skill-Stapel), Gebet zu den heiligen Winden (KT-Rate plus Elementar-SCH-Buff), Die Weite (KT-SCH plus Zufalls-Buff, best R5), Cashflow Supervision (KT plus ANG aber Effekt wenig), Krans Echosruf (hohes Basis-ANG plus Plunge-Buff plus Energie), Fließende Reinheit (beste F2P Schmiede, ANG plus Elementar-SCH-Buff, braucht Heiler), Frostbearer (F2P Early-Game, ANG aber schlechter Passiv). Rotation: Heftige Schläge/Skill für Nacht-Leiste, Plunge für Fiery Passion, spezieller Burst (30 Energie, kein Cooldown) für zusätzlichen Schaden; zweimal pro Rotation. Teams: bestes Team Varesa/Chevreuse/Iansan/Durin (Overload mit Iansan); Varesa/Iansan/Ororon plus Flex; Teams mit Plunge-Synergie (Xianyun). Konstellationen: C1-C6 verbessern Schaden und Nightsoul-Mechanik."
+}

@@ -1,0 +1,123 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusLance",
+   "rang": 1,
+   "notiz": "Bestes für Schild-Support: ER-Substat plus Team-Energie-Partikel bei KT; braucht KT-Rate für Passiv; für Burgeon gibt sie viel ER aber keine EM"
+  },
+  {
+   "key": "SkywardSpine",
+   "rang": 2,
+   "notiz": "ER-Substat für Burst-Uptime; kein Team-Utility"
+  },
+  {
+   "key": "EngulfingLightning",
+   "rang": 3,
+   "notiz": "ER-Substat plus Energie nach Burst vom Passiv; excellent für Burst-Uptime"
+  },
+  {
+   "key": "KitainCrossSpear",
+   "rang": 2,
+   "notiz": "Beste F2P Schmiede: EM-Substat plus Energie vom Passiv; best bei R5; beste Gesamtwahl als Burgeon-Trigger; EM nicht ideal für Schild-Support aber Energie nützlich"
+  },
+  {
+   "key": "BlackTassel",
+   "rang": 3,
+   "notiz": "F2P: HP%-Substat für stärkeren Schild; Passiv nicht nützlich; keine Energie"
+  },
+  {
+   "key": "RightfulReward",
+   "rang": 4,
+   "notiz": "F2P Schmiede: HP%-Substat plus Energie bei Heilung; best bei R5; Thoma usually nicht mit Heiler"
+  },
+  {
+   "key": "TheCatch",
+   "rang": 5,
+   "notiz": "F2P Fischen: ER-Substat für Burst jede Rotation; kann kostenlos auf R5 verfeinert werden"
+  },
+  {
+   "key": "DragonsBane",
+   "rang": 2,
+   "notiz": "Bestes für Burgeon-Trigger: EM-Substat erhöht Burgeon-Schaden; gibt keine Energie also viel ER von Artefakten nötig"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes für Schild-Support: Team-ANG%-Buff nach Burst"
+  },
+  {
+   "key": "FlowerOfParadiseLost",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes für Burgeon-Trigger: erhöht Burgeon-Schaden um 40% plus 25% nach Auslösen"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative für Burgeon: EM je nach Team-Elementen plus ANG%"
+  },
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "In Kinich-Team wo niemand anderes Deepwood hält: senkt Dendro-WDS"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er ER% als Beilage der EM-2er wenn Burst-Uptime das Problem ist"
+  },
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Erhöht Pyro-SCH und Burgeon-SCH um 40%"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "hp_",
+   "eleMas"
+  ],
+  "goblet": [
+   "hp_",
+   "eleMas"
+  ],
+  "circlet": [
+   "hp_",
+   "critRate_",
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "hp"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  2,
+  4,
+  5
+ ],
+ "krit_wert": null,
+ "notiz": "Thoma ist eine 4-Sterne-Pyro-Stangenwaffen (Tier B; Off-Field A, Sustain B), die als Off-Field Schild-Support und Burgeon-Trigger spielt. Skill (Blazing Blessing) gewährt Schild der stärker wird wenn die aktive Figur Normalangriffe macht. Burst (Crimson Ooyoroi, 80 Energie) verursacht koordinierte Pyro-Angriffe; nach Burst lösen Normalangriffe der aktiven Figur 'Fiery Collapse' aus der Pyro-Wellen verursachen und neuen Schild schaffen. Passive: Schild wird mit Normalangriffen stärker. Schwächen: wenig Eigenschaden; braucht viel ER oder C4; Fiery Collapse begrenzte Reichweite; bei Burgeon-Build wird Schild schwächer.",
+ "hinweis": "Schild-Support Build: Hauptwerte ER% oder HP% Sands / HP% Goblet / HP% oder KT-Rate Kreis (KT für Favonius). Nebenwerte: ER > KT (für Favonius) > HP% > flach HP oder EM. Zielwerte: HP 30.000+, KT 50% (für Favonius), ER 210% ohne C4 / 170% mit C4. Burgeon-Trigger Build: Hauptwerte ER% oder EM Sands / EM Goblet / EM Kreis. Nebenwerte: ER > HP% > EM. Zielwerte: EM 800~, ER 210% ohne C4 / 170% mit C4, keine KT nötig (Burgeon kann nicht kritischen). Sets Schild: Altes Hofritual 4 (Team-ANG-Buff). Sets Burgeon: Blumen des verlorenen Paradieses 4 (bestes, +40% Burgeon plus +25%), Vergoldeter Traum 4 (Alternative), Tiefenwalder-Erinnerungen 4 (in Kinich-Team), Wappen des getrennten Schicksals 2er (ER als Beilage). Waffen Schild: Favonius-Lanze (bestes, ER plus Team-Energie), Himmelsgrat (ER), Grasschnittstrahl (ER plus Energie nach Burst), Kitain-Kreuzlanze (beste F2P Schmiede, EM plus Energie, best R5), Schwarze Quaste (F2P, HP% für Schild), Gerechter Lohn (F2P Schmiede, HP% plus Energie bei Heilung), Der Fang (F2P Fischen, ER). Waffen Burgeon: Drachenschreck (bestes, EM erhöht Burgeon-Schaden), Favonius-Lanze (ER aber keine EM), Kitain-Kreuzlanze (beste F2P, EM plus Energie). Rotation: Off-Field Skill für Schild, aktive Figur Normalangriffe für Fiery Collapse, Burst jede Rotation für Schild und Pyro. Teams: Schild Thoma/Wriothesley/Emilie/Bennett; Burgeon Thoma/Furina/Baizhu/Kinich; Burning Teams mit pyro-Applikation. Konstellationen: C4 senkt Energie-Bedarf erheblich."
+}

@@ -1,0 +1,139 @@
+{
+ "waffen": [
+  {
+   "key": "ExaiphanesBlade",
+   "rang": 1,
+   "notiz": "Beste Quest-Waffe: erhöht KT und ANG deutlich plus Energie; aus Snezhnaya Archon-Quest erhältlich; beste Gesamtwahl"
+  },
+  {
+   "key": "WhitelakeFrostfeather",
+   "rang": 2,
+   "notiz": "KT-Rate-Hauptstat plus ANG% und KT-SCH für Stellar-Glimmer-Schaden; Energie-Regeneration nach Stellar-Glimmer-Reaktion"
+  },
+  {
+   "key": "Absolution",
+   "rang": 3,
+   "notiz": "KT-Hauptstat mit ANG% oder KT-Erhöhung im Passiv; nur nutzbar wenn niemand anderes sie benutzt"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 3,
+   "notiz": "KT-Hauptstat mit ANG%; kann mit KT übercapen bei Marechaussee"
+  },
+  {
+   "key": "Azurelight",
+   "rang": 3,
+   "notiz": "KT-Hauptstat mit ANG%; Skirk-Signatur aber auch für Reisenden nutzbar"
+  },
+  {
+   "key": "AthameArtis",
+   "rang": 3,
+   "notiz": "KT-Hauptstat mit ANG% oder KT-Erhöhung im Passiv"
+  },
+  {
+   "key": "LightOfFoliarIncision",
+   "rang": 4,
+   "notiz": "KT-Hauptstat mit generischem SCH-Buff; weniger attraktiv da Stellar-Glimmer nur spezifischen SCH-Buff nutzt"
+  },
+  {
+   "key": "UrakuMisugiri",
+   "rang": 4,
+   "notiz": "KT-Hauptstat mit generischem SCH-Buff; eher Stat-Stick"
+  },
+  {
+   "key": "MistsplitterReforged",
+   "rang": 4,
+   "notiz": "KT-Hauptstat mit generischem SCH-Buff; eher Stat-Stick bis Exaiphanes Blade"
+  },
+  {
+   "key": "Emberwell",
+   "rang": 2,
+   "notiz": "F2P Schmiede: EM, ANG und Stellar-Glimmer-Buff in einem Paket"
+  },
+  {
+   "key": "WolfFang",
+   "rang": 5,
+   "notiz": "Battle Pass: KT plus Skill-Verbesserung; guter Generalist"
+  },
+  {
+   "key": "HarbingerOfDawn",
+   "rang": 6,
+   "notiz": "3-Sterne mit KSCH; nützlich bei hohem HP; füllt F2P-Lücke"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DisenchantmentInDeepShadow",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes für On-Field Stellar-Conduct DPS: Stellar-Conduct-spezifisch; gut mit Elektro-Trigger"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Für Off-Field Stellar Swirl Support: Team-ANG%-Buff nach Burst"
+  },
+  {
+   "key": "HeartOfTheFurnace",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Buffs allen anderen Stellar-Glimmer-Schaden; nur wenn kein Verbündeter es trägt"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative für Off-Field: erhöht HP und gibt Team-ANG- und Schildstärken-Buff"
+  },
+  {
+   "key": "ScarletProof",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Stellar-Swirl-Set; macht Reisenden stärker als On-Field DPS (braucht Anemo- und Kryo-Applikation)"
+  },
+  {
+   "key": "Gambler",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "4-Stern-Option: +20% Skill-Schaden, Cooldown-Reset möglich"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  4,
+  3,
+  5
+ ],
+ "krit_wert": 200,
+ "notiz": "Kryo Reisender ist eine 5-Sterne-Kryo-Schwertkämpfer (Tier S; On-Field S, Off-Field S, DPS S, Support A), die als On-Field Stellar-Conduct DPS und Off-Field Stellar Swirl Support spielt. Skill (Ice Fog Piercer) funktioniert unterschiedlich je nach Team: in Stellar-Conduct-Teams greift er zusammen mit Normal/Heftigen/Plunge-Angriffen an, in Stellar Swirl-Teams greift er off-field intermittierend für Kryo-Applikation. Burst (Frostbound Javelin) ist ein kraftvoller Angriff in beiden Teams. Passive 'Stellar Jubilee': jedes resonierte Element gibt extra Stat-Boost. Schwächen: weniger effektiv als Odette in Stellar-Conduct-Teams da keine Off-Field-Fähigkeiten; braucht Snezhnaya entsperrt; einige resonierte Elemente (Pyro) sind hinter Archon-Quest-Progression gesperrt.",
+ "hinweis": "On-Field Stellar-Conduct DPS Build: Hauptwerte ANG% Sands / ANG% Goblet / KT oder KSCH Kreis. Nebenwerte: KT = KSCH > ER > ANG% > EM. Zielwerte: KT 70% (mit Signaturwaffe), KSCH 200%+, ANG 2000+, ER 100-120% mit C1 und Exaiphanes Blade. Sets: Verfallene tiefe Schatten 4 (bestes für Stellar-Conduct). Off-Field Stellar Swirl Support Build: Hauptwerte ANG% Sands / ANG% Goblet / KT oder KSCH Kreis. Nebenwerte: KT = KSCH > ER > ANG% > EM. Zielwerte: KT 70% (mit Signaturwaffe), KSCH 200%+, ANG 2000+, ER 100-140% mit C1 und Exaiphanes Blade. Sets: Altes Hofritual 4 oder Herz des Ofens 4 oder Beharrlichkeit der Millelith 4. Waffen: Exaiphanes Blade (beste Quest-Waffe, KT plus ANG plus Energie), Whitelake Frostfeather (KT-Rate plus ANG% und KSCH für Stellar-Glimmer), Absolution/Urzeitlicher Jade-Schnitter/Azurelight/Athame Artis (KT-Hauptständer), Licht der Blattinzision/Uraku Misugiri/Mistsplitter Reforged (generischer SCH-Buff weniger attraktiv), Emberwell (F2P Schmiede, EM plus ANG plus Stellar-Glimmer), Wolfsgrab (Battle Pass, KT), Morgengrauen (3-Sterne, KSCH). Hinweis: Nur 'Stellar SCH%' Buffs erhöhen Stellar-Glimmer-Schaden, nicht generische SCH%-Buffs. Rotation On-Field: Skill für Kryo-Applikation zusammen mit Angriffen, Heftige Schläge für Stellar-Conduct, Burst für direkten Stellar-Conduct-Schaden. Rotation Off-Field: Skill für intermittierende Kryo-Applikation, Burst für buff. Teams: On-Field Cryo Reisender/Danica/Yae Miko/Odette (Stellar-Conduct mit Mitya); Off-Field Cryo Reisender/Odette/Vesna/Vodyanitsa (Stellar Swirl). Konstellationen: C1 reduziert Energie-Bedarf erheblich; alle Konstellationen können durch Archon-Quests gratis erhalten werden."
+}

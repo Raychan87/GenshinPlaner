@@ -1,0 +1,98 @@
+{
+ "waffen": [
+  {
+   "key": "FreedomSworn",
+   "rang": 1,
+   "notiz": "Bestes: EM-Substat 198 plus Team-Buffs; reliant auf Elementar-Reaktionen; EM gut für Reaktionsschaden"
+  },
+  {
+   "key": "UrakuMisugiri",
+   "rang": 2,
+   "notiz": "KT-SCH-Substat 88.2%; fokussiert auf persönlichen Schaden; increased effects wenn Geo-Schaden von Teammate"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 3,
+   "notiz": "ER-Substat 61.3%; decent Support-Schwert; braucht KT-Rate für Energie-Partikel; ER erleichtert Anforderungen"
+  },
+  {
+   "key": "XiphosMoonlight",
+   "rang": 4,
+   "notiz": "EM-Substat 165; gut für EM-skalierende Reaktionsschaden; bufft ER basierend auf eigener EM"
+  },
+  {
+   "key": "FesteringDesire",
+   "rang": 5,
+   "notiz": "F2P Event: ER-Substat 45.9%; fokussiert auf Elementar-Skill-Schaden; ER reduziert Anforderungen"
+  },
+  {
+   "key": "HarbingerOfDawn",
+   "rang": 6,
+   "notiz": "3-Sterne: KT-SCH-Substat 46.9%; niedriges Basis-ANG; braucht über 90% HP für KT-Rate-Buff"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: boostet Support-Fähigkeiten; gibt Energie für mehr Burst-Uptime; 12% Element-SCH-Buff nach Reaktion"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2. bestes Support-Set: erhöht ANG statt Element-SCH; Team-ANG%-Buff nach Burst"
+  },
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Stärkt Sub-DPS-Schaden; vielleicht KT-Waffe für optimale Stats nötig"
+  },
+  {
+   "key": "ObsidianCodex",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Bestes Set für On-Field DPS Pyro Reisender; nicht hoch empfohlen da bessere Pyro-DPS-Optionen"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  8
+ ],
+ "krit_wert": 150,
+ "notiz": "Pyro Reisender ist eine 5-Sterne-Pyro-Schwertkämpfer (Tier B; Off-Field B, DPS C), die als Off-Field Pyro-Support und Sub-DPS spielt. Kann Nightsoul-Blessing-Zustand nutzen. Skill verursacht Off-Field Pyro-Schaden. Burst kann bei C6 Angriffe mit Pyro infundieren. Passive: kann Schriftrolle-Set halten für Team-Buffs. Schwächen: DMG-Buff schwächer für nicht-Natlan-Charaktere; somewhat langsame Pyro-Applikation compared to top sub-DPS.",
+ "hinweis": "Build: Support mit Fokus auf Pyro-Applikation und Support-Set. Hauptwerte: ANG% oder ER% Sands / Pyro-SCH% Goblet / KT oder KSCH Kreis. Nebenwerte: KT = KSCH > ER > ANG% > EM. Sets: Schriftrolle des Recken der aschenen Stadt 4 (bestes für Support, gibt Energie plus 12% Element-SCH-Buff), Altes Hofritual 4 (2. bestes, Team-ANG-Buff), Goldenes Orchester 4 (für Sub-DPS), Obsidiankodex 4 (für On-Field DPS aber nicht empfohlen). Waffen: Freiheitsschwur (bestes, EM plus Team-Buffs), Uraku Misugiri (KT-SCH plus Geo-Schaden-Buff), Favonius-Schwert (ER plus Team-Energie), Xiphos-Mondlicht (EM plus ER), Scherbendes Verlangen (F2P Event, ER plus Skill-Schaden), Morgengrauen (3-Sterne, KT-SCH). Rotation: Off-Field Skill für Pyro-Applikation, Burst für Pyro-Infusion (C6) oder Schaden; als Support für Burning/Vaporize-Teams. Teams: bestes Team Pyro Reisender/Kinich/Emilie/Bennett (Burning mit konstanten Pyro-Applikation); Pyro Reisender/Mualani/Xilonen/Nahida (Vaporize); F2P Pyro Reisender/Xingqiu/Lynette/Bennett. Konstellationen: C6 gibt Pyro-Infusion plus 40% KSCH für DPS."
+}

@@ -1,0 +1,117 @@
+{
+ "waffen": [
+  {
+   "key": "BeaconOfTheReedSea",
+   "rang": 1,
+   "notiz": "Bestes für Elektro-DPS: Dehya-Signatur; ANG-Buff plus KT-Substat erhöht Schaden; auch gut für physischen DPS"
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 2,
+   "notiz": "Wolfsgrab: Weapon-Skill's bedingter ANG-Buff nützt ganzem Team; massiv ANG aber keine KT-Stats; koordinierte Angriffe nützen Elektro-Build"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 3,
+   "notiz": "KT-Substat leicht für CR/CD; Weapon-Skill erhöht Schaden je länger on-field; gut für Main-DPS in beiden Builds"
+  },
+  {
+   "key": "TalkingStick",
+   "rang": 4,
+   "notiz": "KT-Substat für CR/CD; Pyro oder Elektro Effekt gibt weiteren Buff (Bennett kann Pyro applizieren)"
+  },
+  {
+   "key": "SongOfBrokenPines",
+   "rang": 2,
+   "notiz": "Bestes für physischen DPS: Eula-Signatur; erhöht Normalangriff und Angriffs-GSW durch Weapon-Skill"
+  },
+  {
+   "key": "UltimateOverlordsMegaMagicSword",
+   "rang": 5,
+   "notiz": "Beste F2P für Elektro-DPS: ER-Substat plus ANG-Buff von 12 % bis 24 % abhängig von Melusinen-Quest-Fortschritt"
+  },
+  {
+   "key": "TidalShadow",
+   "rang": 6,
+   "notiz": "F2P Schmiede: 89,3 % ANG für Razor; koordinierte Angriffe des Burst skalieren stark auf ANG; R5 mit ER-Sands"
+  },
+  {
+   "key": "SnowTombedStarsilver",
+   "rang": 5,
+   "notiz": "Beste F2P für physischen DPS: Dragonspine Schmiede; physischer SCH-Substat nützt Razor"
+  }
+ ],
+ "sets": [
+  {
+   "key": "AubadeOfMorningstarAndMoon",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Ideal für Elektro-DPS nach Witch's-Homework-Quest: viel ANG% plus KT-Bonus wenn Hexerei-Figur; resin-effizient mit anderen Hexerei/Nod-Krai"
+  },
+  {
+   "key": "ThunderingFury",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Starkes Set für Schaden in Reaktions-Teams wie Overload oder Quicken"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "3. bestes Set für Schaden da Burst jetzt mehr macht; Kit kann ER mit 4er-Effekt kombinieren"
+  },
+  {
+   "key": "PaleFlame",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Bestes Set für physischen DPS: erhöht physischen SCH und ANG; braucht häufige Skill-Nutzung für max. Buffs"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "3. bestes Set für Schaden wenn Furina im Team"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Generalist-Set für ANG und Normalangriff-Schaden; keine KT wie Marechaussee aber kein spezifischer Buff-Geber nötig"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+   "goblet": [
+   "electro_dmg_",
+   "physical_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  9,
+  8,
+  10
+ ],
+ "krit_wert": 200,
+ "notiz": "Razor ist ein 4-Sterne-Elektro-Großschwerter (Tier A; On-Field B, DPS B), der als physischer und Elektro On-Field-DPS spielt. Skill (Klauen und Donner): Drücken erzeugt Elektro-Siegel (max. 3) die ER um 20 % pro Siegel erhöhen; Gedrückt halten verbraucht alle Siegel für 5 Energie pro Siegel. Burst (Blitzklauen, 80 Energie) beschwört Blitzwolf der bei Normalangriffen koordinierte Elektro-Angriffe macht, Angriffs-GSW und Elektro-SCH% erhöht, und immun gegen Unter Strom macht. Nach Hexerei-Quest (Dunkler Donnersturm): Razor wird Hexerei-Figur; Hexerei – Geheimes Ritual (2+ Hexerei) lässt Blitzwolf bei überschüssigen Siegeln Elektro-Flächenschaden in Höhe von 150 % ANG verursachen und Razor 7 Energie wiederherstellen (1 s CD). C6 (Lupus Fulguris) nach Witch's-Homework: elektro-siegel geben 3 statt 1; nach Verbrauch +10 % KT und +50 % KSCH für 15 s. Schwächen: KT-Buffs und zusätzliche Siegel-Generierung sind an C6 gebunden; physische Teams schwächer als Reaktions-Teams.",
+ "hinweis": "Elektro-DPS Build: Hauptwerte ANG% Sands / Elektro-SCH% Goblet / KT oder KSCH Kreis; Nebenwerte KT = KSCH > ANG% > ER. Zielwerte: KT 85 % (75 % bei C6), KSCH 200%+, ANG 2000+, ER 140 % (niedriger bei C6 da Secret Rite Energie behov reduziert). Physischer DPS Build: gleich aber Goblet physischer SCH%; Nebenwerte KT = KSCH > ER > ANG%. Sets Elektro: Gesang von Stern und Mond 4 (bestes nach Witch's Homework, viel ANG% plus KT für Hexerei), Donnernder Zorn 4 (Reaktions-Teams), Wappen des getrennten Schicksals 4 (Burst-SCH plus ER). Sets physisch: Fahle Flammen 4 (bestes, physischer SCH plus ANG), Schattenjäger 4 (mit Furina), Verbeugung des Gladiators 4 (Generalist). Waffen Elektro: Schilfmeer-Bake (Dehya-Signatur, ANG plus KT), Wolfsgrab (ANG plus Team-Buff), Knochenschwert (KT plus Schaden-Buff), Lass uns reden (KT plus Pyro/Elektro-Buff); F2P: Megamagisches Schwert des ultimativen Oberherrn (ER plus ANG-Buff 12–24 %), Gezeitenschatten (F2P Schmiede, 89,3 % ANG). Waffen physisch: Kiefernklang (Eula-Signatur, Normalangriff plus GSW), Schilfmeer-Bake, Wolfsgrab, Knochenschwert; F2P: Unter Schnee begrabenes Sternsilber (Dragonspine Schmiede, physischer SCH). Rotation: Sub-DPS/Support-Fähigkeiten, zu Razor wechseln, Skill (Tippen) dann Burst, Skill (Gedrückt halten) dann Normalangriffe während Skill-CD, zwischen Tippen/Gedrückt halten wechseln. Teams: bestes Team Razor/Durin/Chevreuse/Fischl (Hexerei-Overload mit RES-Shred und Secret Rite); Lunar-geladen Razor/Aino/Sucrose/Ineffa; physisch Razor/Zhongli/Mika/Albedo; F2P Razor/Chevreuse/Bennett/Fischl. Konstellationen: C1 (Wolfsinstinkte) +10 % Schaden für 8 s nach Elementarkristall/Teilchen; C2 (Einschüchtern) +10 % KT gegen Gegner unter 30 % LP; C3 (Tierische Seele) +3 Burst-Stufen; C4 (Biss) -15 % VTD für 7 s bei Skill Drücken; C5 (Scharfe Klauen) +3 Skill-Stufen; C6 (Lupus Fulguris) nach Witch's Homework: 3 Elektro-Siegel statt 1, nach Verbrauch +10 % KT und +50 % KSCH für 15 s."
+}

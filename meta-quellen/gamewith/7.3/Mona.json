@@ -1,0 +1,92 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusCodex",
+   "rang": 1,
+   "notiz": "Beste Off-Field Support-Waffe: ER-Substat plus Energiepartikel für Team; braucht CRIT Rate für Passiv"
+  },
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 2,
+   "notiz": "Beste On-Field Enabler-Waffe: CRIT Rate-Substat plus Elementar-Schaden-Stapel; muss auf Feld eingesammelt werden"
+  },
+  {
+   "key": "KagurasVerity",
+   "rang": 2,
+   "notiz": "On-Field: CRIT-DMG-Substat (66,2 %); Stapel erhöhen Skill-SCH und geben bei 3 Stapeln Elementar-Schaden-Bonus"
+  },
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 2,
+   "notiz": "Beste Off-Field Support-Waffe für ATK-skalierende DPS; ATK%-Buff für Team"
+  },
+  {
+   "key": "WanderingEvenstar",
+   "rang": 3,
+   "notiz": "Support: EM-Substat plus kleiner Team-ATK-Buff; braucht etwas EM für den ATK-Buff"
+  },
+  {
+   "key": "BalladOfTheBoundlessBlue",
+   "rang": 4,
+   "notiz": "Beste F2P On-Field (Event): ER plus Normal-/Heftiger-Schlag-SCH; gut als DPS-Waffe"
+  },
+  {
+   "key": "OathswornEye",
+   "rang": 5,
+   "notiz": "F2P On-Field (Event): ATK und ER; ER-Buff nach Skill-Aktivierung; auch F2P off-field ohne support-orientierte Option"
+  },
+  {
+   "key": "EtherlightSpindlelute",
+   "rang": 6,
+   "notiz": "F2P off-field (Event): hohe ER plus EM für Reaktionsschaden"
+  },
+  {
+   "key": "FruitOfFulfillment",
+   "rang": 7,
+   "notiz": "F2P Schmiede: EM-Substat (geringer ATK) plus solide ER; für Reaktionsschaden"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für beide Rollen: gibt soliden eigenen SCH-Boost und ATK%-Buff für Teammitglieder"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "atk_"
+  ],
+  "goblet": [
+   "hydro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  3,
+  9,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Mona ist eine 5-Sterne-Hydro-Katalysatorin (Tier A; On-Field C, Off-Field A, Support A), die als Vaporize-Support oder On-Field Enabler spielt. Ihr Skill (Trugbilder im Wasser) erschafft ein Trugbild, das Gegner verspottet, fortlaufend Hydro verteilt und nach Dauer explodiert; gedrückt gehalten weicht sie schnell zurück. Ihr Burst (Vorbestimmte Laufbahn, 60 Energie) umschließt Gegner in sternförmigen Blasen (Blasenschatten) mit Nass-Zustand; schwächere Gegner werden gefangen. Bei Schaden erhalten Gegner den Zustand Omen, der den erlittenen Schaden erhöht. Nach dem Hexerei-Buff (mit mindestens 2 Hexerei-Figuren): Merkurs himmlischer Glanz stapelt sich bei Mona-Treffern (max. 3, 8 s), verbraucht beim Verdampfen durch andere Teammitglieder für +5 % SCH pro Stapel; verlängert Omen um 2 s pro Treffer (max. +8 s). Schwächen: braucht zweiten Hexerei-Charakter (Sucrose kostenlos über Hexenaufgabe); burst-abhängig für Support-Funktionen, daher ER nötig.",
+ "hinweis": "Support-Bau: Hauptwerte ER oder ATK% Sands / Hydro-SCH% Goblet / CRIT Rate oder DMG Kreis; Nebenwerte ER > CRIT Rate = CRIT DMG > ATK%. Zielwerte: CRIT Rate 75 %, CRIT DMG 180 %+, ER 240 %+ (hoher Energiebedarf für konsistente Burst-Uptime). On-Field Enabler: Lost Prayer oder Kagura's Verity für Schaden; Off-Field Support: Favonius Codex für ER + Team-Energie. Sets: Noblesse Oblige 4 für beide Rollen (eigener SCH-Boost plus Team-ATK-Buff). Waffen: Off-Field – Favonius Codex (beste Wahl), Thrilling Tales of Dragon Slayers (für ATK-DPS), Wandering Evenstar (EM + Team-ATK); On-Field – Lost Prayer to the Sacred Winds, Kagura's Verity; F2P – Ballad of the Boundless Blue (On-Field Event), Oathsworn Eye (On-Field/Off-Field Event), Etherlight Spindlelute (Off-Field Event), Fruit of Fulfillment (Schmiede). Rotation: Skill zum Trugbild und Hydro, Burst für Blasenschatten + Omen, dann Standardangriffe/heftige Schläge für Merkurs himmlischer Glanz und Omen-Verlängerung; im Hexerei-Team für Verdampfen durch Pyro-Off-Field. Teams: bestes Team Mona/Mualani/Xilonen/Durin; auch Mona/Mavuika/Sucrose für Verdampfen. Konstellationen: C1 (Prophezeiung des Untergangs) +15 % SCH für Hydro-Reaktionen auf Omen-Gegner 8 s, Gefroren-Dauer +15 %; C2 (Sternenkette) 20 % Chance auf automatischen heftigen Schlag bei Standardangriffen; C3 (Im ewigen Umlauf) +3 Burst-Stufen; C4 (Prophezeiung der Ausrottung) +15 % KSCH aller Team-Angriffe auf Omen-Gegner; C5 (Verspottung des Schicksals) +3 Skill-Stufen; C6 (Rhetorik des Unglücks) heftiger Schlag +60 % pro Sekunde im Irreführende-Strömung-Zustand (max. +180 %, hält 8 s)."
+}

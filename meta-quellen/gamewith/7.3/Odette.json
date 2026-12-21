@@ -1,0 +1,127 @@
+{
+ "waffen": [
+  {
+   "key": "WhitelakeFrostfeather",
+   "rang": 1,
+   "notiz": "Signaturwaffe: KT-Substat plus ANG%, KSCH und Stellarfunkeln-Reaktions-SCH-Buffs für Team; wird durch Skill-Treffer ausgelöst; leichte Energie-Regeneration"
+  },
+  {
+   "key": "Absolution",
+   "rang": 2,
+   "notiz": "KT-Substat mit hohem Basis-ANG plus ANG-Buff; machbare Alternative zur Signatur"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 2,
+   "notiz": "KT-Substat mit hohem Basis-ANG; allows appealing CRIT-Verhältnis"
+  },
+  {
+   "key": "Azurelight",
+   "rang": 2,
+   "notiz": "KT-Substat mit hohem Basis-ANG; machbare Alternative"
+  },
+  {
+   "key": "LightOfFoliarIncision",
+   "rang": 3,
+   "notiz": "KT-Substat; Passiv gibt generischen SCH-Buff; funktioniert als Stat-Stick"
+  },
+  {
+   "key": "UrakuMisugiri",
+   "rang": 3,
+   "notiz": "KT-Substat; Passiv nicht optimal; funktioniert als Stat-Stick für CRIT"
+  },
+  {
+   "key": "MistsplitterReforged",
+   "rang": 3,
+   "notiz": "KT-Substat; generischer SCH-Buff; funktioniert als Stat-Stick"
+  },
+  {
+   "key": "AquilaFavonia",
+   "rang": 4,
+   "notiz": "Hoher Basis-ANG plus ANG-Buff; kein KT aber viel ANG; physischer SCH-Substat ist suboptimal aber ANG skaliert gut"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 5,
+   "notiz": "EM-Substat plus Team-ANG-Buff; fehlendes KT und niedriger Basis-ANG macht sie weniger effektiv; Team-Buff halbiert sich da Stellar-Reaktionen nicht von generischem SCH-Buff profitieren"
+  },
+  {
+   "key": "FinaleOfTheDeep",
+   "rang": 6,
+   "notiz": "Beste F2P Schmiede: ANG-Substat plus ANG-Buff; mit Heiler im Team voll auslösbar; best bei R5"
+  },
+  {
+   "key": "Emberwell",
+   "rang": 2,
+   "notiz": "F2P Snezhnaya Schmiede: EM-Substat plus Stellarfunkeln-Reaktions-SCH-Buff nach Reaktionen; Passiv schwer aufrechtzuerhalten"
+  },
+  {
+   "key": "IronSting",
+   "rang": 3,
+   "notiz": "F2P Schmiede: Provisorium bis bessere Klinge; Passiv teilweise unbrauchbar"
+  }
+ ],
+ "sets": [
+  {
+   "key": "HeartOfTheFurnace",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für Stellar-Supraleiter: erhöht ANG und Team-Stellarfunkeln-Schaden; neue Version 7.0 Set"
+  },
+  {
+   "key": "ScarletProof",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für Stellar-Verwirbelung: gibt KT und erhöht Stellar-Verwirbelung-Schaden; neuer Version 7.0 Set"
+  },
+  {
+   "key": "EpochalAdvent",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2er gibt 18 % ANG; 4er gibt 20 % KT auf Kryo-Schaden plus weitere 20 % auf Stellarfunkeln; best wenn Anastasya schon Im Feuer geschmolzenes Herz hat"
+  },
+  {
+   "key": "DisenchantmentInDeepShadow",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Stellar-Supraleiter und Supraleiter Set; gibt SCH-Buffs und zusätzliches KT gegen betroffene Gegner; ideal für Sandrone und Mitya Teams; gutes temporäres Set"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  7,
+  10,
+  8
+ ],
+ "krit_wert": 180,
+ "notiz": "Odette ist eine 5-Sterne-Kryo-Schwertkämpferin (Tier SS; Off-Field SS, Support SS), die als Off-Field Stellar-Reaktions-Sub-DPS und Support spielt. Skill (Langsamer Tanz – Phantomnacht) beschwört Solotanz-Schatten der anfangs nur Kryo-Schaden verursacht; nach zweitem Skill-Aufruf wird zu Stellarfunkeln-Schaden basierend auf Leuchten-Stellarfunkeln-Zustand. Stellar-Linchpin ermöglicht Stellar-Supraleiter und Stellar-Verwirbelung für Team. Burst (Schneller Tanz – Federntraum) ist optional und oft Schadensverlust wegen langer Animation. Passive Frühling der Auserwählten: 4 Stapel Farbenpracht beim Beschwören des Schatten. Passive Klage der Aufrichtigen: ANG über 1.000 erhöhen Stellarfunkeln-Schaden pro 100 ANG um 1,5 % (max. 30 %). Passive Sternensegnung: im Sternglanzfeld wird Leuchten-Stellar-Supraleiter oder nach Stellar-Verwirbelung Leuchten-Stellar-Verwirbelung; wandelt Supraleiter/Kryo-Verwirbelung in Stellar-Varianten um und erhöht Basis-Schaden basierend auf ANG (pro 100 ANG +0,7 %, max. 14 %). Schwächen: kein Sustain; nur wenige DPS können Stellar-SCH-Buff voll nutzen; Burst verursacht keinen Stellar-Supraleiter-Schaden.",
+ "hinweis": "Build für Schaden: Hauptwerte ANG% Sands / ANG% Goblet / KT oder KSCH Kreis; Nebenwerte KT oder KSCH > ANG% > EM oder ER. Zielwerte: ANG 2.000–3.000+, KT 80 %+, KSCH 160 %+, EM 150–200+, ER 100 % (Burst optional; nur wenn Burst jede Rotation: 120–170 % mit zweitem Kryo, 180–210 % als einziges Kryo). Every 100 ANG erhöht Team-Basis-Stellarfunkeln-Schaden bis Cap bei 2.000 ANG; eigene Stellarfunkeln-Schaden bekommt extras bis 3.000 ANG. Sets: Im Feuer geschmolzenes Herz 4 (bestes für Stellar-Supraleiter, ANG plus Team-Stellarfunkeln-Schaden), Blutroter Beweis 4 (bestes für Stellar-Verwirbelung, KT plus Stellar-Verwirbelung-Schaden), Vermächtnis des Ursprungs 4 (2er 18 % ANG, 4er 20 % KT auf Kryo plus 20 % auf Stellarfunkeln; best wenn Anastasya schon Im Feuer geschmolzenes Herz hat), Bedrückende Desillusionierung im Schatten 4 (Stellar-Supraleiter und Supraleiter; SCH-Buffs plus zusätzliches KT; ideal für Sandrone und Mitya Teams; gutes temporäres Set). Waffen: Winterfeder des weißen Sees Signatur (KT plus ANG%, KSCH und Stellarfunkeln-Reaktions-SCH-Buffs für Team), Absolution/Moosgrüner Fels/Azurglanz (KT mit hohem Basis-ANG), Licht der schneidenden Blätter/Uraku Misugiri/Widerschein des Nebelsplitters (KT Stat-Sticks), Windfalke (hoher Basis-ANG plus ANG-Buff), Blasser Schwur der Freiheit (EM plus Team-ANG, Team-Buff halbiert sich), Finale der tiefen Korridore (beste F2P Schmiede, ANG plus ANG-Buff, best bei R5), Glutbett (F2P Snezhnaya Schmiede, EM plus Stellarfunkeln-SCH-Buff), Eisenstich (F2P Provisorium). Rotation: Off-Field zuerst (Odette first oder second wegen langer Schatten-Dauer), Skill zweimal (Skill zu besondere Skill), Burst optional meist übersprungen, dann zu Supports mit kürzester Dauer oder direkt vor On-Field-DPS wechseln, dann On-Field-DPS Combo, wiederholen. Teams: bestes Team Odette/Anastasya/Yae Miko/Danica (Stellar-Supraleiter mit Kryo-DPS); Odette/Sandrone/Yae Miko/Alyosha (Stellar-Supraleiter mit Sandrone); Odette/Mitya/Yae Miko/Valeriy (Elektro-DPS Stellar-Supraleiter seit 7.2); Odette/Vesna/Kryo-Reisende/Vodyanitsa (Stellar-Verwirbelung); F2P Odette/Diona/Kryo-Reisende/Beidou. Konstellationen: C1 (Eines Morgens) zusätzliche 300 % ANG Stellar-Supraleiter oder 450 % ANG Stellar-Verwirbelung-Schaden beim Tanzende; mehr Farbenpracht-Stapel; C2 (Sie dachte) ANG-Buff pro Farbenpracht-Stapel und WDS-Senkung um 20 % für Kryo/Elektro oder Kryo/Anemo; C3 (Ich will dem heulenden Wind) +3 Skill-Stufen; C4 (Aufwärts, hinab) other Truppenmitglieder bekommen 50 % des Traum-der-Schneeschwänin-Effekts und abgestimmter Angriff mit 66 %/99 % ANG; C5 (Seht, denn ich) +3 Spezialfäigkeit-Stufen; C6 (Strecke deine Hand) Farbenpracht geht an andere, +25 % Stellarfunkeln-Schaden für betroffene plus zusätzlich 20 % für Odette."
+}

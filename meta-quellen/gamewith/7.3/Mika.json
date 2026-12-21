@@ -1,0 +1,90 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusLance",
+   "rang": 1,
+   "notiz": "Beste Wahl: ER-Substat plus Krit-Treffer erzeugen Energiepartikel für Team; am besten auf R5"
+  },
+  {
+   "key": "SymphonistOfScents",
+   "rang": 2,
+   "notiz": "Nach Heilung ATK%-Buff für Mika und geheilte Teammitglieder; braucht viel ER auf Artefakten"
+  },
+  {
+   "key": "SkywardSpine",
+   "rang": 3,
+   "notiz": "5-Sterne-Speer mit ER-Substat; solide Alternative ohne Favonius Lance"
+  },
+  {
+   "key": "EngulfingLightning",
+   "rang": 3,
+   "notiz": "Wie Skyward Spine: ER-Substat, passt zum burst-abhängigen Mika"
+  },
+  {
+   "key": "DialoguesOfTheDesertSages",
+   "rang": 4,
+   "notiz": "Beste F2P (Event): HP%-Substat plus Energie-Rückgabe nach Heilung; skaliert mit max. LP und 70-Energie-Burst"
+  },
+  {
+   "key": "RightfulReward",
+   "rang": 5,
+   "notiz": "F2P Schmiede: HP%-Substat plus Energie nach Heilung; weniger Energie als Favonius Lance"
+  },
+  {
+   "key": "PrototypeStarglitter",
+   "rang": 6,
+   "notiz": "F2P Schmiede: ER-Substat als Übergangsoption"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: Burst-abhängig, ATK%-Buff für das Team nach Burst-Einsatz; ideal für ATK-skalierende DPS"
+  },
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Off-Field-SCH basierend auf Gesamtheilung (inkl. Overheal); sinnvoll wenn jemand anderes Noblesse trägt"
+  },
+  {
+   "key": "TheExile",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er ER-Bonus als Alternative; erlaubt ER-Sands"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "hp_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "hp_"
+  }
+ ],
+ "talente": [
+  2,
+  10,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Mika ist ein 4-Sterne-Kryo-Speerträger (Tier B; Off-Field B, Support B, Sustain A), der als Off-Field-Support mit Heilung spielt. Sein Skill (Sternenfrost-Strudel) gewährt allen nahe Figuren Seelenböe, die ihre Angriffs-GSW erhöht; gedrückt feuert er einen Frostfluss-Pfeil, gedrückt gehalten eine Eisstern-Bake mit Splittern. Sein Burst (Der Federn Wunsch, 70 Energie) heilt das ganze Team sofort und gewährt den Zustand Falkenfeder, durch den Standardangriffe den aktiven Charakter heilen. Passiv Unterdrückendes Sperrfeuer: im Zustand Seelenböe erhöht Entdeckung den physischen Schaden der aktiven Figur um 10 % (bis 3-fach stapelbar). Schwächen: kein echtes Meta-Team als Physisch-Support; Buff-Wert niedrig im Vergleich zu modernen Supportern; meist Seitegrad eher als erste Option.",
+ "hinweis": "Support-Bau: Hauptwerte ER Sands / HP% oder beliebiger Goblet / CRIT Rate Kreis; Nebenwerte ER > CRIT Rate (für Favonius Lance) > HP%. Zielwerte: ER 160–210 % (bei Waffen ohne Energie-Passiv bis 250 %; C4 senkt Bedarf um ca. 50 %), CRIT Rate mindestens 50 %. Sets: Noblesse Oblige 4 (Burst-abhängig, ATK%-Buff für Team, ideal für ATK-DPS), Ocean-Hued Clam 4 (Off-Field-SCH durch Heilung, wenn Noblesse anderweitig vergeben), 2er ER als Alternative. Waffen: Favonius Lance (beste Wahl, ER + Krit-Partikel für Team, R5), Symphonist of Scents (ATK-Buff nach Heilung, braucht viel ER), Skyward Spine oder Engulfing Lightning (ER), Dialogues of the Desert Sages (beste F2P Event, HP% + Energie nach Heilung), Rightful Reward (F2P Schmiede, HP% + Energie), Prototype Starglitter (F2P Schmiede, ER). Rotation: Skill am Anfang (Seelenböe für Angriffs-GSW + physischen Schaden), Burst für Team-Heilung und Falkenfeder, dann mit Standardangriffen heilen; in schnellem Wechselteam für Furina-Fanfare. Teams: Mika/Varka/Prune/Citlali; Eula-Physisch-Team mit Furina/Ineffa; F2P-Team. Konstellationen: C1 (Chaos der Eventualitäten) verkürzt Falkenfeder-Heilungsintervall; C2 (Eine Reise in Begleitung) startet sofort Entdeckung-Stapel; C3 (Guerilla-Erfahrung) +3 Burst-Stufen; C4 (Sonnenfrost-Segen) 3 Energie pro Heilung (max. 5-mal, senkt ER-Bedarf); C5 (Glockenpfeil) +3 Skill-Stufen; C6 (Unterstützung von Mitstreitern) erhöht max. Entdeckung-Stapel um 1 und +60 % KSCH physischen Schaden."
+}

@@ -1,0 +1,97 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusLance",
+   "rang": 1,
+   "notiz": "Bestes: ausreichende ER für Burst-Uptime; Passiv gibt Energie für ganzes Team; braucht KT-Rate um Passiv zu aktivieren"
+  },
+  {
+   "key": "SkywardSpine",
+   "rang": 2,
+   "notiz": "Höherer ER-Substat als Favonius Lance aber kein guter Waffeneffekt; Option wenn keine andere Wahl"
+  },
+  {
+   "key": "EngulfingLightning",
+   "rang": 2,
+   "notiz": "Wandelt ER in ANG um; ER stapeln für Burst-Uptime stärkt auch Eigen-Schaden; hält Team-Energieökonomie stark"
+  },
+  {
+   "key": "TheCatch",
+   "rang": 3,
+   "notiz": "ER-Sekundärwert plus 32% Burst-SCH und 12% Burst-KT-Rate; verstärkt Burst-SCH direkt und hält Uptime; starke F2P Option"
+  },
+  {
+   "key": "PrototypeStarglitter",
+   "rang": 4,
+   "notiz": "Beste F2P Schmiede: höherer ER-Substat als Favonius Lance und Skyward Spine; Waffeneffekt nicht gut also Stat-Stick; Option wenn keine anderen ER-Speere"
+  },
+  {
+   "key": "FootprintOfTheRainbow",
+   "rang": 5,
+   "notiz": "Beste F2P Schmiede für Buff: boostet DEF als Substat und bei Skill-Nutzung; nur nutzbar wenn Yun Jin gutes ER hat und jemand anderes Partikel für sie erzeugt"
+  },
+  {
+   "key": "KitainCrossSpear",
+   "rang": 6,
+   "notiz": "Stellt nach Skill Energie zurück und gibt ER als Sekundärwert; EK-Hauptwert ist nutzlos aber Passiv senkt ER-Bedarf stark besonders bei hoher Veredelung"
+  }
+ ],
+ "sets": [
+  {
+   "key": "HuskOfOpulentDreams",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: boostet Yun Jins Buff; 2er gibt 30% DEF direkt für Buff-Leistung; 4er verstärkt persönlichen Geo-SCH beim Sub-DPS-Einsatz"
+  },
+  {
+   "key": "HuskOfOpulentDreams",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "2er plus Emblem of Severed Fate 2er: DEF-Buff halten gleichzeitig ER für Burst mitnehmen"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Alternative Set: 2er gibt 20% Burst-SCH, 4er der ganzen Partie +20% ANG für 12s nach Burst; quintessentielles Team-Support-Set"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Löst nach Beteiligung an Reaktion teamweiten Elementar-SCH-Bonus aus; synergisiert als Reaction-Enabler; 2er stärkt eigenen Elementar-SCH"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "def_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "def_"
+  ],
+  "circlet": [
+   "def_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "def_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  2,
+  4,
+  5
+ ],
+ "krit_wert": null,
+ "notiz": "Yun Jin ist eine 4-Sterne-Geo-Stangenwaffen (Tier A; Off-Field A, Support B), die als Off-Field Normal-Attacken-Buffer und Burst-Schild plays. Skill 'Opening Flourish' blockt Schaden wenn mit normalem Angriff kombiniert und verursacht AoE Geo-Schaden, generiert shielded transit. Burst 'Cliffbreaker Chant' erstellt energisierten Schild der Schaden basierend auf Yun Jins DEF absorbiert und normale und heftige Angriffe in Geo-Schaden umwandelt, gibt erhöhte AoE-Kraft zu Verbündeten Angriffen in der Nähe. Passive: braucht nur 2 Stats (Defense und ER); 0 Elementar-Applikation also kann nicht in Elementar-Reaktionen interferieren; relatív niedriger Energie-Kosten im Vergleich zu anderen Burst-reliant Supports. Schwächen: kein Sustain makes sie weniger verwendet da andere Supports Sustain und Schaden-Buffing haben.",
+ "hinweis": "Build: Off-Field Support mit Fokus auf DEF und ER. Hauptwerte: ER% oder DEF% Sands / DEF% Goblet / DEF% oder KT-Rate Kreis (KT-Rate nur bei Favonius Lance für deren Passiv). Nebenwerte: DEF% > ER > DEF > KT-Rate. Zielwerte: DEF 1500+, ER 200%+ (bei Favonius Lance mindestens 50% KT-Rate für Passiv). Sets: Husk of Opulent Dreams 4 (bestes Set für Buff, 30% DEF bei 2er), Husk 2er plus Emblem 2er (DEF plus ER), Altes Hofritual 4 (20% Burst-SCH plus Team-ANG-Buff), Schriftrolle des Recken 4 (teamweiter Elementar-SCH-Bonus nach Reaktion). Waffen: Favonius-Lanze (bestes, ER plus Team-Energie, braucht KT-Rate), Himmelsgrat (höherer ER-Substat aber schlechter Effekt), Umhüllendes Blitz (ER in ANG umwandeln), Der Fang (ER plus Burst-SCH und KT-Rate), Prototyp-Sternenfunkeln (beste F2P Schmiede, ER-Stat-Stick), Fußabdruck des Regenbogens (beste F2P Schmiede für Buff, DEF), Kitain-Kreuzlanze (ER plus Energie nach Skill). Rotation: andere Supports/Sub-DPS mit längeren Buff-Dauern zuerst; zu Yun Jin wechseln und Skill dann Burst verwenden; zu On-Field-Charakter wechseln; wenn DPS hohen Energie-Kosten hat, Yun Jin Skill nach Burst für Energie-Funneling; Yun Jin sollte zuletzt vor On-Field DPS verwendet werden da Buff-Dauer kürzer ist. Teams: bestes Team YunJin/Arlecchino/Zhongli/Yelan (Arlecchino als Normal-Attacken-DPS); YunJin/Yanfei/Bennett/Xingqiu (F2P mit Yanfei); mit Lan Yan als VV Support und Schild wenn Yanfei nicht C6. Konstellationen: C6 gibt +12% normale Angriffsgeschwindigkeit unter Flying Cloud Flag Formation."
+}

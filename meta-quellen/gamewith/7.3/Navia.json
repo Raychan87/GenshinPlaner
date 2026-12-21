@@ -1,0 +1,92 @@
+{
+ "waffen": [
+  {
+   "key": "Verdict",
+   "rang": 1,
+   "notiz": "Signaturwaffe: CRIT Rate-Substat (22,1 %); erhöht ATK von Navia und Elementarfähigkeits-SCH bei absorbierter Kristallisation"
+  },
+  {
+   "key": "TheUnforged",
+   "rang": 2,
+   "notiz": "ATK 49,6 % (Lvl. 90); gut für ATK-Boost, aber schwierig CRIT Rate/DMG auf Artefakten zu bauen"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 3,
+   "notiz": "CRIT Rate 27,6 %; macht gute Rate/DMG-Balance einfach; SCH-Buff funktioniert gut dank konstanten Kristallisation"
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 4,
+   "notiz": "ATK 49,6 %; erhöht ATK deutlich, aber keine CRIT-Werte, daher schwierige CRIT-Balance"
+  },
+  {
+   "key": "SkywardPride",
+   "rang": 5,
+   "notiz": "ER 36,8 % plus hohe Basis-ATK; gut für Burst-Up time"
+  },
+  {
+   "key": "TalkingStick",
+   "rang": 6,
+   "notiz": "CRIT Rate 18,4 %; Effekte leicht aufrechtzuerhalten, team-restriktiver Buff"
+  },
+  {
+   "key": "UltimateOverlordsMegaMagicSword",
+   "rang": 7,
+   "notiz": "Beste F2P (Event): ER 30,6 % plus ATK-Buff; braucht Side-Quests"
+  },
+  {
+   "key": "PrototypeArchaic",
+   "rang": 8,
+   "notiz": "F2P Schmiede: ATK 27,6 %; solide F2P-Option ohne andere Waffen"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NighttimeWhispersInTheEchoingWoods",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: Navia erhöht Schaden bei absorbierter Kristallisation; dieses Set verstärkt das persönlich"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "ATK-Set als Alternative beim Farmen auf Echoing Woods"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "geo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  9
+ ],
+ "krit_wert": 170,
+ "notiz": "Navia ist eine 5-Sterne-Geo-Schwertkämpferin (Tier S; On-Field S, DPS S), die als Geo-DPS mit Kristallisation spielt. Jedes Mal, wenn Navia einen Schild durch die Kristallisations-Reaktion bekommt, erhält sie Kristallscharfe Splitter-Stapel, die den Schaden ihrer Elementarfähigkeit erhöhen. Sie kann als Quick-Swap-DPS (nur On-Field für Burst und Skill) oder als Main-DPS (längere On-Field-Zeit für starke Geo-Schaden aus Skill und Geo-Infusion der Standardangriffe) funktionieren. Ihr Skill (Zeremonieller Kristallschuss) verbraucht alle kristallscharfen Splitter (max. 6) und feuert Rosenkristallkugeln: 0/1/2/3+ Splitter = 5/7/9/11 Kugeln; je mehr Kugeln ein Gegner trifft, desto höher der Schaden (alle 11 Kugeln auf ein Ziel = 200 % des ursprünglichen SCH); bei mehr als 3 verbrauchten Splittern erhöht jeder weitere den SCH zusätzlich um 15 %. Passiv Unbekannte Vertriebskanäle: nach Skill-Einsatz werden Standardangriffe/heftige Schläge/Fallangriffe 4 s lang in Geo-Schaden umgewandelt und um 40 % erhöht. Passiv Netzwerk der gegenseitigen Unterstützung: +20 % ATK pro Pyro/Elektro/Kryo/Hydro-Figur im Team (2-fach stapelbar, max. 40 %). Schwächen: Geo hat keinen Zugriff auf schadensboostende Reaktionen, daher niedrigerer Schaden als Top-Klasse-DPS; enge AoE des Skills erfordert Nähe zu Gegnern für maximalen Schaden.",
+ "hinweis": "DPS-Bau: Hauptwerte ATK% Sands / Geo-SCH% Goblet / CRIT Rate oder DMG Kreis; Nebenwerte CRIT Rate > CRIT DMG > ATK% > ER. Zielwerte: CRIT-Verhältnis 1:2 (70/140 bis 85/170). Sets: Nighttime Whispers in the Echoing Woods 4 (bestes Set, verstärkt Schaden bei absorbierter Kristallisation); Gladiator's Finale 4 als ATK-Alternative beim Farmen; Golden Troupe nur für Quick-Swap-Spielweise (sonst DMG-verstärkt von 4er verloren). Waffen: Verdict Signatur (CRIT Rate plus ATK- und Skill-SCH-verstärkt bei Kristallisation); The Unforged (ATK); Serpent Spine (CRIT Rate plus SCH-Buff); Wolfsgrab (ATK, keine CRIT); Skyward Pride (ER plus hohe Basis-ATK); Talking Stick (CRIT Rate); Ultimate Overlord (beste F2P Event, ER plus ATK); Prototype Archaic (F2P Schmiede, ATK). Rotation: Kristallisation durch Team erzeugen (z. B. Xiangling Pyro + Geo), Splitter ansammeln (max. 6), Skill mit Rosenkristallkugeln feuern; Burst für Kanonenbombardement plus fortlaufendes Kanonenfeuer (12 s); Passiv für Geo-Infusion der Standardangriffe. Teams: bestes Team Navia/Albedo/Xiangling/Bennett (Geo-Resonanz plus Energie von Albedo); F2P Team Navia/Barbara/Geo Traveler/Lisa; andere Geo-Supporter (Zhongli, Ningguang), Off-Field-Charaktere für Energie und Kristallisation (Fischl, Yelan, Xingqiu, Charlotte, Mika); Furina für großen SCH-verstärkt (braucht Heiler). Konstellationen: C1 (Die Regeln einer Dame zur Aufrechterhaltung einer höflichen Distanz) pro verbrauchtem Splitter 3 Energie plus -1 s Burst-Abklingzeit (max. 9 Energie, -3 s); C2 (Das Streben der Chefin nach dem Sieg) pro verbrauchtem Splitter +12 % KT für diesen Schuss (max. +36 %), löst zusätzlich Kanonenfeuerunterstützungs-Schuss aus; C3 (Der weitreichende Horizont einer Geschäftsfrau) +3 Skill-Stufen; C4 (Die Eidverpflichtete kapituliert nie) Geo-WDS des getroffenen Gegners -20 % für 8 s; C5 (Entschlossene Verhandlungen der Unterhändlerin) +3 Burst-Stufen; C6 (Die flexible Finesse der Chefin der Spina) pro Splitter nach den ersten 3 verbrauchten +45 % KSCH für diesen Schuss, alle weiteren Splitter werden nach Skill-Einsatz an Navia zurückgegeben."
+}

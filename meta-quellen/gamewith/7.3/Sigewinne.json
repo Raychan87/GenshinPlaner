@@ -1,0 +1,97 @@
+{
+ "waffen": [
+  {
+   "key": "SilvershowerHeartstrings",
+   "rang": 1,
+   "notiz": "Signaturwaffe: HP-Substat 66.2%; erhöht Burst-Schaden und Heilung; beste Wahl"
+  },
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 2,
+   "notiz": "ER-Substat 55.1%; gibt Team-Buffs; ER erhöht Burst-Uptime"
+  },
+  {
+   "key": "RecurveBow",
+   "rang": 3,
+   "notiz": "Beste F2P: HP-Substat 46.9%; guter HP-Stat-Stick; leicht erhältlich"
+  },
+  {
+   "key": "SacrificialBow",
+   "rang": 4,
+   "notiz": "ER-Substat 30.6%; erlaubt Skill zweimal zu nutzen; ER für Burst-Uptime"
+  },
+  {
+   "key": "FavoniusWarbow",
+   "rang": 5,
+   "notiz": "Beste F2P: ER-Substat 61.3%; kann Team mit Energie versorgen; braucht KT-Rate"
+  },
+  {
+   "key": "TheStringless",
+   "rang": 6,
+   "notiz": "EM-Substat 165; erhöht eigenen Schaden aber nicht Buff oder Heilung"
+  }
+ ],
+ "sets": [
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 2,
+   "rang": 1,
+   "notiz": "Bestes Set: 2er HP plus anderes 2er (z.B. Scharlachproof); HP für Heilung und Skill-Buff"
+  },
+  {
+   "key": "SongOfDaysPast",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative: konvertiert Heilung in SCH-Buff für Team"
+  },
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative: konvertiert Heilung in AoE-Schaden; gut wenn Team nicht auf Skill basiert"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Für Burst-DPS: erhöht Burst-Schaden und ER"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hp_",
+   "hydro_dmg_"
+  ],
+  "circlet": [
+   "hp_",
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  6,
+  8,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Sigewinne ist eine 5-Sterne-Hydro-Bogenschützin (Tier A; Off-Field A, Support B, Sustain S), die als Heilerin, Sub-DPS und Skill-Schaden-Buffer spielt. Skill (Rebound Hydrotherapy) heilt und sammelt 'Remedy'-Stapel; mehr HP erhöht den Skill-Schaden-Buff (max. bei 65.000 HP). Burst (Large Bolstering Bubblebalm) heilt AoE und verursacht Hydro-Schaden. Passive: AoE-Heilung; Skill-Schaden-Buff begrenzt auf wenige Treffer. Schwächen: schlechte Hydro-Off-Field-Applikation; hoher Burst-Energie-Kosten.",
+ "hinweis": "Build: Support-Heilerin mit Fokus auf HP und ER. Hauptwerte: HP% Sands / HP% Goblet / HP% Kreis (für Burst-DPS: ER% Sands / Hydro-SCH% Goblet / KT oder KSCH Kreis). Nebenwerte: ER > HP% > KT > KSCH. Zielwerte: HP 60.000-65.000 (für max. Skill-Buff), ER 200%+. Sets: Beharrlichkeit der Millelith 2 plus anderes 2er (bestes für Heiler), Lied vergangener Tage 4 (Alternative), Meereshort-Klammer 4 (Alternative), Wappen des getrennten Schicksals 4 (für Burst-DPS). Waffen: Silberschauer-Herzstrings (Signatur, bestes, HP plus Burst-Schaden), Elegie am Ende (ER plus Team-Buffs), Reflexbogen (beste F2P, HP), Opferbogen (ER plus Skill-Reset), Favonius-Jagdbogen (beste F2P, ER plus Team-Energie), Der Sehnenlose (EM für eigenen Schaden). Rotation: Off-Field Skill für Heilung und Stapel, Burst für AoE-Heilung und Schaden; als Skill-Buffer für Navia/Heizou. Teams: bestes Team Sigewinne/Furina/Navia/Xilonen (Skill-Schaden-Buff für Navia); Sigewinne/Furina plus flex (Wriothesley+Shenhe oder Xiangling+Bennett); F2P Sigewinne/Heizou/Faruzan/Xingqiu. Konstellationen: C1-C6 verbessern Heilung und Buffs."
+}

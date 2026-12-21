@@ -1,0 +1,121 @@
+{
+ "waffen": [
+  {
+   "key": "SunnyMorningSleepIn",
+   "rang": 1,
+   "notiz": "Signaturwaffe von Mizuki: gibt viel EM bei Verwirbelung; best für Reaktionstreiber Sucrose"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 2,
+   "notiz": "Signaturwaffe von Nahida: EM-Stat-Stick plus 40 EM für Team"
+  },
+  {
+   "key": "SacrificialFragments",
+   "rang": 3,
+   "notiz": "Skill-CD-Reset für Skill-Spam und Verwirbelungen; EM-Substat; besser bei C1"
+  },
+  {
+   "key": "StarcallersWatch",
+   "rang": 4,
+   "notiz": "Signaturwaffe von Citlali: EM-Stat-Stick aber kann Schadens-Buff nicht aktivieren (keine Schilde)"
+  },
+  {
+   "key": "WanderingEvenstar",
+   "rang": 5,
+   "notiz": "Gibt periodisch ANG-Buff für alle; kann mit ähnlichen Waffen stapeln"
+  },
+  {
+   "key": "FavoniusCodex",
+   "rang": 6,
+   "notiz": "ER-Substat für Burst-Uptime; kann bei KT-Treffer Energie für Team erzeugen"
+  },
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 7,
+   "notiz": "Kann periodisch ANG%-Buff für nächsten Charakter geben; 3-Sterne leicht zu verfeinern"
+  },
+  {
+   "key": "FruitOfFulfillment",
+   "rang": 2,
+   "notiz": "Beste F2P Schmiede: EM-Stat-Stick plus ER für Burst-Uptime"
+  },
+  {
+   "key": "EtherlightSpindlelute",
+   "rang": 3,
+   "notiz": "F2P Event: ER für Burst-Uptime; EM-Buff nach Skill passt zu EM-Buff"
+  },
+  {
+   "key": "HakushinRing",
+   "rang": 4,
+   "notiz": "F2P Schmiede: Support-Waffe für Elementar-SCH in Elektro-Reaktions-Teams; gut für Taser-Treiber"
+  },
+  {
+   "key": "PrototypeAmber",
+   "rang": 5,
+   "notiz": "F2P Schmiede: heilt Team und regeneriert Energie nach Burst; gut ohne Heiler"
+  },
+  {
+   "key": "MappaMare",
+   "rang": 6,
+   "notiz": "F2P Schmiede: EM-Stat-Stick aber Sumeru Schmiede ist besser da Passiv nicht gut für Sucrose"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: erlaubt RES-Shred für Team; Standard für Anemo-Support"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Teamwide EM-Boost; passt zu Sucrose's eigenem EM-Buff; best für Lunar-Charged Teams"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Support-Set wenn jemand anderes Schriftrolle hat oder VV nutzt; nur für ANG-skalierende DPS"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Bestes Set für eigenen EM-Boost damit EM-Buff für Team steigt"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  3,
+  4,
+  5
+ ],
+ "krit_wert": null,
+ "notiz": "Sucrose ist eine 4-Sterne-Anemo-Katalysatorin (Tier SS; Off-Field SS, Support SS), die als Off-Field Support und EM-Buffer spielt. Skill (Astable Anemohypostasis Creation - 6308) sammelt Gegner und verursacht Anemo-Schaden. Burst (Forbidden Creation - Isomer 75 / Type II) hat stärkere Sog-Wirkung. Passive: EM-Buff für Team basierend auf eigener EM; kleiner Schaden-Buff (besser in Hexerei-Teams). Schwächen: C1 somewhat essential für Driver-Spielweise aber nicht als Support; kann VV halten für RES-Shred.",
+ "hinweis": "Build: Anemo Support mit Fokus auf EM und ER. Hauptwerte: EM oder ER% Sands / EM Goblet / EM Kreis. Nebenwerte: EM > ER > ANG%. Zielwerte: EM 800+, ER 180%+. Sets: Grünlicher Schatten 4 (bestes, RES-Shred für Team), Ausbilder 4 (Teamwide EM-Boost, best für Lunar-Charged), Altes Hofritual 4 (wenn jemand anderes Schriftrolle hat oder VV), Vergoldeter Traum 4 (eigenen EM-Boost). Waffen: Sonniger Morgen Schlafenszeit (Signatur von Mizuki, bestes, viel EM bei Verwirbelung), Tausend schwebende Träume (Signatur von Nahida, EM plus 40 EM für Team), Opferschnitta (Skill-CD-Reset für Skill-Spam), SternRufer's Wache (Signatur von Citlali, EM aber kein Schadens-Buff), Wandelnder Evenstar (ANG-Buff für alle), Favonius-Kodex (ER plus Team-Energie), Von den Heldentaten der Drachenbezwinger (ANG-Buff für nächsten Charakter). F2P: Frucht der Erfüllung (beste F2P Schmiede, EM plus ER), Ätherlicht-Spindelleute (F2P Event, ER plus EM-Buff), Hakushin-Ring (F2P Schmiede, Team-Elementar-SCH für Elektro), Prototyp-Bernstein (F2P Schmiede, Heilung plus Energie), Mappa Mare (F2P Schmiede, EM aber Sumeru besser). Rotation: Off-Field Skill für Verwirbelung und CC, Burst für stärkeres Sammeln; EM-Buff für Team. Teams: bestes Team Sucrose/Flins/Ineffa/Columbina (Lunar-Charged); Sucrose/Fischl/Beidou/Tartaglia (Taser); F2P Teams mit vielen Reaktionen. Konstellationen: C1 wichtig für Driver, C4 verbessert EM-Buff."
+}

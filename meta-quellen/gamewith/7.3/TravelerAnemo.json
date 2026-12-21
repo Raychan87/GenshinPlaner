@@ -1,0 +1,89 @@
+{
+ "waffen": [
+  {
+   "key": "FreedomSworn",
+   "rang": 1,
+   "notiz": "Bestes: EM-Substat 198 plus Team-Buffs (ANG%, Normal/Heftige/Plunge-Schaden nach Reaktionen); EM verstärkt Verwirbelung"
+  },
+  {
+   "key": "XiphosMoonlight",
+   "rang": 2,
+   "notiz": "EM-Substat 165 plus ER für Team basierend auf EM; kann mit ähnlichen Waffen stapeln"
+  },
+  {
+   "key": "IronSting",
+   "rang": 3,
+   "notiz": "Beste F2P Schmiede: EM-Substat 165; Stapel erhöhen allen Schaden (max. 2 Stapel); leicht zu verfeinern"
+  },
+  {
+   "key": "SacrificialSword",
+   "rang": 4,
+   "notiz": "ER-Substat 61.3% für Burst-Uptime; kann Skill-CD zurücksetzen; gibt mehr Energie"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 5,
+   "notiz": "ER-Substat 61.3% für Burst-Uptime; kann bei KT-Treffer Energie für Team erzeugen; guter Batterie"
+  },
+  {
+   "key": "SkyriderSword",
+   "rang": 6,
+   "notiz": "Beste F2P: ER-Substat 52.1%; gibt ANG% und Bewegungstempo nach Burst; 3-Sterne leicht zu verfeinern"
+  },
+  {
+   "key": "SwordOfDescension",
+   "rang": 7,
+   "notiz": "F2P PlayStation: ANG%-Substat 35.2%; zusätzliche ANG für Reisenden; kleiner AoE bei Normal/Heftigen Schlägen (nur PlayStation)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: reduziert Elementar-WDS für Team; Standard für Anemo-Support"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "2er EM plus Wanderers Troupe als Alternative"
+  },
+  {
+   "key": "WanderersTroupe",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "2er EM plus anderes 2er-Set als Alternative"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  3,
+  4,
+  4
+ ],
+ "krit_wert": null,
+ "notiz": "Anemo Reisender ist eine 5-Sterne-Anemo-Schwertkämpfer (Tier D; On-Field D, DPS D), die als kostenlose Anemo-Support und Verwirbelungs-Auslöser spielt. Skill (Palm Vortex) verursacht Anemo-Schaden und kann Gegner wegstoßen. Burst (Gust Surge) verursacht AoE-Anemo-Schaden und kann Gegner wegstoßen. Passive: Konstellationen können durch Archon-Quests und Sieben-Statuen-Level gratis erhalten werden. Schwächen: Skill und Burst können Gegner wegstoßen (müssen verfolgt werden); geteilte Schaden-Skalierung zwischen physisch und Anemo; Verwirbelung kann nicht kritisch getroffen werden.",
+ "hinweis": "Build: Anemo Support mit Fokus auf EM und ER. Hauptwerte: EM Sands / EM Goblet / EM Kreis. Nebenwerte: EM > ER > ANG% > flach ANG. Kein KT nötig da Verwirbelung nicht kritisch treffen kann. Zielwerte: hohe EM für Verwirbelungsschaden, ER für Burst-Uptime. Sets: Grünlicher Schatten 4 (bestes, reduziert WDS für Team), Vergoldeter Traum 2er plus Wanderers Troupe als Alternative. Waffen: Freiheitsschwur (bestes, EM plus Team-Buffs), Xiphos-Mondlicht (EM plus ER für Team), Eisenstich (beste F2P Schmiede, EM plus Schaden-Stapel), Opfer-Schwert (ER plus Skill-Reset), Favonius-Schwert (ER plus Team-Energie), Himmelsreiter-Schwert (beste F2P, ER plus ANG/Tempo), Schwert der Niederkunft (F2P PlayStation, ANG). Rotation: Off-Field Skill für Verwirbelung und CC, Burst für AoE; EM-Buff für Team. Teams: bestes Team Anemo Reisender/Arlecchino/Mavuika/Neuvillette oder Clorinde (PECH mit VV); Anemo Reisender/Citlali/Xilonen/Kazuha/Bennett; F2P Anemo Reisender/Barbara/Ororon/Fischl (Electro-Charged mit VV RES-Shred). Konstellationen: Alle Konstellationen können gratis durch Archon-Quests erhalten werden."
+}

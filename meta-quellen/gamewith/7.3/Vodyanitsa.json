@@ -1,0 +1,94 @@
+{
+ "waffen": [
+  {
+   "key": "HymnOfTheMaelstrom",
+   "rang": 1,
+   "notiz": "Signaturwaffe: 66.2% HP plus Heilungsbonus und Max-HP-plus-ANG-Buff der bei Frozen oder Stellar Swirl um weitere 75% wächst; best-in-slot Option"
+  },
+  {
+   "key": "SacrificialJade",
+   "rang": 2,
+   "notiz": "Battle Pass: Passiv erhöht Max-HP um 32% während off-field mehr als 5s; KT-Rate stat hilft nicht aber HP-Bonus tut es"
+  },
+  {
+   "key": "EverlastingMoonglow",
+   "rang": 3,
+   "notiz": "Kokomi Signatur: HP plus Heilungsbonus; nützlich da Fähigkeiten mit HP skalieren"
+  },
+  {
+   "key": "JadefallsSplendor",
+   "rang": 4,
+   "notiz": "Baizhu Signatur: viel HP für HP-skalierende Fähigkeiten; gibt auch Energie wenn Burst genutzt wird"
+  },
+  {
+   "key": "WaveridingWhirl",
+   "rang": 5,
+   "notiz": "ER-Hauptstat macht es etwas schlechter als andere HP-Katalysatoren; kann HP nach Skill erhöhen plus mehr HP abhängig von Hydro-Charaktern im Team"
+  },
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 2,
+   "notiz": "Beste F2P: HP-Hauptstat plus ANG-Buff für den als Nächstes antretenden Charakter; leicht zu besorgen; best bei R5 für max. ANG-Buff"
+  },
+  {
+   "key": "AshGravenDrinkingHorn",
+   "rang": 3,
+   "notiz": "F2P Event: HP%-Substat erhöht Max-HP für Buffs und Heilung; Passiv verursacht AoE-Schaden basierend auf Max-HP alle 15s"
+  },
+  {
+   "key": "PrototypeAmber",
+   "rang": 4,
+   "notiz": "Beste F2P Schmiede: HP-Hauptstat plus zusätzliche Heilung und Energie-Regeneration; belohnt Burst-Nutzung für zusätzliche Heilung"
+  }
+ ],
+ "sets": [
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: gibt HP für Vodyanitsa und ANG-Buff für Team; Off-Field-Beschwörung kann Skill-Treffer für Buff auslösen"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2. bestes Set wenn Teammate schon Tenacity hält; nach Reaktion erhöht Partei Elementar-SCH% für beteiligte Elemente"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er plus 2er: beide 2er-Effekte geben 20% HP für insgesamt 40% HP; gute Option während Farming"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "hp_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "hp"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  5,
+  1
+ ],
+ "krit_wert": null,
+ "notiz": "Vodyanitsa ist eine 5-Sterne-Hydro-Katalysatorin (Tier SS; Off-Field SS, Support SS, Sustain SS), die als Off-Field Support und Stellar Swirl Support spielt. Skill beschwört Horn der Hydro anwendet, Buffs aktiviert und Team heilt; Heilung und Buffs skalieren mit Max-HP. Kann Hydro/Kryo/Anemo RES shredden und Stellar Swirl buffen. Passive: Off-Field Hydro/Cryo Support mit Heilung und RES-Shred; Stellar Swirl Buffs besser als Hydro/Cryo Buffs. Schwächen: Hydro-Applikation kann Cryo/Anemo-Applikation stören; Skill-Trefferrate nicht sehr schnell.",
+ "hinweis": "Build: Off-Field Support mit Fokus auf HP. Hauptwerte: HP% Sands / HP% Goblet / HP% Kreis (oder HP/HP/Heilungsbonus für Sustain). Nebenwerte: HP% > flach HP > ER. Zielwerte: HP 60.000~ (Buffs max. bei 65.000), KT 70% optional, KSCH 140% optional, ER 100% (Burst nicht nötig). Sets: Beharrlichkeit der Millelith 4 (bestes, HP plus Team-ANG-Buff), Schriftrolle des Recken 4 (2. bestes wenn Teammate Tenacity hält), Tenacity 2er plus 2er (40% HP insgesamt). Waffen: Hymnus des Mahlstroms (Signatur, best-in-slot, HP plus Heilung plus Buffs), Opfer-Jade (Battle Pass, HP plus off-field Bonus), Ewiges Mondlicht (Kokomi Signatur, HP plus Heilung), Jadefall-Glanz (Baizhu Signatur, HP plus Energie), Wellenreitender Wirbel (ER-Hauptstat), Reitende Tales des Drachentöters (beste F2P, HP plus ANG-Buff), Aschegraben-Trinkhorn (F2P Event, HP plus AoE-Schaden), Prototyp-Bernstein (F2P Schmiede, HP plus Heilung plus Energie). Rotation: Off-Field Skill für Hydro-Applikation, Heilung und Buffs; Burst optional (nur Schaden). Teams: bestes Stellar Swirl Team Vodyanitsa/Vesna/Anastasya/Odette; Freeze Team Vodyanitsa/Skirk/Escoffier/Furina; Hydro/Cryo Teams mit Doppelhydro-Synergie. Konstellationen: C1-C6 erweitern Team-Tauglichkeit."
+}

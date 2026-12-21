@@ -1,0 +1,115 @@
+{
+ "waffen": [
+  {
+   "key": "AstralVulturesCrimsonPlumage",
+   "rang": 1,
+   "notiz": "Beste: Signaturwaffe von Chasca; massiver KT-SCH-Buff plus Verwüstungs-Schaden-Buff; braucht 2 nicht-Elektro-Charaktere"
+  },
+  {
+   "key": "HuntersPath",
+   "rang": 2,
+   "notiz": "Signaturwaffe von Tighnari: KT-Rate plus Elementar-SCH; Verwüstungs-Schaden-Buff basierend auf EM"
+  },
+  {
+   "key": "TheFirstGreatMagic",
+   "rang": 3,
+   "notiz": "KT-SCH-Substat plus Verwüstungs-Schaden; guter Stat-Stick"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 4,
+   "notiz": "KT-SCH-Substat plus Schaden-Buff; Stat-Stick"
+  },
+  {
+   "key": "SkywardHarp",
+   "rang": 5,
+   "notiz": "KT-Rate und KT-SCH-Substat; Stat-Stick"
+  },
+  {
+   "key": "ScionOfTheBlazingSun",
+   "rang": 6,
+   "notiz": "Battle Pass: leicht erhöht KT-Rate; Verwüstungs-Schaden-Buff"
+  },
+  {
+   "key": "Slingshot",
+   "rang": 2,
+   "notiz": "Beste F2P: KT-Rate plus Schaden-Buff abhängig von Distanz; aus Sumeru erhältlich"
+  },
+  {
+   "key": "Cloudforged",
+   "rang": 3,
+   "notiz": "F2P Event: EM-Substat; kann insgesamt 325 EM geben; erlaubt mehr KT bei Artefakten"
+  },
+  {
+   "key": "IbisPiercer",
+   "rang": 4,
+   "notiz": "F2P Event: EM-Buff aber schwächer als Cloudforged; ANG-Buff weniger bevorzugt"
+  },
+  {
+   "key": "KingsSquire",
+   "rang": 5,
+   "notiz": "F2P Schmiede: 20 weniger EM als Ibis Piercer; mehr ANG; extra Schaden wenn EM-Buff endet"
+  }
+ ],
+ "sets": [
+  {
+   "key": "WanderersTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: erhöht EM und Verwüstungs-Schaden; leicht von Bossen erhältlich"
+  },
+  {
+   "key": "DesertPavilionChronicle",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Ähnliche Leistung wie Wanderer's Troupe aber nicht zum Farmen empfohlen; nur wenn Teile vorhanden; Verwüstungs-Buff gut für beide Spielstile"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Groß für EM-Boost; da kein Schaden-Buff, besser mit Schaden-Waffe kombinieren"
+  },
+  {
+   "key": "ThunderingFury",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-Set für Elektro-SCH; Marechaussee Hunter auch gut als 2er"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  5,
+  3,
+  5
+ ],
+ "krit_wert": 180,
+ "notiz": "Sethos ist eine 4-Sterne-Elektro-Bogenschütze (Tier B; On-Field B, DPS B), die als On-Field DPS mit zwei Spielstilen spielt: Normalangriff-DPS (Einfacher, Burst benötigt) oder Verwüstungsschaden-DPS (nur Normalangriff benötigt). Skill (Antikes Ritual: Die donnernde Sand) verursacht AoE-Elektro-Schaden und stellt Energie bei Reaktionen wieder her. Burst (Geheimes Ritual: Dämmerungsschatten-Durchbohrer, 60 Energie) verwandelt Normalangriffe in durchdringende Elektro-'Dusk Bolts' die mit EM skalieren. Passive: reduziert Ladezeit von Verwüstungsschüssen basierend auf Energie; Schattendurchdringer skaliert mit EM. Schwächen: braucht 2. Elektro für Energie; schlecht gegen mehrere Gegner; Normalangriff-Stil braucht nur Burst-Stufen.",
+ "hinweis": "Build: On-Field Elektro DPS mit Fokus auf EM und KT. Hauptwerte: EM oder ER% Sands / Elektro-SCH% Goblet / KT oder KSCH Kreis. Nebenwerte: KT = KSCH > EM > ER. Zielwerte: EM 250+, KT 80%+, KSCH 150%+, ER 130%+. Sets: Wanderers Troupe 4 (bestes, EM plus Verwüstungs-Schaden), Wüstenpavillon-Chronik 4 (Alternative, nicht farmen), Vergoldeter Traum 4 (EM-Boost). Waffen: Astral Vultures Crimson Plumage (bestes, Signatur von Chasca, KT-SCH plus Verwüstungs-Schaden), Hunter's Path (KT-Rate plus Elementar-SCH), The First Great Magic (KT-SCH Stat-Stick), Aqua Simulacra (KT-SCH), Himmelssyna (KT), Schuss der brennenden Sonne (Battle Pass). F2P: Schleuderstein (beste F2P, KT plus Schaden), Cloudforged (F2P Event, EM), Ibis Piercer (F2P Event, EM), König von Sumeru (F2P Schmiede). Normalangriff-Stil: nur Burst-Stufen; Verwüstungsschaden-Stil: nur Normalangriff-Stufen. Rotation Normalangriff: Skill für Energie, Burst für Dusk Bolts, Normalangriffe. Rotation Verwüstung: Skill für Energie, Verwüstungsschüsse mit Aggravate. Teams: bestes Team Sethos/Nahida/Xilonen/Fischl; Aggravate Teams; F2P Teams. Konstellationen: C1-C6 verbessern Schaden und Energie."
+}

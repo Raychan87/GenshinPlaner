@@ -1,0 +1,88 @@
+{
+ "waffen": [
+  {
+   "key": "AngelosHeptades",
+   "rang": 1,
+   "notiz": "Signaturwaffe: hohe Basis-ATK, ATK%-Hauptstat plus ATK%-verstärkt auf Passiv; ermöglicht maximalen ATK-Buff; grants aktiver Figur SCH% basierend auf Nicoles ATK; bei Schild-Erstellung stellt Energie wieder her; mit Hexerei: Secret Rite erhalten Off-Field-Charaktere 50 % des SCH%-Buffs"
+  },
+  {
+   "key": "SkywardAtlas",
+   "rang": 2,
+   "notiz": "ATK%-Hauptstat plus hohe Basis-ATK; ermöglicht stärkeren Buff da Nicoles ATK-verstärkt auf ihrem eigenen ATK basiert"
+  },
+  {
+   "key": "StarcallersWatch",
+   "rang": 3,
+   "notiz": "Da Nicole Schild erzeugt, kann sie Passiv auslösen und aufrechterhalten, das den Team-SCH bufft"
+  },
+  {
+   "key": "MemoryOfDust",
+   "rang": 4,
+   "notiz": "Katalysator mit hoher Basis-ATK; solide Option wenn andere nicht verfügbar; funktioniert mehr als Stat-Stick (Passiv kann nicht aktiviert werden)"
+  },
+  {
+   "key": "WineAndSong",
+   "rang": 5,
+   "notiz": "ER plus großer ATK-Boost; braucht Dash in Rotation; auf R5 besser als Oathsworn Eye"
+  },
+  {
+   "key": "FavoniusCodex",
+   "rang": 6,
+   "notiz": "ER-Hauptstat für Builds mit häufigem Burst (z. B. wenn aktive Figur Hexerei ist); braucht CRIT Rate für Passiv; am besten auf R5; natürliche niedrige Basis-ATK"
+  },
+  {
+   "key": "OathswornEye",
+   "rang": 2,
+   "notiz": "Beste F2P Event: ATK%-Hauptstat plus Passiv das ER nach Skill-Einsatz erhöht; einer der besseren F2P-Optionen; nicht mehr erhältlich ohne Event-Teilnahme"
+  },
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 3,
+   "notiz": "F2P Wish: HP%-Hauptstat plus Passiv das ATK der nächsten Figur bei Wechsel erhöht; niedrige Basis-ATK aber Passiv kompensiert (großer ATK-verstärkt auf R5)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "CelestialGift",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: 2er gives ER (ermöglicht ATK% Fokus bei Burst-Teams); nach Hexenaufgabe erhalten Teammitglieder SCH% des Elements der equippten Figur; mit Hexerei: Secret Rite erhalten Party SCH% für Elemente der equippten und aktuellen On-Field-Figur; Buffs stapeln nicht"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "4er erhöht Team-ATK nach Burst-Einsatz; synergiert gut mit Nicoles Support-Rolle"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "atk_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  8
+ ],
+ "krit_wert": null,
+ "notiz": "Nicole ist eine 5-Sterne-Pyro-Katalysatorin (Tier SS; Off-Field SS, Support SS, Sustain SS), die als Off-Field-Support mit Schild und teamweitem ATK%-Buff spielt. Sie excelt in Teams mit ATK-skalierender On-Field-DPS, Dual-DPS-Comp oder einem anderen Hexerei-Charakter. Ihr Skill (Verheißung des Wortes – Licht des Ungesehenen) verleiht allen nahe Figuren den Effekt Gabe der Kenosis (ATK-Erhöhung), verursacht Pyro-Fächenschaden und generiert einen Schild aus glühendem Licht (Schildstärke basierend auf Nicoles ATK, hält bei Pyro-Schaden 250 % ab, 20 s Dauer). Ihr Burst (Verheißung des Wortes – Reise zum Himmel, 60 Energie) verursacht Pyro-Fächenschaden und wechselt in Modus Stille Andacht (20 s); beschwört Arkanes Abbild bei Treffern aktiver Figuren (abgestimmte Angriffe basierend auf ATK der Figur, 3 s Abklingzeit, max. 4-mal). Passiv Methexis: nach Skill-Einsatz beobachtet Nicole andere aktive Figuren 20 s; nach 3 s On-Field wird Gabe der Kenosis zu Führung der Theosis hochgestuft (+300 ATK); bei Hexerei-Figuren direkt hochgestuft; nach Verlassen des Felds zurückgestuft. Passiv Philokalie: nach Elementar-Schaden durch aktives Figure wird Nicoles eigene Gabe der Kenosis 8 s lang zu Führung der Theosis hochgestuft. Passiv Geschenk der Hexennacht – Licht aus der Dunkelheit: nach Hexenaufgabe wird Nicole zu Hexerei-Figur; mit mindestens 2 Hexerei-Figuren grants Hexerei – Geheimes Ritual (erhöht SCH von Arkanen Abbildern von Hexerei-Figuren um 300 % von Nicoles ATK). Schwächen: Hexerei: Secret Rite oder Witch's Eve Rite Passiv bufft nur Burst's Projektionen wenn aktive Figur Hexerei ist; ohne diesen Passiv können Projektionen nicht bedeutenden Schaden verursachen, daher Burst weniger wertvoll für Teams ohne Hexerei-DPS.",
+ "hinweis": "Support-Bau: Hauptwerte ATK% Sands / ATK% Goblet / ATK% Kreis; Nebenwerte ATK% > ER > flache ATK oder CRIT Rate (für Favonius Codex). Zielwerte: ATK 4000+ (Level 90; schwierig ohne Signaturwaffe, deshalb so viel ATK wie möglich); ER 200–220 % ohne Angelos Heptades; CRIT Rate mindestens 50 % nur für Favonius Codex (0 ohne Favonius). Sets: Celestial Gift 4 (bestes Set: 2er ER, nach Hexenaufgabe SCH% für Team-Element, mit Hexerei: Secret Rite SCH% für Elemente der equippten und On-Field-Figur; Buffs stapeln nicht); Noblesse Oblige 4 (Team-ATK nach Burst); 2er ATK-Sets als Übergang. Waffen: Angelos Heptades Signatur (hohe Basis-ATK plus ATK% plus ATK%-Passiv plus SCH% für aktive Figur plus Energie bei Schild; mit Hexerei: Secret Rite 50 % SCH% für Off-Field); Skyward Atlas (ATK% plus hohe Basis-ATK); Starcaller's Watch (Schild aktiviert Passiv für Team-SCH); Memory of Dust (hohe Basis-ATK Stat-Stick); Wine and Song (ER plus ATK, braucht Dash, R5 besser als Oathsworn Eye); Favonius Codex (ER für Burst-Teams, braucht CRIT Rate, R5); Oathsworn Eye (beste F2P Event, ATK% plus ER nach Skill); Thrilling Tales of Dragon Slayers (F2P Wish, HP% plus ATK-Buff für nächste Figur). Rotation: Skill für Schild plus ATK-Buff (Gabe der Kenosis), Burst für Arkanes Abbild (max. 4-mal in Stille Andacht); in Hexerei-Teams für Geheimes Ritual; Passiv Methexis für Hochstufung zu Führung der Theosis. Teams: bestes Team Nicole/Varka/Durin/Prune; auch für ATK-skalierende On-Field-DPS, Dual-DPS und andere Hexerei-Teams. Konstellationen: C1 (Fürchte dich nicht, geliebtes Kind der Menschheit) beschwört zusätzlich Arkanes Abbild – Vereinigung bei Treffern (600 % ATK des jeweiligen Truppenmitglieds, 6 s Abklingzeit); C2 (Ich werde dich lehren und dir deinen eigenen Weg zeigen) erhöht Gabe der Kenosis ATK zusätzlich um 300 (ignoriert Bonuslimit), senkt Elementar-WDS um 25 % je nach Elementtyp, grants Schild bei Skill; C3 (Eine Lampe an deiner Seite, ein Licht vor dir) +3 Skill-Stufen; C4 (Nach links oder rechts, wohin auch immer du gehst) grants Schutz der Pfadfinder (70 % von Nicoles ATK SCH-Bonus, max. 8 Auslösungen, 16 s Abklingzeit pro Figur); C5 (An deiner Seite wirst du meine Stimme hören) +3 Burst-Stufen; C6 (Das ist der richtige Weg, zögere nicht) höht alle Gabe-der-Kenosis zu Führung der Theosis hoch (bleiben permanent hochgestuft),ignores 40 % VTD von Gegnern für Figuren mit Führung der Theosis."
+}

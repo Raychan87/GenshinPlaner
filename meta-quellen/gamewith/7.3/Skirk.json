@@ -1,0 +1,89 @@
+{
+ "waffen": [
+  {
+   "key": "Azurelight",
+   "rang": 1,
+   "notiz": "Signaturwaffe: ANG-Buff plus KT-Stats; beste Wahl für beide Spielstile; best mit Finale der tiefen Galerien"
+  },
+  {
+   "key": "HaranGeppakuFutsu",
+   "rang": 2,
+   "notiz": "KT-Rate-Hauptstat; Normalangriffs-Schaden-Buff wird in Sieben-Phasen-Blitzmodus gut genutzt"
+  },
+  {
+   "key": "MistsplitterReforged",
+   "rang": 3,
+   "notiz": "KT-SCH-Hauptstat; kann nur 2 Passiv-Stapel bekommen; mit Finale etwas schwächer als Jade Cutter"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 4,
+   "notiz": "KT-Rate-Hauptstat; ANG-Buff vom Passiv; mit Finale etwas besser als Mistsplitter"
+  },
+  {
+   "key": "FinaleOfTheDeep",
+   "rang": 2,
+   "notiz": "Beste F2P Schmiede: ANG-Buff plus Passiv leicht auszulösen; best bei R5 (5x Mittler-Schwertrohlinge)"
+  },
+  {
+   "key": "CalamityOfEshu",
+   "rang": 3,
+   "notiz": "F2P Event: KT-Rate plus SCH-Buff für Normal/Heftige Schläge; braucht Schild (Citlali oder Dahlia)"
+  },
+  {
+   "key": "KagotsurubeIsshin",
+   "rang": 4,
+   "notiz": "F2P Story: extra Schaden von Hewing Gale; temporär bis Finale geschmiedet"
+  },
+  {
+   "key": "BlackcliffLongsword",
+   "rang": 5,
+   "notiz": "F2P Paimon's Bargain: KT-SCH-Hauptstat; Passiv braucht Gegner besiegen (schwer im Endgame)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set mit Furina: 4er erleichtert KT-Verhältnis; easiest Weg zu guten KT-Werten"
+  },
+  {
+   "key": "FinaleOfTheDeepGalleries",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set ohne Furina oder bei heavy investierter Skirk; überholt Marechaussee"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "cryo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  5,
+  4
+ ],
+ "krit_wert": 200,
+ "notiz": "Skirk ist eine 5-Sterne-Kryo-Schwertkämpferin (Tier SS; On-Field SS, DPS SS), die als On-Field DPS für Freeze-Teams spielt. Skill (Havoc: Warp) aktiviert Sieben-Phasen-Blitzmodus: getippt = höchster Schaden, gehalten = schnelles Bewegen. Burst (Havoc: Ruin) nutzt 'Schlangen-List' statt Energie; im Blitzmodus ist es ein Buff, sonst ein harter Kryo-Schaden. Passive 'Return to Oblivion': Schaden deutlich schwächer ohne Hydro und Kryo-Teammates. Schwächen: komplizierte Combos; braucht Teammates für Void Rifts; ER unnötig.",
+ "hinweis": "Build: On-Field DPS mit Fokus auf ANG und KT. Hauptwerte: ANG% Sands / Kryo-SCH% Goblet / KT oder KSCH Kreis. Nebenwerte: KSCH > KT > ANG% (ER unnötig). Zielwerte: ANG 2000+, KT 49% mit Marechaussee (mit Kryo-Resonanz) oder 80% mit Finale (mit Kryo-Resonanz), KSCH 200%. Sets: Marechaussee-Jäger 4 (bestes mit Furina), Finale der tiefen Galerien 4 (bestes ohne Furina oder bei heavy Investment). Waffen: Azurelight (Signatur, bestes, ANG plus KT), Haran Geppaku Futsu (KT-Rate plus Normalangriffs-Buff), Mistsplitter Reforged (KT-SCH), Urzeitlicher Jade-Schnitter (KT-Rate plus ANG), Finale der Tiefen (beste F2P Schmiede, ANG plus Passiv), Unglück von Eshu (F2P Event, KT plus SCH, braucht Schild), Kagotsurube Isshin (F2P Story, temporär), Schwarzstein-Langschwert (F2P, KT-SCH). Rotation On-Field: Skill (Tippen) für Blitzmodus, Normalangriffe für Schaden, Burst für Buff (im Blitzmodus) oder Schaden. Rotation Quickswap: Skill (Halten), Burst, rauswechseln. Teams: bestes Team Skirk/Furina/Escoffier/Shenhe oder Vodyanitsa oder Citlali (Freeze mit Kryo+Hydro nur); F2P Teams mit Hydro/Kryo. Konstellationen: C1-C6 verbessern Schaden und Stapel."
+}

@@ -1,0 +1,138 @@
+{
+ "waffen": [
+  {
+   "key": "CashflowSupervision",
+   "rang": 1,
+   "notiz": "Signaturwaffe: KT-Rate-Hauptstat ermöglicht besseres KT-Verhältnis; gibt mehrere SCH%-Erhöhungen bei HP-Schwankungen; bufft ANG% und ANG-Tempo; beste Option für alle Team-Varianten"
+  },
+  {
+   "key": "TulaytullahsRemembrance",
+   "rang": 2,
+   "notiz": "2. beste Option: KT-SCH-Hauptstat Katalysator mit ähnlichen ANG-Tempo und SCH%-Erhöhungen (außer Stellar-Conduct) nach Skill; kann Passiv einfach aufrechterhalten"
+  },
+  {
+   "key": "KagurasVerity",
+   "rang": 3,
+   "notiz": "KT-SCH-Stat macht Stat-Ziele einfacher; Passiv nicht voll ausnutzbar da nur einmal Skill pro Rotation; bescheidener Stellar-Conduct SCH%-Buff und decent Basis-ANG"
+  },
+  {
+   "key": "StarsealedEdict",
+   "rang": 4,
+   "notiz": "Mitya Signatur: KT-SCH-Hauptstat plus EK; hilft in Melt-Teams; funktioniert gut auf Wriothesley wenn Mitya nicht im Team ist"
+  },
+  {
+   "key": "ReliquaryOfTruth",
+   "rang": 5,
+   "notiz": "Limited 5-Sterne Katalysator mit hohem KT-SCH-Hauptstat aber leicht niedrigerer Basis-ANG; stark sogar wenn Passiv nicht genutzt wird"
+  },
+  {
+   "key": "TomeOfTheEternalFlow",
+   "rang": 6,
+   "notiz": "Limited 5-Sterne Katalysator mit hohem KT-SCH-Hauptstat; kann durch ANG-Buffer wie Nicole oder Bennett ausgeglichen werden"
+  },
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 7,
+   "notiz": "Standard Katalysator: KT-Rate-Hauptstat mit Elementar-SCH%-Buff auf Passiv; deutlich schwächer als Limited Katalysatoren"
+  },
+  {
+   "key": "SkywardAtlas",
+   "rang": 8,
+   "notiz": "Standard Katalysator: hohe Basis-ANG plus ANG%-Buff auf Passiv; ähnliche Leistung wie Gebet zu den heiligen Winden"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 9,
+   "notiz": "Zufälliger Buff beim Wechseln; kann Elementar-Meisterschaft oder Elementar-SCH-Bonus ausspulen"
+  },
+  {
+   "key": "FlowingPurity",
+   "rang": 2,
+   "notiz": "Beste F2P Schmiede: Elementar-SCH-Buff nach Heilung; passt gut zu Heiler und erzeugt starke Melt-Procs; stärker mit zuverlässigem Bond-of-Life-Abbau"
+  },
+  {
+   "key": "BalladOfTheBoundlessBlue",
+   "rang": 3,
+   "notiz": "F2P-freundlich mit ANG%; ermöglicht schnelleren Burst und vereinfacht Stat-Ausgleich in frühen Builds"
+  },
+  {
+   "key": "MappaMare",
+   "rang": 4,
+   "notiz": "Schmiedbare EK-Wahl; zuverlässiges Melt-Lösen triggert Elementar-SCH-Bonus"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DisenchantmentInDeepShadow",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für Stellar-Conduct: dediziertes Set das Stellar-Conduct-Schaden erhöht"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Bestes Set für andere Teams: gibt bei HP-Änderung großen KT-Rate-Buff; mit Heiler oder HP-Schwankungs-Mechaniken für zuverlässige Melt-Krits"
+  },
+  {
+   "key": "ShimenawasReminiscence",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "2er ANG% und 4er-Verwüstungs-Boni belohnen schweres Normal-/Verwüstungs-Spiel; Energie sparen um Burst nicht zu verfehlen"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "2er EK und 4er ANG-/EK-Bonus nach Team-Elementen; scheint in Dreielement-Teams und skaliert Melt-SCH direkt"
+  },
+  {
+   "key": "EchoesOfAnOffering",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Stärkt Normal-Attacken-SCH bei Treffern mit ordentlicher Proc-Rate; schnelle Angriffs-Kette für konsistentes Melt"
+  },
+  {
+   "key": "BlizzardStrayer",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "4er gibt KT-Rate gegen kryo-affizierte Gegner und stützt Melt-Krits; 2er Kryo-SCH auf Pyro-DPS verschwendet; geringer Vielseitigkeit"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "atk_",
+   "cryo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  5,
+  4,
+  3
+ ],
+ "krit_wert": 180,
+ "notiz": "Wriothesley ist eine 5-Sterne-Kryo-Katalysator (Tier SS; On-Field SS, DPS SS), die als On-Field DPS spielt. Gameplay fokussiert auf Normal- und Heftige Schläge die heilen und buffen wenn unter 60% HP. Nach Skill verlieren Normal-Attacken etwas Gesundheit; bei bestimmten HP-Schwelle kann verstärkter Heftiger Schlag benutzt werden (stärkster Treffer plus HP-Regeneration). Passive: einzigartiges Gameplay einfach zu lernen; decent viele Teams; Selbst-Heilung ermöglicht sustainless Double Electro Stellar-Conduct Team mit Mitya und Yae Miko; zuverlässige offensive Stats wie KT da Burst nicht essential für DPS. Schwächen: begrenzte Reichweite für Multi-Target; will C1 für einfacheren Zugang zu speziellerem Heftigem Schlag; Post-Witch's Revelation will unter HP-Schwelle bleiben also Heiler stören; beste Team überspringt Sustain komplett.",
+ "hinweis": "Build: On-Field DPS mit Fokus auf KT und offensiv Stats. Hauptwerte: ANG% Sands / ANG% Goblet (Stellar-Conduct) oder Kryo-SCH% Goblet (andere Teams) / KT oder KSCH Kreis. Nebenwerte: KT = KSCH > ANG% > EK. Zielwerte: ANG 2000~, KT 70-80%+, KSCH 140-200%+, EK 100-200~ (Melt-Teams), ER 100% (Burst nicht jeder Rotation) bis 100-120% (Stellar-Conduct mit zweitem Kryo) oder 130-150% (einziger Kryo in Melt-Teams). Sets: Disenchantment in Deep Shadow 4 (bestes für Stellar-Conduct), Jäger der Marechaussee 4 (bestes für andere Teams, KT-Rate-Buff bei HP-Änderung), Shimenawa's Reminiscence 4 (ANG% plus Verwüstungs-Boni, Energie sparen), Goldene Träume 4 (EK plus ANG/EK für Dreielement-Teams), Echos einer Opfergabe 4 (Normal-Attacken-SCH), Blizzard-Strayer 4 (KT-Rate gegen kryo-affizierte). Waffen: Cashflow Supervision (Signatur, best, KT-Rate plus SCH%-Erhöhungen), Tulaytullahs Erinnerung (2., KT-SCH plus ANG-Tempo), Kaguras Veritas (3., KT-SCH plus bescheidener Stellar-Conduct-Buff), Sternversiegelte Edikt (Mitya Signatur, KT-SCH plus EK), Reliquary of Truth/Weltfluss-Tome (Limited 5-Sterne KT-SCH), Gebet zu den heiligen Winden/Himmelss Atlante (Standard Katalysatoren), Die Weite (Zufalls-Buff), Fließende Reinheit (beste F2P Schmiede, Elementar-SCH nach Heilung), Lied der grenzenlosen Blauen (F2P-freundlich, ANG%), Mappa Mare (Schmiedbare EK-Wahl). Rotation: Skill für HP-Drain und verstärkte Angriffe, Heftige Schläge für stärksten Treffer plus Heilung; Burst nicht essential für DPS. Teams: bestes Stellar-Conduct Team Wriothesley/Mitya/Odette/YaeMiko (sustainless mit Selbst-Heilung); Reverse Melt Team Wriothesley/Durin/Nicole/Citlali; Melt Teams mit Bennett als ANG-Buffer. Konstellationen: C1 erleichtert Zugang zu verstärktem Heftigem Schlag; Post-Witch's Revelation C1 hat weniger Wert in Stellar-Conduct Teams."
+}

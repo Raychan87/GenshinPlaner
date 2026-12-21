@@ -1,0 +1,141 @@
+{
+ "waffen": [
+  {
+   "key": "EngulfingLightning",
+   "rang": 1,
+   "notiz": "Signaturwaffe: ER-Substat plus zusätzlicher ANG basierend auf ER; best für DPS Raiden"
+  },
+  {
+   "key": "StaffOfHoma",
+   "rang": 2,
+   "notiz": "KSCH-Substat plus zusätzlicher ANG; Nieder-LP-Mechanik nicht voll nutzbar aber gut als Stat-Stick"
+  },
+  {
+   "key": "DisasterAndRemorse",
+   "rang": 3,
+   "notiz": "Lohen-Signatur: KT-Substat plus Burst-SCH-Buff; kann Engulfing übertreffen in Hexerei-Team"
+  },
+  {
+   "key": "PrimordialJadeWingedSpear",
+   "rang": 4,
+   "notiz": "KT-Substat plus ANG-Buff pro Treffer; leicht mit Normalangriff und Skill zu erreichen"
+  },
+  {
+   "key": "StaffOfTheScarletSands",
+   "rang": 5,
+   "notiz": "Cyno-Signatur: KT-Substat plus ANG basierend auf EM; best für Dendro-Reaktions-Teams wie Quicken"
+  },
+  {
+   "key": "SkywardSpine",
+   "rang": 6,
+   "notiz": "ER-Substat plus KT- und Normalangriffs-GSW-Buff während Burst aktiv"
+  },
+  {
+   "key": "Deathmatch",
+   "rang": 7,
+   "notiz": "KT-Substat plus zusätzlicher ANG abhängig von Gegneranzahl; Battle Pass"
+  },
+  {
+   "key": "WavebreakersFin",
+   "rang": 8,
+   "notiz": "Burst-Schaden basierend auf Team-ER; gut für Teams mit schnellen Rotationen"
+  },
+  {
+   "key": "TheCatch",
+   "rang": 2,
+   "notiz": "Beste F2P: ER-Substat plus Burst-SCH- und KT-Buff; kann manche Premium-Waffen übertreffen"
+  },
+  {
+   "key": "TamayurateiNoOhanashi",
+   "rang": 3,
+   "notiz": "F2P Event: ER und ANG% plus Bewegungs-GSW-Buff; ohne KT-Stats"
+  },
+  {
+   "key": "DragonsBane",
+   "rang": 2,
+   "notiz": "Hyperbloom Sub-DPS: hohes EM-Substat (221); Skill erhöht Schaden gegen Hydro-betroffene Gegner"
+  },
+  {
+   "key": "BalladOfTheFjords",
+   "rang": 2,
+   "notiz": "Hyperbloom Sub-DPS: EM-Buff vom Weapon-Skill (120 bei R1, 240 bei R5); gut für nicht-Hyperbloom-Schaden"
+  },
+  {
+   "key": "Moonpiercer",
+   "rang": 3,
+   "notiz": "Beste F2P Hyperbloom: EM-Substat plus ANG durch Weapon-Skill bei Hyperbloom"
+  },
+  {
+   "key": "KitainCrossSpear",
+   "rang": 4,
+   "notiz": "F2P Schmiede: EM-Substat; erhöht Skill-Schaden"
+  }
+ ],
+ "sets": [
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für DPS Raiden: erhöht Burst-Schaden und ER"
+  },
+  {
+   "key": "ThunderingFury",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-Set als Transition zu Emblem; kann zu viel Elektro-SCH% geben, dann ANG% 2er nehmen"
+  },
+  {
+   "key": "FlowerOfParadiseLost",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Bestes Set für Hyperbloom Raiden: erhöht EM und Hyperbloom-Schaden"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Stark für EM-Boost da Hyperbloom-Team bereits 3 Elemente hat"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "eleMas"
+  ],
+  "goblet": [
+   "atk_",
+   "electro_dmg_",
+   "eleMas"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_",
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  8,
+  9,
+  10
+ ],
+ "krit_wert": 200,
+ "notiz": "Raiden Shogun ist eine 5-Sterne-Elektro-Stangenwaffen (Tier A; On-Field A, Off-Field A, DPS A, Support A), die als On-Field DPS und Energie-Support spielt. Skill (Wunder – Unheilvoller Blick) verursacht Elektro-Flächenschaden und verleiht unheilvolles Auge der Blitzstrafe: abgestimmte Angriffe bei jedem Schaden, plus Burst-SCH-Buff basierend auf Elementarenergie-Kosten (0,30 % pro Energie bei Stufe 10). Burst (Geheime Kunst – Musou Shinsetsu, 90 Energie) verursacht initiale Elektro-Flächenschaden und versetzt in Musou Isshin-Zustand: Standardangriffe werden Elektro--infused und gelten als Burst-Schaden; sammelt Entschlusskraft-Stapel von Teammates' Bursts (bis 60); stellt Team-Energie wieder her. Passive Wahre Erleuchtung: jeder Prozentpunkt ER über 100 % gibt +0,6 % Musou Isshin Energie-Regeneration und +0,4 % Elektro-SCH%. Schwächen: Inkompatibel mit Beidou als Off-Field; Stat-Build hängt von Signaturwaffe ab; Sub-DPS Energie-Laden mechanik ist im Burst-DPS-Modus gesperrt.",
+ "hinweis": "On-Field DPS Build: Hauptwerte ER% Sands / ANG% oder Elektro-SCH% Goblet / KT oder KSCH Kreis; Nebenwerte KT = KSCH > ER > ANG% > EM. Zielwerte: ANG 1500+, KT 80%+, KSCH 200%+, EM 100+, ER 200%+ (mehr mit Engulfing). Sets: Wappen des getrennten Schicksals 4 (bestes für DPS, Burst-SCH plus ER); Donnerndes Zorn 2 plus ER 2 als Transition; für Hyperbloom: Blumen des verlorenen Paradieses 4 (bestes, EM plus Hyperbloom-Schaden), Vergoldeter Traum 4 (EM-Boost). Hyperbloom Build: Hauptwerte EM Sands/Goblet/Kreis; Nebenwerte EM. Ziel: EM 1000+. Waffen DPS: Grasschnittstrahl Signatur (ER plus ANG basierend auf ER), Homa-Stab (KSCH plus ANG), Katastrophe und Reue (Lohen-Signatur, KT plus Burst-SCH), Urzeitlicher Jadespeer (KT plus ANG pro Treffer), Stab der roten Sande (Cyno-Signatur, KT plus ANG basierend auf EM), Himmelsgrat (ER plus KT/GSW), Duelllanze (KT plus ANG abhängig von Gegnern), Wellenbrecherflosse (Burst-SCH basierend auf Team-ER); F2P: Der Fang (ER plus Burst-SCH und KT), Tamayuratei no Ohanashi (ER plus ANG%). Waffen Hyperbloom: Drachenschreck (hohes EM 221), Ballade der Fjorde (EM-Buff 120/240), Monddurchbohrer (beste F2P, EM plus ANG bei Hyperbloom), Kitain-Kreuzlanze (F2P Schmiede, EM). Rotation On-Field: Skill für Buffs, zu anderen für Buffing wechseln, zu Raiden zurück, Burst, dann Normal/Heftige Schläge bis Buffs enden. Rotation Sub-DPS: Skill, zu anderen wechseln, optional Burst für Team-Energie. Teams: bestes Team Raiden/Durin/Nicole/Prune (Hexerei Overload mit Viridescent Venerer RES-Shred); Aggravate Raiden/Nahida/Xilonen/Kujou Sara; Rational National Raiden/Xiangling/Furina/Xilonen; F2P Hyperbloom Raiden/Barbara/Collei/Dendro-Reisende. Konstellationen: C1 (Unheilvolles Omen) Entschlusskraft +80 % für Elektro-Figuren, +20 % für andere; C2 (Stahlbrecherin) Angriffe ignorieren 60 % VTD im Musou Isshin; C3 (Shinkage-Geschichten) +3 Burst-Stufen; C4 (Gelöbnis des Anstands) nach Musou Isshin +30 % ANG für Team für 10 s; C5 (Erscheinen des Unheils) +3 Skill-Stufen; C6 (Wunschträgerin) Burst-SCH-Treffer reduzieren Burst-CD der Teammates um 1 s (1 s CD, max. 5-mal)."
+}

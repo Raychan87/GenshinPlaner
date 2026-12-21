@@ -1,0 +1,100 @@
+{
+ "waffen": [
+  {
+   "key": "SacrificialSword",
+   "rang": 1,
+   "notiz": "Bestes: ER-Substat 61.3% plus Skill-CD-Reset; wichtig für Skill-Uptime und Hydro-Applikation"
+  },
+  {
+   "key": "XiphosMoonlight",
+   "rang": 2,
+   "notiz": "EM-Substat 165 plus ER für Team basierend auf EM; gut für Bloom-Teams wenn Reisender Treiber ist"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 3,
+   "notiz": "KT-Rate-Substat 44.1% plus ANG basierend auf Max-HP; hilfreich für guten KT-Verhältnis"
+  },
+  {
+   "key": "WolfFang",
+   "rang": 4,
+   "notiz": "KT-Rate-Substat 27.6% plus Skill und Burst-Schaden-Buff; Reisender kann Passiv voll nutzen"
+  },
+  {
+   "key": "FesteringDesire",
+   "rang": 5,
+   "notiz": "Beste F2P Event: ER-Substat 45.9% für Burst-Uptime; erhöht Skill-Schaden; leicht auf R5"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 6,
+   "notiz": "ER-Substat 61.3% plus Team-Energie-Partikel bei KT; erleichtert Burst-Uptime für Team"
+  },
+  {
+   "key": "FleuveCendreFerryman",
+   "rang": 7,
+   "notiz": "F2P Schmiede: erhöht HP und gibt ER nach Skill; synergisiert mit HP-skalierenden Schildern/Heilung"
+  }
+ ],
+ "sets": [
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: 2er +20% Skill-Schaden, 4er +25% Skill-Schaden auch off-field"
+  },
+  {
+   "key": "GoldenTroupe",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "2er plus beliebiges Hydro-SCH 2er-Set als Alternative"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Teamwide EM-Boost nach Reaktion; ideal für Vaporize/Hyperbloom-Teams"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Team-ANG%-Buff nach Burst; Standard-Support-Set"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hydro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  8
+ ],
+ "krit_wert": 150,
+ "notiz": "Hydro Reisender ist eine 5-Sterne-Hydro-Schwertkämpfer (Tier D; On-Field D, DPS D), die als On-Field Reaktionstreiber spielt. Skill (Held's Pilgrimage) kann gehalten werden für kraftvollen aufeinanderfolgenden Hydro-Schaden; Schaden besser bei hohem Max-HP und aktuellem HP über 50%. Burst hat lange Downtime. Passive: C6 kann subtile Menge HP wiederherstellen. Schwächen: kann sich nicht bewegen während Skill gehalten wird; Burst hat lange Downtime.",
+ "hinweis": "Build: On-Field Reaktionstreiber mit Fokus auf Skill-Uptime und Skill-Schaden. Hauptwerte: ANG% Sands / Hydro-SCH% Goblet / KT oder KSCH Kreis. Nebenwerte: KT = KSCH > ER > ANG% (oder HP% für Skill-Fokus). EM auch gut für Reaktions-Teams wie Vaporize. Sets: Goldenes Orchester 4 (bestes, Skill-Schaden plus off-field), Goldenes Orchester 2er plus Hydro-SCH 2er (Alternative), Ausbilder 4 (Teamwide EM für Vaporize/Hyperbloom), Altes Hofritual 4 (Team-ANG-Buff). Waffen: Opfer-Schwert (bestes, ER plus Skill-CD-Reset für Hydro-Uptime), Xiphos-Mondlicht (EM plus ER für Bloom-Treiber), Urzeitlicher Jade-Schnitter (KT-Rate plus ANG basierend auf HP), Wolfsgrab (KT-Rate plus Skill/Burst-Schaden), Scherbendes Verlangen (beste F2P Event, ER plus Skill-Schaden), Favonius-Schwert (ER plus Team-Energie), Fließender Cendre-Fährmann (F2P Schmiede, HP plus ER). Rotation: Skill halten für Hydro-Applikation und Schaden, Burst für zusätzlichen Schaden; als Reaktionstreiber für Vaporize/Hyperbloom. Teams: bestes Team Hydro Reisender/Xilonen/Bennett/Xiangling (Vaporize mit Xiangling als Main DPS); Hydro Reisender/Collei/Yaoyao/Fischl (Hyperbloom mit Fischl Oz). Konstellationen: C6 stellt subtile Menge HP wieder her."
+}

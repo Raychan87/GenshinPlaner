@@ -1,0 +1,110 @@
+{
+ "waffen": [
+  {
+   "key": "TulaytullahsRemembrance",
+   "rang": 1,
+   "notiz": "Signaturwaffe: erhöht Normal-Attacken-Schaden und -Tempo plus KT-SCH; passt perfekt zu Gameplay das Skill für mehr Schaden braucht"
+  },
+  {
+   "key": "CashflowSupervision",
+   "rang": 2,
+   "notiz": "Wriothesley Signatur: höhere Normal-Attacken-Schaden-Buff aber erfordert Furina; boostet auch KT-Rate, ANG und ANG-Tempo"
+  },
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 3,
+   "notiz": "Erhöht Bewegungsgeschwindigkeit und KT-Rate; Elementar-SCH-Bonus kann mit Faruzan's Anemo-Boni überstacken"
+  },
+  {
+   "key": "SolarPearl",
+   "rang": 4,
+   "notiz": "Battle Pass: erfordert Skill-Treffer für Normal-Attacken-Schaden-Buff; boostet auch KT-Rate"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 5,
+   "notiz": "Guter KT-SCH-Buff macht es decent aber RNG des Buffs beim Feld-Eintritt nicht zu gut; ANG-Buff am besten mit Elementar-SCH 2."
+  },
+  {
+   "key": "FlowingPurity",
+   "rang": 2,
+   "notiz": "Beste F2P Schmiede: boostet ANG und Elementar-Schaden; erfordert Heilung für max. Elementar-SCH-Buff"
+  },
+  {
+   "key": "Frostbearer",
+   "rang": 3,
+   "notiz": "F2P Schmiede: boostet ANG um 41.3% aber physischen ANG-basierten Angriff; am besten mit Kryo Sub-DPS im Team"
+  },
+  {
+   "key": "KagurasVerity",
+   "rang": 6,
+   "notiz": "KT-SCH-Substat; Skill stapelt Anemo-SCH-Bonus; verlangt häufige Skill-Nutzung"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DesertPavilionChronicle",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: bufft alle Stats die für Schaden nötig sind; mangelt KT-Stats aber Ascension-Stat und Substats sollten ausreichen"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2. bestes Set aber nur mit Furina im Team; massiv KT-Rate-Buff um 36%, macht KSCH zur nächsten Stat-Priorität"
+  },
+  {
+   "key": "EchoesOfAnOffering",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Best verwendet mit gutem Ping für Proc; bufft ANG und kann Normal-Attacken-Schaden um 70% des ANG-Stat erhöhen; relies auf RNG"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Alternative: ATK-Buff als Stat-Stick"
+  },
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "4er reduziert SWIRL-Element RES um 40%; 2er gibt Anemo-SCH%; brauchbar als Swirl-Treiber"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "anemo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  8
+ ],
+ "krit_wert": 180,
+ "notiz": "Wanderer (Scaramouche) ist eine 5-Sterne-Anemo-Katalysator (Tier A; On-Field A, DPS A), die als On-Field DPS spielt. Dealet Schaden durch rapide Normal-Attacken die Anemo-Schaden verursachen. Skill lässt sie in der Luft schweben und Gegner(target) während sie vor Nahkampf-Schaden schützt. Burst ist Crowd-Control Schaden die Gegner sammelt. Passive: konsistenter Anemo-Schaden und Swirls; Skill-basiert ohne Downtime; Buffs Stats basierend auf geswirbeltem Element; kann Schaden verursachen während des Dodging; amazing für Exploration wegen Schweben. Schwächen: teuer zu bauen da alle Talente nötig; ohne Schilde sehr anfällig für Unterbrechung; sehr niedriges HP.",
+ "hinweis": "Build: On-Field DPS mit Fokus auf KT und ANG. Hauptwerte: ANG% Sands / Anemo-SCH% Goblet / KT oder KSCH Kreis. Nebenwerte: KT = KSCH > ANG% > ER. Zielwerte: ANG 2000, KT 80%+, KSCH 200%+, ER 130% (niedrige Priorität da On-Field mehr Energie aus Partikeln gewinnt). Sets: Wüstenpavillon-Chronik 4 (bestes Set, bufft Normal-Attacken-Schaden), Jäger der Marechaussee 4 (2. bestes nur mit Furina, KT-Rate-Buff), Echos einer Opfergabe 4 (mit gutem Ping, bufft ANG plus Normal-Attacken-Schaden, relies auf RNG), Ruhm des Gladiators 4 (Alternative). Waffen: Tulaytullahs Erinnerung (Signatur, best, Normal-Attacken-Schaden plus Tempo plus KT-SCH), Cashflow Supervision (Wriothesley Signatur, höhere Normal-Attacken-Buff aber erfordert Furina), Gebet zu den heiligen Winden (KT-Rate plus Elementar-SCH-Bonus), Sonnenperle (Battle Pass, Skill-Treffer für Normal-Attacken-Buff), Die Weite (KT-SCH aber RNG Buff), Fließende Reinheit (beste F2P Schmiede, ANG plus Elementar-Schaden, braucht Heiler), Frostbearer (F2P Schmiede, ANG plus physischer Schaden, am besten mit Kryo Sub-DPS). Rotation: Skill für Windgunst-Zustand (schweben), Normal-Attacken für Schaden, Burst für Crowd-Control; Buffs basierend auf geswirbeltem Element. Teams: bestes Hypercarry Team Wanderer/Faruzan/Thoma/Bennett (Doppel-Elementar-Resonanz mit Schilde); Wanderer/Faruzan/Bennett/Furina (schadensorientiert ohne Schilde); F2P Wanderer/Lan Yan/Xingqiu/Bennett. Konstellationen: C1-C6 verbessern Schaden und Buffs."
+}

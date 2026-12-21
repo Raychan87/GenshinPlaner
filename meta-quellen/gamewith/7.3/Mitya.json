@@ -1,0 +1,94 @@
+{
+ "waffen": [
+  {
+   "key": "StarsealedEdict",
+   "rang": 1,
+   "notiz": "Signaturwaffe: großer CRIT-DMG-Bonus plus EM-Bonus; stärkt persönlichen und Stellar-Supraleiter-Schaden"
+  },
+  {
+   "key": "ReliquaryOfTruth",
+   "rang": 2,
+   "notiz": "Großer CRIT-DMG-Wert; zuverlässige Option für On-Field Mitya, auch wenn andere Passiv-Effekte nicht voll nutzbar"
+  },
+  {
+   "key": "SunnyMorningSleepIn",
+   "rang": 3,
+   "notiz": "Großer EM-Wert plus EM-Buff nach Skill- und Burst-Treffern; direkt für Stellar-Supraleiter-Schaden"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 4,
+   "notiz": "EM plus Elementar- oder EM-Bonus je nach Team-Elementen; stark in Reaktions-Teams"
+  },
+  {
+   "key": "WanderingEvenstar",
+   "rang": 5,
+   "notiz": "EM-Substat plus Team-ATK-Buff; besonders gut für Off-Field Mitya, da Passiv off-field aktiv ist"
+  },
+  {
+   "key": "ClashOfKings",
+   "rang": 6,
+   "notiz": "CRIT-Rate-Katalysator mit EM-Buff nach Skill; starke On-Field-Option bei zusätzlichem CRIT Rate"
+  },
+  {
+   "key": "DawningFrost",
+   "rang": 7,
+   "notiz": "CRIT-DMG-Substat plus EM-Buff nach heftigen Schlägen und Skill; gut mit Extra-Refinements"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 8,
+   "notiz": "4-Sterne mit CRIT DMG und EM-Buff; zufällige Buffs, Performance variiert stark"
+  }
+ ],
+ "sets": [
+  {
+   "key": "HeartOfTheFurnace",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set on-field: Hauptwerte EM Sands / EM Goblet / CRIT Rate oder DMG Kreis"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Off-Field Sub-DPS: EM-Set; empfohlenes Team Mitya/Odette/Sandrone/Yae Miko oder Alyosha"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "eleMas",
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  9
+ ],
+ "krit_wert": 165,
+ "notiz": "Mitya ist ein 5-Sterne-Elektro-Katalysator (Tier SS; On-Field SS, Off-Field SS, DPS SS, Support SS), der als On-Field- oder Off-Field-Stellar-Supraleiter-DPS spielt. Sein Kit dreht sich um Umwandlungsbaken, die er bei jedem Stellar-Supraleiter und durch seinen Burst erhält. Der Skill (Gesetz – Umwandlungserkennung) erzeugt je nach Drücken oder Gedrückthalten einen Erkennungskern: Hochspannung ermöglicht den besonderen schweren Schlag Umwandlungssprengung (verbraucht Umwandlungsbaken, kein Ausdauer); Stabil bleibt off-field aktiv und erhöht die EM des Teams pro getragene Umwandlungsbake. Sein Burst (Analyse – Prinzip der Umwandlung, 60 Energie) verursacht Elektro-Fächenschaden und erschafft 3 Umwandlungsbaken. Passiv Sternensegnung – Geheimes Protokoll wandelt Supraleiter in Stellar-Supraleiter um und erhöht deren Basis-Schaden anhand von EM. Schwächen: benötigt Stellar-Supraleiter für volle Kraft; On-Field verletzlich durch stationäres Umwandlungssprengung; beste Teams überschneiden sich mit anderen Stellar-Supraleiter-DPS.",
+ "hinweis": "On-Field-Bau: Hauptwerte EM Sands / EM Goblet / CRIT Rate oder DMG Kreis; Nebenwerte EM > CRIT Rate = CRIT DMG > ER. Zielwerte: EM 500+, CRIT Rate 60–70 %, CRIT DMG 155–180 %, ER 100–120 % (Burst 60 Energie, aktive Figur fängt volle Partikel von eigenem Skill und Yae Miko als zweite Elektro-Batterie). Off-Field-Bau: ER-Sands oder ER-Waffe (Etherlight Spindlelute) erwägen ohne zweite Batterie; ER 120–170 %. Sets: Heart of the Furnace 4 on-field, Gilded Dreams 4 off-field. Waffen: Starsealed Edict Signatur; Reliquary of Truth (CRIT DMG); Sunny Morning Sleep-In (EM + EM-Buff nach Skill/Burst); A Thousand Floating Dreams (EM + Team-EM); Wandering Evenstar (EM + Team-ATK, off-field aktiv); Clash of Kings (CRIT Rate + EM-Buff nach Skill); Dawning Frost (CRIT DMG + EM-Buff); The Widsith (CRIT DMG + zufällige Buffs). Rotation: Skill wählen (gedrückt für On-Field-Hochspannung, gedrückt gehalten für Off-Field-Stabil), dann Umwandlungssprengung mit Umwandlungsbaken, Burst für 3 Baken, danach Standardangriffe/heftige Schläge. Teams: bestes Team Mitya/Odette/Sandrone/Yae Miko oder Alyosha. Konstellationen: C1 (Der Beobachter auf der Spur des Fehlenden) max. 5 Baken plus 1 bei Skill, +40 % KSCH; C2 (Stille Materie jenseits der Trägheit) Kryo- und Elektro-WDS -20 % im Sternglanzfeld, Stabil +123 EM Team, Hochspannung +234 EM aktiv; C3 (Topologisch invariante Knotensehne) +3 Skill-Stufen; C4 (Isotope der Zerfallsreihe) alle 5 verbrauchten Baken 300 % EM SCH; C5 (Zyklusgesetz zur Vermessung aller Dinge) +3 Normal-Stufen; C6 (Tor der Vernunft des Elementsprungs) Stabil +15 % SCH, Hochspannung 34 % Chance neue Bake, +20 % Stellar-Supraleiter-Team-SCH."
+}

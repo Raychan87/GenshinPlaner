@@ -1,0 +1,113 @@
+{
+ "waffen": [
+  {
+   "key": "ATeaspoonOfTranscendence",
+   "rang": 1,
+   "notiz": "Signaturwaffe: erhöht Stellar-Conduct-Schaden bei Heftigen Schlägen (bis 3 Stapel); beste Wahl"
+  },
+  {
+   "key": "AThousandBlazingSuns",
+   "rang": 2,
+   "notiz": "KT-Rate-Substat plus KT-SCH von Passiv; allgemeine beste Zweihänder"
+  },
+  {
+   "key": "ForgedByTheGoldenMelody",
+   "rang": 3,
+   "notiz": "KT-Rate-Substat; Passiv rotiert durch ANG-, EM- und Stellar-Glimmer-Buff; best bei R5"
+  },
+  {
+   "key": "GestOfTheMightyWolf",
+   "rang": 4,
+   "notiz": "ANG%-Substat plus ANG%-Buff vom Passiv; erlaubt Fokus auf KT bei Artefakten"
+  },
+  {
+   "key": "BeaconOfTheReedSea",
+   "rang": 5,
+   "notiz": "ANG%-Substat; ANG-Buff bei Skill-Treffer und bei getroffen werden"
+  },
+  {
+   "key": "RedhornStonethresher",
+   "rang": 5,
+   "notiz": "KT-Substat; eher Stat-Stick"
+  },
+  {
+   "key": "Verdict",
+   "rang": 5,
+   "notiz": "KT-Substat; ANG-Buff vom Passiv macht mehr als reiner Stat-Stick"
+  },
+  {
+   "key": "TheUnforged",
+   "rang": 6,
+   "notiz": "ANG%-Substat; modest ANG-Buff vom Passiv leicht zu maxen; besser mit Schild-Charakter"
+  },
+  {
+   "key": "TidalShadow",
+   "rang": 2,
+   "notiz": "Beste F2P Schmiede: ANG-Substat plus ANG%-Buff; braucht Heiler für vollen Buff; best bei R5"
+  },
+  {
+   "key": "BladeOfAtonement",
+   "rang": 2,
+   "notiz": "F2P Schmiede: ANG-Substat plus Stellar-Glimmer- und EM-Buff; best bei R5"
+  },
+  {
+   "key": "MailedFlower",
+   "rang": 3,
+   "notiz": "F2P Event: EM-Substat (EM ist in Stellar-Conduct-Formel); EM- und ANG-Buff nach Skill/Reaktion; best bei R5"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DisenchantmentInDeepShadow",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für Stellar-Conduct-Sandrone"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "EM-Boost; gut wenn EM in damage formula wichtig ist"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "atk_",
+   "eleMas"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_",
+   "min": 100
+  }
+ ],
+ "talente": [
+  5,
+  3,
+  4
+ ],
+ "krit_wert": 180,
+ "notiz": "Sandrone ist eine 5-Sterne-Kryo-Zweihänderin (Tier SS; On-Field SS, DPS SS), die als On-Field Stellar-Conduct-DPS spielt. Ihre Skill (Formule Phenomenale: Differential Analysis) führt Wartung an ihrem Roboter Fagio durch und setzt ihn in Decoding-Modus zurück. Burst (Formule Phenomenale: Q.E.D., 60 Energie) verstärkt Fagios Strahlen. Passive: +160 EM bei 2000 ANG, Team-Stellar-Conduct-Schaden +14 % bei 2000 ANG. Schwächen: kann leicht unterbrochen werden während Heftiger Schläge; braucht Schild; strongest teams nutzen limitierte 5-Sterne-Charaktere.",
+ "hinweis": "Build: On-Field Stellar-Conduct DPS mit Fokus auf ANG und KT. Hauptwerte: ANG% oder EM Sands / ANG% oder EM Goblet / KT oder KSCH Kreis. Nebenwerte: KT = KSCH > ANG% > EM > ER. Zielwerte: ANG 2000+, KT 80%+, KSCH 160%+, EM 150-200, ER 100-120% (130-150% ohne zweiten Kryo-Charakter). Sets: Verfallene tiefe Schatten 4 (bestes). Waffen: Ein Teelöffel der Transzendenz (Signatur, bestes), Tausend leuchtende Sonnen (KT-Rate plus KT-SCH), In Goldener Melodie geschmiedet (KT-Rate, best bei R5), Wolfsgrab (ANG% plus ANG-Buff), Beacon des Schilfmeers/Redhorn-Steinbrecher/Verdict (KT-Stat-Sticks), Der Ungeformte (ANG% mit Schild). F2P: Gezeitenschatten (ANG plus ANG-Buff, braucht Heiler), Klinge der Erlösung (Stellar-Glimmer plus EM), Gefiederte Blume (EM-Substat). Rotation: Skill für Fagio-Wartung, Heftige Schläge für Stellar-Conduct, Burst für verstärkte Strahlen. Teams: bestes Team Sandrone/Danica/Yae Miko/Odette (Stellar-Conduct mit Mitya); Sandrone/Mitya/Yae Miko/Odette; F2P Stellar-Conduct Teams. Konstellationen: C1-C6 verbessern Stellar-Conduct-Schaden und Fagio."
+}

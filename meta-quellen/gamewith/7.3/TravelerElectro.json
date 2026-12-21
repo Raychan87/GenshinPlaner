@@ -1,0 +1,82 @@
+{
+ "waffen": [
+  {
+   "key": "FreedomSworn",
+   "rang": 1,
+   "notiz": "Bestes: EM-Substat 198 plus Team-Buffs; erhöht EM für Reaktionen; gibt keine ER also Artefakte brauchen mehr ER"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 2,
+   "notiz": "ER-Substat 61.3% plus Team-Energie-Partikel bei KT; braucht KT-Rate für Passiv"
+  },
+  {
+   "key": "SacrificialSword",
+   "rang": 3,
+   "notiz": "ER-Substat 61.3%; behebt langen Skill-Cooldown; ermöglicht smootheres Spiel"
+  },
+  {
+   "key": "XiphosMoonlight",
+   "rang": 4,
+   "notiz": "EM-Substat 165 plus ER für Team basierend auf EM; flexibler Buff; braucht mehr EM für max. Passiv"
+  },
+  {
+   "key": "FesteringDesire",
+   "rang": 5,
+   "notiz": "Beste F2P Event: ER-Substat 45.9%; erhöht Skill-Schaden; leicht auf R5"
+  },
+  {
+   "key": "SapwoodBlade",
+   "rang": 6,
+   "notiz": "F2P Schmiede: ER-Substat 30.6%; kann EM für Charakter buffen; braucht Dendro-Charakter im Team"
+  }
+ ],
+ "sets": [
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: erhöht ER und Burst-Schaden; wichtig für Battery-Build"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Support-Set: Team-ANG%-Buff nach Burst; keine ER-Buff aber Burst-Schaden"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_"
+  ],
+  "goblet": [
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  7,
+  7,
+  7
+ ],
+ "krit_wert": null,
+ "notiz": "Elektro Reisender ist eine 5-Sterne-Elektro-Schwertkämpfer (Tier D; Off-Field D, Support D), die als Batterie und Support für Elektro spielt. Skill verbreitet Elektro zu Gegnern. Burst gibt zusätzliche Energie für Teammitglieder. Passive: Konstellationen können durch Archon-Quests und Sieben-Statuen-Level gratis erhalten werden. Schwächen: Energie-Management für Burst-Uptime; geteilte Schaden-Skalierung zwischen physisch und Elektro.",
+ "hinweis": "Build: Batterie-Support mit Fokus auf ER. Hauptwerte: ER% Sands / Elektro-SCH% Goblet / KT oder KSCH Kreis. Nebenwerte: KT = KSCH > ER > ANG%. Zielwerte: ER 200%+ für Battery-Fähigkeit. Sets: Wappen des getrennten Schicksals 4 (bestes, ER plus Burst-Schaden), Altes Hofritual 4 (Support-Set, Team-ANG-Buff). Waffen: Freiheitsschwur (bestes, EM plus Team-Buffs), Favonius-Schwert (ER plus Team-Energie), Opfer-Schwert (ER plus Skill-Reset), Xiphos-Mondlicht (EM plus ER für Team), Scherbendes Verlangen (beste F2P Event, ER plus Skill-Schaden), Sapwood-Klinge (F2P Schmiede, ER plus EM-Blatt). Rotation: Off-Field Skill für Elektro-Applikation, Burst für Team-Energie; Battery-Fähigkeit skaliert mit ER. Teams: bestes Team Elektro Reisender/Clorinde/Nahida/Kazuha (Elektro-Resonanz plus Katalysieren); Elektro Reisender/Alhaitham/Baizhu/Kazuha; F2P Elektro Reisender/Lan Yan/Xingqiu/Fischl (Taser). Konstellationen: Alle Konstellationen können gratis durch Archon-Quests erhalten werden."
+}

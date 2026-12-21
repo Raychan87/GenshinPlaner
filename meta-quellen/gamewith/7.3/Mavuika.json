@@ -1,0 +1,88 @@
+{
+ "waffen": [
+  {
+   "key": "AThousandBlazingSuns",
+   "rang": 1,
+   "notiz": "Signaturwaffe: hohe Basis-ATK, CRIT DMG und CRIT Rate; verbessert Schaden on-field und off-field"
+  },
+  {
+   "key": "BeaconOfTheReedSea",
+   "rang": 2,
+   "notiz": "CRIT Rate-Substat plus ATK-Buff; kann CRIT Rate über 100 % bringen, daher auf Überkappe achten"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 3,
+   "notiz": "CRIT Rate und SCH-Buff; braucht Schild für konstanten Effekt, langes Refinement über Battle Pass"
+  },
+  {
+   "key": "TheUnforged",
+   "rang": 4,
+   "notiz": "Erhöht ATK deutlich; braucht Schild für maximalen Effekt, liefert aber keine CRIT-Werte"
+  },
+  {
+   "key": "MailedFlower",
+   "rang": 5,
+   "notiz": "Beste F2P-Option: EM und ATK; besonders gut für Melt- oder Verdampfen-Teams"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ObsidianCodex",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set on-field: 15 % SCH-Buff für Nachtseelen-Verbraucher plus 40 % CRIT Rate bei Aktivierung"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Bestes Set off-field: insgesamt 40 % Schaden-Bonus für Mavuika und Team (auch mit 2er-Effekt)"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Zweitbeste Wahl nur mit Furina; liefert 10 % weniger CRIT Rate als Obsidian Codex"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Solide Option für Melt- oder Verdampfen-Teams; schwerer auf hohe CRIT-Werte zu kommen"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  9
+ ],
+ "krit_wert": 170,
+ "notiz": "Mavuika ist eine 5-Sterne-Pyro-Schwertkämpferin (Tier SS; On-Field SS, Off-Field S, DPS SS, Support S), die als On-Field-DPS oder Off-Field-Sub-DPS/Support spielt. Ihr Skill (Moment des Benennens) beschwört die Allfeuerrüstung: gedrückt erscheint der Ring des Sengenden Glanzes, der regelmäßig Pyro-Schaden mit Nachtseelen verursacht; gedrückt gehalten erscheint der Flammenreiter, auf dem sie reiten und ihre Standardangriffe in Nachtseelen-Pyro-Schaden umwandeln kann. Ihr Burst (Stunde brennender Himmel) wird mit Kampfgeist ausgelöst: ein mächtiger Sonnensturz-Hieb, danach Zustand Schmelztiegel von Tod und Leben für 7 s (keine Nachtseelen-Verbrauch, erhöhter Unterbrechungswiderstand, SCH-Bonus durch Kampfgeist). Als Off-Field liefert sie durch Skill und Burst bis zu 80 % Gesamtschaden-Bonus für das Team. Schwächen: lange Combo und On-Field-Zeit; Off-Field nur alle 3 s Pyro-Auftragung (schlechter für Tartaglia-Teams); Burst-Buff nimmt mit der Zeit ab; kurzer Skill-Up time.",
+ "hinweis": "On-Field-Bau: Hauptwerte ATK% Sands / Pyro-SCH% Goblet / CRIT DMG Kreis; Nebenwerte CRIT Rate = CRIT DMG > EM = ATK%. Zielwerte: ATK 2000+, CRIT Rate 60 % (mit Obsidian Codex), CRIT DMG 200 %, EM 100+, keine ER. Off-Field-Bau: gleiche Hauptwerte, CRIT Rate 70 %, CRIT DMG 160 %, EM 100+, keine ER. Sets: Obsidian Codex 4 on-field (15 % SCH plus 40 % CRIT Rate; nach Burst 7 s keine Nachtseelen-Verbrauch, daher Rotation beachten), Scroll of the Hero of Cinder City 4 off-field (40 % Team-SCH-Bonus). Waffen: A Thousand Blazing Suns Signatur; Beacon of the Reed Sea (CRIT Rate + ATK, auf Überkappe achten); Serpent Spine (CRIT Rate + SCH-Buff, braucht Schild); The Unforged (ATK, braucht Schild); Mailed Flower (beste F2P, EM + ATK, gut für Melt/Verdampfen); Tidal Shadow (F2P Schmiede, ATK). Rotation: Skill zuerst (Ring oder Flammenreiter), dann Standardangriffe/heftige Schläge auf dem Flammenreiter, Burst bei ausreichend Kampfgeist (mind. 50 %), danach weiter mit Standardangriffen. Teams: bestes Team Mavuika/Xilonen/Bennett/Citlali; auch Mavuika/Mualani/Sucrose für Verdampfen. Konstellationen: C1 (Explikation des Nachtherrschers) erhöht max. Nachtseelenpunkte auf 120 und Kampfgeist-Gewinn um 25 %; C2 (Aschfahler Preis) gibt ATK-Bonus und Ring-VTD-Senkung oder Flammenreiter-SCH-Bonus; C3 (Brennende Sonne) +3 Burst-Stufen; C4 (Entschlossenheit der Anführerin) macht Kiongozi-Buff dauerhaft +10 %; C5 (Bedeutung der Wahrheit) +3 Skill-Stufen; C6 (Der Name der Menschheit entfesselt) starke Ring- und Flammenreiter-Verstärkungen."
+}

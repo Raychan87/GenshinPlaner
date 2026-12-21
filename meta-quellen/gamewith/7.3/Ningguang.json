@@ -1,0 +1,105 @@
+{
+ "waffen": [
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 1,
+   "notiz": "Bestes Main-DPS: KT-Substat plus Elementar-SCH-Stapel (max. 4); stark wenn on-field; Stapel gehen bei Wechsel verloren"
+  },
+  {
+   "key": "VividNotions",
+   "rang": 2,
+   "notiz": "Hoher Basis-ANG plus KSCH-Substat; Passiv-Effekt macht fast nichts, aber Basis-Stats sind sehr stark"
+  },
+  {
+   "key": "MemoryOfDust",
+   "rang": 3,
+   "notiz": "ANG-Substat plus ANG-Stapel (max. 4); stärker bei Schild; gut mit Kristallisieren-Schilden"
+  },
+  {
+   "key": "KagurasVerity",
+   "rang": 4,
+   "notiz": "KSCH-Substat plus Skill-SCH-Stapel (max. 3); leichter zu maximieren mit C2"
+  },
+  {
+   "key": "SolarPearl",
+   "rang": 5,
+   "notiz": "KT-Substat; Standardangriffe erhöhen Skill und Burst und umgekehrt"
+  },
+  {
+   "key": "SkywardAtlas",
+   "rang": 2,
+   "notiz": "Burst-DPS: ANG-Substat plus Elementar-SCH; Standardangriffe können Wolke für Zusatzschaden beschwören"
+  },
+  {
+   "key": "DodocoTales",
+   "rang": 6,
+   "notiz": "Beste F2P: ANG-Substat; Standardangriffe erhöhen heftigen Schlag und umgekehrt"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NighttimeWhispersInTheEchoingWoods",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: erhöht ANG und Geo-SCH nach Skill; stärker bei Kristallisieren-Schild; braucht Pyro/Hydro/Elektro/Kryo im Team"
+  },
+  {
+   "key": "NightOfTheSkysUnveiling",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Bestes Set im Lunar-Kristallisieren-Team; KT-Buff durch Aufkommender Glanz; EM verstärkt Lunar-Kristallisieren"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Nur mit Furina: LP-Änderungen erhöhen KT um bis zu 36 %; 2er erhöht Standard- und heftige Schlag-Schaden"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Burst-DPS: Burst gibt Team ANG-Buff; nur wenn niemand sonst im Team Noblesse hat (Buff stapelt nicht)"
+  },
+  {
+   "key": "ArchaicPetra",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "Burst-DPS: 2er Geo-SCH plus 2er Noblesse für Burst-SCH; jeder ANG% 2er kann Noblesse ersetzen wenn Main-DPS"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "geo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  10
+ ],
+ "krit_wert": 180,
+ "notiz": "Ningguang ist eine 4-Sterne-Geo-Katalysatorin (Tier C; On-Field D, DPS D), die als On-Field Geo Main-DPS oder Burst-DPS spielt. Standardangriffe geben Sternjade, heftiger Schlag feuert alle Sternjade auf einmal ab. Skill (Jadeschirm) blockiert gegnerische Geschosse und gibt 12 % Geo-SCH für 10 s an Durchgehende. Burst (Sternensplitter, 40 Energie) feuert zusätzliche Edelsteine ab, wenn Jadeschirm in der Nähe ist. Main-DPS Combo: Skill, durch Jadeschirm gehen, Burst, 3-mal Normalangriff, heftiger Schlag. Burst-DPS Combo: Skill, durch Jadeschirm gehen, Burst, herauswechseln. Schwächen: langsame Bewegung als Main-DPS; braucht viel Investment für Endgame.",
+ "hinweis": "Main-DPS Build: Hauptwerte ANG% Sands / Geo-SCH% Goblet / KT oder KSCH Kreis; Nebenwerte KT oder KSCH > ANG% > ER > festes ANG. Zielwerte: ANG 2.000+, KT 60 %+, KSCH 120 %+, ER 100–120 % (Burst nur 40 Energie, Albedo gibt Geo-Partikel). Sets: Nachtliches Geflüster in den widerhallenden Wäldern 4 (bestes Set, ANG plus Geo-SCH nach Skill, stärker bei Kristallisieren-Schild; braucht Pyro/Hydro/Elektro/Kryo im Team für Schild), Nacht der himmlischen Enthüllung 4 (bestes im Lunar-Kristallisieren-Team, KT-Buff plus EM), Schattenjäger 4 (nur mit Furina, LP-Änderungen geben bis zu 36 % KT), Altes Hofritual 4 (Burst-DPS, Team-ANG-Buff), Archaischer Fels 2 plus Altes Hofritual 2 (Burst-DPS). Waffen: Gebete der Vier Winde (bestes Main-DPS, KT plus Elementar-SCH-Stapel), Farbenfrohe Gedanken (hoher Basis-ANG plus KSCH), Ketten des Diesseits (ANG plus ANG-Stapel, stärker bei Schild), Kaguras Wahrheit (KSCH plus Skill-SCH-Stapel), Sonne und Mond (KT plus Normal/Skill/Burst-Synergie), Himmelsatlas (Burst-DPS, ANG plus Elementar-SCH), Dodoco-Geschichten (beste F2P, ANG). Teams: bestes Team Ningguang/Albedo/Durin/Nicole (Hexerei mit Geo- und Pyro-Resonanz); Lunar-Kristallisieren Ningguang/Linnea/Illuga/Columbina; Furina Ningguang/Xilonen/Furina/Nicole; F2P Ningguang/Kachina/Nicole/Xingqiu. Konstellationen: C1 (Berstende Splitter) Standardangriffe verursachen AoE-Schaden; C2 (Erschütterung) Jadeschirm-Zerbrechen setzt Abklingzeit zurück (6 s); C3 (Anordnung der Sterne) +3 Burst-Stufen; C4 (Verteidigungsformation) Jadeschirm gibt 10 % elementaren WDS; C5 (Majestätischer Jadeschirm) +3 Skill-Stufen; C6 (Leuchten der Sieben Sterne) Burst gibt 7 Sternjade für nächsten heftigen Schlag."
+}

@@ -1,0 +1,105 @@
+{
+ "waffen": [
+  {
+   "key": "SurfsUp",
+   "rang": 1,
+   "notiz": "Signaturwaffe: großer CRIT-DMG- und HP-Boost plus Normalangriff-SCH-Buff; in Verdampfen-Teams leicht auf max. Stapel zu halten"
+  },
+  {
+   "key": "SacrificialJade",
+   "rang": 2,
+   "notiz": "Großer HP- und EM-Wert plus CRIT Rate; mit Obsidian Codex CRIT Rate leicht auf Max; Effekt hält nur 10 s On-Field Zeit; eine der besten Optionen auf R5"
+  },
+  {
+   "key": "TomeOfTheEternalFlow",
+   "rang": 3,
+   "notiz": "Großer HP- und CRIT-DMG-Wert; erlaubt Fokus auf CRIT Rate; Charged-Attack-Buff ist verschwendet"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 4,
+   "notiz": "CRIT-DMG Stat Stick; 2 der Buffs passen zu Mualani; lange Abklingzeit des Passivs nicht ideal"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 5,
+   "notiz": "Großer EM-Wert plus Elementar-Schaden-Bonus (mit nur einem Hydro-Charakter +30 %); bufft auch Team-EM"
+  },
+  {
+   "key": "RingOfYaxche",
+   "rang": 6,
+   "notiz": "Beste F2P Schmiede: großer HP-Boost plus persönlicher SCH-Buff; kostenlos craftbar"
+  },
+  {
+   "key": "PrototypeAmber",
+   "rang": 7,
+   "notiz": "F2P Schmiede: HP-Boost plus Energie für Verbündete; eliminiert Heiler-Bedarf, aber erschwert CRIT-Balance"
+  },
+  {
+   "key": "AshGravenDrinkingHorn",
+   "rang": 8,
+   "notiz": "F2P Event: HP-Boost plus AoE-SCH basierend auf max. LP (alle 15 s); schwächste F2P-Option"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ObsidianCodex",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: große CRIT-Rate-Zuwendung (wichtig für One-Shot-Potenzial), erlaubt Fokus auf CRIT DMG; 15 % SCH-Buff"
+  },
+  {
+   "key": "HeartOfDepth",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Steigert Hydro-SCH und Normalangriff-SCH; Standard-Set bis Obsidian Codex 4 vorhanden; keine CRIT-Werte im Set-Effekt"
+  },
+  {
+   "key": "UnfinishedReverie",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Nur für Burn-Verdampfen-Teams mit Emilie oder Nahida; braucht brennende Gegner in Nähe; 50 % SCH-Buff stärker als Heart of Depth"
+  },
+  {
+   "key": "HeartOfDepth",
+   "teile": 2,
+   "rang": 4,
+   "notiz": "2er HP%- oder Hydro-SCH%-Set; gute Übergangslösung beim Farmen auf 4er"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_"
+  ],
+  "goblet": [
+   "hydro_dmg_",
+   "hp_"
+  ],
+  "circlet": [
+   "critDMG_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  2,
+  10,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Mualani ist eine 5-Sterne-Hydro-Katalysatorin (Tier S; On-Field S, DPS S), die als On-Field-DPS mit langsamen aber starken Hydro-Angriffen spielt. Ihr Skill (Haifischreitende Wellenspalterin) gibt 60 Nachtseelenpunkte und versetzt sie in Nachtseelensegen: sie steigt auf das Haifisch-Surfbrett (Bewegungsgeschwindigkeit + Unterbrechungswiderstand, Wasser/Phlogiston-Bewegung), wandelt Standardangriffe in Haifischbisse um (basierend auf max. LP, als Standardangriff gewertet). Bei Gegner-Kontakt werden diese als Beute markiert und Mualani erhält Wellenschwung-Stapel (max. 3, pro Gegner alle 0,7 s 1); bei 3 Stapeln wird der Haifischbiss zu Wogendem Haibiss (höherer Schaden). Haifischbiss entfernt Markierung und feuert Haifischgeschosse auf bis zu 5 markierte Gegner (Schaden bei 3+ Zielen auf 72 % reduziert). Ihr Burst (Haibitzen-Geschoss, 60 Energie) feuert ein verfolgendes Superhaigeschoss mit Nachtseelen-Hydro-Fächenschaden basierend auf max. LP. Passiv Hitzebeständiger Süßwasserkugelfisch: bei Wogendem-Haibiss-Treffer entsteht Kugelfisch-Ball, gibt 20 Nachtseelenpunkte zurück (max. 2 pro Nachtseelensegen). Schwächen: Steuerung im Nachtseelensegen etwas schwierig; verpasste Angriffe schwer zu erholen (Nachtseelenpunkte laufen weiter); braucht Teammitglied, das Pyro-Aura aufrechterhält (Haibiss ohne Verdampfen verliert viel Schaden).",
+ "hinweis": "HP-Bau: Hauptwerte HP% Sands / Hydro-SCH% oder HP% Goblet / CRIT DMG oder Rate Kreis; Nebenwerte CRIT Rate = CRIT DMG > HP% > EM. Zielwerte: HP 30.000+, CRIT Rate 40–60 % (ohne Obsidian Codex 40 %), CRIT DMG 150 %+, ER 130 % (Burst 60 Energie, jede Rotation). Obsidian Codex 4 gibt 40 % CRIT Rate im Kampf, daher kann auf CRIT DMG/HP% fokussiert werden. Sets: Obsidian Codex 4 (beste Wahl, CRIT Rate + 15 % SCH), Heart of Depth 4 (Hydro + Normalangriff-SCH, Alternative bis Obsidian Codex), Unfinished Reverie 4 (nur Burn-Verdampfen mit Emilie/Nahida, 50 % SCH), 2er HP% oder Hydro-SCH% als Übergang. Waffen: Surf Signatur (CRIT DMG + HP + Normalangriff-Buff, in Verdampfen-Teams leicht max. Stapel); Sacrificial Jade (HP + EM + CRIT Rate, Effekt nur 10 s On-Field, gut auf R5); Tome of the Eternal Flow (HP + CRIT DMG, Charged-Attack-Buff verschwendet); The Widsith (CRIT DMG, 2 Buffs passen, lange Abklingzeit); A Thousand Floating Dreams (EM + Elementar-Bonus, Team-EM); Ring of Yaxche (beste F2P Schmiede, HP + SCH); Prototype Amber (F2P Schmiede, HP + Team-Energie); Ash-Graven Drinking Horn (F2P Event, HP + AoE-SCH alle 15 s). Rotation: Skill für Nachtseelensegen, dann auf Gegner zufahren für Markierungen und Wellenschwung-Stapel, bei 3 Stapeln Wogender Haibiss, Burst für Superhaigeschoss; im Verdampfen-Team mit Pyro-Off-Field (z. B. Mavuika) für konstante Verdampfen-Procs. Teams: bestes Team Mualani/Mona/Mavuika/Sucrose; auch Mualani mit Pyro Traveler als kostenlosen Pyro-Applier. Konstellationen: C1 (Die gemütlichen Meztli) +66 % max. LP SCH für ersten Wogenden Haibiss und Haifischgeschosse, Nachtseelen-Verbrauch -30 % außerhalb Kampf; C2 (Mualani gibt alles!) 2 Wellenschwung-Stapel beim Nachtseelensegen-Eintritt, 1 pro Kugelfisch-Ball, +12 Nachtseelenpunkte nach 2 Bällen; C3 (Surfing auf fröhlichen Meeren) +3 Skill-Stufen; C4 (Haifisch frisst Kugelfische) 8 Energie pro Kugelfisch-Ball, +75 % Haibitzen-Geschoss-SCH; C5 (Surfbrett im gleichen Stil im Angebot!) +3 Burst-Stufen; C6 (Der Geist der Menschen der Quellen) entfernt Beschränkung des C1-SCH-Bonus pro Nachtseelensegen."
+}

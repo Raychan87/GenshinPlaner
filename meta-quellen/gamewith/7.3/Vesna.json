@@ -1,0 +1,115 @@
+{
+ "waffen": [
+  {
+   "key": "BeyondTheChrysalis",
+   "rang": 1,
+   "notiz": "Signaturwaffe: KT-SCH-Hauptstat plus Passiv gibt KT-SCH-Buff, Stellar Swirl SCH%-Buff und Energie-Regeneration bei jedem Skill/Burst; best-in-slot Option"
+  },
+  {
+   "key": "WhitelakeFrostfeather",
+   "rang": 2,
+   "notiz": "KT-Hauptstat plus zusätzlicher ANG; Stapelt Passiv einfach; Energie-Regeneration hilft Burst jeden Rotation; 2. beste Limited-Option"
+  },
+  {
+   "key": "Absolution",
+   "rang": 3,
+   "notiz": "KT-Stat-Stick mit offensiven Stats; Passiv gibt ANG und/oder EK-Vorteile; zuverlässige Alternative"
+  },
+  {
+   "key": "Azurelight",
+   "rang": 4,
+   "notiz": "KT-Stat-Stick mit offensiven Stats; Passiv gibt ANG und/oder EK-Vorteile; zuverlässige Alternative"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 5,
+   "notiz": "KT-Stat-Stick mit offensiven Stats; Passiv gibt ANG und/oder EK-Vorteile; zuverlässige Alternative"
+  },
+  {
+   "key": "LightOfFoliarIncision",
+   "rang": 6,
+   "notiz": "KT-Stat-Stick mit offensiven Stats; Passiv gibt ANG und/oder EK-Vorteile; zuverlässige Alternative"
+  },
+  {
+   "key": "NewBough",
+   "rang": 7,
+   "notiz": "Beste 4-Sterne: KT-SCH-Hauptstat plus ANG% und EK-Buffs; im Radiance-Zustand erhöht ANG% und gibt Stellar Glimmer SCH%-Buff; best bei mehreren Kopien"
+  },
+  {
+   "key": "HereticsMoltenBlade",
+   "rang": 8,
+   "notiz": "Battle Pass: KT-Rate-Hauptstat plus ANG nach Skill-Nutzung; gute Option wenn Battle Pass verfügbar; best bei R5"
+  },
+  {
+   "key": "Emberwell",
+   "rang": 2,
+   "notiz": "Beste F2P Schmiede: EK-Hauptstat plus ANG nach Reaktion und zusätzlicher Stellar Swirl-Schaden; konstant aktiv da Vesna immer Stellar Swirl auslöst; best bei R5"
+  },
+  {
+   "key": "FinaleOfTheDeep",
+   "rang": 3,
+   "notiz": "F2P Schmiede: ANG-Hauptstat plus mehr ANG; mit Heiler im Team Bond of Life aktivieren; best bei R5"
+  },
+  {
+   "key": "IronSting",
+   "rang": 4,
+   "notiz": "F2P Schmiede: EK bereit; Passiv nicht besonders passend aber temporäre Option bis bessere Waffe"
+  },
+  {
+   "key": "PrototypeRancour",
+   "rang": 5,
+   "notiz": "F2P Schmiede: ANG bereit; Passiv nicht besonders passend aber temporäre Option bis bessere Waffe"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ScarletProof",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: Stellar Swirl-orientiert mit zusätzlichem KT-Rate und Stellar Swirl Reaktionsschaden-Erhöhung; passt perfekt zu Vesna"
+  },
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative: 4er reduziert SWIRL-Element RES um 40%; 2er gibt Anemo-SCH%; brauchbar als Swirl-Treiber"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  3,
+  5,
+  4
+ ],
+ "krit_wert": 180,
+ "notiz": "Vesna ist eine 5-Sterne-Anemo-Schwertkämpferin (Tier SS; On-Field SS, DPS SS), die als On-Field Stellar Swirl DPS spielt. Skill aktiviert 'Armed for Action' Zustand mit Anemo-Infusion; Angriffe generieren 'Sword Essence' Stapel für speziellen Skill. Spezieller Skill ruft 'Spirit Blade' herbei der Stellar Swirl Schaden verursacht wenn Vesna im 'Radiance: Stellar Swirl' Zustand ist. Passive: einfach zu spielen, mobil mit weitem AoE; bevorzugt mindestens zwei Kryo-Teammates für konsistente Stellar Swirl Auslöser. Schwächen: abhängig von dedizierten Reaktions-Supports; nicht immun gegen Knockback/Unterbrechung im Skill-Zustand.",
+ "hinweis": "Build: On-Field Stellar Swirl DPS mit Fokus auf offensive Stats. Hauptwerte: ANG% Sands / ANG% Goblet / KT oder KSCH Kreis (kein Anemo-Kelch). Nebenwerte: ER > KT = KSCH > ANG% > EK. Zielwerte: ANG 2400~, KT 80%+, KSCH 160%+, EK 100-200~, ER 130% ohne Signaturwaffe oder 120-125% mit Signaturwaffe. Sets: Rote Bewährung 4 (bestes Stellar Swirl-Set mit KT-Rate und Stellar Swirl SCH), Wehender grüner Wind 4 (Alternative für Swirl-Treiber). Waffen: Jenseits der Chrysalis (Signatur, best-in-slot, KT-SCH plus Stellar Swirl-Boni), Weißsee-Frostfeder (2., KT plus ANG plus Energie), Absolution/Azurlight/Urzeitlicher Jade-Schnitter/Licht der Blattritzung (KT-Stat-Sticks), Neuer Ast (beste 4-Sterne, KT-SCH plus ANG/EK), Ketzers geschmolzene Klinge (Battle Pass, KT-Rate), Flammenquelle (beste F2P Schmiede, EK plus Stellar Swirl-Boni), Finale der Tiefe (F2P Schmiede, ANG), Eisenstich/Prototyp-Zorn (temporäre Optionen). Rotation: Skill für Armed for Action, Angriffe für Sword Essence Stapel, spezieller Skill für Spirit Blade mit Stellar Swirl Schaden; im Radiance-Zustand. Teams: bestes Team Vesna/Anastasya/Odette/Vodyanitsa (Stellar Swirl mit Snezhnaya-Charaktern); Vesna mit mindestens zwei Kryo-Teammates für konsistente Stellar Swirl. Konstellationen: C1-C6 verbessern Schaden und Stellar Swirl-Mechanik."
+}

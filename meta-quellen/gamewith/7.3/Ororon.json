@@ -1,0 +1,104 @@
+{
+ "waffen": [
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 1,
+   "notiz": "Bestes: ER-Substat plus Team-EM und ANG-Buff; Sigil-Stapel leicht mit Multi-Hit Skill und Burst; hilft Energie-Anforderungen"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 2,
+   "notiz": "Für Sub-DPS: erhöht eigenen Schaden; KT-Substat"
+  },
+  {
+   "key": "SkywardHarp",
+   "rang": 3,
+   "notiz": "Gutes Stat-Weapon: gibt sowohl KT als auch KSCH"
+  },
+  {
+   "key": "AlleyHunter",
+   "rang": 4,
+   "notiz": "Bestes 4-Sterne für Ororon Sub-DPS; bei R5 größerer SCH-Buff für Off-Field Ororon; Signaturwaffe"
+  },
+  {
+   "key": "TheStringless",
+   "rang": 4,
+   "notiz": "EM-Weapon für Elektro-geladen-Schaden; erhöht auch Skill und Burst-Schaden"
+  },
+  {
+   "key": "ChainBreaker",
+   "rang": 5,
+   "notiz": "Beste F2P Schmiede: für Regenbogen- oder Natlan-Teams; gibt ANG und EM in einem Weapon"
+  },
+  {
+   "key": "FavoniusWarbow",
+   "rang": 2,
+   "notiz": "F2P Quest: kein Buff aber Multi-Hit Skill nutzt es; braucht KT um Energie-Partikel für Team zu erzeugen"
+  },
+  {
+   "key": "FadingTwilight",
+   "rang": 2,
+   "notiz": "F2P Event: erhöht ER und Schaden; Schaden-Buff rotiert von schwach zu stark"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für Support: erhöht Team-Elementar-SCH-Buff und regeneriert Energie für Ororon selbst; mehr Burst-Chancen"
+  },
+  {
+   "key": "ThunderingFury",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Schaden-orientiertes Set: erhöht Elektro-geladen-Schaden"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Erhöht Burst-Schaden und ER; gut für Burst-Up time"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Support-Set für häufigen Burst-Einsatz als Sub-DPS; mögliches ANG% Buff-Overlapping bei C6"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  8,
+  9,
+  10
+ ],
+ "krit_wert": 160,
+ "notiz": "Ororon ist ein 4-Sterne-Elektro-Bogen (Tier A; Off-Field A, DPS A), der als Off-Field Elektro Sub-DPS für Elektro-geladene Teams spielt. Skill (Kette des Zwielichts) wirft Seelenkugel die zwischen Gegnern hüpft und mit Nachtseelen versehener Elektro-Schaden verursacht. Burst (Gedämpftes Echo der Finsternis, 60 Energie) beschwört Ultraschall-Seelenauge das Gegner verspottt und fortlaufend AoE Elektro-Schaden verursacht. Passive Nachtschatten-Synästhesie: Nachtseelenpunkte durch Nachtseelenaufbruch (+40) und Hydro/Elektro-Treffer (+5); bei genügend Punkten und Elektro-geladen/Mond unter Strom/Nachtseelen-Schaden wird Nachtseelensegen aktiviert: Feinfühligkeit verursacht 160 % ANG Elektro-Schaden auf bis zu 4 Gegner (1,8 s Abklingzeit). Passive Aspekt-Katalysator: nach Skill-Treffer Aspektsiegel für 15 s; gibt aktiver Figur und Ororon selbst 3 Energie bei Treffern. Schwächen: oft braucht zweites Elektro für Elektro-geladen; Burst ist stationär und kann falsch positioniert werden.",
+ "hinweis": "Build: Hauptwerte ANG% Sands / Elektro-SCH% Goblet / KT oder KSCH Kreis; Nebenwerte KT = KSCH > ER > ANG%. Zielwerte: ANG 1.500+, KT 80 %+, KSCH 160 %+, ER 170 % (Burst von Zeit zu Zeit nötig; wenn kein Elektro-Applikation wird Elektro-geladen nicht ausgelöst und Passive für Off-Field-Schaden nicht aktiviert; wenn nicht solo Elektro, kann ER für mehr Schaden-S Stats reduziert werden). Sets: Schriftrolle des Recken der aschenen Stadt 4 (bestes Set für Support, Team-Elementar-SCH-Buff plus eigene Energie-Regeneration), Donnernder Zorn 4 (Schaden-Set für Elektro-geladen), Wappen des getrennten Schicksals 4 (Burst-Schaden plus ER), Altes Hofritual 4 (Support-Set für häufigen Burst). Waffen: Letzter Seufzer (bestes, ER plus Team-EM und ANG, Sigil-Stapel leicht), Aqua Simulacra (Sub-DPS Schaden), Himmelsflügel (KT und KSCH), Gassenjäger Signatur (bestes 4-Sterne, R5 größerer Off-Field SCH-Buff), Der Sehnenlose (EM für Elektro-geladen plus Skill/Burst-SCH), Zersprungene Ketten (beste F2P Schmiede, ANG plus EM für Regenbogen/Natlan), Favonius-Jagdbogen (F2P Quest, Multi-Hit plus KT für Energie), Ausklingende Dämmerung (F2P Event, ER plus Schaden). Rotation: Skill verwenden, Burst vor dem Wechsel; Off-Field Sub-DPS ist einfach da nur Skill für Buffs nötig; Burst verspottt Gegner. Teams: bestes Team Ororon/Neuvillette/Furina/Ineffa (Lunar-geladen mit Elektro- und Hydro-Resonanz); Ororon/Ifa/Xingqiu/Ineffa (Natlan Lunar-geladen mit EM-Build); Ororon/Chasca/Furina/Bennett (Chasca Regenbogen); F2P Ororon/Sucrose/Xingqiu/Fischl. Konstellationen: C1 (Pfad im Waldnebel) Seelenkugel hüpft 2-mal zusätzlich; getroffen Gegner erhalten Dunkelheit der Nacht für 12 s (+50 % Feinfühligkeit-Schaden); C2 (Bienenkönig des versteckten Honigweins) Spirituelle Empfindlichkeit für 9 s: +8 % Elektro-SCH plus weitere +8 % pro zusätzlichem getroffenem Gegner (max. +32 %); C3 (Geisterkäfig der Fledermaus im Nest) +3 Burst-Stufen; C4 (Geheimnisse wie nächtlicher Wind) Ultraschall-Seelenauge dreht 25 % schneller; Ororon erhält 8 Energie nach Burst; C5 (Geschenk für die Seele) +3 Skill-Stufen; C6 (Ode an die Quellen der Tiefe) nach Feinfühligkeit erhält aktive Figur +10 % ANG für 9 s (max. 3 Stapel); Burst löst einen Feinfühligkeit-ähnlichen Effekt aus mit 200 % Schaden."
+}

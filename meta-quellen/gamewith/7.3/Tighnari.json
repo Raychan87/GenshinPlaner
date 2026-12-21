@@ -1,0 +1,115 @@
+{
+ "waffen": [
+  {
+   "key": "HuntersPath",
+   "rang": 1,
+   "notiz": "Signaturwaffe: KT-Rate-Substat plus Verwüstungs-Schaden-Buff basierend auf EM; beste Wahl"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 2,
+   "notiz": "KT-SCH-Substat plus Schaden-Buff bei naher Distanz; eine der besten Generalisten-Bögen"
+  },
+  {
+   "key": "TheFirstGreatMagic",
+   "rang": 3,
+   "notiz": "KT-SCH-Substat plus Verwüstungs-Schaden; externe ANG%-Quelle nutzbar"
+  },
+  {
+   "key": "PolarStar",
+   "rang": 4,
+   "notiz": "KT-Rate-Substat plus Skill und Burst-Schaden-Buff; für max. ANG-Buff Normalangriff am Combo-Start"
+  },
+  {
+   "key": "AstralVulturesCrimsonPlumage",
+   "rang": 5,
+   "notiz": "KT-SCH-Substat; erste Passiv-Hälfte nicht auslösbar aber zweite Hälfte für Verwüstungs-Schaden"
+  },
+  {
+   "key": "ThunderingPulse",
+   "rang": 6,
+   "notiz": "KT-SCH-Substat; Normalangriffs-Buff nicht gut für Tighnari; eher Stat-Stick"
+  },
+  {
+   "key": "SkywardHarp",
+   "rang": 6,
+   "notiz": "KT-Rate-Substat plus KT-SCH-Buff; eher Stat-Stick"
+  },
+  {
+   "key": "AmosBow",
+   "rang": 7,
+   "notiz": "ANG-Substat plus Verwüstungs-Schaden abhängig von Distanz; keine KT-Substat also hohe Artefakt-Werte nötig"
+  },
+  {
+   "key": "TheViridescentHunt",
+   "rang": 8,
+   "notiz": "Battle Pass: KT-Rate plus Wirbel für Gegner-Sammeln; Passiv wenig für Schaden"
+  },
+  {
+   "key": "Slingshot",
+   "rang": 2,
+   "notiz": "Beste F2P: KT-Rate-Substat plus Verwüstungs-Schaden-Buff bei Nahdistanz (0,3 s); best bei R5"
+  },
+  {
+   "key": "WindblumeOde",
+   "rang": 3,
+   "notiz": "F2P Event: EM-Substat für bestes EM-Ziel; best bei R5; nicht mehr erhältlich ohne Event"
+  }
+ ],
+ "sets": [
+  {
+   "key": "WanderersTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: 4er Verwüstungs-Schaden-Buff plus 2er EM; kann nicht direkt gefarmt werden"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2. bestes Set: EM plus ANG%; besser als Wanderer's Troupe mit Signaturwaffe; leicht zu farmen"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "2er KT-Rate und 4er Verwüstungs-Schaden-Buff"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "dendro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  5,
+  3,
+  4
+ ],
+ "krit_wert": 180,
+ "notiz": "Tighnari ist eine 5-Sterne-Dendro-Bogenschütze (Tier A; On-Field B, DPS B), die als On-Field DPS mit Voll geladenen Verwüstungsschüssen spielt. Skill (Vijnana-Phala Mine) platziert eine Mine die AoE-Dendro-Schaden verursacht und Team-EM erhöht. Burst (Fashioner's Tanglevine Shaft) feuert homogenisierende Pfeile mit AoE-Dendro-Schaden. Passive A1: nach Kranz-Pfeil +50 EM für 4 s; A4: Verwüstungs- und Burst-Schaden +0,06% pro EM (max. 60%). Schwächen: Ziel mit Bogen kann tricky sein; Unterbrechung beim Laden reduziert DPS; schlecht gegen mehrere Gegner; Baseline durchschnittlich.",
+ "hinweis": "Build: On-Field DPS mit Fokus auf EM und KT. Hauptwerte: EM oder ANG% oder ER% Sands / Dendro-SCH% Goblet / KT oder KSCH Kreis. Nebenwerte: ER > KT > EM. Zielwerte: ER 130-140% mit zweitem Dendro / 150-160% als einziger Dendro, EM 300-400, KT/KSCH 70/140 oder 80/200. Sets: Wanderers Troupe 4 (bestes, Verwüstungs-Schaden plus EM), Vergoldeter Traum 4 (2. bestes, EM plus ANG%, besser mit Signaturwaffe), Marechaussee-Jäger 4 (2er KT plus 4er Verwüstung). Waffen: Jägerpfad (Signatur, bestes, KT-Rate plus Verwüstungs-Buff basierend auf EM), Aqua Simulacra (KT-SCH plus Schaden-Buff), Die Erste große Magie (KT-SCH plus Verwüstungs-Schaden), Polarstern (KT-Rate plus Skill/Burst-Buff), Astral Vultures Crimson Plumage (KT-SCH plus Verwüstungs-Buff), Donnerimpuls/Himmelssyna (Stat-Sticks), Amor-Bogen (ANG plus Verwüstungs-Schaden), Grasgrüner Jagdbogen (Battle Pass, KT). F2P: Steinschleuder (beste F2P, KT-Rate plus Verwüstungs-Schaden, best R5), Windblumenode (F2P Event, EM). Rotation: Skill für Mine und EM, Voll geladene Verwüstungsschüsse für Kranz-Pfeile, Burst für homogenisierende Pfeile; Quickswap-Rotation Skill → Clusterbloom-Pfeile → Burst → raus. Teams: bestes Team Tighnari/Yae Miko/Nahida/Zhongli (Spread/Hyperbloom); F2P Teams mit Dendro-Reaktionen. Konstellationen: C6 macht ihn konkurrenzfähig mit C0 Alhaitham."
+}

@@ -1,0 +1,98 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusLance",
+   "rang": 1,
+   "notiz": "Bestes: ER-Substat erreicht Energie-Anforderungen leicht; Passiv erzeugt klare Energie-Partikel für Team; braucht KT-Rate; best bei R5"
+  },
+  {
+   "key": "EngulfingLightning",
+   "rang": 2,
+   "notiz": "Viel ER aus Substat und Passiv; Passiv mehr auf eigenen Schaden ausgerichtet was bei Rosaria nicht investiert ist"
+  },
+  {
+   "key": "SkywardSpine",
+   "rang": 3,
+   "notiz": "ER-Substat plus KT-Buff vom Passiv hilft Teamwide-KT-Buff zu maxen; Schaden-Teil wenig nützlich off-field"
+  },
+  {
+   "key": "StaffOfTheScarletSands",
+   "rang": 4,
+   "notiz": "KT-Substat ermöglicht Teamwide-KT-Buff zu maxen; Passiv mehr auf eigenen Schaden als Utility"
+  },
+  {
+   "key": "LumidouceElegy",
+   "rang": 4,
+   "notiz": "KT-Substat für Teamwide-KT-Buff; Passiv mehr auf eigenen Schaden; machbar wenn ER über Artefakte erreicht"
+  },
+  {
+   "key": "TheCatch",
+   "rang": 2,
+   "notiz": "Beste F2P: ER-Substat plus Burst-KT- und Schaden-Buff; best bei R5; acquisition durch Fischen kann mühsam sein"
+  },
+  {
+   "key": "PrototypeStarglitter",
+   "rang": 3,
+   "notiz": "F2P Schmiede: gleicher ER-Substat wie Der Fang; Passiv inconsequential in Teams wo sie nicht on-field ist"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Typische Wahl: Team-ANG%-Buff nach Burst; 2er erhöht auch Burst-Schaden für eigenen Schaden"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Obwohl kein Nightsoul-Burst: 12 % SCH-Buff bei Elementarreaktion; gut für HP-skalierende DPS; 2er mit Natlan-Charakter gibt Energie"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative wenn anderer Off-Field-Support schon Noblesse hat; gut für On-Field-DPS die davon profitieren"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "2er gibt ER% was Energie-Anforderungen erleichtert; Burst kann durch ER-zu-SCH-Konvertierung Schaden machen"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_"
+  ],
+  "goblet": [
+   "cryo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {"stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  8,
+  9,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Rosaria ist eine 4-Sterne-Kryo-Stangenwaffen (Tier B; Off-Field B, DPS C), die als Quick-Swap Sub-DPS oder Support spielt. Skill (Erschütterndes Geständnis) teleportiert sie hinter ein Ziel und verursacht Kryo-Schaden; kann bei großen Gegnern nicht dahinter teleportieren. Burst (Letzte Salbung, 60 Energie) erzeugt Eislanze die initial Kryo-Schaden verursacht und periodisch Kryo in kleinem AoE appliziert. Passive Schatten der Beichte: +12 % eigene KT für 5 s bei KT-Treffer von hinten mit Skill. Passive Beistand aus der Dunkelheit: Burst erhöht KT aller Teammates (außer Rosaria) um 15 % ihrer eigenen KT für 10 s (max. 15 %). Schwächen: Burst-AoE nicht sehr breit; Burst ist stationär und erfordert Aufmerksamkeit bei mobilen Gegnern; KT-Buff nicht maxed bei großen Gegnern/Bossen da sie nicht dahinter teleportieren kann.",
+ "hinweis": "Build: Off-Field Kryo Sub-DPS mit Fokus auf ER für Burst. Hauptwerte: ER% Sands / Kryo-SCH% Goblet / KT oder KSCH Kreis; Nebenwerte: ER > KT oder KSCH > ANG%. Zielwerte: ER 200–220 % mit Kryo-Teammate, 220–240 % ohne; KT/KSCH 73/140 oder 88/160 (73/140 mit Kryo-Resonanz, 88/160 ohne für max. Teamwide-KT-Buff). Erst ER, dann KT für Favonius-Lance Passiv. Sets: Altes Hofritual 4 (bestes, Team-ANG%-Buff nach Burst plus 2er Burst-SCH), Schriftrolle des Recken der aschenen Stadt 4 (12 % SCH-Buff bei Reaktion; gut für HP-DPS; 2er mit Natlan gibt Energie), Ausbilder 4 (Alternative wenn anderer Noblesse hat), Wappen des getrennten Schicksals 4 (2er ER% erleichtert Energie). Waffen: Favonius-Lanze (bestes, ER plus Team-Energie-Partikel; braucht KT; best bei R5), Grasschnittstrahl (viel ER aber Passiv auf eigenen Schaden), Himmelsgrat (ER plus KT-Buff), Stab der roten Sande/Lumidouce-Elegie (KT für Teamwide-KT-Buff); F2P: Der Fang (ER plus Burst-KT und Schaden), Prototype-Starglitter (F2P Schmiede, gleicher ER). Rotation: Supports mit längeren Dauern zuerst, zu Rosaria wechseln, Skill dann Burst, andere Supports mit kürzeren Dauern, zu On-Field-DPS für Combo; wiederholen. Teams: bestes Team Rosaria/Mavuika/Citlali/Bennett (Dual-Kryo Mavuika Melt mit zusätzlicher Kryo-Applikation); Rosaria/Skirk/Furina/Escoffier (Skirk Freeze Team); F2P Rosaria/Kaeya/Xiangling/Bennett (Melt mit Burst). Konstellationen: C1 (Lenkung der Sünden) +10 % Angriffs-GSW und +10 % Normalangriff-Schaden für 4 s nach KT; C2 (Land des Unheils) +4 s Eislanze-Dauer; C3 (Beichtritual) +3 Skill-Stufen; C4 (Bittere Gnade) KT mit Skill stellt 5 Energie wieder her (1-mal pro Skill); C5 (Letztes Gebet) +3 Burst-Stufen; C6 (Im Namen der Götter) Burst-Angriffe senken physischen WDS um 20 % für 10 s."
+}

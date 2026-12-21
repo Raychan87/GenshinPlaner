@@ -1,0 +1,101 @@
+{
+ "waffen": [
+  {
+   "key": "XiphosMoonlight",
+   "rang": 1,
+   "notiz": "Bestes: EM-Substat 165 plus ER für sich und Team basierend auf EM; flexible Buff für jedes Team; löst Energie-Probleme"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 2,
+   "notiz": "EM-Substat 198 plus Team-Buffs; braucht mehr ER durch Substats"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 3,
+   "notiz": "Beste F2P Option: ER-Substat 61.3%; mit KT kann Team mit Energie versorgen"
+  },
+  {
+   "key": "SacrificialSword",
+   "rang": 4,
+   "notiz": "ER-Substat 61.3%; erlaubt Skill zweimal einzusetzen; braucht mehr ER durch Substats"
+  },
+  {
+   "key": "SapwoodBlade",
+   "rang": 5,
+   "notiz": "Beste F2P Schmiede: ER-Substat 30.6%; erzeugt Blatt das EM für Verbündete boostet; kostenlos erhältlich"
+  },
+  {
+   "key": "IronSting",
+   "rang": 6,
+   "notiz": "F2P Schmiede: EM-Substat 165; erhöht Reaktionsschaden aber braucht on-field zu sein"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: senkt Dendro-WDS um 30%; funktioniert am besten da Reisender normalerweise zweiter Dendro-Charakter ist"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative: EM je nach Team-Elementen plus ANG%"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Team-ANG%-Buff nach Burst; gut für Reaktions-Support"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Teamwide EM-Boost nach Reaktion; verstärkt Vaporize/Schmelz-Schaden"
+  },
+  {
+   "key": "TheExile",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Stellt 2 Energie an alle nach Burst wieder her; erleichtert ER in Reaktions-Spam-Teams"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_"
+  ],
+  "goblet": [
+   "eleMas",
+   "dendro_dmg_"
+  ],
+  "circlet": [
+   "eleMas",
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {"stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  9,
+  9,
+  8
+ ],
+ "krit_wert": null,
+ "notiz": "Dendro Reisender ist eine 5-Sterne-Dendro-Schwertkämpfer (Tier B; Off-Field B, DPS C), die als Burst-Support für Dendro-Reaktionen spielt. Skill verursacht Dendro-Schaden. Burst (Lea Lotus Lamp) ist groß für Reaktionen mit breiter AoE und hohe Dendro-Applikation off-field. Passive: alle Konstellationen können gratis erhalten werden. Schwächen: sehr hohe Burst-Kosten machen viel ER nötig; Burst kann schnell enden bei Kontakt mit Pyro.",
+ "hinweis": "Build: Dendro Reaktions-Support mit Fokus auf EM und ER. Hauptwerte: ER% Sands / EM oder Dendro-SCH% Goblet / EM oder KT oder KSCH Kreis. Nebenwerte: EM > ER > KT > KSCH. Zielwerte: EM maximieren für Reaktionsschaden, ER 180%+ für Burst-Uptime. Sets: Tiefenwalder-Erinnerungen 4 (bestes, senkt Dendro-WDS um 30%), Vergoldeter Traum 4 (Alternative), Altes Hofritual 4 (Team-ANG-Buff), Ausbilder 4 (Teamwide EM-Boost), Verbannung 4 (Energie für alle nach Burst). Waffen: Xiphos-Mondlicht (bestes, EM plus ER für sich und Team), Freiheitsschwur (EM plus Team-Buffs, braucht mehr ER), Favonius-Schwert (beste F2P Option, ER plus Team-Energie bei KT), Opfer-Schwert (ER plus Skill-Reset), Sapwood-Klinge (beste F2P Schmiede, ER plus EM-Blatt), Eisenstich (F2P Schmiede, EM aber braucht on-field). Rotation: Off-Field Burst für Dendro-Applikation und Reaktionen, Skill für Schaden; Burst jede Rotation für Uptime. Teams: bestes Team Dendro Reisender/Yae Miko/Raiden Shogun/Kokomi (Quicken/Hyperbloom mit Raiden Energie); Dendro Reisender/Furina/Kuki Shinobu/Bennett; F2P Dendro Reisender/Fischl/Lisa/Barbara (Electro-Charged/Hyperbloom). Konstellationen: Alle Konstellationen können gratis durch Archon-Quests erhalten werden."
+}

@@ -1,0 +1,124 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusLance",
+   "rang": 1,
+   "notiz": "Bestes: ER%-Stat hilft Yaoyao Burst bereit zu bekommen; Passiv gibt Energie für ganzes Team inklusive sich selbst; braucht etwas KT-Rate um es richtig zu nutzen"
+  },
+  {
+   "key": "SkywardSpine",
+   "rang": 2,
+   "notiz": "Battle Pass: ER%-Stat macht es einfacher Burst wieder aufzuladen; keine weitere Team-Nutzen was Rang gegen Favonius Lance senkt; Option wenn keine andere Wahl"
+  },
+  {
+   "key": "DialoguesOfTheDesertSages",
+   "rang": 2,
+   "notiz": "Beste F2P Event: HP%-Substat die Yaoyao will; gibt Energie nach Auslösen von Heilung die Yaoyao leicht machen kann; nicht mehr erhältlich; best bei R5"
+  },
+  {
+   "key": "BlackTassel",
+   "rang": 3,
+   "notiz": "F2P: einer der wenigen Stangenwaffen mit HP%-Substat; Passiv nicht noteworthy; keine Energie-Gewinn aber Option für bessere Heilung dank erhöhtem HP"
+  },
+  {
+   "key": "RightfulReward",
+   "rang": 4,
+   "notiz": "Beste F2P Schmiede: gibt Energie wann immer Yaoyao geheilt wird; nicht so gut im Vergleich zu anderen F2P Waffen; best bei R5"
+  },
+  {
+   "key": "DragonspineSpear",
+   "rang": 2,
+   "notiz": "Beste für On-Field Bloom Team: gibt Yaoyao die EK die sie für effektiven Bloom-Teammate für Nilou braucht; best bei R5"
+  },
+  {
+   "key": "KitainCrossSpear",
+   "rang": 5,
+   "notiz": "Schmiedbare EK-Option; Passiv stellt nach Skill Energie wieder her; schlägt Favonius Lance wenn viele Bloom-Kerne vorhanden"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: reduziert Dendro-RES bei Skill-Treffern; Holder für Dendro-RES shred in Dendro-Teams"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2er HP skaliert Heilung; 4er gibt Team ANG und Schildstärke bei Skill-Treffer; für Teams ohne RES-Shred"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Gibt Team nach Reaktion 120 EK; billig farmbar und echter Gewinn in Hyperbloom- oder Burgeon-Teams"
+  },
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Wandelt Überheilung in Schaden um; für On-Field-Yaoyao wenn kein Support-Set gebraucht wird"
+  },
+  {
+   "key": "MaidenBeloved",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Reiner Heilungsbonus; 4er verlängert Heilung aufs Team; wenn Überleben wichtiger ist als Team-Schaden"
+  },
+  {
+   "key": "FlowerOfParadiseLost",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "Verstärkt Bloom, Hyperbloom und Burgeon; Heiler wird Reaktions-Enabler; 2er gibt flache EK"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 7,
+   "notiz": "EK und ANG je nach Teamzusammensetzung; am höchsten in Dendro-Lineups in denen sie selbst die Reaktion auslöst"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "enerRech_",
+   "eleMas"
+  ],
+  "goblet": [
+   "hp_",
+   "eleMas"
+  ],
+  "circlet": [
+   "heal_",
+   "hp_",
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "hp"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  2,
+  5,
+  3
+ ],
+ "krit_wert": null,
+ "notiz": "Yaoyao ist eine 4-Sterne-Dendro-Stangenwaffen (Tier A; Off-Field A, Sustain S), die als Off-Field Dendro Support oder Heilerin spielt. Skill 'Raphanus Sky Cluster' beschwört 'Yuegui', einen mechanischen Hasen der 'White Jade Radishes' wirft um Verbündete zu heilen oder Dendro-Schaden an nahe Gegener zu verursachen. Burst 'Moonjade Descent' beschwört größeren Yuegui der um sie herum folgt und rapid Radishes wirft die heilen und AoE Dendro-Schaden verursachen während er ihre Bewegungsgeschwindigkeit und Dendro-Resistenz erhöht. Passive: einfach zu spielen; decent bis starke Heilung; wendet Dendro in Bereich an making sie gut gegen mehrere Ziele; kann Deepwood Memories in Dendro-Teams halten. Schwächen: niedriger Selbst-Schaden; gibt keine andere Nutzen beyond Heilung und Artefakt-Set-Buff; teamweite Heilung braucht sie on-field zu sein; On-Field-Modus nach Burst kann frustrierend sein da keine erhöhte Unterbrechungsfestigkeit.",
+ "hinweis": "Build: Off-Field Heiler und Support mit Fokus auf HP und ER. Hauptwerte: HP% oder ER% Sands / HP% oder EK Goblet / Heilungsbonus% oder HP% oder EK Kreis. Nebenwerte: ER% > KT-Rate > HP% > flach HP/EK. Zielwerte Off-Field: HP 40.000+, KT 50% mit Favonius Lance, KSCH 100%, ER 260% ohne anderen Dendro-Teammate oder 220%+ mit anderem Dendro-Teammate. Zielwerte On-Field Nilou Bloom: EK 800~, ER 220%+ mit anderem Dendro-Teammate. Sets: Tiefe Waldes Erinnerungen 4 (bestes Set für Dendro-RES shred), Beharrlichkeit der Millelith 4 (HP plus Team-ANG und Schildstärke), Ausbilder 4 (120 EK nach Reaktion), Meereshäutige Klammer 4 (Überheilung in Schaden für On-Field), jungfräuliche Zuneigung 4 (Heilung aufs Team), Blume der verlorenen Paradies 4 (Bloom/Hyperbloom/Burgeon Verstärkung), Goldene Träume 4 (EK und ANG je nach Team). Waffen: Favonius-Lanze (bestes, ER plus Team-Energie), Himmelsgrat (Battle Pass, ER-Stat), Dialoge der Wüstensenioren (beste F2P Event, HP plus Energie nach Heilung), Schwarze Quaste (F2P, HP-Stat), Rechtmäßiger Lohn (beste F2P Schmiede, Energie bei Heilung), Drachengrat-Speer (beste für On-Field Bloom, EK), Kitain-Kreuzlanze (Schmiedbare EK-Option). Rotation: Skill für Yuegui Heiler und Dendro-Applikation; Burst für stärkere Team-Heilung und AoE Dendro; als Deepwood-Holder für Dendro-RES shred. Teams: bestes Off-Field Team Yaoyao/Alhaitham/YaeMiko/Fischl; On-Field Bloom Team Yaoyao/Nilou/Nahida/Kokomi; Hyperbloom Teams mit Fischl; Aggravate Teams mit Fischl. Konstellationen: C6 verbessert Heilung und Dendro-Applikation in Nilou Bloom Teams."
+}

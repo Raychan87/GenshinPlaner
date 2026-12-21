@@ -1,0 +1,97 @@
+{
+ "waffen": [
+  {
+   "key": "CalamityQueller",
+   "rang": 1,
+   "notiz": "Signaturwaffe: erhöht Elementar-SCH und ANG bei Skill-Nutzung; beste Wahl für Shenhe"
+  },
+  {
+   "key": "EngulfingLightning",
+   "rang": 2,
+   "notiz": "ER-Substat plus zusätzlicher ANG basierend auf ER; besser für Burst-Uptime"
+  },
+  {
+   "key": "MountainBracingBolt",
+   "rang": 3,
+   "notiz": "ER-Substat; bufft Elementar-Skill-Schaden nahe Verbündeter nach Skill-Nutzung"
+  },
+  {
+   "key": "SkywardSpine",
+   "rang": 4,
+   "notiz": "ER-Substat plus KT- und Normalangriffs-GSW-Buff; hohes Basis-ANG"
+  },
+  {
+   "key": "LithicSpear",
+   "rang": 5,
+   "notiz": "ANG und KT-Rate abhängig von Anzahl Liyue-Charaktere im Team"
+  },
+  {
+   "key": "FavoniusLance",
+   "rang": 6,
+   "notiz": "ER-Substat plus Energie-Partikel bei KT; braucht KT-Rate als Priorität"
+  },
+  {
+   "key": "TamayurateiNoOhanashi",
+   "rang": 2,
+   "notiz": "Beste F2P: F2P Event; boostet ER und ANG; Shenhe's 3. beste Waffe"
+  },
+  {
+   "key": "MissiveWindspear",
+   "rang": 3,
+   "notiz": "F2P Event: ANG-Substat plus ANG-Buff vom Passiv; leicht ANG zu bauen"
+  },
+  {
+   "key": "TheCatch",
+   "rang": 4,
+   "notiz": "F2P Fischen: ER-Substat plus Burst-SCH und KT-Buff"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: erlaubt Shenhe ANG für Team zu buffen plus Burst-Schaden zu erhöhen"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "2. bestes Set: fügt Shenhe's Kryo-Schaden-Buff bei Reaktion hinzu; mit Natlan-Charakter stellt Energie wieder her"
+  },
+  {
+   "key": "ThunderingFury",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er ANG% als Transition; ER% Sands verwenden da Shenhe schon viel ANG hat"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "atk_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  2,
+  5,
+  4
+ ],
+ "krit_wert": null,
+ "notiz": "Shenhe ist eine 5-Sterne-Kryo-Stangenwaffen (Tier A; Off-Field A, Support B), die als Kryo-Support und Damage-Buffer spielt. Skill (Spring Spirit Summoning) verleiht Verbündeter 'Icy Quill' der ihren Kryo-Schaden basierend auf Shenhe's ANG erhöht. Burst (Divine Maiden's Deliverance, 80 Energie) beschwört einen Talisman Spirit der AoE-Kryo-Schaden verursacht und Kryo sowie physische WDS reduziert. Passive: Icy Quill skaliert mit Shenhe's aktueller ANG. Schwächen: Burst-abhängig mit hohem Energie-Kosten (80); ER ist 2. Priorität; kann schwer aus falscher Skill-Version erholen.",
+ "hinweis": "Build: Kryo-Support mit Fokus auf ANG und ER. Hauptwerte: ANG% oder ER% Sands / ANG% Goblet / ANG% Kreis. Nebenwerte: ANG% > ER. Zielwerte: ANG 2500+, ER 200%+. Sets: Altes Hofritual 4 (bestes, Team-ANG-Buff plus Burst-Schaden), Schriftrolle des Recken der aschenen Stadt 4 (2. bestes, Kryo-SCH-Buff bei Reaktion), ANG% 2er als Transition. Waffen: Katastrophe Queller (Signatur, bestes, ANG plus Elementar-SCH), Grasschnittstrahl (ER plus ANG basierend auf ER), Bergschützer-Bolzen (ER plus Skill-Schaden-Buff für Team), Himmelsgrat (ER plus KT/GSW), Lithische Lanze (ANG plus KT abhängig von Liyue), Favonius-Lanze (ER plus Energie-Partikel). F2P: Tamayuratei no Ohanashi (beste F2P, ER plus ANG), Spitze der klingenden Winde (F2P Event, ANG), Der Fang (F2P Fischen, ER plus Burst-SCH/KT). Rotation: Skill für Icy Quill-Buff, Burst für WDS-Reduktion und Kryo-Applikation, zu On-Field-DPS wechseln. Teams: bestes Team Shenhe/Wriothesley/Dahlia/Yelan (Wriothesley Freeze mit Doppel-Resonanz); F2P Shenhe/Freminet/Mika/Xingqiu (Kryo/Physikalisch). Konstellationen: C1-C6 verbessern Buffs und Schaden."
+}
