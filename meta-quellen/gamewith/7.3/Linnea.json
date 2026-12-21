@@ -1,0 +1,87 @@
+{
+ "waffen": [
+  {
+   "key": "GoldenFrostboundOath",
+   "rang": 1,
+   "notiz": "Signaturwaffe: DEF%-Substat plus Geo- und Lunar-Crystallize-SCH-Buff; stärkt auch das Team, wenn Moondrifts in der Nähe sind"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 2,
+   "notiz": "CRIT-DMG-Substat (88,2 %); der Geo-SCH-Buff gilt nicht für Lunar-Crystallize, aber die CRIT-Werte sind exzellent"
+  },
+  {
+   "key": "CovenantOfFrostAndSnow",
+   "rang": 3,
+   "notiz": "F2P (Schmiedeware): DEF%-Substat plus EM-Buff nach dem Skill – erlaubt es, Artefakte full auf CRIT zu bauen"
+  },
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 4,
+   "notiz": "ER-Substat plus Team-EM-Buff; der EM-Buff wirkt auf Lunar-Reaktionen, braucht aber eine Weile zum Stapeln"
+  },
+  {
+   "key": "SkywardHarp",
+   "rang": 5,
+   "notiz": "Standard-Bogen mit CRIT Rate und CRIT DMG; auf R1 etwa auf Slingshot-Niveau, lohnt sich eher auf hohen Refinements"
+  }
+ ],
+ "sets": [
+  {
+   "key": "AubadeOfMorningstarAndMoon",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für Sub-DPS und Bufferin: 60 % Lunar-Reaktions-SCH, solange sie off-field ist"
+  },
+  {
+   "key": "HuskOfOpulentDreams",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Gleichwertig auf C0 (das bessere Substat-Set wählen); ab C1 besser, da C1 einen DEF-basierten Buff hinzufügt"
+  },
+  {
+   "key": "SilkenMoonsSerenade",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Lunar-Reaktions-Supportset – nur sinnvoll, wenn niemand sonst im Team es trägt; kostet persönlichen Schaden"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "def_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "def_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "def_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Linnea ist eine 5★-Geo-Bogenschützin (Tier SS; Off-Field SS, DPS SS, Sustain S), die als Lunar-Crystallize-Sub-DPS, Bufferin und Heilerin dient. Ihr Skill (Gegenmaßnahme – Lumis Kampfschrei!) beschwört Lumi, das Geo- und Lunar-Crystallize-SCH verteilt, solange Moondrifts in der Nähe sind; Lumi hat drei Formen (einmal Tippen für Geo-Schläge, Tippen bei Moondrifts für Lunar-Crystallize-Schläge, dreimal Tippen für einen einzigen starken Abschluss-Schlag). Ihr Burst (Notiz – Überlebensratgeber für ausweglose Lagen) ist ihre einzige Heilung (nach DEF, sofort teamweit plus Heilung über Zeit für den aktiven Charakter) und setzt Lumis Dauer zurück. Ihre Passiven sind ihr wichtigster Support-Teil: Notizen der Feldbeobachtung senken den Geo-Widerstand um 15 % (mit Ascendant Gleam zusätzlich 15 %), und das Umfassende Naturkundearchiv gibt einen EM-Buff nach 5 % ihrer DEF (an den aktiven Moonsign-Charakter oder an sich selbst). Schwächen: die Teamoptionen sind durch den Lunar-Crystallize-Fokus begrenzt; die Variante mit dreimaligem Tippen verlangt Feldzeit; für beste Ergebnisse lohnt sich Columbina trotzdem.",
+ "hinweis": "Sub-DPS-Bau: Hauptwerte DEF% Sands (oder ER) / DEF% Goblet / CRIT Rate oder DMG Kreis; Nebenwerte CRIT Rate oder DMG > DEF% > ER > EM. Mindestens 2000 DEF im Kampf anstreben (ein Passiv erhöht den Lunar-Crystallize-Basis-SCH um 0,7 % pro 100 DEF, bis 14 % bei 2000 DEF); EM-Buff und Heilung skalieren ebenfalls mit DEF. ER nur auf 160 %+, wenn der Burst jede Rotation gebraucht wird (etwa für Furinas Fanfare), sonst CRIT und DEF bevorzugen. CRIT-Verhältnis 1:2 (80/160 bis 90/180). Sets: Aubade of Morningstar and Moon 4 und Husk of Opulent Dreams 4 sind auf C0 gleichwertig (das bessere Substat-Set wählen), ab C1 ist Husk besser; Silken Moon's Serenade nur, wenn niemand sonst es trägt. Waffen: Golden Frostbound Oath Signatur; Aqua Simulacra (CRIT DMG), Covenant of Frost and Snow (beste F2P, DEF plus EM), Elegy for the End (ER plus Team-EM), Skyward Harp (CRIT). Rotation: den Skill gleich zu Beginn der Rotation einsetzen (Lumi hat lange Dauer), den Burst nur bei Heilungsbedarf; im Schnellwechselteam den Skill dreimal tippen für starke Lunar-Crystallize-Schläge gemeinsam mit Columbina. Teams: bestes Team Zibai/Illuga/Columbina (unterhalb C6 ersetzt Gorou Illuga); Noelle/Columbina/Furina; Nefer/Lauma/Columbina (Lunar-Bloom). Konstellationen: C2 > Golden Frostbound Oath > C1 – C2 (Verkündung von Freude und Leid) gibt Hydro- und Geo-Mitgliedern 40 % CRIT DMG nach Moondrift Harmony und +150 % CRIT DMG auf den Abschluss-Schlag; C6 verstärkt das Feld-Katalog-Effekt."
+}

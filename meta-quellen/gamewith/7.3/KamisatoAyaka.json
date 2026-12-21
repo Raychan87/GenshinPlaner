@@ -1,0 +1,87 @@
+{
+ "waffen": [
+  {
+   "key": "MistsplitterReforged",
+   "rang": 1,
+   "notiz": "Signatur und beste Wahl: alle Passiv-Boni wirken bei ihr stark; CRIT-DMG-Mainstat erleichtert den CRIT-Rate-Bau; universell für mehrere Schwert-DPS – der größte Einzelschritt gegenüber den 4★-Optionen"
+  },
+  {
+   "key": "HaranGeppakuFutsu",
+   "rang": 2,
+   "notiz": "CRIT-Rate-Mainstat macht das ideale 1:2-Verhältnis leichter; bedingungsloser 12 %-SCH-Bonus; stärkt ihre Normal-Angriffe (Teil ihres SCH)"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 3,
+   "notiz": "CRIT-Rate-Mainstat plus ATK%-Buff; Achtung vor CRIT-Rate-Überlauf (Cryo-Resonanz und CRIT-Artifacts)"
+  },
+  {
+   "key": "UrakuMisugiri",
+   "rang": 4,
+   "notiz": "Universelle CRIT-DMG-Klinge – für den vollen Effekt braucht sie ein Geo-Teammitglied; bringt nicht genug eigene Buffs, um andere Premium-Optionen zu schlagen; vom DEF%-Bonus hat sie wenig – insgesamt aber besser als die 4★-Optionen"
+  },
+  {
+   "key": "LightOfFoliarIncision",
+   "rang": 5,
+   "notiz": "CRIT-DMG-Statstick; die anderen Passivs wirken schwach, da sie keine EM braucht – insgesamt besser als die 4★-Optionen"
+  },
+  {
+   "key": "FinaleOfTheDeep",
+   "rang": 6,
+   "notiz": "Beste F2P-Option (Fontaine-Schmiede): mehr ATK% als ihre alte 4★-Option; verlangt einen Heiler für den Bond of Life (Escoffier kann ihn lösen); keine Energie – mehr ER-Substats nötig"
+  },
+  {
+   "key": "AmenomaKageuchi",
+   "rang": 7,
+   "notiz": "2. F2P-Option (Inazuma-Schmiede): gibt Energie für den Burst-Takt; bei ATK% von Finale of the Deep überholt, aber weiterhin nutzbar"
+  }
+ ],
+ "sets": [
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Beste Wahl mit Furina und Escoffier – sie lösen den 4er-Effekt leicht aus; große CRIT Rate erlaubt mehr Fokus auf CRIT DMG; wirkt auch gegen Gegner, die nicht gefroren werden können; beide Sets der Domain werden oft genutzt"
+  },
+  {
+   "key": "BlizzardStrayer",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Gibt eine ordentliche CRIT Rate und erlaubt mehr Fokus auf CRIT DMG; am besten gegen gefrierbare Gegner, sonst weniger; das andere Set der Domain wird von wenigen Charakteren genutzt – Farmen ist weniger effizient"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "cryo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  9
+ ],
+ "krit_wert": 180,
+ "notiz": "Ayaka ist eine Cryo-On-Field-DPS (5★, Tier A; On-Field und DPS je A): der Großteil ihres SCH kommt aus ihrem Burst (Kamisato-Stil – Soumetsu); sie spielt am besten in Freeze-Teams mit Hydro- und Cryo-Partnern. Die Veröffentlichung von Furina und vor allem Escoffier hat ihren Meta-Platz erneuert und macht sie konkurrenzfähig mit neueren limitierten 5★-DPS. Ihr alternativer Sprint lässt sie unter der Erde schnell bewegen und trägt Cryo auf; trifft sie nach dem Wiedertauchen einen Gegner, kostet der Dash keine Ausdauer; danach sind ihre Normal- und Charged-Angriffe cryo-infundiert (blaue statt gelbe Angriffe – sie treffen stärker), also immer wieder dashen, um die Infusion zu halten. Ihr Burst ist eine Schneesturm-Kette aus 19 Schnitten plus einer großen Explosion am Ende; der Sturm zieht leichte Gegner langsam mit sich weiter und verfehlt leicht, wenn man das Timing nicht hinbekommt (besonders gegen gefrierbare Gegner); er zielt vorwärts oder zum nächsten Gegner – bei mehreren Gegnern die Position beachten und z. B. bei Maguu Kenki erst nach dessen Ausweichen starten. Der Burst kostet 80 Energie (oben Ende) – ER-Substats, der Skill bei jedem Abklang, Cryo-Partikel-Verbündete und Favonius-Waffen helfen. Ihr Skill (Kamisato-Stil – Hyouka) trägt Cryo in einem kleinen Kreis auf und ist vor allem ihre Energie-Quelle – mindestens zweimal pro Rotation nutzen. Schwächen: der Burst kann danebengehen; ihr alternativer Sprint ist fummelig; ohne die besten Teammitglieder (Escoffier) ist der SCH weniger konkurrenzfähig; als einzige Cryo-Einheit kämpft sie mit Energienöten.",
+ "hinweis": "Stat Goals: ATK 2000+, CRIT Rate 64 % (mit Marechaussee Hunter), CRIT DMG 200 %+, ER 120-130 % oder weniger – mit Marechaussee oder Blizzard Strayer reichen über 50 % CRIT Rate auf dem Bildschirm, denn Cryo-Resonanz und der Set-Effekt bringen sie auf etwa 90-100 % CRIT Rate, womit jeder Burst-Treffer kritisch landet; das 1:2-Verhältnis zwischen CRIT Rate und CRIT DMG anstreben. Main Stats: Sands ATK%, Goblet Cryo-SCH%, Kreis CRIT Rate oder DMG; Nebenwerte ER (erst bis zum Zielwert) > CRIT Rate = CRIT DMG (1:2) > ATK%. Sets: Marechaussee Hunter 4 ist die beste Wahl mit Furina und Escoffier (große CRIT Rate; wirkt auch gegen nicht gefrierbare Gegner), Blizzard Strayer 4 die beste Wahl gegen gefrierbare Gegner; 2er Cryo-SCH plus 2er Gladiator bleiben die flexible Übergangsoption. Waffen: Mistsplitter Reforged ist Signatur und beste Wahl; Haran Geppaku Futsu und Primordial Jade Cutter erleichtern das 1:2-Verhältnis (bei PJC auf CRIT-Rate-Überlauf achten); Uraku Misugiri und Light of Foliar Incision sind CRIT-DMG-Statsticks, die aber nicht an die anderen Premium-Optionen heranreichen. F2P: Finale of the Deep (beste – Fontaine-Schmiede; Heiler nötig, mehr ER), Amenoma Kageuchi (Energie für den Burst-Takt). Rotation: Support-Fähigkeiten aktivieren → Skill (Energie-Partikel einsammeln) → Burst → Charged Attacks, bis die Support-Fähigkeiten ablaufen – dabei gelegentlich dashen, um die Cryo-Infusion zu halten; die optimale Combo webt 1-2 Normal-Angriffe zwischen die Charged Attacks (weniger Ausdauer, schnellere Animationen – gleicher oder besserer SCH). Ihr Feldanteil ist nicht strikt – sie kann jederzeit gewechselt werden, um Support-Abklänge aufzufrischen. Teams: bestes Freeze-Team Furina/Escoffier/Shenhe (Furina gibt Team-SCH-Buff plus off-field Hydro; Escoffier ist die wichtigste Partnerin – großer Cryo- und Hydro-RES-Shred plus Heilung für Furinas Fanfare; Shenhe gibt Cryo-SCH-Bonus, Skill- und Burst-SCH-Bonus; der vierte Slot ist Flex – idealerweise Cryo oder Hydro für Escoffiers vollen 55 %-RES-Shred), Mono-Cryo mit Escoffier/Shenhe/Kazuha (weniger RES-Shred ohne Furina; Kazuha gibt VV plus Elementar-SCH-Bonus), F2P mit Xingqiu/Rosaria/Diona (gratis Charaktere – nicht der höchste SCH, aber spielbar). Konstellationen: Mistsplitter Reforged > C2 > C4 > C6 – C2 lässt den Burst 2 zusätzliche kleinere Sturminstanzen auslösen (je 20 % des Original-SCH; gut gegen Bosse und weit entfernte schwere Gegner, kann leichte Gegner aber weiter wegstoßen), C4 senkt die DEF der getroffenen Gegner um 30 %; C0 ist konkurrenzfähig – langfristig lohnen sich die idealen Supports mehr als ihre Konstellationen."
+}

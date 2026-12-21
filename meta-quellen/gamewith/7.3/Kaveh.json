@@ -1,0 +1,86 @@
+{
+ "waffen": [
+  {
+   "key": "MakhairaAquamarine",
+   "rang": 1,
+   "notiz": "EM plus ATK – erhöht Kavehs Bloom-SCH und seine Angriffe"
+  },
+  {
+   "key": "Rainslasher",
+   "rang": 2,
+   "notiz": "EM-Statstick; verstärkt Schaden gegen hydrobeeinflusste Gegner – der SCH-Bonus wirkt aber nicht auf Bloom"
+  },
+  {
+   "key": "FavoniusGreatsword",
+   "rang": 3,
+   "notiz": "ER-Statstick, der viele Partikel erzeugt – gut für den Burst-Takt und in Teams mit Energiebedarf"
+  },
+  {
+   "key": "BloodtaintedGreatsword",
+   "rang": 4,
+   "notiz": "EM-Statstick mit leicht höherer EM als Makhaira oder Rainslasher – dafür niedrigerer Basis-ATK"
+  },
+  {
+   "key": "FlameForgedInsight",
+   "rang": 5,
+   "notiz": "Beste F2P-Option und tatsächliche beste Wahl (5.8-Event): massiver EM-Anstieg plus 24 Energie, wenn Bloom durch ihn ausgelöst wird"
+  },
+  {
+   "key": "MasterKey",
+   "rang": 6,
+   "notiz": "F2P (Nod-Krai-Schmiede): hohe ER-Substat; plus 120 EM, mit zwei Nod-Krai-Charakteren plus 240 – braucht Aino und Lauma im Team"
+  },
+  {
+   "key": "MailedFlower",
+   "rang": 7,
+   "notiz": "F2P (3.5-Event): auf R5 guter ATK-Buff plus über 200 EM"
+  },
+  {
+   "key": "ForestRegalia",
+   "rang": 8,
+   "notiz": "F2P (Sumeru-Schmiede): ER für den Burst-Takt; eine Dendro-Reaktion lässt ein Blatt mit EM-Bonus los"
+  }
+ ],
+ "sets": [
+  {
+   "key": "FlowerOfParadiseLost",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set – stärkt Bloom-SCH unabhängig von seiner EM plus EM-Buff"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "EM-Alternative – stärkt den EM-Wert stark für Bloom-SCH"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "enerRech_"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  9,
+  8,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Kaveh ist ein Dendro-On-Field-DPS (4★, Tier D; On-Field und DPS je D): Reaktions-Treiber für Dendro-Kern-Teams (Bloom, Hyperbloom, Burgeon). Sein Burst (Dimension der ästhetischen Vermessung, 80 Energie, 12 s) lässt beim Auslösen alle Dendro-Kern in der Nähe explodieren, infundiert seine Normal-, Charged- und Sturzangriffe mit Dendro (nicht überschreibbar; größerer Bereich plus Unterbrechungsfestigkeit), erhöht den Bloom-SCH des gesamten Teams (bis 49,5 % zusätzlich auf Stufe 10 – gilt nicht für Burgeon und Hyperbloom) und zündet Dendro-Kern im Feld automatisch; die Effekte enden, wenn er das Feld verlässt. Sein Skill (Künstlerische Genialität) ist vor allem ein Schalter: er lässt alle Dendro-Kern in Reichweite sofort explodieren. Ein Passiv (Verantwortung des Bauherrn) heilt ihn statt zu schaden, wenn Dendro-Kern-SCH (einschließlich Burgeon- und Hyperbloom-Bruch) ihn trifft – 300 % seiner EM pro Auslösung – wodurch Bloom-Teams ohne Heilerin auskommen können; ein zweites Passiv gibt ihm unter dem Burst pro Treffer plus 25 EM (max. 4 Stapel). Seine Bloom-Beteiligung ist allerdings gering: Nilou lässt die Kern schneller explodieren und deren Schaden basiert auf ihrem HP, und Sub-DPS greifen schneller an (seine Zweiänderer sind langsam) – Attacken-Tempo-Buffer helfen, Dahlia ist die einzige im Bloom nutzbare Option; in infundiertem Zustand hat er keine ICD bei der Dendro-Auftragung. Mit Nilou harmoniert er gut – der SCH-Buff gilt für alle Teammitglieder. Schwächen: hoher Energiebedarf für den Burst; geringe Bloom-Beteiligung wegen der langsamen Angriffe.",
+ "hinweis": "Stat Goals: EM 800+, ER 180 %+ – erst ER auf 180 %, dann EM; Main Stats Sands EM oder ER, Goblet EM, Kreis EM; Nebenwerte ER (bis 180 %) > EM. Sets: Flower of Paradise Lost 4 ist das beste Set (stärkt Bloom-SCH unabhängig von seiner EM plus EM-Buff), Gilded Dreams 4 als EM-Alternative – auch jedes andere EM-Set funktioniert. Waffen: Flame-Forged Insight ist die beste Wahl (5.8-Event: massiver EM-Anstieg plus 24 Energie, wenn Bloom durch ihn ausgelöst wird) – seine Premium-Optionen sind für ihn tatsächlich schlechter; Makhaira Aquamarine (EM plus ATK), Rainslasher (EM-Statstick; der SCH-Bonus wirkt nicht auf Bloom), Favonius Greatsword (ER-Statstick für den Burst-Takt) und Bloodtainted Greatsword (leicht mehr EM, niedrigerer Basis-ATK) folgen. Weitere F2P: Master Key (Nod-Krai-Schmiede; plus 120 EM, mit zwei Nod-Krai-Charakteren plus 240 – braucht Aino und Lauma im Team), Mailed Flower (3.5-Event – ATK-Buff plus über 200 EM auf R5), Forest Regalia (Sumeru-Schmiede – ER; Dendro-Reaktion lässt ein Blatt mit EM-Bonus los). Rotation: Off-Field-Fähigkeiten aktivieren → Skill → Burst → mit Normal-Angriffen Dendro auftragen und den Skill immer wieder nutzen, damit Energie zu ihm fließt (er braucht sie für den Burst in der nächsten Rotation). Teams: bestes Bloom-Team mit Nilou/Lauma/Xingqiu (er treibt die Reaktionen und zündet mit Xingqius Off-Field-Hydro; Nilou lässt die Kern schneller explodieren, ihr Schaden basiert auf ihrem HP; Lauma shreddet Dendro- und Hydro-RES und bufft Bloom-SCH nach ihrer EM), Shatterbloom mit Diona/Nahida/Xingqiu (er löst Shatter und Bloom nach seiner EM; Diona trägt Cryo auf und heilt, mit C6 EM-Buff; Nahida bufft EM und hilft bei der Dendro-Auftragung; Xingqiu trägt Hydro auf und deckt ab), F2P-Bloom mit Collei/Barbara/Xingqiu (Barbaras Skill-Ring löst zusätzliche Bloom aus, wenn er dendrobetroffene Gegner berührt; Collei hilft bei der Dendro-Auftragung plus Dendro-Resonanz-EM). Konstellationen: C6 > C4 > C1 – C1 ist ein guter Stopp (nach dem Skill für 3 s plus 50 % Dendro-RES und plus 25 % Heilungs-Bonus – Überleben gegen Bloom), C4 lässt seine Dendro-Kern 60 % mehr SCH machen, C6 lässt ihn unter dem Burst bei Normal-/Charged-/Sturztreffern einen AoE-Dendro-Nachholschlag auslösen (61,8 % seiner ATK plus Zündung der Kern im Bereich; alle 3 s); nach C6 wird er für Nicht-Bloom-Teams unhandlicher, weil der Burst die Kern viel häufiger zündet – wer Flexibilität will, bleibt bei einer niedrigeren Stufe."
+}

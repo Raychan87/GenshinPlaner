@@ -1,0 +1,95 @@
+{
+ "waffen": [
+  {
+   "key": "NightweaversLookingGlass",
+   "rang": 1,
+   "notiz": "Signatur und beste Wahl: EM-Substat erleichtert das EM-Ziel; der Passiv gibt dem Team EM und bufft Hyperbloom-, Bloom-, Lunar-Bloom- und Burgeon-SCH"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 2,
+   "notiz": "EM-Substat; mehr EM- bzw. Elementar-SCH-Buffs je nach Team-Elementen; gibt Teammitgliedern feste EM"
+  },
+  {
+   "key": "SunnyMorningSleepIn",
+   "rang": 3,
+   "notiz": "EM-Substat; die erste Hälfte des Passivs löst sie nicht aus, profitiert aber von den anderen EM-Buffs"
+  },
+  {
+   "key": "SacrificialFragments",
+   "rang": 4,
+   "notiz": "EM-Substat; Skill-Reset funktioniert vielleicht mit ihrem Skill – muss getestet werden"
+  },
+  {
+   "key": "WanderingEvenstar",
+   "rang": 5,
+   "notiz": "EM-Substat; der ATK%-Buff bringt in ihren Teams wenig, dient meist nur als Statstick"
+  },
+  {
+   "key": "EtherlightSpindlelute",
+   "rang": 6,
+   "notiz": "Beste F2P-Option (Clink-Clank-Clash-Event): viel ER für den Burst-Takt; der Passiv gibt bei hoher Verfeinerung 200 EM"
+  },
+  {
+   "key": "BlackmarrowLantern",
+   "rang": 7,
+   "notiz": "F2P (Nod-Krai-Schmiede): EM-Substat; verbessert Lunar-Bloom-SCH stark, besonders mit mehr Nod-Krai-Charakteren"
+  },
+  {
+   "key": "MagicGuide",
+   "rang": 8,
+   "notiz": "F2P (Banner): EM-Substat – mehr als die anderen F2P-Optionen; der Passiv wirkt selbst auf R5 wenig"
+  },
+  {
+   "key": "MappaMare",
+   "rang": 9,
+   "notiz": "F2P (Mondstadt-Schmiede): EM, aber weniger als Magic Guide; der Passiv wirkt selbst auf R5 wenig"
+  },
+  {
+   "key": "FruitOfFulfillment",
+   "rang": 10,
+   "notiz": "F2P (Sumeru-Schmiede): ER-Substat für den Burst-Takt; der Passiv gibt tatsächlich 120 EM – nutzbar, wenn sonst nichts da ist"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set – in einem optimierten Lunar-Bloom-Team mit Nefer trägt Columbina Silken Moon's Serenade und Lauma Deepwood für mehr Dendro-RES-Shred; nur sinnvoll, wenn das vierte Teammitglied Instructor trägt; passt auch für den Hyperbloom-Driver-Bau"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Gute Alternative – gibt Lauma viele EM; fokussiert mehr ihren eigenen SCH als ihre Nutzwirkung"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  7,
+  10,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Lauma ist eine Dendro-Off-Field-Support-Charakterin (5★, Tier SS; Off-Field SS, Support SS): die einzige Charakter, die die Lunar-Bloom-Reaktion ermöglicht, die den normalen Bloom ersetzt. Bloom-Reaktionen, die eine Party mit Lauma auslöst, werden automatisch in Lunar-Bloom umgewandelt (ähnlich wie Ineffa Lunar-Charged ermöglicht). Lunar-Bloom erzeugt Tau-Stapel – eine Ressource, die ihre Halte-Version des Skills verbraucht (oder andere Lunar-Bloom-DPS wie Nefer und Columbina); die umgewandelten Blooms machen dabei normalen Bloom-SCH, keinen erhöhten Lunar-Bloom-SCH. Ihr Skill (Runo – Ewiger Schlaf am Karsikko) beschwört eine Formation, die dem aktiven Charakter folgt und alle 2 s AoE-Dendro-SCH macht; Tippen macht AoE-Dendro-SCH, Halten verbraucht alle Tau-Stapel (max. 3) und macht zweimal AoE-Dendro-SCH (der zweite ist Lunar-Bloom-SCH) – jeder Tau-Stapel gibt einen Mondgesang-Stapel. Treffer von Skill oder Formation senken den Dendro- und Hydro-RES um 10 s – daher kommen ihr RES-Shred und die Dendro-Auftragung. Ihr Burst (Runo – Vereint im Monde) gewährt 18 Hymnen-Stapel; mit Mondgesang (oder Mondgesang innerhalb von 15 s) kommen 6 Stapel pro Mondgesang dazu (max. 36). Jeder Stapel erhöht bei Bloom-, Hyperbloom-, Burgeon- oder Lunar-Bloom-SCH den Schaden nach ihrer EM und wird bei einer Reaktion verbraucht (bei mehreren Gegnern mehrere). Ein A1-Passiv (Licht für die Frostnacht) gibt je nach Moonsign-Benediction Buffs: Nascent Gleam lässt Bloom-, Hyperbloom- und Burgeon-SCH des Teams kritisch werden (15 % CRIT Rate, 100 % CRIT DMG fest), Ascendant Gleam gibt dem Team plus 10 % CRIT Rate und plus 20 % CRIT DMG auf Lunar-Bloom-SCH. Vorteile: leicht zu nutzen; shreddet Dendro- und Hydro-RES; trägt eigenen SCH bei; lässt Bloom-, Hyperbloom- und Burgeon-SCH kritisch werden, wenn sie die einzige Nod-Krai-Charakterin ist. Schwächen: halb hoher Burst-Energiebedarf (etwas ER nötig); die umgewandelten Blooms machen keinen erhöhten SCH (nur Tau-Stapel); die Burst-Buffs haben begrenzte Stapel (ähnlich Shenhes Federn) und können in AoE-Situationen schnell aufgebraucht sein.",
+ "hinweis": "Zwei Builds. Off-Field-Lunar-Bloom-Support: Stat Goals EM etwa 1000, ER 180-200 % mit einem weiteren Dendro-Teammitglied (140-170 % mit einem weiteren Dendro-Teammitglied und Skill zweimal genutzt, 160-210 % ohne weiteres Dendro-Teammitglied); Main Stats Sands, Goblet und Kreis alle EM; Nebenwerte ER > EM. On-Field-Hyperbloom-Driver: Stat Goals EM 600+, ER wie oben; sie ist nicht die Haupt-SCH-Quelle, ein wenig EM genügt. Sets: Deepwood Memories 4 ist das beste Set (in einem Nefer-Team trägt Columbina Silken Moon's Serenade und Lauma Deepwood für mehr Dendro-RES-Shred – nur sinnvoll, wenn das vierte Teammitglied Instructor trägt), Gilded Dreams 4 als EM-Alternative für mehr Eigenschaden. Waffen: Nightweaver's Looking Glass ist Signatur und beste Wahl (EM plus Team-EM und Reaktions-Buffs); A Thousand Floating Dreams, Sunny Morning Sleep-In, Sacrificial Fragments und Wandering Evenstar folgen; F2P Etherlight Spindlelute (beste – ER plus 200 EM), Blackmarrow Lantern (Nod-Krai-Schmiede – Lunar-Bloom-SCH), Magic Guide, Mappa Mare und Fruit of Fulfillment. Rotation (Off-Field): Supports mit langer Dauer zuerst (oder Sub-DPS/DPS-Mechanik zuerst, z. B. Nilou) → Lauma zuerst Burst → Skill (Halten) → zum Haupt-On-Field-DPS → zurück zu Lauma, wenn der Tau-Anzeiger drei Stapel zeigt → Halte-Skill (Lunar-Bloom-SCH) → wiederholen; der Burst zuerst, damit der Halte-Skill davon profitiert, und bei drei Stapeln beenden (höhere Skalierung). Rotation (On-Field-Driver): Supports → Burst → Skill (Halten) → Laumas Normal-Angriffe für Dendro-Auftragung und zum Auslösen von Support-Fähigkeiten (z. B. Xingqius Skill) → Halte-Skill bei drei Stapeln. Teams: bestes Team das Nefer-Lunar-Bloom-Team mit Columbina/Sucrose (Lauma und Columbina sind essenziell für Nefer; Nefer ist der Hypercarry, Columbina die beste Lunar-Reaktions-Support mit uneingeschränkter Hydro-Auftragung; Sucrose teilt EM, ist aber gegen Sustain ersetzbar; ohne Laumas C1 gibt es keine echte Heilung – Ausweichen und Unverwundbarkeitsframes von Nefer ausgleichen), Nilou-Bloom mit Nahida/Kokomi (Lauma lässt Nilous Blooms kritisch werden, wenn sie die einzige Nod-Krai-Charakterin ist – Nascent Gleam), F2P-Hyperbloom mit Xingqiu/Shinobu/Yaoyao (Lauma geht On-Field und trägt Dendro auf, Shinobu ist die Haupt-SCH-Quelle über Hyperbloom, Yaoyao kann Deepwood tragen und Lauma Gilded Dreams). Konstellationen: C1 > C2 (Signatur) – C1 lässt Lauma durch Lunar-Bloom heilen (500 % ihrer EM auf aktive Charaktere, alle 1,9 s) und deckt damit Heiler- und Support-Rolle ab (plus weniger Ausdauerkosten und mehr Dauer ihrer Charged-Attack-Verwandlung); C2 verstärkt den Burst (Bloom-/Hyperbloom-/Burgeon-SCH plus 500 % ihrer EM, Lunar-Bloom-SCH plus 400 %; bei Ascendant Gleam plus 40 % Lunar-Bloom-SCH fürs Team); C4 gibt bei Formations-Treffern 4 Energie zurück; C6 lässt die Formation zusätzlich Lunar-Bloom-SCH machen und verwandelt Normal-Angriffe in Lunar-Bloom-SCH; C0 ist voll nutzbar."
+}

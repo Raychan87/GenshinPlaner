@@ -1,0 +1,85 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusLance",
+   "rang": 1,
+   "notiz": "Beste Wahl: ER-Substat plus Energie auch für die Teammitglieder; CRIT Rate für zuverlässige Partikel nötig"
+  },
+  {
+   "key": "DragonsBane",
+   "rang": 2,
+   "notiz": "Gute EM-Quelle, die seine Buffs erhöht; ihr Passiv bringt ihm wenig, R1 reicht – wenn die ER schon sitzt"
+  },
+  {
+   "key": "EngulfingLightning",
+   "rang": 3,
+   "notiz": "ER-Substat plus Waffeneffekt – große ER-Quelle"
+  },
+  {
+   "key": "KitainCrossSpear",
+   "rang": 4,
+   "notiz": "Beste F2P-Option (Inazuma-Schmiede): EM-Substat plus Energie-Wiederherstellung – passt zu beidem; die Energie-Verlust- und -Gewinn-Mechanik braucht Einarbeitung; R5 am besten, mit dem Bauplan aber sorgfältig umgehen"
+  },
+  {
+   "key": "TheCatch",
+   "rang": 5,
+   "notiz": "Geteilter 2. F2P-Rang (Fischen): ER-Statstick – höhere ER als Favonius, aber der Passiv hilft ihm nicht; R1 reicht"
+  },
+  {
+   "key": "PrototypeStarglitter",
+   "rang": 6,
+   "notiz": "Geteilter 2. F2P-Rang (Schmiede): ER-Statstick; R1 reicht"
+  },
+  {
+   "key": "TamayurateiNoOhanashi",
+   "rang": 7,
+   "notiz": "3. F2P-Option (5.4-Event): dieselbe ER wie Favonius Lance; der Waffeneffekt bringt ihm nichts"
+  }
+ ],
+ "sets": [
+  {
+   "key": "SilkenMoonsSerenade",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set ab C2 – gibt ER plus Team-EM-Buff; mit Ascendant Gleam steigt der EM-Buff auf 120 plus 10 % Lunar-Reaktions-SCH; ohne C2 hält der Effekt nur 8 s nach Elementar-SCH an – dann das Set einer anderen Teammitglied geben (z. B. Columbina)"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Unter C2 die Wahl – der 4er-Effekt gibt dem Team einen starken EM-Buff, aber die Dauer ist kurz (8 s) und die 4★-Hauptwerte niedriger; alternativ zwei EM-2er-Sets"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "eleMas"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  1,
+  7,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Illuga ist ein Geo-Off-Field-Support (4★, Tier A): Geo-Support für Geo-SCH-Skaler – sein Burst (Schattenlose Reflektion) gibt 21 Stapelungen Lied der Nachtigall: Jeder Geo-SCH-Treffer des aktiven Charakters verbraucht eine Stapelung und stärkt den Schaden anhand seiner EM; bei Lunar-Crystallize-SCH ist der Buff fast sechsmal so stark (Burst: 480 % seiner EM vs 71 % bei normalem Geo-SCH). Jedes Geo-Konstrukt auf dem Feld gibt 5 weitere Stapel (max. +15) – ein durch Lunar-Crystallize erzeugtes Objekt zählt als 3, ein einziges reicht für das Maximum von 36. Mit 1/2/3 Geo- oder Hydro-Charakteren im Team (er zählt mit – es genügen zwei weitere) wachsen die Buffs zusätzlich (Passiv mit 3: 160 % seiner EM für Lunar-Crystallize vs 24 % für Geo). Sein Skill (Singvogel der Morgendämmerung) beschwört den Boten Aedon und dient hauptsächlich der Energiegewinnung – vor dem Burst einsetzen, danach könnte er Stapel des Burst-Buffs verbrauchen. Skill oder Burst geben dem aktiven Charakter zudem einen kleinen CRIT-Buff (bei C0 minimal, bei C6 vergleichbar mit Gorous C6). Schwächen: für den vollen Buff braucht er mindestens 3 Geo- oder Hydro-Charaktere (etwas flexibler als andere mit solchen Auflagen); sein Buff hat ein Auslöse-Kontingent wie bei Shenhe und Yun Jin.",
+ "hinweis": "Stat Goals: EM 800+, ER 180 %+, CRIT Rate mindestens 50 % (mit Favonius Lance) – zuerst die ER-Zielwerte (der Buff hängt am Burst), dann alles auf EM; sein niedriger Energiebedarf plus Geo-Teammitglieder, die ihm Partikel zuführen, lassen die Waffe einen Großteil der ER decken. Main Stats: Sands ER oder EM, Goblet EM, Kreis EM oder CRIT Rate (mit Favonius Lance); Nebenwerte ER > EM > CRIT Rate (mit Favonius). Sets: Silken Moon's Serenade 4 ist das beste Set – braucht aber C2 für zuverlässige Aktivierung (ohne C2 nur 8 s nach Elementar-SCH – dann das Set einer anderen Teammitglied geben, z. B. Columbina); unter C2 Instructor 4 (starker Team-EM-Buff, kurze Dauer, niedrigere 4★-Hauptwerte) oder zwei EM-2er-Sets. Waffen: Favonius Lance beste Wahl (ER plus Energie fürs Team), Dragon's Bane die EM-Alternative (R1 reicht), Engulfing Lightning große ER-Quelle; F2P: Kitain Cross Spear beste (Inazuma-Schmiede – EM plus Energie; Einarbeitung bei der Energie-Mechanik; R5), The Catch und Prototype Starglitter (ER-Statsticks, R1 reicht), Tamayuratei No Ohanashi (5.4-Event – dieselbe ER wie Favonius, Passiv bringt ihm nichts). Rotation: Off-Field-Supports und Sub-DPS zuerst, dann Illuga Skill → Burst → direkt zum Haupt-DPS – sein Buff hat ein Auslöse-Kontingent, deshalb kommt er unmittelbar vor dem Haupt-DPS, damit andere Charaktere keine Stapel verbrauchen. Teams: bestes Team Zibai/Linnea/Columbina (für Zibai entworfen – seine Buffs stärken deren Lunar-Crystallize-SCH stark; Linneas Geo-RES-Shred und Buffs erhöhen ihn weiter und heilen; Columbina trägt Hydro auf und bufft Lunar-Reaktionen; ein Team nur aus Geo- und Hydro-Charakteren holt am meisten aus seinem Passiv) – aber Achtung: unter C6 gibt Gorou Zibai einen besseren Buff, Illuga glänzt erst mit C6; zugängliche Lunar-Crystallize-Variante mit Noelle/Gorou/Columbina (drei 4★ plus Columbina als einzige 5★ für die Umwandlung in Lunar-Crystallize; Noelle macht Schaden und heilt sich selbst; mit 3 Geo-Charakteren gibt Gorous Burst Noelle seine vollen DEF- und Geo-SCH-Buffs). Konstellationen: C2 > C6 – C2 lässt ihn bei je 7 verbrauchten Stapelungen Aedon nachziehen lassen (einzelner Geo-SCH nach 400 % EM plus 200 % DEF, gilt als Burst-SCH) – das hält Silken Moon's Serenade zuverlässig aktiv; C6 verstärkt seinen CRIT- und EM-Buff (Geo-SCH: +10 % CRIT Rate, +30 % CRIT DMG; bei Ascendant Gleam +80 EM für betroffene Charaktere)."
+}

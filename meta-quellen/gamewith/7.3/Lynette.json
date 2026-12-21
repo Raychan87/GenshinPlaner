@@ -1,0 +1,85 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusSword",
+   "rang": 1,
+   "notiz": "Beste Wahl: ER-Substat hilft, den Burst jede Rotation zu nutzen; die Energie-Partikel unterstützt das ganze Team"
+  },
+  {
+   "key": "SacrificialSword",
+   "rang": 2,
+   "notiz": "ER-Substat; der Passiv kann den Skill zurücksetzen, damit sie ihn zweimal nutzt und mehr Energie gewinnt"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 3,
+   "notiz": "EM-Substat (erhöht Swirl-SCH); der Buff stärkt Team-ATK und Normal-, Charged- und Plunging-Attacken-SCH, aus dem Off-Field mit 2 Swirls auslösbar"
+  },
+  {
+   "key": "XiphosMoonlight",
+   "rang": 4,
+   "notiz": "EM-Substat (Swirl-SCH); rechnet EM in ER für sich selbst und in geringerem Maße fürs Team um"
+  },
+  {
+   "key": "FleuveCendreFerryman",
+   "rang": 5,
+   "notiz": "F2P (Angeln in Fontaine): ER-Substat; auf R5 am besten, der Skill-CRIT-Rate-Effekt ist zweitrangig"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für einen Anemo-Support: senkt den Widerstand gegen das geswirbelte Element und erhöht den Swirl-SCH"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Hilft, ihren Energiebedarf für den Burst zu decken, und stärkt den Burst-SCH leicht"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Erhöht die Team-ATK nach dem Burst – am besten, wenn ein anderer Anemo-Charakter schon Viridescent Venerer trägt"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "atk_"
+  ],
+  "goblet": [
+   "anemo_dmg_",
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  8,
+  9,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Lynette ist eine 4★-Anemo-Schwertkämpferin (Tier B; Off-Field B, DPS C), die als Off-Field-Anemo-Support spielt und Elemente mit Swirl reagiert. Ihr Burst (Zaubertrick – Erstaunlicher Wechsel) beschwört eine Bogglecat-Box, die Gegner spottet, Anemo-SCH macht und Hydro, Pyro, Cryo oder Electro aufnimmt, um bunte Schüsse dieses Elements abzufeuern; nach dem Burst hebt sie die Team-ATK um bis zu 20 %, je nachdem, wie viele Elemente im Team sind. Ihr Support-Wert liegt vor allem im Viridescent-Venerer-Widerstand-Abbau und diesem ATK-Buff. Ihr Skill (Rätselhafte Schattenverhüllung) lässt sie vorsprinten (Tippen: Degenstoß, der sie heilt; Halten: unsichtbarer Sprint, der Gegner markiert – gut für die Erkundung); er macht Ousia-ausgerichteten Schaden. Nach einem Skill-Treffer verliert sie 4 Sekunden lang HP, also hilft eine Heilerin. Schwächen: ihr eigener Schaden ist gering, sie kann Gegner nicht gruppieren. Auf C6 kann sie auch On-Field-DPS spielen.",
+ "hinweis": "Support-Bau: Hauptwerte ER oder ATK% Sands / Anemo-SCH oder ATK% Goblet / CRIT Rate oder DMG Kreis; Nebenwerte zuerst ER (um den 70-Energie-Burst jede Rotation zu nutzen) > CRIT Rate (mit Favonius Sword) > ATK%. Stat-Ziele: ATK 2000+, CRIT 50/100, ER 190–240 %. Sets: Viridescent Venerer 4 am besten; Emblem of Severed Fate für ER; Noblesse Oblige, wenn ein anderer Anemo schon VV trägt. Waffen: Favonius Sword beste Wahl (ER plus Team-Energie), Sacrificial Sword, Freedom-Sworn, Xiphos' Moonlight, Fleuve Cendre Ferryman (F2P), Amenoma Kageuchi (F2P). Auf C6 (On-Field-DPS): Mistsplitter Reforged, Primordial Jade Cutter, Freedom-Sworn; Marechaussee Hunter oder Viridescent Venerer als Sets; mit Xianyun, Faruzan und Furina für Plunging-Angriffe. Rotation: Teammitglieder tragen zuerst Elemente auf → Lynette Skill → Burst (Swirl) → zum DPS wechseln; ihr ATK-Buff hält nur 10 Sekunden, also unmittelbar vor dem Haupt-DPS und nach der Element-Anwenderin einsetzen. Teams: bestes Melt-Team Lynette/Arlecchino/Bennett/Citlali (nach Bennett Pyro swirlen, 3 Elemente = 16 % ATK-Buff); Vier-Elemente-Team Lynette/Raiden/Yelan/Bennett (4 Elemente = maximal 20 % ATK-Buff); Freeze Lynette/Shenhe/Kamisato Ayaka/Sangonomiya Kokomi; F2P Lynette/Ororon/Xingqiu/Fischl. Konstellationen: C6 ist ihr herausragender Konstellation (Anemo-Durchdringung plus 20 % Anemo-SCH nach dem Degenstoß – macht sie zum On-Field-DPS für Plunging-Angriffe)."
+}

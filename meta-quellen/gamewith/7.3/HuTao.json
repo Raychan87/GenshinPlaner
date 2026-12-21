@@ -1,0 +1,101 @@
+{
+ "waffen": [
+  {
+   "key": "StaffOfHoma",
+   "rang": 1,
+   "notiz": "Signatur und beste Wahl für beide Builds: CRIT-DMG-Substat (66,2 %), HP-Bonus plus ATK, das mit ihrer max. HP skaliert – alles, was ihr Kit will; universell für Stangenwaffen-Nutzer mit schwankenden HP (auch Xiao)"
+  },
+  {
+   "key": "StaffOfTheScarletSands",
+   "rang": 2,
+   "notiz": "CRIT-Rate-Substat (44,1 %); gibt ATK zusätzlich auf Basis ihrer EM und mehr ATK bei Skill-Treffern"
+  },
+  {
+   "key": "PrimordialJadeWingedSpear",
+   "rang": 3,
+   "notiz": "CRIT-Rate-Substat (22,1 %); gibt mit jedem Treffer ATK dazu – das braucht sie eigentlich nicht"
+  },
+  {
+   "key": "Deathmatch",
+   "rang": 4,
+   "notiz": "CRIT-Rate-Substat (36,8 %); mehr ATK je nach Gegnerzahl auf dem Feld; R5 kommt nah an Staff of Homa heran"
+  },
+  {
+   "key": "DragonsBane",
+   "rang": 5,
+   "notiz": "EM-Substat; erhöht den SCH gegen Gegner, die von Pyro oder Hydro betroffen sind; R5 kommt nah an Staff of Homa heran"
+  },
+  {
+   "key": "WhiteTassel",
+   "rang": 6,
+   "notiz": "CRIT-Rate-Substat (23,4 %); erhöht Normal-Angriffs-SCH – einfacher CRIT-Statstick"
+  },
+  {
+   "key": "TheCatch",
+   "rang": 7,
+   "notiz": "F2P für den Burst-Build (Fischen): ER-Substat; erhöht Burst-SCH und Burst-CRIT-Rate – der Burst ist ein einzelner großer Treffer, da zählt ein gutes CRIT-Verhältnis"
+  },
+  {
+   "key": "BlackcliffPole",
+   "rang": 8,
+   "notiz": "F2P für den Burst-Build (Liyue-Schmiede)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Essenzielles Set für den Pyro-Reaction-Build: erhöht Pyro-SCH und Pyro-Reaktions-SCH"
+  },
+  {
+   "key": "ShimenawasReminiscence",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative für den Pyro-Reaction-Build"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Weitere Alternative für den Pyro-Reaction-Build"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  10,
+  10,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Hu Tao ist eine Pyro-On-Field-DPS (5★, Tier S): Ihr Skill (Geleit ins Jenseits) verbraucht einen Teil ihrer HP, stößt Gegner in der Umgebung zurück und aktiviert den Zustand Paramita-Schmetterlingstanz – ihr ATK steigt anhand ihrer max. HP (bis 400 % ihrer Basis-ATK), alle Angriffe werden in Pyro umgewandelt (nicht übersteuerbar), Charged Attacks prägen den Effekt der Blutblüten ein, und die Unterbrechungsfestigkeit steigt. Unter 50 % HP steigt ihr Pyro-SCH weiter – die Multiplikatoren werden noch höher. Ihr Charged Attack hat hohen, konsistenten Schaden: Die Rotation ist Charged Attack → Sprung-Abbruch → Charged Attack (C1 nimmt ihm die Ausdauerkosten). Nach Ende des Skills erhalten alle Teammitglieder einen CRIT-Rate-Buff (Talent 1) – Sub-DPS profitieren. Ihr Burst (Geheime Kunst der Besänftigung) macht Flächenschaden und heilt sie bei jedem getroffenen Gegner (bis zu 5), unter 50 % HP mit höherem Schaden – gut gegen mehrere Gegner sowie als Offense und Defense. Schwächen: Ein Schild wird bevorzugt, um ihr Low-HP-Spiel abzusichern; gegen Gegner, die Korrosion verursachen, ist sie nicht ideal; im Multiplayer ist sie schwer zu spielen, weil ihr Schaden an den Skill gebunden ist und dort nicht gewechselt werden kann.",
+ "hinweis": "Zwei Builds – Pyro-Reaction und Burst. Pyro-Reaction: Crimson Witch of Flames 4 ist das essenzielle Set; Shimenawa's Reminiscence 4 oder Gilded Dreams 4 als Alternativen; beim Farmen 2er Gladiator's Finale oder ein anderes ATK%-Set als Übergang; Nebenwerte CRIT = CRIT > ATK% > EM > ER. Burst-Variante: Crimson Witch 2 plus Noblesse 2 (oder Tenacity 2 plus Noblesse 2) – der Burst ist ein einzelner großer Treffer, ein gutes CRIT-Verhältnis ist Pflicht; Nebenwerte CRIT = CRIT > ATK% > ER > EM. Main Stats (beide Builds): Sands ATK%, Goblet Pyro-SCH%, Kreis CRIT Rate oder DMG. Staff of Homa ist für beide Builds beste Wahl; Staff of the Scarlet Sands, Primordial Jade Winged-Spear und Deathmatch sind CRIT-Alternativen; Dragon's Bane (EM; mehr SCH gegen pyro- oder hydro-beeinflusste Gegner) und White Tassel folgen; The Catch ist die F2P-Option für den Burst-Build. Rotation: Supports → Hu Tao Skill (HP verbrauchen, Pyro-Antragung) → Charged Attacks im Sprung-Abbruch-Rhythmus → Burst (heilt bei Treffer, mehr SCH unter 50 % HP). Teams: Doppel-Hydro-Vaporize mit Yelan/Xingqiu/Zhongli (Hydro-Resonanz; Zhongli ist Flex – ersetzbar durch einen Heiler oder Anemo für Shred); Ersatz: Xingqiu und Yelan durch Kazuha und Candace (Kazuha: kontinuierliche Hydro-Auftragung über Swirl plus RES-Shred; Candace: Normal-Angriffs-SCH-Buff), Zhongli durch Diona (Schild plus Heilung plus Melt mit Hu Tao); F2P mit Xingqiu/Sucrose/Diona. Ein Schildcharakter (Zhongli) lohnt sich für ihr Low-HP-Spiel. Konstellationen: im Zweifel Staff of Homa > C1 > C3 oder C6, auf Hu Tao fokussiert C1 > Staff of Homa > C3 oder C6 – C1 (Charged Attacks kosten im Skill-Zustand keine Ausdauer) ist ihre beste Konstellation; C6: fällt sie unter 15 % HP oder kassiert einen tödlichen Treffer, übersteht sie mit 1 HP und bekommt für 10 s +200 % in allen RES plus CRIT-Rate-Schub (einmal pro 60 s); R5 Dragon's Bane und Deathmatch kommen nah an die Signatur heran."
+}

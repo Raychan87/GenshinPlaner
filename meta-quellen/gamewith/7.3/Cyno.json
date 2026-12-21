@@ -1,0 +1,140 @@
+{
+ "waffen": [
+  {
+   "key": "StaffOfTheScarletSands",
+   "rang": 1,
+   "notiz": "Signatur: CRIT-Rate-Hauptstat mit kräftigem ATK%-Buff; EM-Sands maximieren die EM-zu-ATK-Konversion des Passivs"
+  },
+  {
+   "key": "PrimordialJadeWingedSpear",
+   "rang": 2,
+   "notiz": "Standard-CRIT-Waffe mit stapelndem ATK%-Buff, den seine Combos leicht maxen – die zweite Wahl in fast jedem Team"
+  },
+  {
+   "key": "DisasterAndRemorse",
+   "rang": 3,
+   "notiz": "CRIT-Rate-Hauptstat mit mehreren SCH%-Buffs; mit zwei Hexerei-Charakteren verstärkt – in einem Overload-Team mit Durin und Nicole (z. B.) kann sie sogar die Signatur übertrumpfen"
+  },
+  {
+   "key": "BloodsoakedRuins",
+   "rang": 4,
+   "notiz": "Lunar-Charged-Fokus: der erhöhte Lunar-Charged-SCH%-Buff für direkten Schaden hilft ihm nicht, aber der CRIT-DMG-Buff im Passiv funktioniert in Teams, die Lunar-Charged zuverlässig auslösen"
+  },
+  {
+   "key": "StaffOfHoma",
+   "rang": 5,
+   "notiz": "Geteilter 5. Rang: limitierter CRIT-Statstick mit mindestens teilweise nutzbarem Passiv – ordentliche Ergebnisse, wenn man ihn hat"
+  },
+  {
+   "key": "FracturedHalo",
+   "rang": 6,
+   "notiz": "Geteilter 5. Rang: limitierter CRIT-Statstick mit mindestens teilweise nutzbarem Passiv – ordentliche Ergebnisse, wenn man ihn hat"
+  },
+  {
+   "key": "SymphonistOfScents",
+   "rang": 7,
+   "notiz": "Geteilter 5. Rang: limitierter CRIT-Statstick mit mindestens teilweise nutzbarem Passiv – ordentliche Ergebnisse, wenn man ihn hat"
+  },
+  {
+   "key": "Deathmatch",
+   "rang": 8,
+   "notiz": "Battle Pass: bedingter ATK%-Buff je nach Gegnerzahl auf dem Feld – für Stellar-Conduct die bessere BP-Wahl als Ballad of the Fjords; R5"
+  },
+  {
+   "key": "BalladOfTheFjords",
+   "rang": 9,
+   "notiz": "Battle Pass: CRIT-Rate-Substat erleichtert die Zielwerte; EM bei drei Elementar-Typen im Team – in den meisten Kompositionen leicht erreichbar, außer in einigen Stellar-Conduct-Teams; R5 am besten, R1 noch nutzbar"
+  },
+  {
+   "key": "SacrificersStaff",
+   "rang": 10,
+   "notiz": "CRIT-Waffe mit stapelndem ATK%- und ER-Buff nach Skill-Treffer – schwächer als andere CRIT-Optionen, außer bei R5"
+  },
+  {
+   "key": "SongOfTheVigil",
+   "rang": 11,
+   "notiz": "Beste F2P-Option (Snezhnaya-Schmiede): EM-Substat, Energie bei Reaktionsauslösung, ATK-Buff bei Stellar-Reaktionen – wirkt auch off-field; die zugänglichste Wahl für Stellar-Conduct-Teams"
+  },
+  {
+   "key": "MissiveWindspear",
+   "rang": 12,
+   "notiz": "2. F2P-Option (Event Of Ballads and Brews, nicht mehr verfügbar): ATK% und EM über Hauptstat und Passiv; R5"
+  },
+  {
+   "key": "WhiteTassel",
+   "rang": 13,
+   "notiz": "3. F2P-Option (Liyue-Truhen): 3★ mit CRIT-Rate-Hauptstat und Normal-Attacken-SCH%-Buff; R5 – eine der besseren Early-Game-Optionen für ihn"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DisenchantmentInDeepShadow",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Premier-Set für Stellar-Conduct: Stellar-Conduct-SCH% und erhöhte CRIT Rate gegen reagierende Gegner; mit einem Stellar-Linchpin wie Mitya oder Odette vollen 4er-Effekt – seine beste Wahl im Stellar-Conduct-Team"
+  },
+  {
+   "key": "NightOfTheSkysUnveiling",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Für die Lunar-Charged-Kernfigur Ineffa und Columbina: 4er CRIT Rate und Team-Lunar-SCH-Buff, solange ein Teammitglied Lunar-Reaktionen auslöst – er braucht keinen direkten Lunar-SCH"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "EM-Buff im 2er, EM oder ATK je nach Teamzusammensetzung im 4er; Alternative zu Deep Shadow im Stellar-Conduct-Team, besonders mit Signatur oder starken 4er-Würfeln"
+  },
+  {
+   "key": "ADayCarvedFromRisingWinds",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "ATK% aus 2er und 4er; keine volle Synergie, da er kein Hexerei-Charakter ist – tragbare Alternative oder Übergang mit sehr guten Teilen"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "ATK%- und SCH%-Buff – tragbar in Overload-Teams; suboptimal, wo spezifische Reaktions-SCH% gewünscht sind (Stellar-Conduct), in Lunar-Charged nutzbar, da er keinen direkten Lunar-SCH macht"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "atk_"
+  ],
+  "goblet": [
+   "eleMas",
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  10
+ ],
+ "krit_wert": 170,
+ "notiz": "Cyno ist Electro-On-Field-DPS (5★, Tier S): Die meisten seiner Schäden kommen aus dem Burst-Zustand Pactsworn Pathclearer – dort sind Normal-, Verwüstungs- und Sturz-Angriffe mit Electro infundiert, während Elementar-Meisterschaft, Unterbrechungswiderstand und Electro-Charged-Immunität steigen. Über das A4-Passiv öffnet er regelmäßig die Endseer-Haltung (Auge am Bildschirm): Nutze den Skill in diesem Moment, um drei Duskstalker Bolts zu feuern – ein großer Teil seines Eigenschadens. Witch's-Revolution-Buff: Er kann per Skill kurz selbst in den Pactsworn-Zustand schlüpfen, auch ohne Burst, und die Bolts werden im Radiance:Stellar-Conduct-Zustand zu Stellar-Conduct-SCH – auslösen kann die Reaktion aber nicht er selbst (dafür braucht es einen Stellar-Linchpin wie Mitya oder Odette). Lange Standzeit; außer im Stellar-Conduct-Team braucht er einen zweiten Electro für den Burst (80 Energie) jede Rotation.",
+ "hinweis": "Stat Goals: ATK 2000+, CRIT Rate 70-80 %, CRIT DMG 140-160 %, EM 100-200. ER-Stufen: 100-110 % im Stellar-Conduct-Team (der Skill solo in den Pactsworn-Zustand, der Burst nur Bonus; Mitya und Valeriy liefern Partikel), 110-150 % mit einem weiteren Electro-Teammate, 150-180 % ohne. Mit der Signatur EM-Sands/-Goblet (EM-zu-ATK-Konversion), sonst ATK%; Kreis CRIT Rate oder DMG; Nebenwerte CRIT = CRIT DMG > EM > ATK% > ER. Combo C0: Skill → Burst → [Normal ×2 → Skill] → [Normal ×5 → Normal ×2 → Skill] ×3 – den Skill legen, wenn das Auge aufleuchtet. Stellar-Conduct-Beispiel: Mitya Skill, Odette Skill ×2, Valeriy Skill + Burst, dann Cyno. Teams: Stellar-Conduct mit Danica (bestes Team), Mitya/Odette/Valeriy, Yae Miko/Odette/Qiqi, Lunar-Charged mit Ineffa/Columbina/Sucrose, Overload-Hexerei mit Durin/Nicole/Fischl (Chevreuse als Alternative), F2P mit Dendro-Reisender/Xingqiu/Fischl."
+}

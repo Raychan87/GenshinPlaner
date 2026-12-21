@@ -1,0 +1,122 @@
+{
+ "waffen": [
+  {
+   "key": "BloodsoakedRuins",
+   "rang": 1,
+   "notiz": "Signatur: erhöht Lunar-Charged-SCH und beide CRIT-Werte und regeneriert Energie – dadurch sitzt der Burst häufiger"
+  },
+  {
+   "key": "StaffOfTheScarletSands",
+   "rang": 2,
+   "notiz": "Cynos Signatur: CRIT-DMG-Statstick; etwas EM hilft, die EM-Schwelle für seine Lunar-Charged-Boni zu erreichen"
+  },
+  {
+   "key": "FracturedHalo",
+   "rang": 3,
+   "notiz": "Ineffas Signatur: da er keine Schilde erzeugt, hauptsächlich CRIT-DMG-/ATK-Statstick"
+  },
+  {
+   "key": "LumidouceElegy",
+   "rang": 4,
+   "notiz": "Emilies Signatur: CRIT-Rate-/ATK-Statstick"
+  },
+  {
+   "key": "StaffOfHoma",
+   "rang": 5,
+   "notiz": "Hu Taos Signatur: CRIT-DMG-/ATK-Statstick; die zusätzlichen HP% nützen auch, da er als On-Field-DPS Treffer einstecken kann"
+  },
+  {
+   "key": "PrimordialJadeWingedSpear",
+   "rang": 6,
+   "notiz": "Standard-Banner: CRIT-Rate-Statstick mit ansteigendem ATK-Buff – braucht mehrere Treffer zum Aktivieren"
+  },
+  {
+   "key": "Deathmatch",
+   "rang": 7,
+   "notiz": "Battle Pass: CRIT-Rate-Statstick; der ATK-Anstieg wächst mit der Zahl der Gegner auf dem Feld"
+  },
+  {
+   "key": "VortexVanquisher",
+   "rang": 8,
+   "notiz": "Limitiert: hohe Basis-ATK plus ATK-Buff, der mit Schild stärker ist – am besten mit Ineffas Schild"
+  },
+  {
+   "key": "SacrificersStaff",
+   "rang": 9,
+   "notiz": "Limitierter 4★: hohe Basis-ATK, ATK- und ER-Substats – schon bei R1 stärker als seine Schmiedewaffe"
+  },
+  {
+   "key": "SkywardSpine",
+   "rang": 10,
+   "notiz": "ER-Substat gegen den Energiebedarf plus hohe Basis-ATK"
+  },
+  {
+   "key": "ProspectorsShovel",
+   "rang": 11,
+   "notiz": "Beste F2P-Option (Nod-Krai-Schmiede, Bauplan bei Lyulka in Nasha Town): ATK-Substat; der Passiv erhöht Electro-Charged-SCH um 48 % und Lunar-Charged-SCH um 12 % – bei Ascendant Gleam noch einmal 12 %; keine CRIT, aber sein Set kann stattdessen CRIT stacken"
+  },
+  {
+   "key": "TamayurateiNoOhanashi",
+   "rang": 12,
+   "notiz": "2. F2P-Option (Event, nicht mehr verfügbar): ER-Substat für häufigere Spezial-Bursts"
+  },
+  {
+   "key": "MissiveWindspear",
+   "rang": 13,
+   "notiz": "3. F2P-Option (Event, nicht mehr verfügbar): viel ATK und EM – für den Electro-DPS-Build die bessere Wahl als Tamayuratei No Ohanashi"
+  },
+  {
+   "key": "BalladOfTheFjords",
+   "rang": 14,
+   "notiz": "4. F2P-Option (Fontaine-Schmiede): CRIT Rate und EM – verlangt mindestens 3 verschiedene Elemente im Team (z. B. Electro, Hydro, Anemo)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NightOfTheSkysUnveiling",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "BiS-Set (Nod-Krai): 2er gibt EM – ideal für Lunar-Charged; zusätzliche CRIT Rate je Moonsign-Stufe, mit Ascendant Gleam (2 Nod-Krai-Charaktere) am meisten; der Lunar-Reaktions-SCH steigt leicht, wenn ein anderer Nod-Krai-Support das 4er von Silken Moon's Serenade trägt und aktiviert"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Gute Alternative für ATK und EM – befeuert den Lunar-Charged-SCH"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  10
+ ],
+ "krit_wert": 180,
+ "notiz": "Flins ist Electro-On-Field-DPS (5★, Tier SS): der dedizierte Lunar-Charged-DPS. Sein Skill versetzt ihn in den Modus Enthüllte Flammenspur – Normal- und Charged Attacks machen Electro-SCH (nicht übersteuerbar), Sturzangriffe sind deaktiviert, die Unterbrechungsfestigkeit steigt – und der Skill wird dabei durch den Speersturm des Nordens ersetzt (6 s Abklang), der für 6 s den Spezial-Burst freischaltet. Der Standard-Burst kostet 80 Energie und hat eine Nahanimation; der Spezial-Burst kostet nur 30 Energie, hat keine Nahanimation und weniger Treffer – zweimal pro Rotation etwa so viel SCH wie der Standard-Burst, dafür günstiger und einfacher; er ist die bessere Wahl, der Standard-Burst genügt für die Overwelt. Beide Burst-Versionen gelten als Lunar-Charged-SCH. Wie Ineffa wandelt er die Electro-Charged des Teams in Lunar-Charged um. Über den Moonsign Ascendant Gleam (ein weiterer Nod-Krai-Charakter nötig) bekommt der Spezial-Burst eine Extra-Instanz, sein Passiv Sinfonie des Winters verstärkt seine Lunar-Charged-Reaktionen um 20 % und die Moonsign-Resonanz bufft Lunar-Reaktionen um bis zu 36 % – seine Teambildung ist deshalb starrer. Ähnlich wie Varesa nutzt er den günstigeren Burst; Energie gewinnt er über Normal-Angriffe im Enthüllte-Flammenspur-Modus – die 6-Sekunden-Lücke des Skills mit Normal-Angriffen füllen (nach dem 4. Normal-Angriff per Dash abbrechen). Schwächen: sein Passiv verlangt einen weiteren Nod-Krai-Charakter; ohne Ineffa als Sustain sinkt der Team-SCH deutlich; der Eigenschaden außerhalb Lunar-Charged ist niedrig; die Normal-Angriffe zwischen den Skill-Nutzungen machen regulären Electro-SCH (kurzer Einbruch – C1 verkürzt den Abklang).",
+ "hinweis": "Stat Goals: ATK 2500, CRIT Rate 80 %, CRIT DMG 200 %, ER 140 % – ATK und CRIT gehen vor ER (Elektro-Resonanz liefert zusätzliche Energie); seine Passive für EM und Lunar-Charged-Basis-SCH erreichen ihr Maximum bei 2000 ATK – ATK erhöht aber auch den Talent-SCH, also lohnt mehr; EM ist gut, kommt aber über Sucrose und Ineffa – nicht über ATK stellen. Main Stats: Sands ATK%, Goblet ATK% (kein Electro-SCH% – Lunar-Charged ist eine Transformationsreaktion und wird davon nicht verstärkt), Kreis CRIT Rate oder DMG; Nebenwerte CRIT = CRIT > ATK% > ER. Night of the Sky's Unveiling 4 ist das BiS-Set, Gilded Dreams 4 die gute Alternative; 2er-ATK% plus 2er-ER hält den Burst konsistent. Bloodsoaked Ruins ist beste Waffe; Staff of the Scarlet Sands, Fractured Halo, Lumidouce Elegy und Staff of Homa sind CRIT-/ATK-Statsticks; Vortex Vanquisher am besten mit Ineffas Schild; Sacrificer's Staff ist schon bei R1 stärker als die Schmiedewaffe. F2P: Prospector's Shovel (Nod-Krai-Schmiede), Tamayuratei No Ohanashi und Missive Windspear (Events – für den Electro-Build ist Missive die bessere), Ballad of the Fjords (Fontaine-Schmiede – verlangt 3 Elemente). Rotation: Supports (längste Dauer zuerst) → Flins Skill (Modus Enthüllte Flammenspur) → mindestens 1 Normal-Angriff → Skill erneut (schaltet den Spezial-Burst) → Spezial-Burst (ohne Nahanimation) → die Spezial-Skill-ins-Spezial-Burst-Kombination noch einmal, mit Normal-Angriffen dazwischen; die 6-Sekunden-Lücke mit Normal-Angriffen füllen (Energie), nach dem 4. Normal-Angriff per Dash abbrechen. Teams: bestes Team Flins/Ineffa/Sucrose/Columbina – Ineffa stärkt den Lunar-Charged-SCH (beide Passive stapeln sich), Sucrose gibt EM-Buff und senkt mit Viridescent Venerer den RES, Columbina ist die Hydro-Auftracerin und bufft Lunar-Reaktionen; Valeriy kann Ineffa ersetzen, aber Columbina für Ascendant Gleam behalten. Danica-Variante ersetzt Sucrose (ATK, Electro-RES-Shred, Schild – ihre Stellar-Conduct-Buffs bleiben ungenutzt, das Sucrose-Team bleibt stärker). F2P-Team mit Aino/Lan Yan/Fischl (alles gratis; Aino als zweiter Moonsign-Charakter). Hyperbloom-Variante mit Lauma/Fischl/Kokomi (für den Fall, dass man Lauma hat, aber keine Ineffa)."
+}

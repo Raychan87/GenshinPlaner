@@ -1,0 +1,123 @@
+{
+ "waffen": [
+  {
+   "key": "NocturnesCurtainCall",
+   "rang": 1,
+   "notiz": "Signatur: CRIT-DMG-Hauptstat; erhöht HP und bufft CRIT DMG stark, wenn Lunar-Reaktionen ausgelöst werden; stellt Energie wieder her – erleichtert den Burst jede Rotation"
+  },
+  {
+   "key": "SacrificialJade",
+   "rang": 2,
+   "notiz": "Battle Pass: CRIT-Rate-Hauptstat für ein gutes 1:2-Verhältnis; HP%- und EM-Buff; keine Energie im Passiv – hohe ER-Würfel nötig, wenn der Burst jede Rotation kommen soll; R5"
+  },
+  {
+   "key": "SurfsUp",
+   "rang": 3,
+   "notiz": "Geteilter 3. Rang: CRIT-DMG-Hauptstat mit HP%-Schub (höher als bei Tome of the Eternal Flow); der Passiv ist für sie unzugänglich oder wertlos – Statstick; besser bei den vorgesehenen Charakteren"
+  },
+  {
+   "key": "TomeOfTheEternalFlow",
+   "rang": 4,
+   "notiz": "Geteilter 3. Rang: CRIT-DMG-Hauptstat mit HP%-Schub; der Passiv ist für sie unzugänglich oder wertlos – Statstick; besser bei den vorgesehenen Charakteren"
+  },
+  {
+   "key": "FavoniusCodex",
+   "rang": 5,
+   "notiz": "ER-Hauptstat senkt den ER-Bedarf aus Artefakten; Partikel bei CRIT-Treffern (auch für andere, wenn man vorher swappt); R5; gut in energieknappen Umgebungen wie Stygian Onslaught"
+  },
+  {
+   "key": "NightweaversLookingGlass",
+   "rang": 6,
+   "notiz": "Geteilter 5. Rang: EM-Hauptstat mit Lunar-Bloom-SCH%-Buff bei Hydro- oder Dendro-SCH und nach Lunar-Bloom-Auslösung; für On-Field-Lunar-Bloom-DPS-Columbina – in anderen Teams schwächer als Utility-Waffen"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 7,
+   "notiz": "4★ CRIT-DMG-Katalysator; 2 von 3 Buffs nutzbar (der ATK%-Buff ist wertlos); ER aus Artefakten nötig; gut im Lunar-Bloom-Team, in dem der Burst sicher jede Rotation kommt; notfalls ein CRIT-Statstick"
+  },
+  {
+   "key": "PrototypeAmber",
+   "rang": 8,
+   "notiz": "Beste F2P-Option (Schmiede): HP-Statstick mit Team-Heilung und Energie für sie; R5; hilft bei den ER-Anforderungen für den Burst"
+  },
+  {
+   "key": "RingOfYaxche",
+   "rang": 9,
+   "notiz": "2. F2P-Option (Natlan-Schmiede): HP-Statstick für etwas Eigenschaden; R1 genügt – on-field braucht sie den Normal-Attacken-Buff nicht; für neuere Spieler zugänglicher als die 3. F2P-Option"
+  },
+  {
+   "key": "AshGravenDrinkingHorn",
+   "rang": 10,
+   "notiz": "3. F2P-Option (Event Traces of Artistry, nicht mehr verfügbar): HP-Hauptstat; der Passiv fügt Angriffen einen HP-skalierenden AoE-Treffer hinzu; R5"
+  },
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 11,
+   "notiz": "HP%-Hauptstat; bufft den ATK des Charakters, den sie danach swappt – die Rotation ändert sich dadurch (sie kommt direkt vor dem DPS); der Eigenschaden sinkt deutlich; als 3★ leicht auf R5"
+  }
+ ],
+ "sets": [
+  {
+   "key": "SilkenMoonsSerenade",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Generalisten-Set für viele ihrer Teams: Team-EM-Buff je nach Moonsign-Stufe, zusätzlicher Lunar-Reaktions-SCH%-Buff, wenn ein Teammitglied Night of the Sky's Unveiling trägt; ideal in Nefer-Lunar-Bloom- und Flins-Lunar-Charged-Teams"
+  },
+  {
+   "key": "AubadeOfMorningstarAndMoon",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Ideales DPS-Set: der Lunar-Reaktions-SCH%-Buff wirkt nur auf die Trägerin; besser als Silken Moon, wenn ein anderer Support Silken Moon tragen kann (z. B. Illuga im Zibai-Team)"
+  },
+  {
+   "key": "NightOfTheSkysUnveiling",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "DPS-Partner von Silken Moon: CRIT je nach Moonsign-Stufe; brauchbar, wenn sie meist als On-Field-Lunar-Bloom-DPS mit Lauma spielt"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Übergangs-Set: Team-ATK-Buff bei Skill-Treffer, der 2er gibt HP%; nutzbar, solange das Best-Set gefarmt wird"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  10
+ ],
+ "krit_wert": 180,
+ "notiz": "Columbina ist Hydro-Sub-DPS und Lunar-Reaktions-Support (5★, Tier SS): Ihr Moonsign-Passiv wandelt Electro-Charged, Bloom und Hydro-Crystallize in ihre Lunar-Varianten um – sie ermöglicht alle drei Lunar-Reaktionen; der Basis-SCH der umgewandelten Reaktionen wächst mit ihrem max. HP (Cap bei 35.000 HP). Ihr Skill-Ring (Gravity Ripple) folgt dem aktiven Charakter, trägt periodisch AoE-Hydro auf und sammelt Gravity-Stapel, sobald Teammitglieder Lunar-Reaktionen auslösen; ist der Stapel voll, schlägt sie in der Reaktionsform ein, die am meisten beigetragen hat – eine der wenigen Figuren mit direktem Lunar-Reaktions-SCH, alle drei stehen ihr offen. Der Burst erzeugt eine Lunar-Domain mit Lunar-SCH%-Buff fürs ganze Team (lange Animation, hohe Energiekosten). Sie braucht für eigene Effekte kein zweites Moonsign-Zeichen, zählt aber selbst als Moonsign-Charakter (+1 Stufe). Die Partikelerzeugung ist schwach – ER priorisieren oder den Burst jede zweite Rotation nutzen. Die Buffs wirken nur auf direkten Lunar-Reaktions-SCH – für Nicht-Moonsign-Charaktere entsprechend schwächer.",
+ "hinweis": "Stat Goals: HP 40.000+ (das Passive-Cap liegt bei 35.000 HP; Skill und Lunar-SCH skalieren darüber hinaus weiter), CRIT Rate 70-85 %, CRIT DMG 200-220 %, ER 200 %+. HP%-Goblet statt Elementar-SCH%: Lunar-Reaktionen werden von generischen SCH%-Buffs nicht verstärkt. Wenn der Burst jede Rotation kommen soll, zuerst die ER-Ziele erreichen, dann das 1:2-CRIT-Verhältnis pflegen. Rotation: meist als Start mit Skill und Burst (oder nach den Supports, die zuerst wollen) – ihre langen Wirkdauern helfen den späteren Teammitgliedern; einige Teams stellen sie bewusst nach anderen Supports – fallweise. Teams: Zibai-Lunar-Crystallize (stärkstes Lunar-Setup, mit Linnea und Illuga), Nefer-Lunar-Bloom (mit Lauma und Sucrose; ihr A4-Passiv spendiert 3 Moonridge Dew, die Nefer wie Verdant Dew nutzen kann), Flins+Ineffa-Lunar-Charged (mit Sucrose; die Danica-Variante ist schwächer, weil ihre Stellar-Conduct-Buffs dort ungenutzt bleiben), F2P-Lunar-Crystallize (Noelle, Illuga, Gorou)."
+}

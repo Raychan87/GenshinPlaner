@@ -1,0 +1,90 @@
+{
+ "waffen": [
+  {
+   "key": "SkywardHarp",
+   "rang": 1,
+   "notiz": "Beste Wahl: höchster Basis-ATK unter den Bögen; CRIT-Rate-Substat erleichtert den CRIT-Bau"
+  },
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 2,
+   "notiz": "ER-Substat (55,1 %) für den Burst-Takt plus Team-Buffs; guter Basis-ATK; der Effekt ist schwer aufrechtzuhalten"
+  },
+  {
+   "key": "SacrificialBow",
+   "rang": 3,
+   "notiz": "ER-Substat (30,6 %) für den Burst-Takt; hoher Basis-ATK für eine 4★; lässt sie den Skill zweimal nutzen"
+  },
+  {
+   "key": "MouunsMoon",
+   "rang": 4,
+   "notiz": "ATK-Substat (27,6 %); erhöht den Burst-SCH – passt zu ihrem hohen Energiebedarf"
+  },
+  {
+   "key": "EndOfTheLine",
+   "rang": 5,
+   "notiz": "F2P: ER-Substat (45,9 %) plus Zusatz-SCH über den Effekt; recht hoher Basis-ATK"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set – der 4er-Effekt stärkt den Burst-SCH und gibt dem Team ATK% nach dem Burst"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative – verstärkt Skill- und Burst-SCH; erlaubt einen ER-Sands"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-ATK% in Kombination mit Thundering Fury 2 (zweite Alternative)"
+  },
+  {
+   "key": "ThunderingFury",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-Electro-SCH in Kombination mit Noblesse Oblige 2 (zweite Alternative)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  8,
+  10,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Kujou Sara ist eine Electro-Off-Field-Unterstützerin (4★, Tier B; Off-Field B, Support B): ATK-Bufferin für Electro-DPS. Ihr Skill (Tengu-Sturmbeschwörung) verändert ihren geladenen Schuss – ein voll aufgeladener Schuss lässt einen Krähenfeder-Dolch zurück, der nach kurzer Zeit als Tengu Juurai: Ambush explodiert (AoE-Electro-SCH) und dem aktiven Charakter in Reichweite einen ATK-Bonus auf Basis von Kujou Saras Basis-ATK gewährt (6 s Dauer). ATK-Boni verschiedener Tengu Juurai stapeln sich nicht – der zuletzt wirkende gilt. Ihr Burst (Unterwerfung – Koukou Sendou, 80 Energie) schleudert einen Tengu Juurai: Titanbreaker herab (großer AoE-Electro-SCH) und ruft anschließend vier Wellen Tengu Juurai: Stormcluster hervor (AoE-Electro-SCH), die denselben ATK-Bonus wie der Skill geben (stapelt sich nicht, verlängert aber die Dauer). Ein Passiv senkt im Krähenfeder-Zustand die Ladezeit des Zielschusses um 60 %; ein zweites Passiv gewährt bei Tengu-Juurai-Ambush-Treffern Team-Energie zurück (pro 100 % ER, alle 3 s). Schwächen: hoher Burst-Energiebedarf (Favonius Warbow hilft); der ATK-Buff hält nur 6 s und passt nicht in jedes Team; ATK-Boni verschiedener Quellen stapeln sich nicht.",
+ "hinweis": "Support-Build: Main Stats Sands ATK% oder ER, Goblet Electro-SCH%, Kreis CRIT Rate oder DMG; Nebenwerte ER > CRIT Rate > CRIT DMG > ATK% – Artefakte erhöhen ihren ATK-Buff nicht, also geht es darum, Skill- und Burst-SCH zu stärken (klassisch ATK/Electro/CRIT; mit Emblem of Severed Fate auch ein ER-Sands). Sets: Noblesse Oblige 4 ist das beste Set, Emblem of Severed Fate 4 die erste Alternative, Noblesse Oblige 2 plus Thundering Fury 2 die zweite. Waffen: Skyward Harp beste Wahl; Elegy for the End (ER plus Team-Buffs), Sacrificial Bow (ER plus Skill-Verdopplung), Mouun (ATK plus Burst-SCH) und End of the Line (F2P) folgen; Favonius Warbow hilft gegen den Energiebedarf. Rotation: Skill → geladener Schuss (ATK-Buff) → schnell zum DPS wechseln und während des Buffs Schaden machen; der Burst gibt denselben Buff plus großen AoE-SCH und verlängert die Dauer. Teams: bestes Team Yae Miko/Kokomi/Nahida (sie bufft Electro-DPS wie Yae Miko; Kokomi heilt und reagiert mit Nahida und Yae konsistent; Nahida erhöht ihren SCH über Katalysator-Reaktionen; Heiler-Alternativen Furina/Bennett/Dori, Nahida-Alternativen Dendro-Reisender/Collei, Yae-Alternativen Raiden/Beidou/Tartaglia – jeder Electro-DPS passt gut); F2P mit Xiangling/Barbara/Lisa (Xianglings Burst snapshottet ihren Buff; Lisa wird mit C6 noch besser; Barbara heilt und trägt Hydro auf). Konstellationen: C6 > C2 > C4 – C6 gibt Electro-Charakteren mit ihrem ATK-Buff plus 60 % CRIT DMG (ideal für Electro-Hypercarries, ähnliches Konzept wie Gorou und Faruzan), C2 lässt sie den ATK-Buff ohne geladene Schüsse auslösen, C4 erhöht die Stormcluster-Zahl auf 6; C0 ist brauchbar, aber ihre Rolle als Electro-Bufferin lebt sie vor allem ab C6."
+}

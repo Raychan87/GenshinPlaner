@@ -1,0 +1,138 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusGreatsword",
+   "rang": 1,
+   "notiz": "Beste Wahl: die Aufladerate senkt den hohen Energiebedarf (der Burst kostet 80); Partikel bei CRIT-Treffern helfen dem ganzen Team – etwas CRIT Rate builden, R5; niedrige Basis-ATK, dafür Unterstützung"
+  },
+  {
+   "key": "AThousandBlazingSuns",
+   "rang": 2,
+   "notiz": "Limitierter CRIT-Statstick für mehr Eigenschaden; die Passiv-Buffs sind teils Signaturen anderer Charaktere und werden von Beidou vielleicht nicht ausgelöst – die CRIT-Stats helfen aber; nur wenn niemand sonst ihn braucht"
+  },
+  {
+   "key": "ATeaspoonOfTranscendence",
+   "rang": 3,
+   "notiz": "Limitierter CRIT-Statstick für mehr Eigenschaden; die Passiv-Buffs sind teils Signaturen anderer Charaktere und werden von Beidou vielleicht nicht ausgelöst – die CRIT-Stats helfen aber; nur wenn niemand sonst ihn braucht"
+  },
+  {
+   "key": "GestOfTheMightyWolf",
+   "rang": 4,
+   "notiz": "Limitierter CRIT-Statstick für mehr Eigenschaden; die Passiv-Buffs sind teils Signaturen anderer Charaktere und werden von Beidou vielleicht nicht ausgelöst – die CRIT-Stats helfen aber; nur wenn niemand sonst ihn braucht"
+  },
+  {
+   "key": "BeaconOfTheReedSea",
+   "rang": 5,
+   "notiz": "Limitierter CRIT-Statstick für mehr Eigenschaden; die Passiv-Buffs sind teils Signaturen anderer Charaktere und werden von Beidou vielleicht nicht ausgelöst – die CRIT-Stats helfen aber; nur wenn niemand sonst ihn braucht"
+  },
+  {
+   "key": "Verdict",
+   "rang": 6,
+   "notiz": "Limitierter CRIT-Statstick für mehr Eigenschaden; die Passiv-Buffs sind teils Signaturen anderer Charaktere und werden von Beidou vielleicht nicht ausgelöst – die CRIT-Stats helfen aber; nur wenn niemand sonst ihn braucht"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 7,
+   "notiz": "Battle-Pass-CRIT-Waffe; stapelnder SCH-Bonus on-field, den sie beim Einstecken eines Treffers verliert – R5 besser; eine der stärkeren Offensiv-Optionen, wenn er früh gestapelt wird"
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 8,
+   "notiz": "ATK%-Statstick mit großzügigem ATK%-Passiv; etwas wertvoller für Schadens-Builds mit guten CRIT-Verhältnissen"
+  },
+  {
+   "key": "SkywardPride",
+   "rang": 9,
+   "notiz": "Standard-Waffe mit nutzbarem Passiv; die Aufladerate hilft, wenn starke Artefakte den Schaden kompensieren"
+  },
+  {
+   "key": "MakhairaAquamarine",
+   "rang": 10,
+   "notiz": "Limitierter Statstick: Team-ATK%-Buff basierend auf der EM des Trägers; R5 – bei niedriger Verfeinerung schwächer als zugänglichere Optionen"
+  },
+  {
+   "key": "Akuoumaru",
+   "rang": 11,
+   "notiz": "Limitierter Statstick: Burst-SCH nach den gesamten Teamenergiekosten; R5"
+  },
+  {
+   "key": "UltimateOverlordsMegaMagicSword",
+   "rang": 12,
+   "notiz": "Event-Belohnung (Roses and Muskets, nicht mehr verfügbar): Aufladeraten-Waffe mit ATK%-Buff im Passiv, der mit jeder geholfenen Melusine in Merusea Village wächst; R5"
+  },
+  {
+   "key": "LuxuriousSeaLord",
+   "rang": 13,
+   "notiz": "Event-Belohnung (Moonlight Merriment, nicht mehr verfügbar): ATK%-Hauptstat mit Burst-SCH-Buff und kleinem AoE-Schaden bei Burst-Treffern; die fehlende Energie über Artefakte kompensieren; R5"
+  },
+  {
+   "key": "KatsuragikiriNagamasa",
+   "rang": 14,
+   "notiz": "Inazuma-Schmiede: Aufladeraten-Waffe; verliert nach dem Skill etwas Energie, bekommt über kurze Zeit aber mehr zurück – für einen Burst-abhängigen Charakter willkommen; R5"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Utility-Set: Team-ATK-Buff nach dem Burst – lohnt sich, wenn der On-Field-DPS (v. a. mit vertikalem Investment) stärker bufft als Beidous Eigenschaden steigt; zuerst genug ER anpeilen, damit der Passiv jede Rotation aktiv ist"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Bestes allgemeines Set: der 2er gibt ER, der 4er Burst-SCH nach der gesamten ER – erleichtert die Energieschwelle und funktioniert in vielen Teams; nicht das Top-Set für ihr bestes aktuelles Setup (Stellar-Conduct)"
+  },
+  {
+   "key": "DisenchantmentInDeepShadow",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Für Stellar-Conduct-Beidou mit Fokus auf Eigenschaden: direkter Stellar-Conduct-SCH%-Buff und Extra-CRIT-Rate gegen Stellar-Conduct-/Superconduct-affizierte Gegner; verliert gegen Utility-Sets, weil ihr Schaden dort ohnehin klein ist"
+  },
+  {
+   "key": "ThunderingFury",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Electro-SCH%, Reaktions-SCH-Bonus und Skill-CD-Reduktion – tragbar mit guten 4er-Würfeln; teilt sich die Domain mit Thundersoother (meta-irrelevant)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_"
+  ],
+  "goblet": [
+   "atk_",
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  8,
+  9,
+  10
+ ],
+ "krit_wert": 150,
+ "notiz": "Beidou ist Electro-Off-Field-Sub-DPS (4★, Tier B): Ihr Burst (80 Energie) umgibt den aktiven Charakter – Normal- und Verwüstungs-Angriffe lassen Blitze auf nahe Gegner überspringen, daher stark gegen mehrere Ziele; zugleich wirkt er wie ein Schild (Unterbrechungswiderstand und SCH-Reduktion). Der Skill dient vor allem der Energie: Nach der Witch's-Revolution-Quest genügt es, ihn zu halten – der volle Parry-Effekt ohne Gegentreffer. Seit dem Buff: Sobald Beidou den Stellar-Conduct-Zustand betritt, senkt ihr Burst den Cryo-Widerstand der Gegner und bufft die Elementar-Meisterschaft des aktiven Charakters; C6 tut dasselbe im Radiance:Stellar-Conduct-Zustand. Quest zuerst abschließen! Hoher Energiebedarf ist ihre größte Hürde; außerhalb von Stellar-Conduct-Teams wird sie oft von anderen Electro-Sub-DPS verdrängt.",
+ "hinweis": "Stat Goals: ATK 1600+, CRIT Rate 60-70 %, CRIT DMG 120-140 %, EM 100-200, ER 180-230 % ohne weiteren Electro-Teammate (Skill halten) bzw. 160-200 % mit – ER hat Priorität, notfalls offensive Stats opfern. ATK%-Goblet statt Electro-SCH%: Stellar-Conduct ignoriert die meisten SCH%-Buffs, nur explizite Stellar-Conduct-SCH%-Buffs wirken. 2er-Kombinationen (ATK%, Noblesse, Thundering Fury, Emblem) mit sehr guten Substats können vollen 4er-Sets gleichwertig oder besser sein. Rotation: Supports mit langer Dauer zuerst, dann Beidou (Skill halten, dann Burst), dann Supports mit kurzer Dauer, dann der On-Field-DPS; die Figur vor ihr sollte idealerweise eine Favonius-Waffe tragen. Teams: Stellar-Conduct mit Sandrone (bestes Setup – Yae Miko senkt den ER-Bedarf, Qiqi bufft Stellar-Conduct-SCH), Lunar-Charged mit Columbina, Ineffa und Sucrose, F2P-Overload mit Fischl, Yanfei und Chevreuse (nur Pyro/Electro)."
+}

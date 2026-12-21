@@ -1,0 +1,90 @@
+{
+ "waffen": [
+  {
+   "key": "SongOfBrokenPines",
+   "rang": 1,
+   "notiz": "Erste Wahl für den Physis-Build: Physis-SCH-Bonus (20,7 % bei Stufe 90) plus ATK-SPD-Buff – nützt ihm und dem Team"
+  },
+  {
+   "key": "BeaconOfTheReedSea",
+   "rang": 2,
+   "notiz": "Zweite Wahl für Physis und erste Wahl für Cryo: CRIT-Rate-Substat (33,1 %); der ATK-Buff zündet, wenn Freminet Schaden einsteckt"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 3,
+   "notiz": "Für beide Builds: CRIT-Rate-Substat (27,6 %); Stapel geben SCH-Buff – für den vollen Effekt aber hüten"
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 4,
+   "notiz": "Zweite Wahl für den Cryo-Build: ATK%-Substat (49,6 %) – großer ATK-Schub plus Team-ATK-Buff"
+  },
+  {
+   "key": "BlackcliffSlasher",
+   "rang": 5,
+   "notiz": "F2P für beide Builds: CRIT-DMG-Substat (55,1 %); Stapel geben nach Gegnerkills ATK"
+  },
+  {
+   "key": "SnowTombedStarsilver",
+   "rang": 6,
+   "notiz": "F2P für den Physis-Build: Physis-SCH-Bonus (34,5 %) – stärkt auch Shatter-SCH; Freminet kann den Effekt nutzen"
+  },
+  {
+   "key": "PrototypeArchaic",
+   "rang": 7,
+   "notiz": "F2P für den Cryo-Build: ATK%-Substat (27,6 %); periodisch kleiner AoE-SCH (240 % seines ATK); Freminet kann den Effekt nutzen"
+  }
+ ],
+ "sets": [
+  {
+   "key": "PaleFlame",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Physis-Build: Physis-SCH plus ATK – leicht auszulösen, da er den Skill oft einsetzt"
+  },
+  {
+   "key": "BlizzardStrayer",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "Cryo-Build (2 Stück): Cryo-SCH-Buff"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "physical_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  8,
+  10,
+  8
+ ],
+ "krit_wert": null,
+ "notiz": "Freminet ist ein Cryo-On-Field-DPS (4★, Tier C) mit zwei Spielarten – Physis- und Cryo-SCH; er kommt mit allen Cryo-Reaktionen gut zurecht und ist vor allem in Shatter-Teams stark, und EM ist bei ihm keine verschwendete Statistik, da Shatter davon profitiert. Sein Skill (Treibeis-Druck) macht einen Aufwärtsangriff mit Cryo-SCH und löst für 10 s den Status Pers-Uhr aus; in diesem Status wird der Skill zur Auslösung des gesammelten Drucks, und Normal-Angriffe entlassen Frostwellen (Cryo-SCH, gilt als Skill-SCH), die die Druckstufe von Pers (0 bis 4) aufladen – Stufe 0 ist reiner Cryo-SCH, Stufe 4 voller Physis-SCH. Cryo-Build: den Skill sofort erneut auslösen (Stufe 0 hat den höchsten Cryo-SCH); Physis-Build: mit Normal-Angriffen auf Stufe 4 laden, dann auslösen. Der Burst (Des Schattenjägers Hinterhalt) macht AoE-Cryo-SCH, setzt den Skill-Abklang zurück und gibt für 10 s den Modus Subnautical Hunter: höhere Unterbrechungsfestigkeit, Skill-Abklang -70 %, Normal-Angriffe mit +200 % SCH und jeder Normal-Angriff lädt eine Druckstufe zusätzlich; ein Character-Wechsel bricht den Modus ab. Arkhe: Pneuma – in regelmäßigen Abständen entsteht ein zusätzlicher Pneuma-Aufwärtsangriff. Schwächen: leicht von anderen Physis-/Cryo-DPS verdrängt; langsame Bewegung; anfällig für Unterbrechungen.",
+ "hinweis": "Zwei Builds – Physis und Cryo. Physis-Build: Main Stats Sands ATK%, Goblet Physis-SCH%, Kreis CRIT Rate oder DMG; Nebenwerte CRIT = CRIT > ATK% > ER > EM. Pale Flame 4 ist das beste Set, 2er-Physis-SCH plus 2er-ATK% als Übergang. Cryo-Variante: Waffe Beacon of the Reed Sea, Set Blizzard Strayer 2 – auch hier gelten CRIT und ATK als Ziel. Waffen: Song of Broken Pines ist die erste Wahl für Physis (Physis-SCH plus ATK-SPD-Buff); Beacon of the Reed Sea die CRIT-Rate-Option für beide Builds; Serpent Spine (Battle Pass – CRIT Rate; Stapel hüten); Wolf's Gravestone der ATK-Block für den Cryo-Build (Team-ATK-Buff). F2P: Snow-Tombed Starsilver (Physis – stärkt auch Shatter), Blackcliff Slasher (CRIT DMG – beide Builds), Prototype Archaic (ATK – Cryo-Build; periodischer AoE-SCH). Rotation: erst die Supports bzw. der Off-Field-DPS, dann Freminet – Skill und je nach Build angreifen (Physis: Normal-Angriffe zum Laden, dann Skill; Cryo: sofort erneut Skill), dann Burst, dann Skill plus Normal-Angriffe, und wieder von vorn. Teams: Cryo-Team Freminet/Shenhe/Kazuha/Kokomi – Shenhe bufft Cryo-DPS, Kazuha senkt mit Viridescent Venerer den Cryo-RES und sammelt Gegner, Kokomi trägt Hydro auf und heilt (ATK-Buff über Tenacity of the Millelith oder Thrilling Tales); Ersatz: Shenhe durch Chongyun/Xingqiu/Mona/Xiangling (Off-Field-DPS mit Synergie), Kazuha durch Venti oder die Schildcharaktere Zhongli/Layla, Kokomi durch Barbara/Bennett/Diona/Jean (Buff-Supports, möglichst mit Noblesse Oblige oder Thrilling Tales). Physis-Team: Mika ist der benannte Support (ATK-SPD- und Physis-SCH-Buff plus Heilung); weitere Buff-Supports passen, die Noblesse Oblige, Tenacity of the Millelith oder Thrilling Tales nutzen können. Konstellationen: C2 > C4 > C6 – C2 stellt bei der Skill-Freisetzung Energie wieder her (zuverlässigerer Burst), C4 gibt ATK nach Frozen/Shatter/Superconduct (2 Stapel), C6 gibt CRIT DMG (3 Stapel); C0 funktioniert bereits wie vorgesehen."
+}

@@ -1,0 +1,96 @@
+{
+ "waffen": [
+  {
+   "key": "PolarStar",
+   "rang": 1,
+   "notiz": "Beste Wahl für den Freeze-Build: CRIT-Rate-Substat (33,1 %) – danach muss nur noch CRIT DMG gebaut werden; erhöht Skill- und Burst-SCH und gibt nach jedem Treffer ATK dazu"
+  },
+  {
+   "key": "HuntersPath",
+   "rang": 2,
+   "notiz": "Beste Wahl für den Melt-Build (Tighnaris Signatur): 12 % Aller-Elementar-SCH-Bonus; nach Charged-Attack-Treffer steigt der Charged-Attack-SCH um 160 % ihrer EM – passt zu Melt-Ganyu, die in EM investiert"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 3,
+   "notiz": "Für beide Builds: CRIT-DMG-Substat (88,2 %) – erleichtert den SCH-Aufbau; stärker bei Nähe zu Gegnern"
+  },
+  {
+   "key": "AmosBow",
+   "rang": 4,
+   "notiz": "Ihre Signatur (beide Builds): ATK%-Substat (49,6 %); erhöht Charged-Attack-SCH und stärkt ihn beim Schießen weiter – wurde aber von anderen limitierten 5★-Bögen überholt"
+  },
+  {
+   "key": "SkywardHarp",
+   "rang": 5,
+   "notiz": "Freeze-Build: CRIT-Rate-Substat (22,1 %) plus CRIT-DMG-Buff"
+  },
+  {
+   "key": "PrototypeCrescent",
+   "rang": 6,
+   "notiz": "F2P für den Freeze-Build (Liyue-Schmiede): ATK%-Substat (41,3 %); mehrere Charged-Attack-Buffs – verlangt aber Schwachennentreffer"
+  },
+  {
+   "key": "Hamayumi",
+   "rang": 7,
+   "notiz": "F2P für den Melt-Build: ATK%-Substat (55,1 %); erhöht Charged-Attack-SCH und verstärkt ihn bei voller Energie"
+  }
+ ],
+ "sets": [
+  {
+   "key": "BlizzardStrayer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für den Freeze-Build: Cryo-SCH-Bonus plus CRIT Rate gegen cryo-beeinflusste oder gefrorene Gegner – fast 100 % Dauer"
+  },
+  {
+   "key": "WanderersTroupe",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Bestes Set für den Melt-Build: EM plus Charged-Attack-Buff – ihr Schaden läuft über die Charged Attacks"
+  },
+  {
+   "key": "ShimenawasReminiscence",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Alternative für den Melt-Build"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "cryo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  10,
+  8,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Ganyu ist eine Cryo-On-Field-DPS (5★, Tier A) mit zwei Spielarten – Freeze und Melt. Ihre Haupt-SCH-Quelle sind die Charged Attacks: Der Level-2-Charged Attack feuert einen Frostblütenpfeil ab, der nach dem Treffer erblüht und dadurch mehrfachen Cryo-SCH und Cryo-Auftragung verursacht; ein Passiv gibt dem Frostblütenpfeil und seinem Erblühen danach +20 % CRIT Rate für 5 s – quasi geschenkte CRIT Rate, die den Bau erleichtert. Ihr Skill bindet die Aufmerksamkeit der Gegner auf die hinterlassene Pflanze (sie greift sie statt Ganyu an – wichtig, weil Ganyu auf Distanz und Charged Attacks setzt). Ihr Burst ist billig (60 Energie, 15 s Dauer bei 15 s Abklang – lässt sich zuverlässig aufrecht erhalten), und ein Passiv gibt der aktiven Figur im Feld +20 % Cryo-SCH-Bonus, der auch nach dem Wechsel anhält. Sie hat sehr viel Basis-ANG und starke, rohe Cryo-Werte. Schwächen: Der Charged Attack braucht Zeit (ohne Konstellationen); ein Schild wird bevorzugt, damit das Laden nicht unterbrochen wird; niedrige DEF und HP machen sie verletzbar. Sie kann als Sub-DPS arbeiten, glänzt aber als Haupt-DPS, um die ein Team gebaut wird.",
+ "hinweis": "Zwei Builds – Freeze und Melt. Freeze: Polar Star beste Wahl, Blizzard Strayer 4 ist das beste Set; 2er Blizzard plus beliebiges 2er-ATK%-Set als Übergang; Nebenwerte CRIT DMG > ATK% > EM > ER; im Freeze muss sie Reaction-frei bauen, der Burst lässt sich frei nutzen. Melt: Hunter's Path beste Wahl, Wanderer's Troupe 4 ist das beste Set, Shimenawa's Reminiscence 4 als Alternative; Nebenwerte CRIT = CRIT > ATK% > EM > ER. Beide Builds: Main Stats Sands ATK%, Goblet Cryo-SCH%, Kreis CRIT Rate oder DMG (Freeze: CRIT DMG). Rotation: Skill (Energie und Aggro) → Charged Attack auf die vom Skill gelockten Gegner → Supports → zurück zu Ganyu → Burst → Skill (hält die Gegner im Burst) → Charged Attacks spammen, bis der Burst abläuft → wieder von vorn. Teams: Melt-Premium Ganyu/Xiangling/Bennett/Zhongli (Xiangling kombiniert mit ihrem Burst für Melt; Bennett und Xiangling geben Pyro-Resonanz; Zhonglios Schild erlaubt das Spammen der Charged Attacks ohne Unterbrechung); Ersatz: Xiangling durch Kazuha (nur mit einem weiteren Pyro-Charakter – sein Burst trägt Pyro kontinuierlich auf), Bennett durch Nahida (EM statt ATK und Heilung), Zhongli durch Diona (Schild plus EM plus Cryo-Resonanz); F2P-Freeze Ganyu/Barbara/Lynette/Diona (Lynette und Barbara halten die Hydro-Auftragung aufrecht). Konstellationen: C1 > C6 > Amos – C1 senkt Cryo-RES um 15 % und gibt bei Level-2-Frostblütenpfeilen Energie, C6 lässt den nächsten Frostblütenpfeil nach dem Skill ohne Ladezeit folgen; ihre Signatur Amos' Bow wurde von The First Great Magic und Aqua Simulacra überholt – Geld investiert lohnt sich nur optisch; der C0-Kit ist komplett."
+}

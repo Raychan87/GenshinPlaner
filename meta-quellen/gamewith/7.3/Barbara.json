@@ -1,0 +1,118 @@
+{
+ "waffen": [
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 1,
+   "notiz": "Beste Heiler-Waffe (3★, leicht zu verfeinern): HP-Substat und ATK-Buff für den als Nächstes aktiven Charakter"
+  },
+  {
+   "key": "EverlastingMoonglow",
+   "rang": 2,
+   "notiz": "Kokomis Signatur: die höchste HP-Basis unter den Katalogen; stellt nach dem Burst Energie über Normal-Attacken-Treffer wieder her"
+  },
+  {
+   "key": "FavoniusCodex",
+   "rang": 3,
+   "notiz": "ER-Substat – praktisch für die Burst-Uptime"
+  },
+  {
+   "key": "PrototypeAmber",
+   "rang": 4,
+   "notiz": "Beste F2P-Option (Schmiede): stellt nach dem Burst für eine Zeit Energie und HP% wieder her"
+  },
+  {
+   "key": "OtherworldlyStory",
+   "rang": 5,
+   "notiz": "Truhen-Fund: ER-Substat; heilt leicht, wenn Energie-Orbs/Partikel aufgenommen werden"
+  },
+  {
+   "key": "BlackmarrowLantern",
+   "rang": 6,
+   "notiz": "Beste Bloom-Driver-Waffe (Nod-Krai-Schmiede): EM-Substat, stärkt den Bloom-SCH stark; die Moonsign-Mechanik kann ohne Lauma ignoriert werden"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 7,
+   "notiz": "Nahida Signatur: die höchste EM unter den Katalogen; bufft EM fürs Team oder Elementar-SCH für Barbara"
+  },
+  {
+   "key": "SacrificialFragments",
+   "rang": 8,
+   "notiz": "Höchste EM unter den 4★-Katalysatoren; kann den Skill-CD zurücksetzen – hält Hydro-Antragung und Heilung aufrecht"
+  },
+  {
+   "key": "WanderingEvenstar",
+   "rang": 9,
+   "notiz": "Gibt regelmäßig Team-ATK-Buff; der Effekt stapelt sich mit ähnlichen Waffen-Effekten"
+  },
+  {
+   "key": "MappaMare",
+   "rang": 10,
+   "notiz": "Schmiede: Stapel für Elementar-SCH-Bonus bei Reaktionen (max. 2) – gut für dauerhaft on-field"
+  },
+  {
+   "key": "FruitOfFulfillment",
+   "rang": 11,
+   "notiz": "Sumeru-Schmiede: Stapel tauschen ATK% gegen EM – ATK% ist für Bloom-SCH nicht wichtig"
+  }
+ ],
+ "sets": [
+  {
+   "key": "SongOfDaysPast",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Heiler-Set: verstärkt Heilung und bufft Verbündete – der Team-Buff hängt an der Heilungsmenge (inkl. Überheilung), also Burst nutzen"
+  },
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Zweitbestes Heiler-Set: gleicher Heilungsbonus wie Song of Days Past, wandelt die Heilung aber in zusätzlichen Schaden um"
+  },
+  {
+   "key": "FlowerOfParadiseLost",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Bestes Bloom-Set: stärkt EM und Bloom-SCH direkt"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Zweitbestes Bloom-Set: bufft EM; der 4er lässt Dendro-Teammitglieder die EM von Barbara buffen und Hydro-Mitglieder ihre ATK"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "eleMas"
+  ],
+  "goblet": [
+   "hp_",
+   "eleMas"
+  ],
+  "circlet": [
+   "heal_",
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Barbara ist Hydro-Heilerin (4★, Tier C insgesamt, Sustain A; gratis über die Archon-Quests): Beide Fähigkeiten heilen, sie arbeitet komplett Off-Field und wird nur für Heilung eingewechselt. Schwächen: die Skill-Abklingzeit kann die Heilungs-Uptime beeinflussen, ihr Burst kostet 80 Energie. Bloom-Driver-Variante: als On-Field-Figur tragen ihre Normal-Attacken und die Skill-Aura Hydro auf (heilt auch bei Bloom-Schaden ein, sammelt on-field mehr Energie); braucht dann EM- und HP-Balance – sinnvoll vor allem in Bloom-/Nilou-Teams. C2 ist die beste Konstellation (Skill-CD −15 %, +15 % Hydro-SCH-Bonus für die On-Field-Figur); der C6-Revive wirkt nur alle 15 Minuten.",
+ "hinweis": "Heiler (Standard-Build): HP 35.000+, ER 130 %+; Hauptwerte HP%/HP%/Heilungsbonus, Nebenwerte HP% > ER. Thrilling Tales of Dragon Slayers ist die beste Waffe (3★, leicht zu verfeinern; ATK-Buff für den nächsten Charakter → vor dem On-Field-DPS einwechseln). Song of Days Past 4: der Team-Buff skaliert mit der Heilungsmenge inkl. Überheilung → Burst nutzen; Ocean-Hued Clam 4 wandelt Heilung in zusätzlichen Schaden um. Bloom-Driver: EM 500+, HP 20.000, ER 120 %; Hauptwerte EM/EM/EM, Nebenwerte EM > HP% > ER – mit der Blackmarrow Lantern (Nod-Krai-Schmiede) lässt sich EM und Heilung 50/50 verteilen. Verwüstungs-Angriffe während des Skills heilen vierfach (Passiv senkt deren Ausdauer-Kosten). Burst ist Sofort-Heilung mit hoher Überheilung."
+}

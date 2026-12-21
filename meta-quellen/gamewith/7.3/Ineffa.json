@@ -1,0 +1,143 @@
+{
+ "waffen": [
+  {
+   "key": "FracturedHalo",
+   "rang": 1,
+   "notiz": "Signatur und mit Abstand am wertvollsten: CRIT-DMG-Mainstat; ATK%-Buff nach Skill oder Burst; teamweiter Lunar-Charged-SCH%-Buff, wenn der Träger einen Schild erzeugt – Ineffa erfüllt das natürlich"
+  },
+  {
+   "key": "BloodsoakedRuins",
+   "rang": 2,
+   "notiz": "Geteilter 2. Rang: CRIT-Rate-Mainstat für ein gesundes CRIT-Verhältnis; Lunar-Charged-SCH-Buff nach dem Burst plus zusätzlicher CRIT-DMG-Buff nach getriggertem Lunar-Charged – die offensive Alternative"
+  },
+  {
+   "key": "StaffOfTheScarletSands",
+   "rang": 3,
+   "notiz": "Geteilter 2. Rang: CRIT-Rate-Mainstat für ein ausgewogenes CRIT-Verhältnis; mit ihr mehr EM bauen – ihr Passiv wandelt EM in ATK um"
+  },
+  {
+   "key": "SymphonistOfScents",
+   "rang": 4,
+   "notiz": "Geteilter 3. Rang: nutzbare CRIT-/ATK-Statstick – die meisten Passivs davon kann Ineffa nicht auslösen, der Wertanstieg trägt aber merklich bei"
+  },
+  {
+   "key": "StaffOfHoma",
+   "rang": 5,
+   "notiz": "Geteilter 3. Rang: nutzbare CRIT-/ATK-Statstick – die meisten Passivs davon kann Ineffa nicht auslösen, der Wertanstieg trägt aber merklich bei"
+  },
+  {
+   "key": "PrimordialJadeWingedSpear",
+   "rang": 6,
+   "notiz": "Geteilter 3. Rang: nutzbare CRIT-/ATK-Statstick – die meisten Passivs davon kann Ineffa nicht auslösen, der Wertanstieg trägt aber merklich bei"
+  },
+  {
+   "key": "LumidouceElegy",
+   "rang": 7,
+   "notiz": "Geteilter 3. Rang: nutzbare CRIT-/ATK-Statstick – die meisten Passivs davon kann Ineffa nicht auslösen, der Wertanstieg trägt aber merklich bei"
+  },
+  {
+   "key": "CrimsonMoonsSemblance",
+   "rang": 8,
+   "notiz": "Geteilter 3. Rang: nutzbare CRIT-/ATK-Statstick – die meisten Passivs davon kann Ineffa nicht auslösen, der Wertanstieg trägt aber merklich bei"
+  },
+  {
+   "key": "Deathmatch",
+   "rang": 9,
+   "notiz": "Geteilter 4. Rang (Battle Pass): CRIT mit ATK-Passiv – leicht besser als Ballad, besonders bei R5; ihr Eigenschaden profitiert mehr von ATK als EM"
+  },
+  {
+   "key": "BalladOfTheFjords",
+   "rang": 10,
+   "notiz": "Geteilter 4. Rang (Battle Pass): CRIT mit EM-Passiv"
+  },
+  {
+   "key": "SacrificersStaff",
+   "rang": 11,
+   "notiz": "Limitierter 4★: CRIT Rate plus moderater ATK%-Buff und ER nach Skill-Treffer – nur minimal stärker als die Battle-Pass-Waffen, wenn sein ER-Effekt den Burst jede Rotation bringt"
+  },
+  {
+   "key": "ProspectorsShovel",
+   "rang": 12,
+   "notiz": "Beste F2P-Option (Nod-Krai-Schmiede): ATK plus Lunar-Charged-SCH; viel ATK% lässt mehr Freiraum für ER-Substats; R5"
+  },
+  {
+   "key": "MissiveWindspear",
+   "rang": 13,
+   "notiz": "2. F2P-Option (Event, nicht mehr verfügbar): ATK%-Mainstat plus zusätzlicher ATK- und EM-Schub nach Elementarreaktion; R5"
+  },
+  {
+   "key": "TamayurateiNoOhanashi",
+   "rang": 14,
+   "notiz": "3. F2P-Option (Event, nicht mehr verfügbar): ER-Mainstat – nützlich, weil ihr Burst EM gibt; der ATK-Anstieg hilft Richtung 2000 ATK"
+  },
+  {
+   "key": "KitainCrossSpear",
+   "rang": 15,
+   "notiz": "4. F2P-Option (Inazuma-Schmiede): EM-Substat stärkt Lunar-Charged-SCH; der Passiv verbessert nur Birgittas initialen Skill-SCH, nicht ihren direkten Lunar-Charged-SCH"
+  }
+ ],
+ "sets": [
+  {
+   "key": "AubadeOfMorningstarAndMoon",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Universal-Option für ihre besten Lunar-Charged-Teams – plus 80 persönliche EM und +60 % Lunar-Reaktions-SCH, solange sie off-field ist; ideal, wenn sonst schon Silken Moon getragen wird"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Nächste DPS-Option – sie bekommt den EM-Buff in den meisten tragenden Teams leicht; gute Übergangslösung beim Farmen"
+  },
+  {
+   "key": "SilkenMoonsSerenade",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Support-Option: der 2er-Effekt gibt ER; der Team-EM-Buff hängt an der Moonsign-Stufe, plus Lunar-Reaktions-SCH%, wenn sonst schon Night of the Sky's Unveiling getragen wird; kann von ihr übernommen werden, wenn niemand sonst es tragen kann"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Utility-Option: Team-ATK%-Buff bei Skill-Treffern – senkt ihren Eigenschaden merklich, kann aber in Teams mit geringem eigenen SCH-Anteil optimal sein (z. B. Lunar-Charged mit C6 Flins und Signatur)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_",
+   "eleMas"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  8
+ ],
+ "krit_wert": 170,
+ "notiz": "Ineffa ist eine Electro-Off-Field-Sub-DPS und Schild-Support (5★, Tier SS; Off-Field und DPS je SS, Support und Sustain je S): wie Flins und Columbina macht sie bloß durch ihre Anwesenheit im Team jedes Electro-Charged zu Lunar-Charged – ihr Moonsign-Passiv erhöht zudem die Basis-SCH von Lunar-Charged um 0,7 % pro 100 ATK (max. 14 % bei 2000 ATK) und hebt die Moonsign-Stufe des Teams um 1. Ihr Skill (Reinigungsmodus – Stabile Rate) beschwört Birgitta, ihre intelligente Mehrzweck-Assistenzeinheit, die in regelmäßigen Abständen Elektro-Entladungen (AoE-Electro-SCH) abfeuert – 20 s Dauer bei 16 s Abklang, also praktisch ohne Unterbrechung – und erzeugt die auf ihrer ATK basierende Lichtstrom-Barriere (250 % Electro-Absorptionseffizienz). Ihr A1 (Frequenzüberschreitender Schaltkreis) lässt Birgitta bei naher Gewitterwolke zusätzliche koordinierte Lunar-Charged-Angriffe auslösen – daraus kommt der Großteil ihres SCH. Ihr Burst (Höchstes Gesetz – Vollständige Beseitigung) beschwört oder erneuert Birgitta und gibt dem aktiven Charakter und ihr selbst EM anhand von 6 % ihrer ATK; der Burst-SCH selbst ist gering und gilt nicht als Lunar-Charged – er dient dem A4-Passiv; ein erneutes Aussetzen über den Burst frischt den Schild nicht auf, also jede Rotation den Skill nutzen. Lunar-Charged selbst skaliert mit EM und kann kritische Treffer landen; die Gewitterwolke trifft in Abständen Ziele mit Hydro und Electro. Ihr direkter Lunar-Charged-SCH über Birgitta skaliert mit ATK und EM (mehr mit ATK), ihre Attacken und die Reaktions-SCH nutzen die teamweite CRIT. Schwächen: ohne Hydro-Teammitglied ist ihr Eigenschaden uninspirierend; die Stat-Priorität ist verwirrend (die Reaktion skaliert mit EM, ihr direkter SCH mit ATK).",
+ "hinweis": "Stat Goals: ATK 2400+ (2000 maxen ihr Lunar-Charged-Basis-SCH-Passiv – darüber erhöht ATK noch den Eigenschaden und die EM, die ihr Aufstiegs-Passiv dem Team gibt; ATK macht auch den Schild zäher), CRIT Rate 70-80 %, CRIT DMG 140-200 %, ER 130 %+, EM 100+ – ATK vor EM bauen (die meisten Lunar-Charged-Teams haben genug externe EM-Buffs über Resonanz, Artifacts und Teammitglieder wie Sucrose; EM erst nach etwa 2400 ATK). Main Stats: Sands ATK%, Goblet ATK% oder EM, Kreis CRIT Rate oder DMG; Nebenwerte CRIT = CRIT > ATK% (bis 2400 ATK) > EM > ER. Sets: Aubade of Morningstar and Moon 4 ist die Universal-Option für ihre besten Lunar-Charged-Teams, Gilded Dreams 4 die nächste DPS-Option und gute Übergangslösung, Silken Moon's Serenade 4 die Support-Option (2er-ER; Team-EM-Buff je Moonsign-Stufe; plus Lunar-Reaktions-SCH%, wenn sonst schon Night of the Sky's Unveiling getragen wird), Tenacity of the Millelith 4 nur in Teams mit geringem eigenen SCH-Anteil. Waffen: Fractured Halo ist Signatur und mit Abstand am wertvollsten (CRIT DMG; ATK%-Buff nach Skill/Burst; teamweiter Lunar-Charged-SCH%-Buff bei Schild – erfüllt sie natürlich); Bloodsoaked Ruins und Staff of the Scarlet Sands sind die CRIT-Alternativen (bei Scarlet Sands mehr EM bauen); Symphonist of Scents, Staff of Homa, Primordial Jade Winged-Spear, Lumidouce Elegy und Crimson Moon's Semblance sind CRIT-/ATK-Statsticks; Deathmatch und Ballad of the Fjords (Battle Pass) mit Deathmatch leicht besser (besonders R5); Sacrificer's Staff nur, wenn sein ER-Effekt den Burst jede Rotation bringt. F2P: Prospector's Shovel (beste – Nod-Krai-Schmiede: ATK plus Lunar-Charged-SCH; viel ATK% lässt ER-Substats zu), Missive Windspear und Tamayuratei No Ohanashi (Events – nicht mehr verfügbar), Kitain Cross Spear (Inazuma-Schmiede – EM-Substat; Passiv nur für Birgittas initialen Skill-SCH). Rotation: Columbina Skill → Burst (Hydro auftragen) → Ineffa Skill (Birgitta + Lichtstrom-Barriere; Burst falls bereit) → Sucrose Skill → Burst (ihr RES-Shred und EM-Buff halten für Flins) → Flins Skill zweimal → Burst → Normal-Angriffe bis der Skill bereit ist → Skill + Burst erneut; Ineffa früh in der Rotation, damit Birgitta und Schild für Flins bereitstehen; Thrilling-Tales-Träger direkt vor den On-Field-DPS. Teams: bestes Team Flins/Columbina/Sucrose (Flins und Ineffa buffen beide Lunar-Charged und machen direkten Lunar-Charged-SCH; Columbina ist der beste Lunar-Support und trägt Hydro auf; Sucrose gibt EM-Buff und shredet Electro), Danica-Variante ersetzt Sucrose (Team-ATK plus Electro-RES-Shred für Flins – ihre Stellar-Conduct-Buffs bleiben ungenutzt, das Sucrose-Team bleibt stärker), Moonsign-Quickbloom mit Nefer/Lauma/Columbina (Nefer wandelt Dendro-Kerne in eine Variante, die Electro nicht beeinflusst; Columbina erzeugt zusätzlichen Verdant Dew, damit Nefer ihre Spezial-Charged-Attacken und Ineffa Lunar-Charged auslösen kann; Lauma bufft Nefer), F2P mit Ifa/Ororon/Aino (Ifa und Ororon sind das beste Natlan-Duo für Electro-Charged – beider Electro-Charged-Effekte können Lunar-Charged beeinflussen; Aino für Ascendant Gleam; Ifa durch Sethos, Aino durch Jahoda ersetzbar)."
+}

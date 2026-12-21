@@ -1,0 +1,86 @@
+{
+ "waffen": [
+  {
+   "key": "SymphonistOfScents",
+   "rang": 1,
+   "notiz": "Beste Wahl, wenn die ER-Ziele allein aus Artefakten erreichbar sind: extra ATK%-Buff für den Geheilten – ohne C6 nur der On-Field-Charakter, mit C6 (AoE-Heilwelle) das ganze Team"
+  },
+  {
+   "key": "FavoniusLance",
+   "rang": 2,
+   "notiz": "Praktischste Wahl – de facto erste Wahl, solange Symphonist of Scents ungenutzt ist: ER plus Partikel für das Team bei CRIT-Treffern; R5 und etwas CRIT Rate (~50 %+) nötig"
+  },
+  {
+   "key": "EngulfingLightning",
+   "rang": 3,
+   "notiz": "ER-Substat als Statstick – erlaubt, sich auf Artefakten stark auf HP% zu konzentrieren"
+  },
+  {
+   "key": "DialoguesOfTheDesertSages",
+   "rang": 4,
+   "notiz": "Event-Belohnung (Alchemical Ascension, nicht mehr verfügbar): HP%-Hauptstat für das 40.000-HP-Ziel; Energie bei Heilung – hält den Burst am Laufen"
+  },
+  {
+   "key": "RightfulReward",
+   "rang": 5,
+   "notiz": "Fontaine-Schmiede: HP%-Hauptstat für das 40.000-HP-Ziel; stellt bei Heilung etwas Energie wieder her (pro Rotation nur einmal, außer sie bleibt länger on-field); R5"
+  },
+  {
+   "key": "BlackTassel",
+   "rang": 6,
+   "notiz": "HP%-Hauptstat stärkt ATK-Buff und Heilung; der Passiv ist egal – reiner Statstick"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Standard: Team-ATK-Buff nach ihrem Burst – universell, wenn der On-Field-DPS ATK%-skaliert"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Wenn jemand sonst Noblesse trägt: 12 % SCH-Buff nach einer Reaktion, die das Element des zu buffenden Charakters enthält; der 2er gibt Energie, wenn ein Teammitglied einen Nightsoul Burst auslöst (oft bei Natlan-Pyro/Electro wie Mavuika)"
+  },
+  {
+   "key": "SongOfDaysPast",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Heilungs-Instanzen buffen den On-Field-Charakter in allen Schadensquellen – endlich, im Multi-Ziel-Kampf schneller weg; gut mit C6 (Teamweite Heilwelle = bessere Uptime)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "hp_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  8
+ ],
+ "krit_wert": null,
+ "notiz": "Chevreuse ist Pyro-Off-Field-Support (4★, Tier S): dedizierter Buffer für reine Overload-Teams – ihr RES-Shred (Pyro und Electro) und ihr ATK%-Buff funktionieren nur, wenn das Team ausschließlich aus Pyro- und Electro-Charakteren besteht. Der ATK%-Buff maximiert sich bei 40.000 max. HP; der Skill heilt den aktiven Charakter. Sie ist nicht burst-abhängig und dadurch leicht zu builden; ihr Eigenschaden ist unerheblich. Die Heilung wirkt sonst nur on-field – C6 ermöglicht eine AoE-Heilwelle, dadurch wirken Team-Buffs (z. B. Symphonist of Scents) für alle; C6 macht reine Overload-Teams top-mäßig konkurrenzfähig.",
+ "hinweis": "Stat Goals: HP 40.000, ER 180-210 %, CRIT Rate 50 %+ mit Favonius Lance. Noblesse Oblige 4 ist Standard (Team-ATK-Buff nach Burst); Scroll of the Hero of Cinder City 4, wenn jemand sonst Noblesse trägt; Song of Days Past 4 bufft den On-Field-Charakter über Heilungs-Instanzen (gut mit C6). Symphonist of Scents nur, wenn die ER-Ziele allein aus Artefakten erreichbar sind; Favonius Lance ist die praktischste Wahl (R5, braucht CRIT Rate). Engulfing Lightning als ER-Statstick, damit sich Artefakte auf HP% konzentrieren können. F2P: Dialogues of the Desert Sages (Event, nicht mehr verfügbar), Rightful Reward (Fontaine-Schmiede, R5), Black Tassel (HP%-Statstick). Teambeispiel: Varesa, Durin, Iansan – nur Pyro/Electro für den Shred."
+}

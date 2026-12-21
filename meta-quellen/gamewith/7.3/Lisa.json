@@ -1,0 +1,87 @@
+{
+ "waffen": [
+  {
+   "key": "KagurasVerity",
+   "rang": 1,
+   "notiz": "Beste Wahl für Electro-DPS: CRIT-DMG-Substat (66,2 %); Stapel erhöhen den Skill-SCH und geben bei 3 Stapeln Elementarschaden-Bonus"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 2,
+   "notiz": "Beste Wahl für Hyperbloom: höchster EM-Wert unter den Katalogen (265) plus EM-Buff für das ganze Team"
+  },
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 3,
+   "notiz": "CRIT-Rate-Substat (33,1 %); Stapel erhöhen den Elementarschaden, müssen aber auf dem Feld eingesammelt werden"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 4,
+   "notiz": "CRIT-DMG-Substat; liefert periodisch zufällige Buffs, die alle zu Lisa passen"
+  },
+  {
+   "key": "MappaMare",
+   "rang": 5,
+   "notiz": "F2P (Schmiedeware): EM-Substat (110); Stapel erhöhen den Elementarschaden, einfach zu refinieren"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ThunderingFury",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für Electro-DPS Lisa – verstärkt Electro-SCH und Reaktionen"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Bestes Set für Hyperbloom Lisa – EM-Set, das den Reaktions-SCH stärkt"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Alternative für Off-Field-DPS oder Burst-Support – erlaubt einen ER-Sands und stärkt Skill- und Burst-SCH"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  7,
+  9,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Lisa ist eine 4★-Electro-Katalysatorin (Tier C; Off-Field C, DPS C), die sich als Reaktions-Treiberin am besten spielt. Ihr Skill (Lila Lichtbogen) feuert verfolgende Lichtkugeln, die Electro-SCH und stapelbare Marker verleihen (maximal 3); bei gedhalteter Taste kanalisiert sie Blitzschlag, der pro Marker zusätzlichen Schaden macht – dabei ist sie aber verwundbar. Ihr Burst (Rosenblitz, 80 Energie) beschwört eine Rosenblüte, die kontinuierlich Electro verteilt und Gegner zurückschleudert; ein Passiv senkt den Widerstand getroffener Gegner um 15 % für 10 Sekunden. Zwei Haupt-Builds: Electro-DPS (persönlicher Schaden) oder Hyperbloom-/Aggravate-Auslöserin (EM). Schwächen: langsamer Skill und langsamer Charged Attack, beim Kanalisieren leicht unterbrechbar, braucht Einsatzzeit.",
+ "hinweis": "DPS-Bau: Hauptwerte ATK% oder EM Sands / Electro-SCH% Goblet / CRIT Rate oder DMG Kreis; Nebenwerte CRIT > ATK% > EM > ER. Hyperbloom-Bau: EM Sands, EM Goblet, EM Kreis; Nebenwerte EM > ER > ATK% (Reaktionen kritisieren nicht, also EM vor CRIT). Sets: Thundering Fury 4 für DPS, Emblem of Severed Fate 4 für Off-Field oder Burst-Support (dann ER-Sands), Gilded Dreams 4 für Hyperbloom (Alternativen Flower of Paradise Lost, Noblesse Oblige, Instructor). Waffen: DPS – Kagura's Verity, Lost Prayer to the Sacred Winds, The Widsith, Solar Pearl, Mappa Mare (F2P); Hyperbloom – A Thousand Floating Dreams, Sacrificial Fragments, Magic Guide, Hakushin Ring, Favonius Codex (liefert Team-Energie). Rotation: Skill zum Stapeln → mit Charged Attack auslösen → Normal Attacken → Burst → wechseln, damit Reaktionen laufen. Teams: Aggravate Lisa/Nahida/Xilonen/Fischl; F2P Electro-Charged Lisa/Ororon/Barbara/Xingqiu; Hyperbloom Lisa/Nahida/Xilonen/Furina. Konstellationen: C4 > C6 – C4 (Plasmaregen) lässt Rosenblitz bei Angriffen 1–3 Blitzschläge abfeuern (mehr Schaden und Electro-Auftragung); C6 (Pulsierende Hexe) trägt bei Einsatz 3 Marker auf nahe Gegner auf (weniger sperrig). Hinweis: Lisa ist eine kostenlose 4★ ohne eigenes Rate-up-Banner, Konstellationen sind daher schwer zu erhalten."
+}

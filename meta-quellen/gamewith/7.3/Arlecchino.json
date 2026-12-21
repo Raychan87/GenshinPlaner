@@ -1,0 +1,108 @@
+{
+ "waffen": [
+  {
+   "key": "CrimsonMoonsSemblance",
+   "rang": 1,
+   "notiz": "Signatur: CRIT-Rate-Substat; SCH%-Buff nach dem Bond-of-Life-Betrag – ermöglicht ein günstiges CRIT-Verhältnis; bei Arlecchino nimmt die Lanze die Sensen-Erscheinung an"
+  },
+  {
+   "key": "PrimordialJadeWingedSpear",
+   "rang": 2,
+   "notiz": "CRIT Rate; der ATK%-Passiv stapelt sich über die übliche Kombo – ähnlich stark wie die Signatur"
+  },
+  {
+   "key": "StaffOfHoma",
+   "rang": 3,
+   "notiz": "CRIT DMG; oft unter 50 % HP, also teils volle Passiv-Nutzung; das Extra-HP% erhöht den erhaltenen Bond of Life nicht vollständig"
+  },
+  {
+   "key": "StaffOfTheScarletSands",
+   "rang": 4,
+   "notiz": "CRIT Rate; die EM-Substat ist gut für Vaporize-/Melt-Basis-Teams"
+  },
+  {
+   "key": "Deathmatch",
+   "rang": 5,
+   "notiz": "Battle-Pass-Waffe mit CRIT-Substat; ATK% – braucht 2+ Gegner für den vollen Wert"
+  },
+  {
+   "key": "BalladOfTheFjords",
+   "rang": 6,
+   "notiz": "Battle-Pass-Waffe mit CRIT-Substat; EM statt ATK% – beide sind für die meisten Teams ausreichend gut"
+  },
+  {
+   "key": "WhiteTassel",
+   "rang": 7,
+   "notiz": "Beste F2P-Option (3★, Truhen in Liyue): CRIT Rate + Normal-Attacken-SCH-Bonus, R5 – der prägendste F2P-Speer"
+  },
+  {
+   "key": "BlackcliffPole",
+   "rang": 8,
+   "notiz": "Über Paimons Handel: CRIT-DMG-Statstange; ATK nach Kill gut gegen multiple Ziele, im Einzelziel fast wirkungslos"
+  }
+ ],
+ "sets": [
+  {
+   "key": "FragmentOfHarmonicWhimsy",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Das einzige Set, das direkt mit Bond of Life interagiert – SCH-Buff bei jeder Erhöhung oder Senkung"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "ATK% + Normal-Attacken-SCH; es gibt keinen Domain-Farm – gute Stats sind schwerer zu bekommen"
+  },
+  {
+   "key": "UnfinishedReverie",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Für Burning-orientierte Teams die beste Wahl"
+  },
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 2,
+   "rang": 4,
+   "notiz": "2er Pyro-SCH als Beilage; kombinierbar mit 2er Shimenawa (ATK%) oder 2er Gilded Dreams / Wanderer's Troupe (EM für Melt/Vaporize)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  10,
+  8,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Arlecchino ist Pyro-On-Field-DPS (Tier S): Über Bond of Life erhält sie die Pyro-Infusion (Masque of the Red Death) für Normal-, Verwüstungs- und Sturz-Angriffe; die Infusion bleibt auch nach dem Swap bestehen. Mit Bond of Life kann sie keine normale Heilung empfangen – der Burst ist die Not-Heilung (er entfernt das Bond of Life und setzt die Skill-Abklingzeit zurück). A1: Blood-Debt Directives werden nach 5 s zu Blood-Debt Dues und geben mehr Bond of Life → Rotation mit dem Skill eröffnen. A4: bis zu +20 % All-Elementar- und Physikalischer-Widerstand (1 % pro 100 ATK über 1000) – ein Schild bleibt für den Komfort empfohlen.",
+ "hinweis": "Stat Goals: ATK 2200+, CRIT 70/140 oder 80/160 (1:2), EM 200+ in Melt-/Vaporize-Teams; ER ist keine Priorität (der Burst dient nur der Not-Heilung). Kombo: Skill → Verwüstungs-Angriff zum Absorbieren der Blood-Debts → Normal-Attacken ×3 oder ×5 mit Dash-Cancel. Teams: Melt (Citlali, Xilonen, Bennett), Overload (Chevreuse C6, Fischl, Beidou – nur Pyro/Electro), F2P-Vaporize (Xingqiu, Bennett, Sucrose mit Viridescent Venerer). Fragment of Harmonic Whimsy 4 ist das einzige Set, das direkt mit Bond of Life interagiert; Unfinished Reverie 4 nur im Burning-Team."
+}

@@ -1,0 +1,106 @@
+{
+ "waffen": [
+  {
+   "key": "MistsplitterReforged",
+   "rang": 1,
+   "notiz": "Electro-Build: beste Wahl – hohe SCH-Decke; CRIT-DMG-Substat erleichtert den CRIT-Bau"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 2,
+   "notiz": "Electro- und Physical-Build: CRIT-Rate-Substat plus zusätzlicher ATK auf Basis ihrer HP"
+  },
+  {
+   "key": "SummitShaper",
+   "rang": 3,
+   "notiz": "Hoher Basis-ATK plus ATK-Bonus bei Treffern – für beide Builds nutzbar"
+  },
+  {
+   "key": "LionsRoar",
+   "rang": 4,
+   "notiz": "ATK-Substat; zusätzlicher SCH-Bonus gegen pyro- und electro-beeinflusste Gegner"
+  },
+  {
+   "key": "AquilaFavonia",
+   "rang": 5,
+   "notiz": "Physical-Build: beste Wahl – Physical-SCH-Bonus (41,3 %) plus hoher Basis-ATK; nur mit guten CRIT-Artefakten nutzen"
+  },
+  {
+   "key": "BlackcliffLongsword",
+   "rang": 6,
+   "notiz": "F2P: CRIT-DMG-Statstick – spielt seine Stärke gegen mehrere Gegner aus"
+  },
+  {
+   "key": "PrototypeRancour",
+   "rang": 7,
+   "notiz": "F2P (Schmiede): Physical-SCH-Bonus (34,5 %); Stapel erhöhen ATK% und DEF% (max. 4)"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ThunderingFury",
+   "teile": 2,
+   "rang": 1,
+   "notiz": "Electro-Build: 2er-Effekt plus ein zweites 2er-ATK%-Set ist am besten – bufft das ganze Kit und ist leicht zu bauen"
+  },
+  {
+   "key": "Thundersoother",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Electro-Alternative als 4er-Einzug"
+  },
+  {
+   "key": "PaleFlame",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Physical-Build: bestes Set – ihr niedriger Skill-Abklang erhält den 4er-Effekt leicht"
+  },
+  {
+   "key": "PaleFlame",
+   "teile": 2,
+   "rang": 4,
+   "notiz": "Physical-Alternative in Kombination mit Bloodstained Chivalry 2 – hoher Physical-SCH-Anstieg"
+  },
+  {
+   "key": "BloodstainedChivalry",
+   "teile": 2,
+   "rang": 4,
+   "notiz": "Physical-Alternative in Kombination mit Pale Flame 2 – hoher Physical-SCH-Anstieg"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "electro_dmg_",
+   "physical_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  10,
+  8,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Keqing ist eine Electro-On-Field-DPS (5★, Tier B; On-Field und DPS je B) mit flexiblen Builds – Electro (Aggravate) oder Physical (Superconduct). Ihr Skill (Rückkehr der Sterne) wirft einen Dolch aus reinem Electro (Electro-SCH in kleinem Bereich) und markiert den Trefferort; ein zweiter Wurf teleportiert sie zur Markierung (Schwertstreich) oder ein Charged Attack zündet an der Markierung eine Kette von Donnerschnitten; wirft sie erneut, während ein Dolch liegt, erhält sie für 5 s eine kurze Electro-Infusion – danach spammt sie Normal-Angriffe. Ihr Burst (Himmelswanderung, 40 Energie) ist ihr einziger Multi-Zieler: Electro-SCH in AoE, mehrere Donnerschläge und eine große Schlussattacke – trifft alle Gegner in Reichweite und stößt sie kurz zurück (gut zum Lösen aus dem Gedränge). Ein Passiv gibt beim Burst plus 15 % CRIT Rate und plus 15 % ER für 8 s. Ihre Stärken: flexibles Build (Physical oder Electro) sowie wendige, spektakuläre Bewegung, die auch beim Erkunden und bei Rätseln hilft. Schwächen: niedrige Multiplikatoren begrenzen ihr Potenzial; ohne großen SCH-Ausreißer ist sie in zeitkritischen Inhalten schwach. Ihr Skill hat einen niedrigen Abklang – dadurch erhält sie den 4er-Effekt von Pale Flame leicht aufrecht.",
+ "hinweis": "Zwei Builds – Electro (Aggravate) und Physical (Superconduct); wegen ihrer Multiplikatoren konzentrieren sich Teams meist auf das Erhöhen ihres Electro-SCH – Aggravate- und Superconduct-Teams funktionieren mit ihr besonders gut. Electro: Main Stats Sands ATK%, Goblet Electro-SCH%, Kreis CRIT Rate oder DMG; Nebenwerte CRIT = CRIT > ATK% > ER; Sets: Thundering Fury 2 plus ein zweites 2er-ATK%-Set ist am besten, Thundersoother 4 als Alternative. Physical: Main Stats Sands ATK%, Goblet Physis-SCH%, Kreis CRIT Rate oder DMG; Pale Flame 4 ist am besten, Pale Flame 2 plus Bloodstained Chivalry 2 als Alternative. Waffen (Electro): Mistsplitter Reforged beste Wahl, Primordial Jade Cutter und Summit Shaper folgen, Lion's Roar (SCH-Bonus gegen pyro- und electro-beeinflusste Gegner), Blackcliff Longsword als F2P-Statstick – Mistsplitter und Jade Cutter sind ihre BIS, sonst tut jede CRIT-Waffe als Statstick; ATK-Waffen funktionieren, sind aber nicht empfohlen. Waffen (Physical): Aquila Favonia beste Wahl – aber nur, wenn die Artefakte schon gutes CRIT haben, sonst eine CRIT-Waffe; dazu Primordial Jade Cutter, Summit Shaper, Blackcliff Longsword und Prototype Rancour (F2P). Rotation: Skill als Eröffner → erneut wirken (kurze Electro-Infusion) → Normal-Angriffe bis zum Ablauf spammen → Burst, wenn bereit → wiederholen. Teams: Premium-Aggravate mit Nahida/Kuki Shinobu/Zhongli (Nahida: einfache, kontinuierliche Dendro-Auftragung; Kuki: Heilung plus Quicken-Auslösung per Skill, während Keqing Aggravate fährt; Zhongli: Flex – gegen einen Anemo für Shred tauschbar; Alternativen: Dendro-Reisender als zweiter bester Dendro-Support, Beidou statt Kuki – ähnliche Electro-Auftragung plus Schild, Sucrose oder Lynette statt Zhongli), F2P-Physical mit Layla/Fischl/Diona (Schilde plus kontinuierliche Cryo-Auftragung für Superconduct; Fischl liefert zusätzlich Electro-SCH). Konstellationen: C4 > C6 – als Standard-Banner-Charakterin hat sie keine Signatur; C4 (plus 25 % ATK für 10 s nach einer Electro-Reaktion) und C6 (plus 6 % Electro-SCH-Bonus bei Angriffsbeginn, jeweils unabhängig) sind am stärksten; ohne echten Willen zur Investition lohnt sich das Geld eher für Waffen und Supports; als Zieh-Priorität gilt Mistsplitter Reforged > C4 > C6 (sie kann den Passiv leicht vollstapeln; das Schwert ist universell stark)."
+}

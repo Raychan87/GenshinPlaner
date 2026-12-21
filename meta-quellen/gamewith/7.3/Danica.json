@@ -1,0 +1,134 @@
+{
+ "waffen": [
+  {
+   "key": "TorrentsOfSpring",
+   "rang": 1,
+   "notiz": "Signatur und beste Waffe in beiden Rollen: 741 Basis-ATK, ATK%-Substat; +16 % ATK; bei Electro-Treffern steigt der Stellar-Conduct-SCH des aktiven Charakters um 20 % (15 s), weitere Stellar-Conduct-Treffer bauen nach (+16 % ATK, +20 % Stellar-Conduct-SCH); wirkt off-field"
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 2,
+   "notiz": "ATK%-Waffe (608 Basis-ATK, 49,6 % ATK-Substat) – stärkt Team-ATK-Buff und Schild; Support-Rang 2, als Angreifer Rang 7; der Passiv bufft die Team-ATK bei Gegnern mit wenig HP, Verfeinerung verstärkt ihn"
+  },
+  {
+   "key": "AThousandBlazingSuns",
+   "rang": 3,
+   "notiz": "Mavukias Signatur: 741 Basis-ATK, CRIT-Rate-Substat; nach Skill oder Burst 28 % ATK und 20 % CRIT DMG für 6 s; als Angreifer so hoch bewertet wie die Signatur – ihre Normalen sind in der Cleaner-Form mit Electro infundiert und verlängern den Effekt – als Support Rang 3"
+  },
+  {
+   "key": "SkywardPride",
+   "rang": 4,
+   "notiz": "674 Basis-ATK mit ER-Substat – hilft beim Burst jede Rotation; Support-Rang 4, als Angreifer Rang 9"
+  },
+  {
+   "key": "TheUnforged",
+   "rang": 5,
+   "notiz": "49,6 % ATK-Substat; als Support läuft der Passiv nicht, die Stapel bauen nur über eigene Treffer auf; als Angreifer verdoppeln sie sich unter einem Schild – dann mit einem Schild-Charakter wie Valeriy oder Nicole kombinieren"
+  },
+  {
+   "key": "FavoniusGreatsword",
+   "rang": 6,
+   "notiz": "ER-Waffe mit Team-Partikeln; senkt ihren ER-Bedarf auf 100-170 %, die niedrige Basis-ATK schwächt aber ihre ATK-skalierenden Buffs und ihr Schild"
+  },
+  {
+   "key": "BladeOfAtonement",
+   "rang": 7,
+   "notiz": "Snezhnaya-Schmiede, beste F2P-Option in beiden Rollen (Angreifer 1., Support 2.): ATK%-Hauptstat; nach einer Elementarreaktion +64 EM, nach eigener Stellar-Glimmer-Auslösung +16 % ATK – wirkt off-field, aber sie muss die Stellar-Reaktion selbst auslösen; R5, die Billets sind aber knapp"
+  },
+  {
+   "key": "ATeaspoonOfTranscendence",
+   "rang": 8,
+   "notiz": "Sandrones Signatur: 674 Basis-ATK, 44,1 % CRIT DMG, 28 % ATK; der Stellar-Conduct-SCH-Buff verlangt Verwüstungs-Angriffs-Treffer – ihr Wert liegt in den Stats; Angreifer-Rang 3"
+  },
+  {
+   "key": "ForgedByTheGoldenMelody",
+   "rang": 9,
+   "notiz": "Battle-Pass-4★ mit 27,6 % CRIT Rate; alle 10 s wechselt der Buff zwischen 18 % ATK, 120 EM und 28 % Stellar-Glimmer-SCH; die eigene Stellar-Auslösung gibt eine Extra-Instanz für 12 s; Angreifer-Rang 4"
+  },
+  {
+   "key": "Verdict",
+   "rang": 10,
+   "notiz": "Navias Signatur: 674 Basis-ATK, CRIT-Rate-Substat, 20 % ATK; der Skill-SCH-Buff verlangt Crystallize – ihr Wert liegt in den Stats; Angreifer-Rang 5"
+  },
+  {
+   "key": "BeaconOfTheReedSea",
+   "rang": 11,
+   "notiz": "Dehjas Signatur: 33,1 % CRIT Rate; +20 % ATK nach Skill-Treffer und weitere 20 % nach erlittenem Schaden; der HP-Bonus wirkt nur ohne Schild – passt weniger gut zu ihren eigenen Schilden; Angreifer-Rang 6"
+  },
+  {
+   "key": "UltimateOverlordsMegaMagicSword",
+   "rang": 12,
+   "notiz": "Event (Roses and Muskets, nicht mehr verfügbar): ER-Waffe mit +12 % ATK plus bis 12 % je geholfener Melusine in Merusea Village – fast immer aktiv; beste F2P-Option als Support, Angreifer-Rang 2"
+  },
+  {
+   "key": "BlazingLionfang",
+   "rang": 13,
+   "notiz": "Event (The Wind's Refrain, the Flower's Name): 45,9 % ER-Substat; nach 5 s off-field +20 % ATK (endet bei mehr als 10 s on-field); der Swap-in verursacht AoE-SCH nach 280 % ATK (alle 14 s); F2P-Rang 3 als Support"
+  }
+ ],
+ "sets": [
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Support-Set: ihr Skill greift weiter an, während sie off-field ist – so bleiben Team-ATK +20 % und Schild-Stärke +30 % leicht aufrecht"
+  },
+  {
+   "key": "HeartOfTheFurnace",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Stark, wenn kein Teammitglied es trägt: Team-Stellar-Glimmer-SCH (inklusive Stellar-Conduct); die ATK-Boni passen zu ihren ATK-skalierenden Buffs und ihrem Schild"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Alternative, wenn Tenacity nicht zur Verfügung steht: Team-ATK +20 % nach dem Burst – der Buff hält nur 12 s und ist damit etwas kurz"
+  },
+  {
+   "key": "DisenchantmentInDeepShadow",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Angreifer-Set: der 2er gibt 18 % ATK, der 4er Superconduct-SCH um 80 % (was den Stellar-Conduct-SCH stärkt) und 16 % CRIT Rate gegen superconduct-affizierte Gegner"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "atk_",
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Danica ist Electro-Off-Field-Support und Stellar-Linchpin (5★, Tier SS). Ihr Skill Scouring Anchor ruft einen Anker herbei, der den Electro-RES der Gegner senkt – im Radiance:Stellar-Conduct-Zustand auch den Cryo-RES – und bei Cryo- oder Electro-Treffern des aktiven Charakters mitkoordiniert als AoE-Electro angreift; off-field lädt sie dabei Will to Cleanse auf. Ist der Balken voll, kehrt sie für einen Auto-Schlag zurück und wechselt in die Maid: Royal Guard-Form – sie schirmt das Team ab, und ihr Burst gibt dem ganzen Team einen ATK-Buff (der Cap steigt mit dem Talentlevel – 360 bei Stufe 8, 400 bei Stufe 10, 472 bei Stufe 13; 4.000 ATK im Kampf genügen für den Cap). On-field öffnet sie mit dem Spezial-Skill die Maid: Cleaner-Form: ihre Normalen sind mit Electro infundiert, Will to Purge macht AoE-Electro-SCH, der als Stellar-Conduct-Reaktions-SCH zählt (gewöhnlicher Electro-SCH% bufft ihn nicht); jeder Will to Purge verkürzt die nötigen Normalen bis zum nächsten und gibt 20 % Angriffstempo (max. 3 Stapel); die Form endet nach fünf Will to Purge – der Burst füllt Will to Cleanse sofort auf und stärkt Will to Purge. Schwächen: der Team-Buff ist ATK, EM-Skalierungen wie bei Mitya nutzen weniger; der Anker reagiert nur auf Cryo- und Electro-Treffer; ein voller Will to Cleanse verlangt einen Switchback, damit Schild und Buff weiterlaufen.",
+ "hinweis": "Zielwerte Support: ATK 1.800-2.200+, CRIT Rate 40 %+, CRIT DMG 80-100 %+, ER 140-200 % (100-170 % mit Favonius Greatsword) – ER zuerst (der Burst kostet 60, off-field sammelt sie wenige Partikel), dann ATK: Team-ATK-Buff, Schild und Stellar-Conduct-SCH skalieren alle mit ATK (Cap bei 4.000 ATK im Kampf). Zielwerte Angreifer: ATK 2.200-2.800+, CRIT Rate 50-60 %+ (Disenchantment in Deep Shadow gibt +16 %), CRIT DMG 120-160 %+, ER 100-120 %; ATK%-Goblet, weil Electro-SCH% den Stellar-Conduct-SCH nicht erhöht; Verhältnis 1:2. Nur ein Team-Buff-Set pro Team tragen – prüfen, ob ein Mitspieler schon Tenacity of the Millelith, Heart of the Furnace oder Noblesse Oblige trägt. Epochal Advent und Empyrean Sojourn sind nicht empfohlen: Ersterer bufft nur Cryo-SCH, Zweiterer nur ihren eigenen Skill- und Burst-SCH statt des Teams. Combo Angreifer: Skill → Normal ×4 → Will to Purge → Burst → Will to Purge → Normal ×2 → Will to Purge → Normal ×1 → Will to Purge → Normal ×1 → Will to Purge. Rotation Support: Odette Skill → Yae Miko Skill ×3 und Burst → Danica Skill (Anker) → Anastasya on-field (ihre Cryo-Treffer laden den Anker und Will to Cleanse) → bei vollem Balken zu Danica (Auto-Schlag, Royal-Guard-Schild, Burst-ATK-Buff) → zurück zum DPS. Teams: Anastasya (bestes Team – ATK-skalierende Cryo-DPS), Sandrone, Wriothesley (+Fischl; das Schild deckt seinen HP-Verbrauch ab)."
+}

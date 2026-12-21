@@ -1,0 +1,113 @@
+{
+ "waffen": [
+  {
+   "key": "SacrificialGreatsword",
+   "rang": 1,
+   "notiz": "Beste Generalisten-Option: der Passiv kann die lange Skill-Abklingzeit zurücksetzen; R5; muss nicht stark ausgebaut sein, da sie die ER-Substat nicht nutzt"
+  },
+  {
+   "key": "MakhairaAquamarine",
+   "rang": 2,
+   "notiz": "Limitiert: Team-ATK%-Buff – als Support schon R1 wertvoll, R5 besser; beste Wahl für die Burgeon-Variante (EM plus ATK-Buff); nur über Rate-ups verfügbar, das drückt ihr Ranking"
+  },
+  {
+   "key": "FavoniusGreatsword",
+   "rang": 3,
+   "notiz": "Für Teams, die viel externe Energie für wichtige Bursts brauchen; R5; sie braucht ausreichend CRIT Rate für den Passiv"
+  },
+  {
+   "key": "KatsuragikiriNagamasa",
+   "rang": 4,
+   "notiz": "Beste F2P-Option (Inazuma-Schmiede): erhöht den Skill-SCH leicht; die meisten anderen Schmiedewaffen synergisieren wenig mit ihrem Support-Profil – zu frühem Adventurrang notfalls eine beliebige F2P-Schmiedewaffe als Platzhalter"
+  },
+  {
+   "key": "Rainslasher",
+   "rang": 5,
+   "notiz": "Burgeon-Variante Rang 2: EM-Substat; der Passiv ist für ihre Rolle egal – Statstick; andere EM-Optionen funktionieren ähnlich ordentlich"
+  },
+  {
+   "key": "MailedFlower",
+   "rang": 6,
+   "notiz": "Burgeon-F2P-Beste (Windblume's-Breath-Event 3.5, nicht mehr verfügbar): die höchste EM aller verfügbaren EM-Optionen; zusätzliche EM nach Skill-Treffer; R5"
+  },
+  {
+   "key": "BloodtaintedGreatsword",
+   "rang": 7,
+   "notiz": "Burgeon-F2P-Rang 2 (aus dem Banner): EM, zusätzliche EM nach Skill-Treffer; der Passiv bringt in Burgeon wenig"
+  }
+ ],
+ "sets": [
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Generalisten-Set: der 2er passt mit HP%, der 4er Team-ATK-Buff ist leicht auszulösen – mit einem ATK-wertigen DPS kombinieren"
+  },
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Senkt den Dendro-RES über Dendro-Reaktionen, die ihr Fiery-Sanctum-Feld zuverlässig auslöst – die ideale Wahl im Kinich-Team"
+  },
+  {
+   "key": "FlowerOfParadiseLost",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Beste Wahl für die Burgeon-Variante: maximiert die Burgeon-Explosionen und gibt EM – gleich stark wie Gilded Dreams"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Burgeon-Variante: wie Flower of Paradise Lost – EM-Set, beide gleich stark"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Aktiviert ohne Nightsoul Burst trotzdem die halbe Wirkung: 12 % SCH-Buff fürs Team – benötigt eine Reaktion, die das Element des zu buffenden On-Field-DPS enthält"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "Team-EM nach Reaktion – gut für On-Field-DPS, die EM nutzen (z. B. Mualani in einer Vape-Komposition)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "eleMas"
+  ],
+  "goblet": [
+   "hp_",
+   "eleMas"
+  ],
+  "circlet": [
+   "hp_",
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "hp"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Dehya ist Pyro-Off-Field-Support (5★, Tier C): Ihr Skill erzeugt das Fiery-Sanctum-Feld – der aktive Charakter darin hat vollen Unterbrechungswiderstand (wie ein Schild), erlittener Schaden wird gemindert und an Dehya weitergeleitet (Redmane's Blood; die Minderung cappt bei 200 % ihres max. HP), und wird der aktive Charakter im Feld getroffen, feuert das Feld eine Pyro-Koordinatattacke auf Gegner in Reichweite (die Auftragung ist langsam und unzuverlässig). Ein zweiter Skill-Auslöser aktiviert Unstinting Succor: 60 % weniger Schaden durch Redmane's Blood, die Minderung hält dadurch länger an. Unter 40 % HP heilt sie selbst (Stalwart and True). Ihr Burst ist eine Timing-Mechanik – standardmäßig 6 Schläge, bei schnellem Attackendruck bis 10, Springen bricht ab, die Schläge zählen als Burst-Angriffe – Effekte, die Normal-Angriffe verlangen (wie Yelans Burst), werden so nicht ausgelöst – bei C0 zu schwach für den Einsatz; C6 macht sie zu einer On-Field-Pyro-DPS. In Meta-Teams selten erste Wahl, eher eine Alternative zu direkten Team-Buffern; Unterbrechungswiderstand und Off-Field-Pyro-Auftragung haben mit der Zeit an Wert gewonnen; einsetzbar etwa in Kinich-Burning-Teams.",
+ "hinweis": "Zwei Builds: Support (Ziel ~40.000 HP – Sands/Goblet/Kreis HP%, Nebenwerte HP% > Flat-HP > CRIT Rate bei Favonius Greatsword; die Minderung des Felds cappt bei 200 % max. HP) oder Burgeon-Trigger (Ziel ~800 EM; EM/EM/EM, Nebenwerte EM > HP%; da ihre Pyro-Auftragung langsam ist, Electro zur Ergänzung für Aggravate und Hyperbloom). Tenacity of the Millelith 4 ist das beste Generalisten-Set, Deepwood Memories 4 ideal im Kinich-Team, Flower of Paradise Lost oder Gilded Dreams für Burgeon (gleich stark), Scroll of the Hero of Cinder City und Instructor als Alternativen. Ihre Signatur Beacon of the Reed Sea passt besser zu einem On-Field-DPS – für sie lohnt sie sich erst ab C6. Rotation: andere Supports zuerst, dann Dehya (Skill zweimal, um den Passiv zu aktivieren), dann der On-Field-DPS; der Burst wird vor C6 kaum genutzt (C6: Skill ×2 → Teamfähigkeiten → Burst, die Schläge timen – rund 15-16 insgesamt). Teams: Kinich/Emilie/Bennett (Burning – Bennett ist Haupt-Sustain, Pyro-Resonanz und ATK%-Buff), Burgeon mit Nahida (z. B. mit Fischl und Kokomi oder Bennett und Lisa)."
+}

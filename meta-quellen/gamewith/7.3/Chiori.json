@@ -1,0 +1,88 @@
+{
+ "waffen": [
+  {
+   "key": "UrakuMisugiri",
+   "rang": 1,
+   "notiz": "Signatur: CRIT-DMG-Hauptstat macht den CRIT-Rate-Aufbau leichter; Skill-SCH und DEF-Erhöhung passen komplett zu ihr; zugleich universelle 5★-Waffe für mehrere Schwerter-DPS – auch ohne Chiori ein tragbarer Pull"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 2,
+   "notiz": "CRIT-Rate-Hauptstat erleichtert das 1:2-Verhältnis; HP% und ATK% nach maximalem HP sind nett, aber nicht ausschlaggebend"
+  },
+  {
+   "key": "LightOfFoliarIncision",
+   "rang": 3,
+   "notiz": "Limitierter CRIT-Statstick –ähnliche Leistung mit kleinen Unterschieden zu Haran Geppaku Futsu; nutzbar, wenn Harbinger of Dawn im Team schwer unterzubringen ist"
+  },
+  {
+   "key": "HaranGeppakuFutsu",
+   "rang": 4,
+   "notiz": "Limitierter CRIT-Statstick mit Elementar- und Normal-Attacken-SCH-Bonus – gleicher Rang wie Light of Foliar Incision"
+  },
+  {
+   "key": "WolfFang",
+   "rang": 5,
+   "notiz": "Battle-Pass-CRIT-Waffe; erst mit voller Verfeinerung richtig stark – tragbar, wenn Harbinger of Dawn mit ihrem Team schwer zu bauen ist"
+  },
+  {
+   "key": "HarbingerOfDawn",
+   "rang": 6,
+   "notiz": "Beste F2P-Option (3★, Banner oder NPC-Dialog): CRIT-SCH, solange sie über 90 % HP bleibt – off-field leicht erreichbar, mit Furina (HP-Drain) oder ohne Schild schwerer; bei maximaler Verfeinerung am besten"
+  },
+  {
+   "key": "CinnabarSpindle",
+   "rang": 7,
+   "notiz": "2.3-Event (Shadows Amidst Snowstorms, nicht mehr verfügbar): Skill-SCH-Bonus basierend auf DEF% – ähnlich stark wie Harbinger of Dawn, aber seltener verfügbar; ohne beides notfalls ein beliebiges F2P-Schmiedeschwert für DPS-Charaktere"
+  }
+ ],
+ "sets": [
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Skill-SCH-Bonus – die Haupt-Schadensquelle ihrer Puppen; am besten, wenn sie meist off-field spielt; die Domain teilt sich mit Marechaussee Hunter (Resin-effizient)"
+  },
+  {
+   "key": "HuskOfOpulentDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Deutlicher DEF%-Bonus; on-field etwas besser als Golden Troupe, off-field schwächer; die Domain (mit Ocean-Hued Clam) ist weniger Resin-effizient"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "def_"
+  ],
+  "goblet": [
+   "geo_dmg_",
+   "def_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "def_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  8,
+  10,
+  9
+ ],
+ "krit_wert": 170,
+ "notiz": "Chiori ist Geo-Off-Field-Sub-DPS (5★, Tier A): Ihre Tamoto-Puppen aus dem Skill sind die Haupt-Schadensquelle und skalieren mit DEF und ATK – DEF%-Statistik wirkt stärker, also DEF stapeln. Mit Geo-Konstrukt-Charakteren (z. B. Zhongli) beschwört sie zwei Puppen mit Schadensbonus; am besten läuft sie in reinen Geo-Teams. C1 ermöglicht zwei Puppen ohne Konstrukte, kostet aber mehr als C0-Meta-Supports zu ziehen. Außerhalb ihrer Ideal-Teams ist ihr C0-DPS etwas unterdurchschnittlich; sie trägt außer Schaden wenig bei. Die Aufladerate ignorieren – der Burst tut zu wenig Schaden, um dafür offensive Stats zu opfern.",
+ "hinweis": "Stat Goals: DEF 2000+, CRIT Rate 70-80 %+, CRIT DMG 140-160 %+. Golden Troupe 4 ist das beste Off-Field-Set; Husk of Opulent Dreams 4 ist on-field knapp besser; 2er DEF% + 2er Skill-SCH mit sehr guten Substats sind ein tragbarer Übergang, solange das 4er-Set fehlt. Skill vor dem Wechsel wirken, damit die Puppen stehen. Empfohlenes Team der Übersicht: Itto, Gorou, Zhongli (reine Geo-Teams mit Konstrukten)."
+}

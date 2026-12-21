@@ -1,0 +1,92 @@
+{
+ "waffen": [
+  {
+   "key": "SongOfBrokenPines",
+   "rang": 1,
+   "notiz": "Beste Wahl: Physis-SCH-Bonus plus ATK- und ATK-SPD-Buff – keine CRIT-Werte, dafür starke Team-Buffs; realistisch nur für Eula wirklich sinnvoll"
+  },
+  {
+   "key": "GestOfTheMightyWolf",
+   "rang": 2,
+   "notiz": "Varkas Signatur: ATK-SPD, SCH-Buff und CRIT-Werte; der CRIT-DMG-Teil braucht den Secret-Rite-Effekt (2 Hexerei-Charaktere im Team)"
+  },
+  {
+   "key": "BeaconOfTheReedSea",
+   "rang": 3,
+   "notiz": "Dehyas Signatur: ATK-/CRIT-Rate-Statstick; mehr ATK als Verdict, aber der 40 %-ATK-Buff verlangt, dass Eula Schaden einsteckt"
+  },
+  {
+   "key": "Verdict",
+   "rang": 4,
+   "notiz": "Navias Signatur: CRIT-Rate-/ATK-Statstick"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 5,
+   "notiz": "Battle Pass: CRIT-Rate-Statstick mit SCH-Buff – Nachteil: Eula steckt mehr Schaden ein, und der Buff schrumpft bei Treffern"
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 6,
+   "notiz": "Standard-Banner: großer ATK-Buff, sonst keine anderen Werte"
+  },
+  {
+   "key": "PrototypeArchaic",
+   "rang": 7,
+   "notiz": "Beste F2P-Option (Schmiede, in der 2. Region freischaltbar): ATK-Statstick, der zusätzlich Schaden nachlegt"
+  },
+  {
+   "key": "SnowTombedStarsilver",
+   "rang": 8,
+   "notiz": "2. F2P-Option (Schmiede): Physis-SCH-Statstick, deren Effekt Eula nutzen kann"
+  }
+ ],
+ "sets": [
+  {
+   "key": "PaleFlame",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Universal-Set: 2er Physis-SCH; 4er gibt ATK bei Skill-Treffern (max. 2 Stapel) – und der 2er-Physis-Bonus wird auf 100 % verstärkt, wenn beide Stapel aktiv sind; leicht auszulösen, da Eula den Skill oft nutzt"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Nur gut mit Furina im Team – deren HP-Schwankungen aktivieren den 4er-Effekt (große CRIT Rate)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "physical_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  9,
+  8,
+  10
+ ],
+ "krit_wert": 170,
+ "notiz": "Eula ist eine Cryo-On-Field-DPS (5★, Tier A) mit Physis-Schwerpunkt: Ihr Burst (Schwert der Brandung) beschwört das Schwert des Lichtfalls, das ihr bis zu 7 s folgt; jeder Normal-Angriff, Skill-Treffer und Burst-Treffer gibt der Klinge 1 Energiestapel (höchstens 1 alle 0,1 s), und erst 30 Stapel ergeben den Maximalschaden – ohne Stapel bleibt der Burst schwach. ATK-SPD-Buffs sind deshalb doppelt wertvoll (mehr Treffer = mehr Stapel); der Buff deckelt bei 42 %, und selbst mit C6 hängt das Erreichen von 30 Stapeln teilweise am Zufall. Sie braucht nur eine Reaktion: Superconduct senkt den Physis-RES – sie selbst trägt wenig Cryo auf, ein Electro-Sub-DPS genügt. ATK-SPD-Support wie Mika (beste Heilerin für Physis-Teams, bufft zusätzlich Physis-SCH) und Dahlia (Schild plus 20 % ATK-SPD, mit C6 30 % – aber an den Burst gebunden und mit hohen Energiekosten) sind schwer zu ersetzen; Jean (C2) ist eine Alternative mit Heilung. Schwächen: wenige Charaktere können Physis-RES senken (Zhongli statt Shenhe); ohne viel Setup schwächer als Meta-DPS. Verlässt das Ziel die Explosionsreichweite, kann der Burst verfehlen – ein früher Character-Wechsel zündet ihn vorzeitig.",
+ "hinweis": "Stat Goals: ATK 2000+, CRIT Rate/DMG 70/140+ oder 80/160-200 (1:2), ER 150-160 % mit einem weiteren Cryo-Charakter bzw. 120-130 % mit zwei – zuerst ER, damit der Burst jede Rotation sitzt; mindestens 1 Cryo-Support (z. B. Mika) senkt den ER-Bedarf. Pale Flame 4 ist das BiS-Set, Marechaussee Hunter 4 nur mit Furina; 2er-Physis-SCH plus Gladiator oder ATK% als Übergang. Main Stats: Sands ATK%, Goblet Physis-SCH%, Kreis CRIT Rate oder DMG; Nebenwerte ER > CRIT > ATK% – EM ist für einen Physis-Build sinnlos. Rotation: Supports (längste Dauer zuerst) → Eula Skill (Tippen) → Burst → Normal-Angriff ×4 → Skill (Halten) → Normal-Angriff ×4; der Skill-Tap gibt Kaltes-Herz-Stapel (max. 2, mehr DEF und Unterbrechungsfestigkeit), der Halt zehrt sie auf – bei 2 Stapeln explodiert sofort ein zusätzliches Schwert des Lichtfalls (50 % des Burst-SCH), und der Burst setzt den Skill-Abklang zurück und gibt einen Stapel. Teams: Superconduct mit Raiden/Mika/Furina (bestes Team für den Eigenschaden – Raiden liefert Energie und fast durchgehende Electro-Auftragung über ihren Skill; Mika und Furina stapeln den DMG%-Buff über Furinas Fanfare und geben ATK-SPD), Lunar-Team mit Columbina/Ineffa/Mika (wahrscheinlich ihr stärkstes Team – Columbina und Ineffa sind als Duo schon stark; Mika hält den Burst am Laufen), F2P mit Fischl/Diona/Mika. Konstellationen: C1 > Signatur oder C3 > C6 – C1 gibt beim Auzehren von Kaltes-Herz-Stapeln 30 % Physis-SCH (bis 18 s), C6 lässt das Schwert des Lichtfalls mit 5 Stapeln starten plus 50 % Chance auf zusätzliche Stapel."
+}

@@ -1,0 +1,122 @@
+{
+ "waffen": [
+  {
+   "key": "TheDaybreakChronicles",
+   "rang": 1,
+   "notiz": "Signatur: CRIT-DMG-Substat für ein gesundes 1:2-Verhältnis; viele SCH%-Buffs, wenn der Träger Normal-Angriffe, Skill oder Burst nutzt – in einer Hexerei-Party mit Secret-Rite-Effekt noch stärker"
+  },
+  {
+   "key": "PolarStar",
+   "rang": 2,
+   "notiz": "CRIT-Rate-Substat für die Zielwerte; erhöht Skill- und Burst-SCH; der ATK-Teil des Passivs ist bei ihr leicht auszulösen"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 3,
+   "notiz": "Geteilter 3. Rang: CRIT-Substat; halbbedingter Passiv – mehr als ein reiner Statstick; universell einsetzbar"
+  },
+  {
+   "key": "SkywardHarp",
+   "rang": 4,
+   "notiz": "Geteilter 3. Rang: CRIT-Substat; ähnlicher universeller CRIT-Bogen mit nutzbarem Passiv"
+  },
+  {
+   "key": "TheFirstGreatMagic",
+   "rang": 5,
+   "notiz": "Geteilter 4. Rang: CRIT-Bogen als Statstick – der Passiv passt weniger gut"
+  },
+  {
+   "key": "ThunderingPulse",
+   "rang": 6,
+   "notiz": "Geteilter 4. Rang: CRIT-Bogen als Statstick – der Passiv passt weniger gut"
+  },
+  {
+   "key": "AstralVulturesCrimsonPlumage",
+   "rang": 7,
+   "notiz": "Geteilter 4. Rang: CRIT-Bogen als Statstick – der Passiv passt weniger gut"
+  },
+  {
+   "key": "TheStringless",
+   "rang": 8,
+   "notiz": "In Aggravate-Teams eine ihrer stärkeren Optionen – EM-Substat plus Skill-/Burst-SCH-Buff; R5 am besten"
+  },
+  {
+   "key": "AlleyHunter",
+   "rang": 9,
+   "notiz": "Erhöht den SCH, wenn der Träger off-field ist – passt zu ihrer Spielweise"
+  },
+  {
+   "key": "FadingTwilight",
+   "rang": 10,
+   "notiz": "Beste F2P-Option (2.7-Event Perilous Trail, nicht mehr verfügbar): ER-Substat gegen den Energiebedarf plus SCH%-Buff, der auch off-field zündet; R5 am besten"
+  },
+  {
+   "key": "SongOfStillness",
+   "rang": 11,
+   "notiz": "2. F2P-Option (Fontaine-Schmiede): SCH%-Buff nach Heilung – auch off-field auslösbar; Oz nach der Heilung beschwören; R5; ATK%-Substat"
+  },
+  {
+   "key": "PrototypeCrescent",
+   "rang": 12,
+   "notiz": "3. F2P-Option (Liyue-Schmiede): ATK%-Buff nach Schwachstellen-Treffer – umständlich, denn Oz muss danach beschworen werden; R5; ATK%-Substat"
+  }
+ ],
+ "sets": [
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Stärkste universelle Wahl – starker Skill-SCH-Buff, der off-field leicht aufrechtzuerhalten ist; resin-effizient zu farmen, wenn viele DPS Marechaussee Hunter aus derselben Domain nutzen können"
+  },
+  {
+   "key": "ADayCarvedFromRisingWinds",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Fast gleichauf – viel ATK% und CRIT Rate, wenn die Witch's-Homework-Aufgabe erledigt ist; am besten mit The Daybreak Chronicles; in manchen Teams schwächer; resin-effizient mit Aubade-Nutzern aus derselben Domain"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Nur die Wahl für Aggravate-Teams – EM-Bonus; außerhalb davon nicht ideal"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "electro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  8,
+  10,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Fischl ist Electro-Off-Field-Sub-DPS (4★, Tier S; Off-Field-Bewertung SS): Ihr Skill beschwört Oz – seine Angriffe machen den Großteil ihres SCH aus; ihr A4-Passiv lässt Gegner vom Himmel blitzen, sobald der aktive Charakter eine Electro-bezogene Reaktion auslöst (80 % ihres ATK als Electro-SCH) – deshalb passt sie zu schnellen On-Field-DPS, die Reaktionen im Sekundentakt triggern. Seit dem Release eine der besten 4★-Sub-DPS, in Aggravate ohne Konkurrenz, und dank der schnellen Attacken von Oz gute Batterie für Electro-Charaktere mit teurem Burst (Beidou, Yae Miko, Cyno). 7.x-Buff: Sie ist jetzt Hexerei-Mitglied (Witch's-Homework-Quest) – mit der Secret-Rite-Resonanz (2+ Hexerei-Charaktere) bufft sie das Team: Nach Overload bekommen sie und nahe aktive Charaktere 22,5 % ATK für 10 s, nach Electro-Charged oder Lunar-Charged 90 EM; bei C6 verdoppeln sich diese Buffs, wenn Oz mitangreift. Ihr Burst verwandelt sie kurz in einen Raben (mehr Lauftempo, Kollisions-Blitze – pro Gegner einmal) und erneuert die Dauer von Oz; eine Unverwundbarkeitsphase fehlt ihr in dieser Form, sie kann also Schaden stecken. Der Skill lässt sich einmal nachwerfen (positioniert Oz neu, verlängert die Dauer nicht) und mit Halten zielen. Schwächen: Die Attacken von Oz sind reiner Einzelzielschaden (die Passiv-Blitze sind AoE und können Hyperbloom auslösen); vor der Hexerei-Passiv gibt sie keine Team-Buffs.",
+ "hinweis": "Stat Goals: ATK 2000+, CRIT Rate 70 %+, CRIT DMG 140 %+, ER 120-140 % – zuerst der (geringe) Energiebedarf, dann ATK und CRIT (ideales Verhältnis 1:2); in Aggravate-Teams ist ein EM-Sands die Alternative. Main Stats: Sands ATK% oder EM (Aggravate), Goblet Electro-SCH%, Kreis CRIT Rate oder DMG; Nebenwerte ER > CRIT > ATK% (plus EM für Aggravate). Golden Troupe 4 ist das stärkste universelle Set, A Day Carved From Rising Winds 4 liegt fast gleich auf (in manchen Teams schwächer), Gilded Dreams 4 nur für Aggravate; als 2er-Kombination: EM (Aggravate), Golden Troupe (Skill-SCH) oder Shimenawa's Reminiscence (ATK%). Waffen: The Daybreak Chronicles ist beste Wahl; Polar Star die CRIT-Rate-Alternative; Aqua Simulacra und Skyward Harp universelle CRIT-Bögen; The First Great Magic, Thundering Pulse und Astral Vultures sind Statsticks; The Stringless stark in Aggravate (R5); Alley Hunter für off-field. F2P: Fading Twilight (2.7-Event, nicht mehr verfügbar), Song of Stillness (Fontaine-Schmiede – Oz nach der Heilung beschwören), Prototype Crescent (Liyue-Schmiede – umständlich). Rotation: Supports zuerst (längste Dauer) → Fischl Burst (ruft Oz bzw. erneuert die Dauer) → On-Field-DPS; bei langer Feldzeit den Skill gegen Oz' Dauer einsetzen; die Dauer von Oz ist kurz, also Fischl spät in der Rotation, direkt vor dem DPS – meist reicht Skill oder Burst allein. Teams: Overload mit Arlecchino/Durin/Chevreuse (ihr Electro aktiviert Chevreuses Buffs; Fischl und Durin aktivieren sich gegenseitig die Hexerei-Passivs, Durin gibt RES-Shred), Clorinde-Aggravate mit Nahida/Xilonen (Nahida: Dendro- und EM-Buffs; Xilonen: Electro-RES-Shred plus Heilung), F2P-Electro-Charged mit Ororon/Xingqiu/Sucrose (Ororon: Cinder-City-Buff und Electro-Charged-Verstärkung; Sucrose ist On-Field und Hexerei-Mitglied – die Passivs aktivieren sich gegenseitig; Prototype Amber oder Barbara für Heilung). Konstellationen: C6 > C3 – C6 lässt Oz mitangreifen und verdoppelt die Hexerei-Buffs, wenn Oz zuschlägt."
+}

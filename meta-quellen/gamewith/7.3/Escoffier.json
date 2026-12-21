@@ -1,0 +1,157 @@
+{
+ "waffen": [
+  {
+   "key": "SymphonistOfScents",
+   "rang": 1,
+   "notiz": "Signatur: erhöht den ATK% des Trägers und bufft den ATK jedes geheilten Teammembers; die CRIT-Substat stärkt ihren Off-Field-SCH; keine Energie im Passiv – ER über Artefakte ergänzen"
+  },
+  {
+   "key": "StaffOfHoma",
+   "rang": 2,
+   "notiz": "Geteilter 2. Rang: CRIT-Substat balanciert ihr CRIT-Verhältnis; der ATK-Bonus nach max. HP nützt Heilung und SCH"
+  },
+  {
+   "key": "CalamityQueller",
+   "rang": 3,
+   "notiz": "Geteilter 2. Rang: ähnlich gut wie Homa trotz ohne CRIT – großzügiger ATK%-Wert aus Substat und Passiv, den sie in normalen Rotationen voll ausschöpft"
+  },
+  {
+   "key": "LumidouceElegy",
+   "rang": 4,
+   "notiz": "Geteilter 3. Rang: CRIT-Substat; Dendro- und Pyro-Reaktionen kann sie nicht auslösen, aber der ATK%-Wert und der Passiv-Buff erhöhen SCH und Heilung"
+  },
+  {
+   "key": "FracturedHalo",
+   "rang": 5,
+   "notiz": "Geteilter 3. Rang: CRIT-Substat; ohne Schild keinen Zugang zur zweiten Passivhälfte, aber der ATK-Anstieg via Burst- oder Skill-Aktivierung wirkt"
+  },
+  {
+   "key": "StaffOfTheScarletSands",
+   "rang": 6,
+   "notiz": "Geteilter 4. Rang: universelle CRIT-Waffe; die Passivs sind eingeschränkt nutzbar und wirken wie Statsticks mit kleinem ATK%-Bonus"
+  },
+  {
+   "key": "PrimordialJadeWingedSpear",
+   "rang": 7,
+   "notiz": "Geteilter 4. Rang: universelle CRIT-Waffe; Passiv eingeschränkt nutzbar – Statstick mit kleinem ATK%-Bonus"
+  },
+  {
+   "key": "EngulfingLightning",
+   "rang": 8,
+   "notiz": "Geteilter 5. Rang: ER-Substat, wenn der Burst nicht zuverlässig sitzt; dank ATK%-Buff die bessere der beiden ER-Optionen – vor allem in Teams, in denen ohnehin mehr ER entsteht"
+  },
+  {
+   "key": "SkywardSpine",
+   "rang": 9,
+   "notiz": "Geteilter 5. Rang: ER-Substat gegen unzuverlässigen Burst; CRIT und ATK% über Artefakten kompensieren"
+  },
+  {
+   "key": "Deathmatch",
+   "rang": 10,
+   "notiz": "Battle Pass: CRIT-Rate-Substat; der ATK%-Buff wird gegen einen einzelnen Gegner besser; bei R5 stärker als jeder CRIT-Statstick"
+  },
+  {
+   "key": "SacrificersStaff",
+   "rang": 11,
+   "notiz": "Rate-up-exklusiv: CRIT-Substat plus ATK%-/Energie-Passiv – liegt mit extra Verfeinerungen leicht über den anderen Rate-up-exklusiven Optionen"
+  },
+  {
+   "key": "ProspectorsDrill",
+   "rang": 12,
+   "notiz": "Rate-up-exklusiv: ATK%-Buff – auf Basisverfeinerung ähnliche Ergebnisse wie Mountain-Bracing Bolt"
+  },
+  {
+   "key": "MountainBracingBolt",
+   "rang": 13,
+   "notiz": "Rate-up-exklusiv: ER-Substat plus Skill-SCH% im Passiv – auf Basisverfeinerung ähnlich wie Prospector's Drill"
+  },
+  {
+   "key": "FavoniusLance",
+   "rang": 14,
+   "notiz": "Beste Wahl, wenn das Team burst-abhängig ist oder Energie knapp ist (Stygian Onslaught); senkt den Eigenschaden für mehr Utility; braucht CRIT Rate aus Artefakten; R5; umso besser, je mehr Energie das Team braucht – auch gegen 5★-Optionen"
+  },
+  {
+   "key": "TamayurateiNoOhanashi",
+   "rang": 15,
+   "notiz": "Beste F2P-Option (Event Enchanted Tales of the Mikawa Festival, nicht mehr verfügbar): ATK und ER – auch ohne CRIT für Sub-DPS und Heilerin stark"
+  },
+  {
+   "key": "MissiveWindspear",
+   "rang": 16,
+   "notiz": "2. F2P-Option (Event Of Ballads and Brews, nicht mehr verfügbar): moderater ATK-Buff über Substat und Waffenkunst bei Reaktionsauslösung – ähnlich wertvoll wie Tamayuratei No Ohanashi"
+  },
+  {
+   "key": "BlackcliffPole",
+   "rang": 17,
+   "notiz": "3. F2P-Option (Starglitter-Shop): CRIT-DMG-Substat für ein ausgewogenes Verhältnis; ATK% nach Gegnerkill – nur in Content mit vielen Gegnern sinnvoll; Starglitter ist knapp, aber ohne bessere Option tragbar"
+  }
+ ],
+ "sets": [
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Sub-DPS-Set: großer Skill-SCH-Buff, der stärker wird, während die Trägerin off-field ist – genau ihre Spielsweise"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Beste Support-Wahl, wenn der On-Field-DPS den Team-ATK-Buff nutzen kann – besonders mit Skirk, dessen DPS wichtiger ist als ihrer"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Gleiche Rolle wie Tenacity: Team-ATK-Buff nach dem Burst – gleichwertige Alternative, wenn ein Mitspieler Tenacity trägt"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Nächste beste Support-Wahl, wenn andere schon Noblesse und Tenacity tragen (passiert in bestimmten Skirk-Teams): 12 % SCH-Buff auch ohne Nightsoul Burst"
+  },
+  {
+   "key": "BlizzardStrayer",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Sub-DPS-Alternative: Cryo-SCH und CRIT gegen Cryo-/Freeze-getroffene Gegner – ordentlich gegen gefrierbare Gegner, schwächer gegen andere"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "atk_",
+   "cryo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  10
+ ],
+ "krit_wert": 170,
+ "notiz": "Escoffier ist Cryo-Off-Field-Support und Sub-DPS (5★, Tier S; DPS-Bewertung SS): die beste Unterstützung für Cryo- und Hydro-DPS in Freeze-/Mono-Cryo-Teams. Ihr A4-Passiv senkt den Cryo- und Hydro-RES der von Skill oder Burst getroffenen Gegner um 55 % (12 s) – abhängig von der Zahl der Cryo-/Hydro-Charaktere im Team (1/2/3/4 → 5/10/15/55 %); dadurch brauchen Freeze-/Mono-Cryo-Teams keinen Anemo-Support für Viridescent Venerer mehr. Ihr Skill beschwört eine Koch-Mek, die dem aktiven Charakter folgt und Cryo-Projektile wirft (Ousia-ausgerichtet – dunkle Arkhe; gegen Pneuma-Infusionen löst sie Annihilation aus); die getippte Version ist der Kampfmodus (Cold Storage), die gehaltene ein Koch-Minispiel (wöchentlich zurückgesetzt). Ihre Heilung kommt aus dem Burst (teamweite Sofort-Heilung nach ATK) plus Heilung über Zeit für den aktiven Charakter (A1-Passiv, 9 s) – stark genug, um die Haupt-Sustain zu sein und Furinas HP-Verbrauch auszugleichen; einzelne Gegner (Rifthounds, Radiant Beasts) können trotzdem weiter einen Heiler oder Schildcharakter verlangen. Heilung und Schaden skalieren beide mit ATK – Heilungs-Bonus-Stats sind unnötig; die Energie des Bursts ist der Engpass, deshalb hat ER Priorität. Schwäche: der volle RES-Shred verlangt ein reines Cryo-/Hydro-Team – mit anderen Elemente schrumpft er drastisch.",
+ "hinweis": "Stat Goals: CRIT Rate 80 %+, CRIT DMG 160 %+, ATK 2000+; ER-Stufen: 130-150 % mit zwei weiteren Cryo-Charakteren, 140-165 % mit einem, 170-200 % ohne – im Skirk-Team 160-175 % (zwei Cryo) bzw. 190-200 % (einer). ER hat immer Priorität, weil die Heilung am Burst hängt. Main Stats: Sands ATK% oder ER, Goblet ATK% oder Cryo-SCH%, Kreis CRIT Rate oder DMG; Nebenwerte ER > CRIT = CRIT > ATK%. Sets je nach Rolle – Sub-DPS: Golden Troupe 4 oder Blizzard Strayer 4; Support/Heiler: Tenacity of the Millelith 4 oder Noblesse Oblige 4 oder Scroll of the Hero of Cinder City 4. Utility-Sets limitieren den Eigenschaden, können die Clear-Zeit in hartem Content aber senken – außer bei vertikalem Investment in ihre Konstellationen. Symphonist of Scents ist die beste Waffe; CRIT-Substat-Waffen sind die guten Alternativen; ER-Waffen (Engulfing Lightning bevorzugt, Favonius Lance) wenn der Burst unzuverlässig sitzt. Rotation: Supports mit langer Dauer → Escoffier Skill (tippen) → Burst (überspringbar, wenn keine Heilung nötig) → Supports mit kurzer Dauer → On-Field-DPS. Teams: Skirk-Freeze-Premium (mit Furina und Shenhe – Shred maximal, ihre Heilung stapelt Furinas Fanfare), Ayato-Freeze (+Citlali/Furina – sie senkt auch den Hydro-RES), F2P-Freeze mit Freminet/Rosaria/Xingqiu. F2P-Waffen: Tamayuratei No Ohanashi (Event, nicht mehr verfügbar), Missive Windspear (Event), Blackcliff Pole (Starglitter)."
+}

@@ -1,0 +1,152 @@
+{
+ "waffen": [
+  {
+   "key": "Silverdawn",
+   "rang": 1,
+   "notiz": "Signatur: 674 Basis-ATK, CRIT-DMG-Substat; nach Skill/Burst +40 % ATK und +40 % Stellar-Glimmer-KRIT-SCH für 6 s (pro Stellar-Glimmer-Treffer 3 s länger, max. 8×); stellt bei Stellar Glimmer 10 Energie wieder her – wirkt in beiden Rollen"
+  },
+  {
+   "key": "PolarStar",
+   "rang": 2,
+   "notiz": "CRIT-Rate-Hauptstat; bis +48 % ATK bei vollen Stacks – beide Stats stärken den Stellar-Glimmer-SCH direkt"
+  },
+  {
+   "key": "BreezeborneRefrain",
+   "rang": 3,
+   "notiz": "Beste Off-Field-Support-Waffe (4★): CRIT Rate + ER; der Team-Buffer von +24 % Stellar-Glimmer-Reaktions-SCH wirkt auch off-field; bei R5 besser als 5★-Bögen"
+  },
+  {
+   "key": "TheDaybreakChronicles",
+   "rang": 4,
+   "notiz": "674 Basis-ATK, CRIT DMG; der Passiv stärkt überwiegend normalen Schaden – ihr Wert liegt in den Stats"
+  },
+  {
+   "key": "SkywardHarp",
+   "rang": 5,
+   "notiz": "674 Basis-ATK, CRIT Rate; wie The Daybreak Chronicles – gleicher Rang"
+  },
+  {
+   "key": "ThunderingPulse",
+   "rang": 6,
+   "notiz": "CRIT DMG + flache 20 % ATK; ihre Speer-Angriffe zählen als Normal-Attacken, also stärkt der NA-SCH-Bonus deren Cryo-SCH – aber nicht den Stellar-Glimmer-SCH"
+  },
+  {
+   "key": "TheFirstGreatMagic",
+   "rang": 7,
+   "notiz": "CRIT-DMG-Substat; +16 % ATK pro gleich-elementigem Teammitglied (max. 48 %) – am besten mit 2-3 Cryo-Charakteren wie Odette"
+  },
+  {
+   "key": "JadeVista",
+   "rang": 8,
+   "notiz": "Battle-Pass-CRIT-Rate-Bogen; ATK-Buff pro anders-elementigem Teammitglied – in Stellar-Conduct-/Stellar-Swirl-Teams mit Electro/Anemo großer Anteil"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 9,
+   "notiz": "Eine der höchsten CRIT-DMG-Hauptstats unter den Bögen; der SCH-Bonus stärkt Stellar Glimmer nicht – daher hinter ATK-Optionen"
+  },
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 10,
+   "notiz": "ER + EM; nach 4 Skill-/Burst-Treffern ATK- und EM-Buff fürs Team – über die Palestar Crown leicht auszulösen, wirkt off-field"
+  },
+  {
+   "key": "FavoniusWarbow",
+   "rang": 11,
+   "notiz": "ER-Substat; erzeugt Extra-Energie fürs Team, wenn der Burst nicht jede Rotation bereit ist"
+  },
+  {
+   "key": "SacrificialBow",
+   "rang": 12,
+   "notiz": "ER-Substat; kann den Skill-CD zurücksetzen – früherer erneuter Skill-Wurf"
+  },
+  {
+   "key": "KingsSquire",
+   "rang": 13,
+   "notiz": "Beste F2P-On-Field-Option (Sumeru-Schmiede): hohe ATK%-Hauptstat; EM nach Skill/Burst, dann Extraschaden wenn der Effekt endet; R5"
+  },
+  {
+   "key": "SnareHook",
+   "rang": 14,
+   "notiz": "Beste F2P-Off-Field-Option (Nod-Krai-Schmiede): ER; EM-Buff nach Reaktion, wirkt off-field; R5"
+  },
+  {
+   "key": "PrototypeCrescent",
+   "rang": 15,
+   "notiz": "Schmiedbare ATK%-Alternative; der Passiv braucht Verwüstungs-Angriffe auf Schwachstellen (nutzt sie selten, da der Segen der Ehre die Normal-Attacken ersetzt), aber ATK% allein ist nützlich; R5"
+  },
+  {
+   "key": "RainbowSerpentsRainBow",
+   "rang": 16,
+   "notiz": "Event-Belohnung (Soulblazers' Snowbound Journey): ER; +26 % ATK für 8 s nach Off-Field-Treffern – die Palestar Crown hält die Treffer aufrecht, der Buff bleibt aktiv; mit Refined Heart verfeinern"
+  },
+  {
+   "key": "EndOfTheLine",
+   "rang": 17,
+   "notiz": "Fischer-Belohnung (Sumeru): ER; Extraschaden (AoE) nach dem Skill – einfache ER-Option, solange eine bessere Support-Waffe gesucht wird"
+  }
+ ],
+ "sets": [
+  {
+   "key": "EpochalAdvent",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "2er +18 % ATK; 4er +20 % CRIT Rate auf Cryo-SCH und weitere +20 % auf Stellar-Glimmer-Reaktions-SCH; Starsparks bleiben über Skill/Burst/Normal-Attacken oben – in beiden Stellar-Teams nutzbar; die CRIT Rate kann mit Cryo-Resonanz über 100 % gehen, also mehr CRIT DMG"
+  },
+  {
+   "key": "HeartOfTheFurnace",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Bestes Off-Field-Set im Vesna-Team: stärkt den Stellar-Glimmer-SCH der ganzen Partie; Epochal Advent, wenn ein Teammitglied es bereits trägt"
+  },
+  {
+   "key": "DisenchantmentInDeepShadow",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Für On-Field in Stellar-Conduct-Teams: stärkt den Stellar-Conduct-SCH und gibt Extra-CRIT-Rate gegen Stellar-Conduct-/Superconduct-affizierte Gegner; der 2er-ATK-Bonus passt zur ATK-Skalierung"
+  },
+  {
+   "key": "ScarletProof",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Für On-Field in Stellar-Swirl-Teams: CRIT Rate und Stellar-Swirl-SCH-Bonus für die Trägerin"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  10
+ ],
+ "krit_wert": 160,
+ "notiz": "Anastasya (die Zarin) ist 5★-Cryo-Bogen mit zwei Rollen (Tier SS): On-Field-DPS mit dem Blessing of Honor – ihre Normal-Attacken werden zu aufeinanderfolgenden Speerangriffen mit Flächen-Cryo-SCH – oder Off-Field-Support mit dem Blessing of Love: die Palestar Crown bleibt beim aktiven Charakter und trägt weiterhin Cryo auf, und der Burst stärkt den Stellar-Glimmer-Reaktions-SCH der ganzen Partie (auf Lv. 10: +30 %). Solange sie im Team ist, werden Stellar-Glimmer-Reaktionen, die ein beliebiges Mitglied auslöst, in beiden Haltungen verstärkt. Ihr Stellar-Glimmer-SCH skaliert mit ATK, nicht mit normalem Elementar-SCH-Bonus – deshalb ATK%-Goblet statt Cryo%. Der Burst siegelt sich oder Teammitglieder: deren Buffs und Schilde vorher nutzen; gesiegelte Figuren können bis zum Ende des Siegels nicht ausgewechselt werden. Für Stellar Glimmer werden Electro- oder Anemo-Mitglieder gebraucht.",
+ "hinweis": "Stat Goals On-Field: ATK 2000-2500+, CRIT Rate 45-60 % (Epochal Advent) bzw. 60-70 %+ (andere Sets), CRIT DMG 160-200 %+, ER 100-120 % (der Burst kostet nur 50, sie sammelt die meisten Partikel, Odette ist Cryo). Off-Field: ATK 1800-2200+, CRIT Rate 45-60 %/60 %+, CRIT DMG 120-160 %+, ER 100-125 %. Epochal Advent 4er gibt +20 % CRIT Rate auf Cryo- und Stellar-Glimmer-SCH – mit Cryo-Resonanz ist über 100 % CRIT Rate möglich, also CRIT DMG nachziehen. Das Normal-Attacken-Talent darf niedrig bleiben (die Speer-Angriffe skalieren mit dem Skill-Talent). Off-Field bestes Set: Heart of the Furnace 4 im Vesna-Team. Zwei 2er-ATK%-Sets als Übergang, solange kein gutes 4er-Set dazukommt. Teams: Stellar-Conduct (Danica, Yae Miko, Odette), Stellar Swirl (Faruzan, Sucrose, Vodyanitsa) bzw. Vesna-Team (Vesna, Odette, Vodyanitsa)."
+}

@@ -1,0 +1,71 @@
+{
+ "waffen": [
+  {
+   "key": "SacrificialGreatsword",
+   "rang": 1,
+   "notiz": "Beste Wahl: ER-Substat; der Skill-Reset erlaubt mehr Skill-Wirf – dafür mehr Electro-Partikel"
+  },
+  {
+   "key": "FavoniusGreatsword",
+   "rang": 2,
+   "notiz": "Großer ER-Schub; liefert mehr Energie fürs Team; braucht CRIT-Rate-Investment für die Partikel"
+  },
+  {
+   "key": "TheBell",
+   "rang": 3,
+   "notiz": "HP-Statstick: stärkt die Heilung; kann Schilde gewähren und dem Team nützen – eine nischige Wahl, da er HP statt ER gibt; mehr ER über Artefakten nötig"
+  },
+  {
+   "key": "MasterKey",
+   "rang": 4,
+   "notiz": "Beste F2P-Option (Nod-Krai-Schmiede): 15 % mehr ER als Katsuragikiri Nagamasa und derselbe ER-Wert wie Favonius Greatsword – ohne Rotationsänderung auszukommen; der EM-Buff ist für sie egal, sie wirkt als Statstick"
+  },
+  {
+   "key": "KatsuragikiriNagamasa",
+   "rang": 5,
+   "notiz": "2. F2P-Option (Inazuma-Schmiede): ordentliche ER-Substat und stellt Energie wieder her; die Waffe entzieht aber Energie – der Burst sollte vor dem Skill genutzt werden, was die Rotation ändert"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Support-Set, wenn niemand sonst Noblesse trägt"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "hp_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "heal_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "hp"
+  }
+ ],
+ "talente": [
+  1,
+  8,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Dori ist Electro-Off-Field-Heiler und Energie-Batterie (4★, Tier B): Ihr Burst erzeugt ein Feld, das Verbündeten kontinuierlich Energie regeneriert und nach ihrem max. HP heilt; die Electro-Linie zwischen Jinn und aktivem Charakter trägt Electro auf nahe Gegner auf. Der Skill feuert ein Electro-Projektil (AoE-SCH und Partikel). Die Burst-Kosten sind hoch – ER hat Vorrang, HP kommt über Artefakte; ein Passive spendiert ihr zusätzlich Energie, ein Übermaß an ER ist also nicht nötig. Hyperbloom-Alternative: EM statt HP builden – braucht dafür aber einen Verteiler wie Sayu oder Jean, und die Heilung fällt niedriger aus.",
+ "hinweis": "Stat Goals: ER 210 %+, HP 20.000 – ER ist wichtiger als HP (hoher Burst-Kosten; die von ihr gelieferte Energie wächst mit ER; die Heilung funktioniert auch mit weniger HP-Investment). Es gibt noch kein 4er-Set für ihr Profil – 2er-ER plus 2er-HP ist die beste Kombination, Noblesse Oblige 4 wenn niemand sonst es trägt. Rotation: andere Supports zuerst, dann Doris Burst, dann Skill, dann der On-Field-Charakter. The Bell ist ein nischiger HP-Statstick (Heilung, Schild und Team-Buff – mehr ER über Artefakte nötig). Teams: Heilerin für fast jedes Team (Beispiel Eula/Mika/Raiden – Raiden gegen Zhongli für Schild tauschbar); Jean verteilt ihr Electro über den Burst – gut nur für Electro-Charged/Hyperbloom (kein Rückstoß); zweiter Electro für Lunar-Charged (Flins/Sucrose/Aino – Flins' Burst-Partikel helfen ihr); Hyperbloom mit Lauma on-field, Jean als Verteiler und Yelan off-field (EM-Build); F2P-Hyperbloom mit Barbara on-field, Dendro-Reisender und Fischl (Reisender gegen Yaoyao/Collei tauschbar)."
+}

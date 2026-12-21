@@ -1,0 +1,113 @@
+{
+ "waffen": [
+  {
+   "key": "SerpentSpine",
+   "rang": 1,
+   "notiz": "Beste Wahl (Battle Pass): CRIT-Rate-Substat plus starker SCH-Buff – ein Schildcharakter wird empfohlen"
+  },
+  {
+   "key": "Verdict",
+   "rang": 2,
+   "notiz": "Navias Signatur: weniger CRIT Rate als Beacon, dafür höhere Basis-ATK und permanenter 20 %-ATK-Buff"
+  },
+  {
+   "key": "BeaconOfTheReedSea",
+   "rang": 3,
+   "notiz": "Dehyas Signatur: CRIT-Rate-Statstick; steckt er Treffer ein, gibt es 20 % ATK"
+  },
+  {
+   "key": "FruitfulHook",
+   "rang": 4,
+   "notiz": "Limitierter 4★: ATK-Statstick mit Plunging-SCH-Buff; mit hoher Verfeinerung besser als Verdict und Beacon, wird mit dem Long-Nights-Oath-Set aber redundant"
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 5,
+   "notiz": "Großer ATK-Buff; Team-ATK nur unter strenger Bedingung – dafür muss in den Artifacts mehr CRIT gebaut werden"
+  },
+  {
+   "key": "LithicBlade",
+   "rang": 6,
+   "notiz": "ATK plus CRIT Rate – für den vollen Effekt nur mit Liyue-Charakteren im Team"
+  },
+  {
+   "key": "MailedFlower",
+   "rang": 7,
+   "notiz": "Beste F2P-Option (3.5-Event): ausgezeichnet für Vaporize-Teams, besonders bei R5; CRIT darüber hinaus in den Artifacts bauen"
+  },
+  {
+   "key": "TidalShadow",
+   "rang": 8,
+   "notiz": "2. F2P-Option (Fontaine-Schmiede): ATK-Statstick – seine Selbstheilung löst den Passiv aus"
+  },
+  {
+   "key": "UltimateOverlordsMegaMagicSword",
+   "rang": 9,
+   "notiz": "3. F2P-Option (4.3-Event): ATK plus ER; für den vollen ATK-Buff die Melusinen-Quests abschließen"
+  }
+ ],
+ "sets": [
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für seine CRIT Rate – seine HP-Senkung und -heilung aktivieren den 4er-Effekt; sein 2er-Effekt ist für ihn nutzlos, da er keine Normal- oder Charged-Angriffe macht"
+  },
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Zweite Wahl für Reaction-Teams – er löst alle 3 Stapel leicht aus (Pyro-SCH von 15 % auf 37,5 %); gut, wenn die CRIT-Werte sonst aus Waffe und C6 kommen"
+  },
+  {
+   "key": "LongNightsOath",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Plunging-SCH-Set – deutlich schwächer, da er die meisten Buff-Bedingungen nicht erfüllt (nur 40 % vom Maximum von 100 % Plunging-SCH)"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Zweite beste Wahl für Reaction-Teams – beide Buffs passen zu ihm in Reaction-Teams"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  7,
+  10,
+  9
+ ],
+ "krit_wert": 180,
+ "notiz": "Gaming ist ein Pyro-On-Field-DPS (4★, Tier S): Plunging-Attack-DPS für Melt, Vaporize oder Overload. Sein Skill (Einer glückverheißenden Bestie versprochener Aufstieg) lässt ihn mit einem Gegner kollidieren und hochspringen – in der Luft folgt der Spezial-Plunging-Angriff mit Pyro-SCH, der seine HP senkt (so läuft der 4er-Effekt von Marechaussee Hunter); nur dieser Spezial-Angriff macht Pyro-SCH – auch von Xianyun oder C4-Hexerei-Albedo ermögliche Sprünge nicht. Sein Burst (Der Suanni vergoldeter Tanz) beschwört seinen Begleiter Suanni – Man Chai, das seinen Skill-Abklang zurücksetzt und 30 % seiner HP heilt; bei über 50 % HP wird Man Chai bei jedem Spezial-Plunging-Angriff neu beschworen – so entsteht die Skill-plus-Plunging-Schleife. Sein Passiv gibt dem Spezial-Plunging-Angriff +20 % SCH bei 50 % oder mehr HP, darunter mehr Heilung; er heilt sich selbst (Passiv, Burst, C1), ein eigener Heiler ist aber am besten. Der Skill kann danebengehen – dann gibt es keinen Sprung und er ist im Abklang: mit Dash auf den Gegner zugehen, damit der Plunging-Angriff sitzt. Stärken: hohe Multiplikatoren bei Plunging Attacks, er macht Plunging Attacks ohne externe Unterstützung, gut in Melt- und Overload-Teams, die HP-Senkung aktiviert Marechaussee. Schwächen: sein Skill macht keinen Schaden – Träger von Viridescent Venerer oder dem Scroll-Set bräuchten einen weiteren Pyro-Charakter für deren Buffs; er muss einen Gegner berühren, um zu springen.",
+ "hinweis": "Stat Goals: CRIT DMG 200 %+, CRIT Rate 64 % (mit Marechaussee – der Rest kommt aus dem Set), ER 190 %+, ATK 2000+ – CRIT zuerst, dann ATK/EM und ER. Main Stats: Sands ATK% oder EM, Goblet Pyro-SCH%, Kreis CRIT Rate oder DMG; Nebenwerte CRIT DMG > CRIT Rate > ER > ATK% > EM. Sets: Marechaussee Hunter 4 ist das beste Set, Crimson Witch of Flames 4 die zweite Wahl für Reaction-Teams, Long Nights Oath 4 nur schwach, Gilded Dreams 4 für Reaction-Teams; Crimson Witch 2 plus Long Nights Oath 2 als Übergang. Waffen: Serpent Spine ist beste Wahl (Battle Pass – CRIT plus SCH-Buff; Schildcharakter empfohlen); Verdict und Beacon of the Reed Sea sind CRIT-Rate-Statsticks (Beacon: 20 % ATK bei eingesteckten Treffern); Fruitful Hook (limitierter 4★) ist mit hoher Verfeinerung besser als beides, wird aber mit Long Nights Oath redundant; Wolf's Gravestone (großer ATK-Buff, Team-ATK nur unter strenger Bedingung); Lithic Blade (nur mit reinen Liyue-Charakteren maximal). F2P: Mailed Flower (3.5-Event – ausgezeichnet für Vaporize, besonders bei R5), Tidal Shadow (Fontaine-Schmiede – seine Selbstheilung löst den Passiv aus), Ultimate Overlord's Mega Magic Sword (4.3-Event – ATK plus ER; volle Melusinen-Quests für den vollen Buff). Rotation: Supports aktivieren → Gaming Burst → [Skill → Plunging-Angriff] so lange spammen, bis der Buff abläuft → wieder von vorn; in Melt-/Vaporize-Teams die Plunging-Angriffe auf die Elementar-Auftragung abstimmen – der Skill-Reset lässt sonst langsamen Sub-DPS zu spät auftragen (weniger Treffer, mehr SCH). Teams: Hypercarry mit Xianyun/Bennett/Citlali (Citlali ersetzt Furina – Melt hat den stärkeren Multiplikator, der Abstand zum Vaporize-Team ist klein; das Scroll-Set macht die Handhabung leichter als Xianyun mit VV), Vaporize-Team mit Furina (ehemals bestes SCH-Team; der VV-Buff ist limitiert und läuft mitten in der Rotation ab), Overload mit Chevreuse/Iansan/Ineffa (nur ein 5★-Charakter; Chevreuse senkt Pyro-RES und heilt, Iansan bufft ATK, Ineffa trägt Electro auf und schildert – durch jeden Electro-Sub-DPS ersetzbar), F2P-Melt mit Rosaria/Iansan/Bennett (Rosaria trägt Cryo auf und gibt ihm CRIT Rate – senkt seinen CRIT-Bedarf; Iansan und Bennett buffen ATK, sodass mehr EM gebaut werden kann). Konstellationen: C6 > C4 > C2 – C6 (+20 % CRIT Rate, +40 % CRIT DMG und größerer Radius auf den Spezial-Plunging-Angriff) macht ihn zum Carry, der neuere 5★-DPS ebenbürtig ist; davor auf 4★-DPS-Niveau; C4 gibt bei Treffern Energie zurück."
+}

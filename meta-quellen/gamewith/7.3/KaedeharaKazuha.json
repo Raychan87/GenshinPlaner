@@ -1,0 +1,86 @@
+{
+ "waffen": [
+  {
+   "key": "FreedomSworn",
+   "rang": 1,
+   "notiz": "Signatur: EM-Substat (die höchste unter den Schwestern) für seinen SCH-Buff; bei Elementarreaktionen ATK%, Normal-/Charged-/Plunging-SCH und Team-SCH-Bonus"
+  },
+  {
+   "key": "XiphosMoonlight",
+   "rang": 2,
+   "notiz": "EM-Substat plus zusätzliche ER auf Basis seiner EM – als Full-EM-Bauer steigt so seine und die Team-ER ganz leicht"
+  },
+  {
+   "key": "SacrificialSword",
+   "rang": 3,
+   "notiz": "Gewährleistet zuverlässigen Burst-Takt und verdoppelt den Skill (mehr Eigenschaden und Crowd Control); bringt aber keine EM und bindet viel Feldzeit – SCH-Verlust in den meisten Teams"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 4,
+   "notiz": "Gibt dem Team Energie; bringt keine EM und verlangt CRIT-Rate-Investition für den zuverlässigen Passiv"
+  },
+  {
+   "key": "ToukabouShigure",
+   "rang": 5,
+   "notiz": "Beste F2P-Option (3.3-Event): EM-Substat; der Effekt erhöht den Schaden gegen Gegner – vernachlässigbar"
+  },
+  {
+   "key": "IronSting",
+   "rang": 6,
+   "notiz": "Schmiede-Option mit derselben EM wie Toukabou; SCH-Anstieg bei Elementar-SCH"
+  },
+  {
+   "key": "DarkIronSword",
+   "rang": 7,
+   "notiz": "Einfach aus Kisten oder bei Chen the Sharp zu erhalten; tauglicher EM-Statstick – der Effekt passt gut zu Electro-Teams"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für seine Support-Rolle – erhöht den Swirl-SCH und shreddet die RES der Gegner basierend auf dem geswirbelten Element"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Zweites bestes Set – gibt Energie-Regeneration, wenn ein Natlan-Charakter im Team ist; kleiner Elementar-SCH-Bonus fürs Team"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Gut für mehr EM – keine Support-Fähigkeiten, reiner Wertanstieg"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  7,
+  10,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Kazuha ist ein Anemo-Off-Field-Support (5★, Tier SS; Off-Field und Support je SS): Swirl-Support, der den Team-SCH der swirbelbaren Elemente stark erhöht, dazu Gegner sammelt und selbst respektablen Anemo-SCH macht. Sein Passiv Poesie von Fuubutsu (ab Stufe 40) gibt dem Team einen Elementar-SCH-Bonus des geswirbelten Elements – basierend auf seiner eigenen EM; in Kombination mit Viridescent Venerer bufft und debufft er gleichzeitig. Sein Skill (Chihayaburu) zieht Gegner und Objekte zu ihm, hebt ihn in die Luft und erlaubt daraufhin den Angriff aus dem Fall Midare Ranzan (Anemo-SCH, zieht Nahes noch einmal an); Tippen ist schneller als Halten (gleiche Wirkung, kürzerer Abklang), Halten sammelt länger und macht mehr Schaden. Sein Burst (Kazuha-Schlag) erzeugt ein großes Anemo-Feld, das ein Element aufsaugt und dieses kontinuierlich auf Gegner aufträgt – ideal zum erneuten Auftragen langsamer Sub-DPS-Elemente und für Ketten-Reaktionen (wie Dendro bei Burning); die riesige Reichweite ist einzigartig unter den Anemo-Supports. Das Sammeln funktioniert nur bei nicht-schweren Gegnern (die erste Saugwirkung senkt deren Unterbrechungsfestigkeit massiv – selbst große Gegner lassen sich ziehen). Schwächen: keine Sustain – reiner SCH-Buffer; ohne präzise Positionierung sind mehrere Elemente gleichzeitig schwer zu buffen.",
+ "hinweis": "Stat Goals: EM 1000+, ER 130 %+ – sein SCH-Buff hängt an seiner eigenen EM, deshalb Dreifach-EM-Hauptwerte (Sands, Goblet und Kreis alle EM); Nebenwerte EM > ER (ER nur, wenn er den Burst jede Rotation nutzen soll). Sets: Viridescent Venerer 4 ist das beste Set, Scroll of the Hero of Cinder City 4 das zweite (Energie-Regeneration mit Natlan-Charakter im Team; kleiner Team-Elementar-SCH-Bonus), Gilded Dreams 4 als reiner EM-Wertanstieg. Waffen: Freedom-Sworn ist Signatur und beste Wahl (EM plus Team-Buffs); Xiphos' Moonlight die einzige weitere EM-Klinge aus Bannern (plus EM-basierte ER); Sacrificial Sword (Burst-Takt plus Skill-Verdopplung – kostet aber Feldzeit) und Favonius Sword (Team-Energie – CRIT nötig) folgen als Nicht-EM-Optionen. F2P: Toukabou Shigure (bestes Event-F2P – EM), Iron Sting (Schmiede – dieselbe EM), Dark Iron Sword (leicht aus Kisten – EM-Statstick; Effekt gut für Electro-Teams). Rotation: Teammitglieder aktivieren → Element auf den Zielgegner auftragen → Kazuha Skill tippen (dann Sturzangriff) → Burst → zum On-Field-DPS – er kommt idealerweise zuletzt in der Support-Rotation (der VV-Buff hält kurz), damit der Buff den richtigen Charakter erwischt. Teams: statt ein Team um ihn zu bauen, setzt man ihn als SCH-Buffer in jedes Team mit mit Anemo reagierenden Elementen ein – bestes Team Ayato/Kuki Shinobu/Ororon (Electro-Charged – seine Burst-Reichweite trifft alles; die ständige Auftragung von Ayatos Burst und Shinobus Skill ermöglicht Ketten-Electro-Charged), PECH-Hypercarry mit Arlecchino/Zhongli/Yelan (Arlecchino kann nicht geheilt werden – daher Schild und keine Heiler; mit Staff of Homa bleibt sie trotzdem kompatibel, mit Furina könnte ihre Selbstheilung Furinas SCH schwächen), F2P-Vaporize mit Yanfei/Yun Jin/Xingqiu (alle drei stützen Yanfeis Schaden; ein bis zwei Favonius-Waffen können nötig sein, damit Yun Jin und Xingqiu ihre Bursts halten). Konstellationen: C2 > Freedom-Sworn oder C1 – C2 (+200 EM für ihn und die Feldcharaktere) ist seine wirksamste Konstellation vor C6 und gibt dem Team kostenlose EM; C1 (-10 % Skill-Abklang; der Burst setzt den Abklang zurück) bringt wenig in der Praxis; die 4★-Klingen sind genauso gut – bei knappem Budget ist die Signatur dem C1 vorzuziehen, aber Sacrificial Sword, Favonius Sword, Xiphos' Moonlight oder Iron Sting reichen für den Content; oft lohnt sich das Geld für andere Charaktere mehr."
+}

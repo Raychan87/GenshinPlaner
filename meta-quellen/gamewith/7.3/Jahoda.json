@@ -1,0 +1,83 @@
+{
+ "waffen": [
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 1,
+   "notiz": "Beste Wahl: ER-Substat plus Team-ATK- und EM-Buff – BiS für Support-Jahoda"
+  },
+  {
+   "key": "SacrificialBow",
+   "rang": 2,
+   "notiz": "4★ aus allen Bannern: solide ER; der Skill-Refresh bringt der Support-Variante wenig"
+  },
+  {
+   "key": "AmosBow",
+   "rang": 3,
+   "notiz": "5★ ATK-Statstick für ihre Heilung"
+  },
+  {
+   "key": "RainbowSerpentsRainBow",
+   "rang": 4,
+   "notiz": "Beste F2P-Option (6.2-Event – schlägt die meisten Premium-Optionen bis auf Elegy): ER plus ATK – beide Werte, die sie braucht"
+  },
+  {
+   "key": "FavoniusWarbow",
+   "rang": 5,
+   "notiz": "2. F2P-Option (gratis über die Mondstadt-Archon-Quest, in allen Bannern): ER plus Energiepartikel fürs Team"
+  },
+  {
+   "key": "SnareHook",
+   "rang": 6,
+   "notiz": "3. F2P-Option (Nod-Krai-Schmiede): solide ER für den Burst-Takt; der EM-Buff erhöht die Heilung nicht, stärkt aber Reaction-SCH"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Support-Set – als Anemo-Charakterin löst sie Swirl aus und shredet den RES; das Farmen in der Domain ist uneffizienter als das Strongbox-System"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Zweites bestes Support-Set, wenn sonst schon VV oder das Scroll-Set getragen wird – nur sinnvoll, wenn der DPS mit ATK skaliert; erhöht auch ihre Heilung"
+  },
+  {
+   "key": "SongOfDaysPast",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Heilungs-Set für den Fall, dass der DPS nicht mit ATK skaliert – stärkt den Schaden basierend auf Heilung, verlangt aber häufiges Heilen"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "heal_",
+   "atk_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Jahoda ist eine Anemo-Off-Field-Heilerin und Support (4★, Tier A; Support und Sustain je A): Heilerin und Viridescent-Venerer-Trägerin für Moonsign- und Nod-Krai-Teams – allein durch ihre Anwesenheit steigt die Moonsign-Stufe des Teams um 1, was sie zum wichtigen Nod-Krai-Partner macht. Ihr Skill (Atemberaubende Kriegslist – Plan zur Reichtumsverteilung) ist ein Dash, der eine Anzeige füllt: Ist Ascendant Gleam aktiv (2 Nod-Krai-Charaktere), wandelt sich die Anzeige in das Element der nahen Gegner (Prio: Pyro, Hydro, Electro, Cryo), und bei vollem Anzeige feuert sie flauschige Katzenbälle in diesem Element ab (auch off-field, mit Energiegewinnung pro Treffer); ohne Ascendant Gleam entlädt sie einen einzelnen Anemo-Schuss (den Skill erneut antippen bricht den Dash vorzeitig ab). Ihr Burst (Geheimgeräte – Die sieben Objekte des Jägers) beschwört 2 schwebende Pfoten-Roboter, die dem aktiven Charakter folgen, ihn heilen (ATK-Skalierung) und nahe Gegner periodisch mit Anemo-SCH treffen; bei Ascendant Gleam 3 Pfoten mit Elementar-Konversion. Ihr Passiv Listiger Belohnungsplan verstärkt die Roboter je nach zahlreichstem Element im Team (Bei Gleichstand Prio Pyro, Hydro, Electro, Cryo): Pyro – Roboter-SCH +30 %, Hydro – Heilung +20 %, Electro – ein Roboter mehr (3 ohne, 4 mit Ascendant Gleam), Cryo – Angriffsintervall -10 %. Ihr zweites Passiv (Honigbeeren-Belohnung) gibt dem aktiven Charakter +100 EM für 6 s, wenn die Roboter ihn über 70 % HP heilen. Schwächen: relativ viel Feldzeit, um ihre Off-Field-Fähigkeiten zu aktivieren; ohne Konstellationen gibt sie wenig Buffs.",
+ "hinweis": "Stat Goals: ER 200 %+, ATK 1800+ – ihre Heilung skaliert mit ATK, und trotz günstiger Burstkosten braucht sie viel ER für den Burst-Takt. Main Stats: Sands ER oder ATK%, Goblet ATK%, Kreis Heilungs-Bonus oder ATK%; Nebenwerte ER > ATK%. Sets: Viridescent Venerer 4 ist das beste Support-Set, Noblesse Oblige 4 das zweite, wenn der DPS mit ATK skaliert (alternativ das Scroll-Set), Song of Days Past 4 für den Fall, dass der DPS nicht mit ATK skaliert (Heilung stärkt den Schaden – häufiges Heilen nötig). Waffen: Elegy for the End ist BiS (ER plus Team-Buffs); Sacrificial Bow und Amos' Bow folgen als ER- bzw. ATK-Statstick. F2P: Rainbow Serpent (6.2-Event – schlägt die meisten Premium-Optionen bis auf Elegy; ER plus ATK), Favonius Warbow (gratis über die Mondstadt-Archon-Quest; ER plus Energiepartikel fürs Team), Snare Hook (Nod-Krai-Schmiede – ER; EM-Buff hilft nur den Reactionen). Rotation: Teammitglieder tragen zuerst das DPS-Element auf → Jahoda Skill zweimal (vorzeitig beenden) → Burst → zum DPS wechseln; bei aktivem Ascendant Gleam kann die Anzeige zur Elementar-Auftragung geladen werden, meist aber lieber übersprungen für eine schnellere Rotation. Teams: bestes Team Lunar-Charged mit Flins/Ineffa/Aino (Aino als zweiter Nod-Krai-Charakter für Ascendant Gleam – wenn Aino nicht C6 ist, ein anderer Hydro-Sub-DPS ohne Moonsign), Vapemelt mit Mavuika/Citlali/Aino (Ascendant Gleam für beide Teams aktiv; ihr EM-Buff und RES-Shred erlauben Citlali ein EM-Set für den Schild – Aino durch jeden Hydro-Sub-DPS ersetzbar, dann appliziert ihr Skill aber kein Element mehr), F2P-Vaporize mit Yanfei/Yun Jin/Aino (Yun Jin profitiert von allen 4 Elementen, sie bufft EM für Yanfeis Vaporize). Konstellationen: C2 lässt zwei Elementar-Buffs gleichzeitig aktiv sein (im Lunar-Charged-Team mehr Heilung und ein Roboter mehr); C6 gibt Moonsign-Charakteren bei voller Anzeige +5 % CRIT Rate und +40 % CRIT DMG für 20 s – nur für Nod-Krai-Teams relevant; ohne Moonsign-DPS reicht C2."
+}

@@ -1,0 +1,77 @@
+{
+ "waffen": [
+  {
+   "key": "TheFirstGreatMagic",
+   "rang": 1,
+   "notiz": "Signaturwaffe: CRIT-DMG-Hauptwert; Charged-Attacken-SCH- und ATK%-Buff, ideal mit mehr als einem Pyro-Charakter im Team"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 2,
+   "notiz": "CRIT-DMG-Hauptwert plus generischer SCH%-Buff, der durch Nahbleiben an Gegner aufrechterhalten wird – mit Charged Attacken leicht auslösbar"
+  },
+  {
+   "key": "ThunderingPulse",
+   "rang": 3,
+   "notiz": "CRIT-DMG-Hauptwert (Lyney bevorzugt CRIT DMG, da Marechaussee Hunter schon CRIT Rate gibt); ATK%-Buff brauchbar, der Normal-Attacken-SCH-Buff hilft ihm aber nicht"
+  },
+  {
+   "key": "SkywardHarp",
+   "rang": 4,
+   "notiz": "Standard-Bogen mit CRIT Rate und CRIT DMG; etwas günstiger als Amos' Bow wegen CRIT Rate – aber Vorsicht vor über 100 % CRIT Rate mit Marechaussee Hunter"
+  },
+  {
+   "key": "SongOfStillness",
+   "rang": 5,
+   "notiz": "F2P (Schmiedeware in Fontaine): ATK%-Hauptwert; SCH%-Buff nach Heilung, den er mit einem Heiler dauerhaft aufrechterhält – auf R5 am besten"
+  }
+ ],
+ "sets": [
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Sein unstreitig bestes 4er-Set: großzügiger CRIT-Rate- und Charged-Attacken-SCH%-Buff; seine HP-Aufwendung hält die Bedingung mit einem Heiler ohne Furina erfüllt"
+  },
+  {
+   "key": "Lavawalker",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Brauchbarer Übergang, solange kein richtiges 4er-Set fertig ist – ähnlicher 4er-Buff gegen Pyro-betroffene Gegner"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critDMG_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  9
+ ],
+ "krit_wert": 180,
+ "notiz": "Lyney ist ein 5★-Pyro-Bogenschütze (Tier S; On-Field A, DPS A), der als On-Field-DPS auf voll aufgeladene Zielschüsse setzt, die Prop Arrow genannt werden. Ein Prop Arrow (Charged Attack) verbraucht einen kleinen Teil seiner HP (nie unter 60 % der maximalen HP), gibt einen Prop-Surplus-Stapel (maximal 5) und beschwört eine Grin-Malkin-Hut, die Gegner spottet und beim Abklingen oder Zerstören einen Pyrotechnik-Schlag abfeuert. Sein Skill (Ablenkende Lichter) verbraucht alle Prop-Surplus-Stapel für AoE-Pyro-SCH (steigt mit der Stapelzahl) und heilt ihn; ist eine Grin-Malkin-Hut auf dem Feld, explodiert sie (gilt als Charged-Attacken-SCH). Sein Burst (Wundersame Magie – Parade der Wunder) verwandelt ihn in eine Grin-Malkin-Katze (kann vorzeitig mit Skill abgebrochen werden), macht danach AoE-Pyro-SCH, ruft eine Hut und gibt 1 Prop-Surplus-Stapel. Da Prop Arrow HP aufzehrt, will er Heiler im Team (auch für die Stapel-Regeneration und damit Marechaussee Hunter ohne Furina funktioniert). Schwächen: das Charged-Attacken-Spiel ist zeitaufwendig; er hat keine von Haus aus Unterbrechungsfestigkeit (wird beim Aufladen weggeworfen – ein Schild wie Nicole oder Dehya hilft); sein AoE ist sehr begrenzt.",
+ "hinweis": "On-Field-DPS-Bau: Hauptwerte ATK% Sands / Pyro-SCH% Goblet / CRIT DMG Kreis (CRIT Rate bei Sets ohne Marechaussee Hunter); Nebenwerte CRIT Rate oder DMG > ATK% > ER (ER 130–160 %, wenn der Burst jede Rotation nutzbar ist, 100 % jede zweite). Stat-Ziele: CRIT 50–64/200 auf Marechaussee Hunter (oder mindestens 80/160 auf anderen Sets), ATK mindestens 2000. Sets: Marechaussee Hunter 4 ist sein bestes Set; Lavawalker als Übergang; sonst 2er-Kombinationen mit Charged-Attacken-SCH% plus ATK% (Vermillion Hereafter, Nighttime Whispers in the Echoing Woods, Echoes of an Offering, A Day Carved From Rising Winds). Waffen: The First Great Magic Signatur (CRIT DMG plus Charged-Attacken-SCH-/ATK%-Buff); Aqua Simulacra, Thundering Pulse, Skyward Harp, Amos' Bow; Song of Stillness und Prototype Crescent (F2P). Rotation: 2 Prop Arrow abfeuern → Supports (längste Dauer zuerst) → zurück zu Lyney, Prop Arrow auf 3–4 Stapel laden → Burst (für 1 weiteren Stapel) → Skill (Stapel verbrauchen) → wiederholen. Teams: bestes Overload-Team Lyney/Fischl/Chevreuse/Nicole (Chevreuse gibt Widerstand-Abbau plus Pyro- und Electro-SCH auf C6, Nicole gibt Schild und ATK%); Lyney/Durin/Xilonen/Albedo; F2P Lyney/Bennett/Xiangling/LanYan. Hinweis: Lyney hat beim Aufladen keine von Haus aus Unterbrechungsfestigkeit, daher verbessert ein Schild die Spielbarkeit deutlich."
+}

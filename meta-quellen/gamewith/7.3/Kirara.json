@@ -1,0 +1,113 @@
+{
+ "waffen": [
+  {
+   "key": "KeyOfKhajNisut",
+   "rang": 1,
+   "notiz": "Support-Bestwahl: HP-Substat; erhöht die Team-EM nach ihrer HP und macht ihren Schild zäher – sie maximiert die Waffe"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 2,
+   "notiz": "DPS-Bestwahl: CRIT-Rate-Substat; HP für Schilde plus ATK auf Basis ihrer HP"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 3,
+   "notiz": "EM-Substat plus Team-Buffs – verbessert den Schild nicht, aber die Buffs machen sie als Support besser"
+  },
+  {
+   "key": "LightOfFoliarIncision",
+   "rang": 4,
+   "notiz": "DPS: CRIT-DMG-Substat – erlaubt starken Eigenschaden on-field"
+  },
+  {
+   "key": "TheDockhandsAssistant",
+   "rang": 5,
+   "notiz": "HP-Substat (41,3 %); erhöht zusätzlich ihre EM und damit den Reaktions-SCH"
+  },
+  {
+   "key": "SkywardBlade",
+   "rang": 6,
+   "notiz": "DPS: ER-Substat für den Burst-Takt; CRIT-Rate-Bonus aus dem Passiv; Tempo-Buff nach dem Burst"
+  },
+  {
+   "key": "XiphosMoonlight",
+   "rang": 7,
+   "notiz": "EM-Substat; erhöht leicht die ER des Teams"
+  },
+  {
+   "key": "IronSting",
+   "rang": 8,
+   "notiz": "DPS-F2P: EM-Substat; gibt ihr Stapel für Dendro-SCH (max. 2)"
+  },
+  {
+   "key": "SapwoodBlade",
+   "rang": 9,
+   "notiz": "F2P (Schmiede): ER-Substat; EM-Buff auf einen Verbündeten; leicht zu verfeinern"
+  },
+  {
+   "key": "ToukabouShigure",
+   "rang": 10,
+   "notiz": "DPS-F2P (Event): EM-Substat; mehr Schaden gegen markierte Gegner; leicht zu verfeinern"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 11,
+   "notiz": "F2P: ER-Substat; Partikel fürs Team – CRIT nötig für den zuverlässigen Passiv; dem Schild hilft sie wenig"
+  }
+ ],
+ "sets": [
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 2,
+   "rang": 1,
+   "notiz": "Support-Set in Kombination mit einem zweiten 2er-Set – allgemein gilt jedes HP%-2er-Set für den Schild"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "DPS-Set – EM-Fokus für den Eigenschaden"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "eleMas"
+  ],
+  "goblet": [
+   "hp_",
+   "dendro_dmg_"
+  ],
+  "circlet": [
+   "hp_",
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  7,
+  10,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Kirara ist eine Dendro-Schild-Trägerin (4★, Tier B; Off-Field B, Sustain A): sie gilt als eine der besten 4★-Schilde – ihre Schild-Dauerhaftigkeit kommt an Zhongli heran, skaliert ungewöhnlich stark von ihrer maximalen HP und absorbiert Dendro mit 250 % Effektivität. Ihr Skill (Miauteoritentritt) hat zwei Formen: Tippen lässt sie mit einem Fliegertritt angreifen und erzeugt sofort einen Schild (12 s Dauer, 8-12 s Abklang – erneutes Wirken verlängert ihn und stapelt den Rest auf); Halten erzeugt denselben Schild und verwandelt sie in eine Eil-Katzenbox (max. 10 s): erhöhtes Lauf- und Klettertempo plus Sprungkraft (dafür mehr Ausdauer beim Klettern), Dendro-SCH an Gegner, in die sie kracht, und zum Ende oder bei Reaktivierung einen stärkeren AoE-Dendro-Schlag. Jede Kollision gibt eine Verstärkungsschicht (max. 3) – am Ende gibt es pro Schicht einen zusätzlichen Schild mit 20 % der ursprünglichen Absorption; mehrfache Gegner treffen und sofort abbrechen ist der ideale Weg, Schild-Dauer und -Wert zu strecken. Ihr Burst (Geheime Kunst – Besondere Überraschung, 60 Energie) schlägt Gegner mit einem Spezial-Paket mit hohem Basis-SCH (AoE-Dendro) und zerlegt es in viele kleine Dendro-Körnchen, die bei Kontakt oder nach einer Weile explodieren. Erkundung: als Katzenbox schneller klettern – gut zum Erkunden. Schwächen: die Buffs stecken in den Konstellationen; der Schild hat eine kurze Dauer, lässt sich aber durch erneutes Wirken standhalten.",
+ "hinweis": "Zwei Builds – Schilder-Support und DPS. Support: Main Stats Sands HP%, Goblet HP%, Kreis HP%; Nebenwerte HP% > EM > ER > flache HP; Sets: Tenacity of the Millelith 2 plus ein zweites 2er-Set – allgemein gilt jedes HP%-2er-Set. DPS: Main Stats Sands EM, Goblet Dendro-SCH%, Kreis CRIT Rate oder DMG; Nebenwerte CRIT = CRIT > HP% > EM > ER; Gilded Dreams 4. Waffen (Support): Key of Khaj-Nisut beste Wahl, Freedom-Sworn (Team-Buffs), The Dockhand's Assistant (HP plus EM), Xiphos' Moonlight (EM plus leichte Team-ER), Sapwood Blade (F2P – EM-Buff auf einen Verbündeten), Favonius Sword (F2P – Team-Energie; CRIT nötig). Waffen (DPS): Primordial Jade Cutter beste Wahl, Light of Foliar Incision (CRIT DMG), Skyward Blade (ER plus Tempo-Buff), Iron Sting (F2P – EM plus Dendro-SCH-Stapel), Toukabou Shigure (F2P – EM). Rotation (Support): Skill tippen (sofortiger Schild) → zum DPS wechseln → zu Kirara zurück und Burst wirken → Skill tippen wiederholen. Teams: sie passt zu DPS, die Dendro-Reaktionen nutzen (z. B. Cyno – sie kann ihren Schild nutzen, besonders mit Konstellations-Buffs; Alternativen Ayato/Alhaitham/Yoimiya/Keqing), zu Nahida mit konstanter Dendro-Auftragung und gutem EM-Buffer (Off-Field-Optionen Xingqiu/Yelan/Fischl/Xiangling je nach Haupt-DPS) und einer Heilerin, die zum Haupt-DPS passt (Kokomi – Hydro-Applikatorin mit ATK-Buff über Thrilling Tales; Yaoyao ermöglicht die Dendro-Resonanz mit EM-Bonus); F2P mit Lisa/Dendro-Reisendem/Barbara (gut mit Electro wie Lisa – Lisa trägt einen Katalysator und löst Dendro-Electro-Reaktionen leicht; funktioniert ähnlich wie das Premium-Team). Konstellationen: C6 > C4 > C2 – C0 ist bereits brauchbar; die Konstellationen ändern ihren Stil nicht, heben aber SCH und Nutzen leicht an: C4 lässt den geschilderten aktiven Charakter bei Normal-/Charged-/Sturztreffern koordinierte Angriffe mit kleinen Dendro-Körnchen ausführen (200 % ihrer ATK als Dendro – gilt als Burst-SCH; alle 3,8 s, geteilter Abklang) – nützlich für Teams, die eine externe Dendro-Quelle wollen; C6 gibt allen nahen Teammitgliedern nach Skill oder Burst plus 12 % Elementar-SCH-Bonus für 15 s; C2 gibt im Katzenbox-Zustand Charaktere, in die sie kracht, eigene Schilde (40 % der normalen Absorption; 12 s; alle 10 s pro Charakter) – auch im Mehrspieler. Nicht zwingend – als Zufallsbeute gern gesehen."
+}

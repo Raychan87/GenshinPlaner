@@ -1,0 +1,108 @@
+{
+ "waffen": [
+  {
+   "key": "TheWidsith",
+   "rang": 1,
+   "notiz": "Beste Wahl auf R5: CRIT-DMG-Substat; der zufällige ATK-/EM-/Elementar-SCH-Bonus passt immer – Klee nutzt alle drei Werte; sie hat keine echte Signatur"
+  },
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 2,
+   "notiz": "CRIT-Rate-Substat; Elementar-SCH-Buff plus Lauftempo – in den meisten Team-Archetypen nutzbar; liegt im Standard-Pool, Ziehen ist nicht ideal"
+  },
+  {
+   "key": "TomeOfTheEternalFlow",
+   "rang": 3,
+   "notiz": "CRIT-Substat; mit Furina stark (HP-Schwankung aktiviert den Passiv), ohne Furina ein Statstick"
+  },
+  {
+   "key": "CashflowSupervision",
+   "rang": 4,
+   "notiz": "CRIT-Substat; wie Tome of the Eternal Flow nur mit Furina voll wirksam"
+  },
+  {
+   "key": "SkywardAtlas",
+   "rang": 5,
+   "notiz": "ATK-Substat – gut für ihre ATK-Skalierung, CRIT muss aber über die Artefakte kommen; der Elementar-SCH-Buff und die Wolken sind nett, aber nicht tragend"
+  },
+  {
+   "key": "DodocoTales",
+   "rang": 6,
+   "notiz": "Beste F2P-Option (altes Event): ATK-Substat; verstärkt Charged Attacks nach Normal-Angriffen – passt auch nach der Aufwertung gut; auf R5 am besten; nicht mehr zu erhalten"
+  },
+  {
+   "key": "FlowingPurity",
+   "rang": 7,
+   "notiz": "F2P (Fontaine-Schmiede): ATK-Substat; SCH-Bonus plus Bond of Life – gut mit Furina, ohne weniger"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ADayCarvedFromRisingWinds",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set – viel ATK%; der 4er-Effekt gibt zusätzliche CRIT Rate, wenn die Hexerei-Aufgabe erledigt ist – Klee erfüllt alle Bedingungen leicht"
+  },
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "Generalistischste Variante: 2er-Pyro-SCH plus ein zweites 2er-Set (ATK%, EM oder Charged-Attack-SCH) – Gladiator 2 ist ein Beispiel"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "2er-ATK%-Beitrag zur generalistischen 2er-Pyro-plus-2er-Kombination"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "CRIT bei HP-Schwankung – nur mit Furina möglich; schränkt das Team ein, deshalb niedrigerer Rang"
+  },
+  {
+   "key": "CrimsonWitchOfFlames",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Speziell in Vaporize- oder Melt-Teams stark – Klee schafft aber selten die vollen Stapel"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "pyro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  10,
+  9,
+  9
+ ],
+ "krit_wert": 180,
+ "notiz": "Klee ist eine Pyro-On-Field-DPS (5★, Tier S; On-Field und DPS je S) – überarbeitet durch ihre Hexerei-Aufwertung. Der Großteil ihres SCH steckt in den Charged Attacks: ihr passives gibt bei Skill- und Normal-Angriffstreffern eine 50-%-Chance auf einen Funken – der nächste Charged Attack kostet keine Ausdauer und macht 50 % mehr SCH; seit der Aufwertung löst sie mit einem weiteren Hexerei-Mitglied im Team unter dem Burst nach 3 Normal-Angriffen automatisch den verstärkten Charged Attack aus, sodass die Zufalls-Chance kaum noch eine Rolle spielt. Über den Hexerei-Geheimritus sammelt sie bis zu 3 Abzeichen, die ihren verstärkten Charged Attacks weiteren SCH geben. Ihr Skill (Bimm-Bamm-Bombe) wirft eine springende Bombe, die dreimal abprallt und dann in kleine Minen zerfällt (bei Kontakt oder nach kurzer Zeit explodierend; 2 Ladungen). Ihr Burst (Funkelfunken, 60 Energie, 10 s) beschwört beständig Funken, die nahe Gegner mit AoE-Pyro-SCH angreifen (optisch und funktional wie ihr Charged Attack, meist aber schwächer). Landet ihr Charged Attack einen CRIT-Treffer, erhalten alle Teammitglieder 2 Energie – das belohnt CRIT-Bau. Seit der Aufwertung sind Bewegung und Animationen schneller, sie kann den Charged Attack häufiger ohne Ausdauerkosten nutzen, und mit zwei oder mehr Hexerei-Charakteren (Venti, Albedo, Durin, Mona, Sucrose, Fischl, Razor) steigt ihr Charged-Attack-SCH weiter. Schwächen: keine natürliche Unterbrechungsfestigkeit (wird von Angriffen leicht weggeworfen – Schild oder gutes Ausweichen empfohlen); die Pyro-DPS-Nische ist überfüllt und wird von Mavuika dominiert; als On-Field-Fighter fühlt sich ihr Modelltyp manchmal sperrig an.",
+ "hinweis": "Stat Goals: CRIT Rate 80-90 %+, CRIT DMG 160-200 %+, EM etwa 400 (in Overload- und Mono-Pyro-Teams nicht nötig), ER 160-180 %+ – ihr Hauptschadenlauf ist an den Burst gebunden, also bleibt ER wichtig; da sie meiste Zeit on-field ist, sind die Anforderungen moderat. Main Stats: Sands ATK%, Goblet Pyro-SCH%, Kreis CRIT Rate oder DMG; Nebenwerte ER > CRIT = CRIT > ATK% oder EM. Sets: A Day Carved From Rising Winds 4 ist das beste Set (das Farmen lohnt sich doppelt, wenn andere Hexerei- oder Nod-Krai-Charaktere das Set aus derselben Domain nutzen können), Crimson Witch 2 plus ein zweites 2er-Set ist das generalistischste, Marechaussee Hunter 4 nur mit Furina, Crimson Witch 4 speziell in Vaporize-/Melt-Teams. Waffen: The Widsith auf R5 ist ihre wahrscheinlich stärkste Option; Lost Prayer to the Sacred Winds die zweite Wahl; Tome of the Eternal Flow und Cashflow Supervision mit Furina; Skyward Atlas als ATK-Statstick. F2P: Dodoco Tales (bestes altes Event; nicht mehr zu erhalten) und Flowing Purity (Fontaine-Schmiede); The Widsith bleibt auch als F2P die bessere Wahl – man kann unterwegs eine Kopie ziehen. Rotation: Supports zuerst (länger dauernde Fähigkeiten zuerst platzieren), dann Klee: Skill → Burst → 3× Normal-Angriff (löst den verstärkten Charged Attack aus) → zweite Skill-Ladung → Normal-Angriffe spammen → wiederholen; die optimierte Combo webt Skill und Burst plus gezielte Charged Attacks für maximalen SCH (schwieriger, aber lohnend). Sie ist besser mit einem Schild – ohne eigene Unterbrechungsfestigkeit. Teams: Overload mit Durin/Chevreuse/Fischl (Chevreuse bufft Overload und shreddet Pyro- und Electro-RES; Durin aktiviert ihren Hexerei-Passiv – beide sind Hexerei – und bufft das Team; Fischl ist die ideale Electro-Applierin, ersetzbar durch Heiler wie Kuki Shinobu; das Team verlangt gutes Ausweichen, da es ohne Schild auskommt), Ineffa-Overvape mit Columbina/Fischl (kontinuierliche mehrere Reaktionen – Overload, Lunar-Charged, Vaporize; Ineffas Schild ist die Haupt-Sustain-Quelle – Tenacity of the Millelith für zuverlässige Schildstärke; Columbina stärkt Lunar-Charged), F2P mit Fischl/Xingqiu/Bennett (ähnliches Konzept – mehrere Reaktionen in kurzer Zeit; ohne Schild schwerer zu spielen, aber solide). Konstellationen: als Zieh-Priorität gilt C2 > C4 > Lost Prayer to the Sacred Winds (mit R5 The Widsith) – C2 lässt ihre Minen die DEF der Gegner um 23 % senken (10 s), und die Minen bleiben auch nach dem Wechseln bestehen (supportorientiert spielbar); C4 lässt ihren Austritt aus dem Feld unter dem Burst mit einer Explosion enden (555 % ihrer ATK als AoE-Pyro) – macht sie zum Burst-Support mit Debuff; C6 gibt dem Team unter dem Burst 3 Energie alle 3 s plus plus 10 % Pyro-SCH-Bonus für 25 s; C0 ist gut spielbar – Investitionen in Supports lohnen meist mehr."
+}

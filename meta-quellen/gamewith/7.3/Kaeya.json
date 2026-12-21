@@ -1,0 +1,140 @@
+{
+ "waffen": [
+  {
+   "key": "FreedomSworn",
+   "rang": 1,
+   "notiz": "Sub-DPS-Bestwahl: EM-Substat verstärkt Reaktions-SCH; periodische Team-Buffs (zusätzlicher Normal-/Charged-/Plunging-SCH und ATK%)"
+  },
+  {
+   "key": "SkywardBlade",
+   "rang": 2,
+   "notiz": "ER-Substat für den Burst-Takt; beim Burst zusätzlich Lauftempo, Angriffstempo und Normal-/Charged-SCH"
+  },
+  {
+   "key": "AmenomaKageuchi",
+   "rang": 3,
+   "notiz": "F2P (Inazuma-Schmiede): ATK-Substat; pro Skill Stapel, die in Energie wandeln (max. 3) – passt zu seinem Sub-DPS-Stil; schmiedbar, leicht zu verfeinern"
+  },
+  {
+   "key": "FesteringDesire",
+   "rang": 4,
+   "notiz": "F2P (1.2-Event): ER-Substat für den Burst-Takt; verstärkt seinen Skill-SCH; als Event-Waffe leicht auf R5"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 5,
+   "notiz": "ER-Substat für den Burst-Takt; bei CRIT-Treffern Energie für das Team – guter Batterie für die Teammitglieder"
+  },
+  {
+   "key": "TheAlleyFlash",
+   "rang": 6,
+   "notiz": "EM-Substat; höchste Basis-ATK unter den 4★-Schwertern; erhöht den SCH, wird aber zeitweise deaktiviert, wenn er getroffen wird"
+  },
+  {
+   "key": "SkyriderSword",
+   "rang": 7,
+   "notiz": "F2P (3★): ER-Substat; beim Burst ATK% und Lauftempo; leicht zu verfeinern"
+  },
+  {
+   "key": "AquilaFavonia",
+   "rang": 8,
+   "notiz": "Beste Wahl für den Physical-Build: Physical-SCH-Bonus (41,3 %) und derzeit höchste Basis-ATK unter den Schwestern plus ATK% – verlangt mehr CRIT-Bau"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 9,
+   "notiz": "CRIT-Rate-Substat (44,1 %) – derzeit die höchste CRIT Rate unter den Schwestern; zusätzlicher ATK auf Basis seiner HP"
+  },
+  {
+   "key": "TheBlackSword",
+   "rang": 10,
+   "notiz": "CRIT-DMG-Mainstat plus CRIT-Rate-Substat (27,6 %); erhöht Normal- und Charged-Angriffs-SCH; garantiert über den Battle Pass"
+  },
+  {
+   "key": "PrototypeRancour",
+   "rang": 11,
+   "notiz": "F2P (Schmiede): Physical-SCH-Bonus (34,5 %); Stapel erhöhen ATK% und DEF% (max. 4); ab AR 10 von Katheryne"
+  },
+  {
+   "key": "FilletBlade",
+   "rang": 12,
+   "notiz": "F2P (3★): ATK-Substat (35,2 %); verursacht periodisch schweren Schaden an einem einzelnen Gegner; leicht zu verfeinern"
+  }
+ ],
+ "sets": [
+  {
+   "key": "BlizzardStrayer",
+   "teile": 2,
+   "rang": 1,
+   "notiz": "2er-Effekt im Sub-DPS-Build – zusammen mit Noblesse Oblige 2 das beste Set für den Cryo-SCH-Fokus"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 2,
+   "rang": 1,
+   "notiz": "2er-ATK% im Sub-DPS-Build (zusammen mit Blizzard Strayer 2 das beste Set); als 4er-Einzug die Alternative, die dem ganzen Team ATK% gibt"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative für den Sub-DPS-Build – verstärkt seinen Skill- und Burst-SCH"
+  },
+  {
+   "key": "PaleFlame",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "Physical-Build: 2er-Effekt stärkt den Physical-SCH – zusammen mit Bloodstained Chivalry 2 das beste Set"
+  },
+  {
+   "key": "BloodstainedChivalry",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "Physical-Build: 2er-Effekt stärkt den Physical-SCH – mit Pale Flame 2 das beste Set"
+  },
+  {
+   "key": "GladiatorsFinale",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Alternative für den Physical-Build"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "cryo_dmg_",
+   "physical_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  9,
+  10,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Kaeya ist ein Cryo-Charakter mit zwei Rollen (4★, Tier C; Off-Field C, DPS D): Cryo-Sub-DPS oder Physical-On-Field-DPS. Als Sub-DPS trägt sein Burst (Kreis aus Eis) dauerhaft Cryo auf: 3 Eisdornen umkreisen ihn und folgen dem Charakter, während sie Gegnern auf ihrem Weg Cryo-SCH zufügen (8 s Dauer, 60 Energie) – gut für Melt-, Freeze- und Superconduct-Teams. Sein Skill (Kälteatem) hat einen sehr kurzen Abklang (6 s), trägt schnell Cryo auf und dient zum Energie-Sammeln für den Burst. Sein Passiv Grausames Schwert heilt ihn bei jedem Skill-Treffer um 15 % seiner ATK; gefrorene Gegner werfen zusätzliche Partikel (max. 2 pro Skill). Als Physical-On-Field-DPS stützen seine Normal-Angriffe den Schaden (Physis-SCH, der kritisch landen kann); mit einem Electro-Charakter löst man Superconduct, was den von Gegnern erlittenen Physis-SCH erhöht. Schwächen: er kann dem Haupt-DPS Reaktionen wegnehmen; die Reichweite seiner Skills ist nicht sehr weit.",
+ "hinweis": "Zwei Builds – Cryo-Sub-DPS und Physical-DPS. Sub-DPS: Main Stats Sands ATK%, Goblet Cryo-SCH%, Kreis CRIT Rate oder DMG; Nebenwerte CRIT = CRIT > ATK% > ER > EM. Sets: Blizzard Strayer 2 plus Noblesse Oblige 2 ist das beste Set; Noblesse Oblige 4 (Team-ATK-Buff) und Emblem of Severed Fate 4 (Skill- und Burst-SCH) als Alternativen – Burst-Uptime für dauerhaften Cryo-SCH halten. Physical: Main Stats Sands ATK%, Goblet Physis-SCH%, Kreis CRIT Rate oder DMG; Nebenwerte CRIT = CRIT > ATK% > flache ATK > ER; Pale Flame 2 plus Bloodstained Chivalry 2 ist das beste Set, Gladiator's Finale 4 die Alternative. Da seine Normal-Angriffe Physis-SCH machen, die kritisch landen können, lohnt sich eine Klinge mit CRIT-Substat oder Physis-SCH-Bonus. Waffen (Sub-DPS): Freedom-Sworn beste Wahl (EM plus Team-Buffs), Skyward Blade (ER plus Burst-Buffs), Amenoma Kageuchi und Festering Desire (F2P – Energie bzw. Skill-Verstärkung), Favonius Sword (Team-Batterie), The Alley Flash (EM; erhöht den SCH, wird aber zeitweise deaktiviert, wenn er getroffen wird), Skyrider Sword (3★-F2P – ER plus Burst-Buffs). Waffen (Physical): Aquila Favonia beste Wahl (Physical-SCH-Bonus plus höchste Basis-ATK), Primordial Jade Cutter (CRIT Rate plus HP-basierter ATK), The Black Sword (CRIT – Battle Pass), Prototype Rancour und Fillet Blade (F2P). Rotation (Support): Skill so lange spamen, bis der Burst bereit ist → Burst → zu den anderen Charakteren für Reaktions-Kombos wechseln. Teams: Melt mit Diluc (er ist die Haupt-DPS – zwischen Diluc und Kaeya wechseln, Skills und Bursts für dauerhaftes Melt maximieren; Venti komprimiert leichte Gegner und hindert Dilucs Burst am Wegschieben, Bennett heilt und bufft ATK; Pyro-Resonanz plus 25 % ATK), mit Klee (alle ihre Angriffe tragen Pyro auf – lösen Melt aus, solange sein Burst aktiv ist; Klee ist zerbrechlich – Vorsicht), Venti durch Kazuha oder Xianyun ersetzen (oder Sucrose/Lynette), Bennett durch Kokomi (Hydro-Applierin und Heilerin); F2P mit Xiangling/Lynette/Bennett (Kaeya ist die Haupt-DPS – hoher Normal-Angriffs-Multiplikator; Xiangling ist starke Off-Field-Pyro für Melt und Overload; Lynette gibt ATK-Buff und Elementar-Shred per Swirl; Bennett heilt und bufft; Pyro-Resonanz plus 25 % ATK). Konstellationen: C6 > C5 > C2 – aber schwer zubeschaffen: Kaeya ist einer der drei 4★-Charaktere, die man früh gratis über die Mondstadt-Archon-Quest bekommt, und seit Veröffentlichung ohne jeden Rate-Up – realistisch nur über Standard-Banner-Zufall oder gespartes Starglitter (zweimal jährlich bei Paimons Tauschladen); deutlich einfacher ist es, in einen besseren Schwert oder premium Supports zu investieren; C6 (plus 1 Dorn und 15 Energie zurück) ist die größte Stärkung, C2 verlängert den Burst pro besiegtem Gegner (max. +15 s – gut gegen viele Gegner)."
+}

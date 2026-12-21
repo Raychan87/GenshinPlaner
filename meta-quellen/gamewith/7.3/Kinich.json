@@ -1,0 +1,108 @@
+{
+ "waffen": [
+  {
+   "key": "FangOfTheMountainKing",
+   "rang": 1,
+   "notiz": "Signatur und beste Wahl: höchster Basis-ATK; plus 60 % Skill- und Burst-SCH-Bonus deckt seine fehlende SCH-Bonus-Quelle; funktioniert ausgezeichnet in Burning- oder Burgeon-Teams"
+  },
+  {
+   "key": "BeaconOfTheReedSea",
+   "rang": 2,
+   "notiz": "Viel CRIT Rate plus ATK – Selbischaden durch Burning oder Burgeon aktiviert den Effekt leicht"
+  },
+  {
+   "key": "SerpentSpine",
+   "rang": 3,
+   "notiz": "Battle Pass: CRIT Rate erleichtert das CRIT-Verhältnis; SCH-Bonus passt; Schild wird empfohlen"
+  },
+  {
+   "key": "Verdict",
+   "rang": 4,
+   "notiz": "Mächtig, aber der volle Effekt braucht ein Geo-Teammitglied; ATK- und Skill-SCH-Buff passen"
+  },
+  {
+   "key": "WolfsGravestone",
+   "rang": 5,
+   "notiz": "Großer ATK-Buff; ohne CRIT-Substat ist das CRIT-Verhältnis schwer – der bedingte Team-Buff hilft Emilie"
+  },
+  {
+   "key": "AThousandBlazingSuns",
+   "rang": 6,
+   "notiz": "Hoher Basis-ATK plus großer ATK-Buff bei ausgewogenen CRIT-Werten; der Buff ist bei ihm 1,75× stärker, weil er im Nachtseelenzustand bleibt"
+  },
+  {
+   "key": "GestOfTheMightyWolf",
+   "rang": 7,
+   "notiz": "Großer SCH-Bonus plus sofort 4 Stapel; CRIT kann mit Obsidian Codex überlaufen"
+  },
+  {
+   "key": "EarthShaker",
+   "rang": 8,
+   "notiz": "Beste F2P-Option (Natlan-Schmiede): auf R5 konkurrenzfähig zu 5★-Optionen; ATK-Anstieg; nur mit Pyro-Verbündetem gut"
+  },
+  {
+   "key": "UltimateOverlordsMegaMagicSword",
+   "rang": 9,
+   "notiz": "F2P (4.3-Event): flüssigere Burst-Rotation; tauglicher ATK-Buff"
+  },
+  {
+   "key": "TidalShadow",
+   "rang": 10,
+   "notiz": "F2P (Fontaine-Schmiede): erhöht ATK stark; der Effekt verlangt Heilung – Heilerin im Team nötig"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ObsidianCodex",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set – erhöht CRIT Rate und DMG stark; passt zu seinem Dauernachtseelenzustand; erlaubt mehr Fokus auf CRIT DMG"
+  },
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "SCH-Buff plus Dendro-RES-Shred – für Supports oder Sub-DPS besser als für ihn selbst"
+  },
+  {
+   "key": "UnfinishedReverie",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Großer ATK- und SCH-Bonus; da Burning bei ihm dauerhaft sein muss, ist 100 % Standzeit leicht – verlangt aber etwas Feldzeit off-field"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "dendro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  7,
+  10,
+  9
+ ],
+ "krit_wert": 180,
+ "notiz": "Kinich ist ein Dendro-On-Field-DPS (5★, Tier S; On-Field und DPS je S): sein Skill (Seiljäger – Hoch hinaus) hakt sich an einem Gegner fest und versetzt ihn in den Nachtseelenzustand – während er schwingt und angreift, sammeln seine Normal-Angriffe Nachtseelenpunkte; bei maximalen Punkten feuert er mit dem Skill eine mächtige Kanone (seine Haupt-SCH-Quelle). Punkte gibt es automatisch (2/s), per Normal-Angriff am verknüpften Gegner (3), beim Durchqueren eines blinden Flecks (kleiner grüner Bereich am Gegner – 4) und vor allem durch Burning- oder Burgeon-SCH auf ihn (7 alle 0,8 s) – mit Burning lädt er am schnellsten, Burgeon funktioniert, ist aber schwerer durchzuhalten. Sein Passiv Flammengeist-Pakt lässt jeden Nachtseelen-Burst die Kanone 15 s lang um 320 % stärken (2 Stapel; Feuern setzt den Bonus zurück) – mit einem Burst erreicht die Kanone bis zu 1500 % SCH; mindestens zwei Natlan-Charaktere empfohlen (der Nachtseelen-Burst alle 12 s, die Stapel halten 15 s). Sein Burst (Gegrüßt sei der Allmächtige Drachenfürst) beschwört Ajaw für kontinuierlichen AoE-Dendro-SCH (70 Energie, 15 s) – der lange Film kostet Skill-Zeit, daher optional. Als Dendro-DPS ohne Pyro verliert er 7 Punkte alle 0,8 s – deutlich weniger Kanonenschüsse, dafür lassen sich Quicken- oder Hyperbloom-Teams nutzen. Erkundung: zusätzliche Sprünge aus der Luft; in Natlan mit Phlogiston zweimaliger Skill – einer der besten Erkunder. Schwächen (Burn): abhängig von guten Off-Field-Pyro für beständiges Burning.",
+ "hinweis": "Stat Goals: ATK 2000+, CRIT Rate 60 %+ (im Kampf plus 40 % vom Obsidian-Codex-Set – dieser Wert steht auf dem Statusbildschirm), CRIT DMG 200 %+, ER 130 %; Main Stats Sands ATK%, Goblet Dendro-SCH%, Kreis CRIT Rate oder DMG; Nebenwerte CRIT = CRIT > ATK% > ER. Sets: Obsidian Codex 4 ist das beste Set, Deepwood Memories 4 (für Supports oder Sub-DPS besser als für ihn selbst), Unfinished Reverie 4 (verlangt etwas Feldzeit off-field); Golden Troupe oder Gladiator als weitere Optionen. Waffen: Fang of the Mountain King ist Signatur und beste Wahl; Beacon of the Reed Sea (viel CRIT Rate plus ATK), Serpent Spine (Battle Pass – Schild empfohlen), Verdict (braucht Geo), Wolf's Gravestone (großer ATK-Buff, Team-Buff hilft Emilie), A Thousand Blazing Suns (Buff bei ihm 1,75× stärker), Gest of the Mighty Wolf (großer SCH-Bonus; CRIT kann überlaufen). F2P: Earth Shaker (beste – Natlan-Schmiede), Ultimate Overlord (4.3-Event), Tidal Shadow (Fontaine-Schmiede – Heilerin nötig). Rotation: Off-Field-Fähigkeiten aktivieren → Skill antippen (Festhaken am Ziel) → 2× Normal-Angriff beim einmaligen Schwingen von links nach rechts (blinde Flecke anpeilen – 4 Punkte; wer im Bennettschen Feld bleibt, kann sie ignorieren) → bei vollem Balken Skill drücken (Kanone) → Burst nach der ersten Kanone → wiederholen, bis die Punkte nicht mehr reichen; die optimierte Combo webt den Skill vor dem schnellen Loslassen ein (schnellere Kanonen-Animation – bis zu 5 Schüsse statt 4, braucht Übung und passt besser gegen Bosse oder kleine Wellen). Die initiale Halte-Version ist schneller als Tippen, verfehlt aber bewegliche Ziele leicht. Teams: bestes Burn-Team Emilie/Durin/Nicole (Burning lädt die Nachtseelenpunkte schnell – beide machen hohen Schaden; weitere gute Pyro-Partner: Xiangling, Mavuika, Pyro-Reisender), Burn-Vaporize mit Furina/Xiangling/Bennett (Furinas Burst gibt den fehlenden SCH-Bonus plus Vaporize auf brennende Gegner; Xiangling hält Burning am Laufen), Burgeon mit Thoma/Furina/Baizhu (EM-Thoma löst Burgeon und lädt die Punkte; weniger Kanonenschüsse als bei Burning, aber Furinas Buff hält den SCH), F2P mit Xiangling/Bennett/Xingqiu (Collei für reines Burning oder Xingqiu für Burgeon). Konstellationen: Fang of the Mountain King > C1 > C2 für Schaden (die Signatur deckt seine fehlende SCH-Bonus-Quelle und hat den höchsten Basis-ATK), C1 > Signatur > C2 für Erkundung (plus 30 % Lauftempo nach dem Luft-Schwung; Kanonen-CRIT-DMG plus 100 %); C2 senkt Dendro-RES um 30 % und stärkt den ersten Kanonenschuss nach dem Nachtseelen-Eintritt; wer ein gutes 5★-CRIT-Zweihänder wie Beacon of the Reed Sea hat, investiert lieber in die Konstellationen ab C1."
+}

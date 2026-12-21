@@ -1,0 +1,116 @@
+{
+ "waffen": [
+  {
+   "key": "SplendorOfTranquilWaters",
+   "rang": 1,
+   "notiz": "Signatur: großer CRIT-DMG-Schub für den Eigenschaden plus HP und Skill-SCH – dadurch lassen sich die anderen Werte in Ruhe bauen"
+  },
+  {
+   "key": "UrakuMisugiri",
+   "rang": 2,
+   "notiz": "Chioris Signatur: massiv CRIT DMG plus 24 % Skill-SCH; der Skill-Buff wird stärker, wenn ein Teammitglied Geo-SCH macht"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 3,
+   "notiz": "CRIT Rate und HP; der ATK-Buff bringt ihr nichts, da sie nur mit HP skaliert"
+  },
+  {
+   "key": "WolfFang",
+   "rang": 4,
+   "notiz": "Battle Pass: CRIT Rate plus ansteigender Skill-CRIT- und Skill-SCH-Buff; R5 am besten; durch die CRIT-Rate-Substat schwächer als die 5★-Optionen"
+  },
+  {
+   "key": "KeyOfKhajNisut",
+   "rang": 5,
+   "notiz": "Nilous Signatur: massiver HP-Buff und Reaktions-SCH; teilt dem Team EM – passt für Vaporize- und Bloom-Teams"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 6,
+   "notiz": "bufft Team-ATK plus Normal-, Charged- und Plunging-Angriffs-SCH – beste Wahl, wenn sie einen ATK-skalierenden Haupt-DPS bufft, besonders in Skirks Freeze-Team"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 7,
+   "notiz": "Beste F2P-Option: hohe ER hält den Burst jede Rotation bereit; der Passiv erzeugt Energie fürs ganze Team – besonders nützlich, wenn Furina die einzige Hydro-Charakterin ist"
+  },
+  {
+   "key": "FesteringDesire",
+   "rang": 8,
+   "notiz": "2. F2P-Option (1.2-Event): ER-Substat für den Burst-Takt; R5 stärkt Skill-SCH und Skill-CRIT-Rate erheblich"
+  },
+  {
+   "key": "SerenitysCall",
+   "rang": 9,
+   "notiz": "3. F2P-Option (Nod-Krai-Schmiede): noch mehr ER als Festering Desire für den Burst-Takt; starker HP-Buff bei Elementarreaktion – mit 2 Nod-Krai-Charakteren verdoppelt; keine CRIT-Werte"
+  },
+  {
+   "key": "FleuveCendreFerryman",
+   "rang": 10,
+   "notiz": "4. F2P-Option (Fontaine-Schmiede): schwächere Version von Festering Desire – nur ER und Skill-CRIT-Rate; mit dieser Waffe 69 % CRIT Rate anstreben"
+  }
+ ],
+ "sets": [
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für ihren Off-Field-SCH – der Schaden ihres Skills zählt als Elementar-Skill-SCH, und der Skill-SCH-Bonus des Sets wird gestärkt, wenn Furina off-field ist"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Erhöht Team-ATK, wenn ihr Skill trifft – hilft ATK-skalierenden Haupt-DPS; der 2er-HP-Bonus passt zu ihr; nutzen, wenn Vodyanitsa nicht im Team ist"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Erhöht Team-ATK nach ihrem Burst – nutzen, wenn sonst niemand Noblesse Oblige trägt"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Gibt dem Team nach ihrer Hydro-Reaktion 12 % Elementar-SCH-Bonus – passt für Hypercarry-Teams wie Skirks Freeze-Team; der größere Nightsoul-Bonus lässt sich von ihr nicht auslösen; nutzen, wenn sonst schon Noblesse oder Tenacity getragen wird"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "hp_"
+  ],
+  "goblet": [
+   "hp_",
+   "hydro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  10
+ ],
+ "krit_wert": 180,
+ "notiz": "Furina ist eine Hydro-Off-Field-Sub-DPS und Support (5★, Tier SS; Off-Field, DPS und Support je SS): Ihr Skill (Salon solitaire) hat zwei Formen, die per Charged Attack gewechselt werden – die Ousia-Form beschwört Salonmitglieder, die auch off-field Gegner angreifen und Hydro auftragen (30 s Dauer, länger als der Abklang – also ohne Unterbrechung) und dabei die HP von Teammitgliedern über 50 % senken; je mehr Mitglieder über 50 % HP, desto höher ihr Schaden. Die Pneuma-Form (Sängerin der Ströme) heilt statt zu schaden – im Notfall wechselbar, kostet aber Schaden; sie lässt Furina auch über Wasser gehen. Ihr Burst (Möge das Volk frohlocken) versetzt das Team in den Zustand Universelle Schwelgerei: Jede HP-Änderung um 1 % gibt 1 Punkt Pomp (max. 300), pro Pomp steigt der Team-SCH-Bonus um 0,25 % und der Heilungs-Bonus um 0,1 % (Talent 10); nach Ablauf verschwinden alle Punkte. Charaktere mit Selbst-Schaden und -heilung (Neuvillette, Lyney) bauen die Punkte am schnellsten auf – auch ihr Skill-SCH, gegnerische Treffer und Bloom/Burgeon zählen. Ein Passiv lässt Heilungs-Überfluss des On-Field-Charakters auch off-field stehende Mitglieder heilen – gute Synergie mit Einziel-Heilern. Sie braucht Teammitglieder über 50 % HP – dafür lohnt sich ein Team-Heiler (off-field: Xianyun, Jean, Sigewinne, Baizhu, Sayu, Charlotte; on-field: Kokomi, Noelle). Schwächen: Der HP-Abzug des Skills ist ohne guten Heiler schwer auszugleichen; als reine Heilerin passt ihr Spielstil nicht zum Burst-Buff; in Lunar-Reaktions-Teams ist sie nicht empfohlen – ihr SCH-Buff stärkt Lunar-Reaktionen nicht und der HP-Abzug wird dort zur größeren Belastung.",
+ "hinweis": "Stat Goals: HP 40.000+, danach CRIT Rate 85 % (mit CRIT-Waffen für den Skill weniger) und CRIT DMG 200 %+, ER 180 %+; mit Fleuve Cendre Ferryman 69 % CRIT Rate, mit Festering Desire 73 %. Sie wird als SCH-Trägerin gebaut – ihr Team-Buff skaliert nicht mit ihren Werten. Golden Troupe und ihr Burst geben schon viel SCH-Bonus: Ein HP%-Goblet schlägt meist einen Hydro-SCH-Goblet, außer die Substats sind deutlich besser. Main Stats: Sands ER oder HP%, Goblet HP% oder Hydro-SCH%, Kreis CRIT Rate oder DMG; Nebenwerte ER > HP% > CRIT = CRIT. Sets: Golden Troupe 4 ist das beste Set; Tenacity 4 (wenn Vodyanitsa nicht im Team ist), Noblesse 4 (wenn sonst niemand Noblesse trägt) und Scroll of the Hero of Cinder City 4 (für Hypercarry-Teams wie Skirks Freeze-Team) als Team-Varianten; 2er-Skill-SCH plus 2er-Hydro-SCH als Übergang. Waffen: Splendor of Tranquil Waters ist Signatur und beste Wahl; Uraku Misugiri, Primordial Jade Cutter, Wolf-Fang, Key of Khaj-Nisut und Freedom-Sworn folgen – Freedom-Sworn für ATK-skalierende Haupt-DPS wie Skirk; F2P: Favonius Sword (beste – hält den Burst und erzeugt Energie fürs Team), Festering Desire, Serenity's Call (Nod-Krai-Schmiede – mehr ER, HP-Buff bei Reactionen, mit 2 Nod-Krai-Charakteren verdoppelt) und Fleuve Cendre Ferryman. Rotation: Skill (startet den HP-Abzug) → Burst (Punkte stapeln) → zu den anderen Charakteren wechseln – sie muss zuerst in der Rotation sein, damit die Punkte während der Rotation wachsen und dem On-Field-Charakter mehr SCH-Bonus geben. Teams: Jedes Hydro-Reaktions-Team – bestes Team Skirk/Escoffier/Vodyanitsa (Escoffier senkt Cryo- und Hydro-RES; Vodyanitsa senkt RES, heilt und gibt über Tenacity Team-ATK; ersetzbar durch Mona, Shenhe oder Yelan); Neuvillette-Team mit Kazuha/Xilonen (Neuvillettes HP-Abzug und -heilung bauen die Punkte schnell auf; Kazuha und Xilonen senken Hydro-RES und erhöhen Hydro-SCH); Plunge-Vaporize mit Gaming/Xianyun/Bennett (ihre Heilung baut Punkte schnell); Raiden-Team mit Yelan/Jean; Noelle-Team mit Yelan/Xilonen; F2P mit Yanfei/Sucrose/Barbara. Konstellationen: C2 > C6 > Signatur – C1 gibt +150 Punkte bei Burst und +100 Limit, C2 verstärkt den Punktgewinn um 250 % und wandelt Überschuss in HP um (bis +140 %); die 4★-Waffen Festering Desire und Fleuve Cendre Ferryman reichen ohne spürbaren Verlust."
+}

@@ -1,0 +1,84 @@
+{
+ "waffen": [
+  {
+   "key": "DisasterAndRemorse",
+   "rang": 1,
+   "notiz": "Signaturwaffe: CRIT-Rate-Hauptwert; der Passiv gibt SCH%-Buff für Normal-, Charged-, Skill- und Burst-SCH und stärkt mit einem Hexerei-Mitglied zusätzlich"
+  },
+  {
+   "key": "PrimordialJadeWingedSpear",
+   "rang": 2,
+   "notiz": "CRIT-Rate-Hauptwert; stapelnder ATK%-Buff (bis 7) plus SCH%-Erhöhung auf maximalen Stapeln – leicht voll auszunutzen"
+  },
+  {
+   "key": "StaffOfHoma",
+   "rang": 3,
+   "notiz": "CRIT-DMG-Hauptwert; ATK%-Buff basierend auf maximalen HP – auch ohne HP-Bau noch brauchbar"
+  },
+  {
+   "key": "SkywardSpine",
+   "rang": 4,
+   "notiz": "ER-Hauptwert (brauchbar, wenn der Burst in die Rotation passt); CRIT Rate und Angriffsgeschwindigkeit"
+  },
+  {
+   "key": "WhiteTassel",
+   "rang": 5,
+   "notiz": "F2P: 3★-Speer mit seltenem CRIT-Rate-Substat; Normal-Attacken-SCH-Buff passt zu seiner Spielweise"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ADayCarvedFromRisingWinds",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Hexerei-Set: ATK%- und CRIT-Rate-Buffs – die wichtigsten Stats für einen On-Field-DPS"
+  },
+  {
+   "key": "BlizzardStrayer",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Alternative für Freeze-Teams: CRIT Rate gegen Cryo-betroffene oder angefrorene Gegner"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Normal- und Charged-Attacken-Buff plus CRIT Rate – nur mit Furina und Heilerin für ständige HP-Schwankungen sinnvoll"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_",
+   "eleMas"
+  ],
+  "goblet": [
+   "cryo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Lohen ist ein 5★-Cryo-Speer-DPS (Tier S; On-Field S, DPS S) und Hexerei-Charakter. Sein Skill (Unerwarteter Schachzug) versetzt ihn in den Zustand Meisterwerk des Schauspiels, in dem Normal-, Charged- und Plunging-Angriffe mit Cryo durchdrungen sind und Cryo schnell auftragen. Er sammelt Freude-Stapel, wenn er Gegner trifft, während Teammitglieder im Off-Field Willens-Stapel erzeugen, wenn sie Schaden machen. Bei 100 Freude wird der Skill zum Sonder-Skill Zurechtweisung des Verbotenen, der Freude- und Willens-Stapel für zusätzlichen Cryo-SCH aufbraucht. Sein Burst (Verhängte Strafe) verbraucht alle Willens-Stapel. Normal- und Charged-Attacken im Zustand skalieren mit den Willens-Stapeln (0,4 % pro Punkt). Als Hexerei-Charakter braucht er mindestens ein anderes Hexerei-Mitglied (das seine Hexerei-Aufgabe abgeschlossen hat), um Hexerei: Secret Rite zu aktivieren (+40 % Normal- und Charged-Attacken-SCH für 6 Sekunden, wenn die Willens-Stapel bei mindestens 50 % sind und der Sonder-Skill oder Burst trifft). Schwächen: Er ist auf Hexerei-Teammitglieder angewiesen (das begrenzt die Teambuilding-Optionen); als Normal-Attacken-DPS ist seine optimal Combo schwer zu meistern (ähnlich wie Skirk und Varka).",
+ "hinweis": "On-Field-DPS-Bau: Hauptwerte ATK% (oder EM für Reverse Melt) Sands / Cryo-SCH% Goblet / CRIT Rate oder DMG Kreis; Nebenwerte CRIT > ATK% > ER. Ziele CRIT 80/160 und mindestens 2000 ATK. ER wird nicht priorisiert (seine optimalen Combos lassen meist den Burst weg, also ist keine ER nötig – das gibt Raum für CRIT und ATK%). Sets: A Day Carved From Rising Winds 4 ist das beste Hexerei-Set; Blizzard Strayer für Freeze-Teams; Marechaussee Hunter nur mit Furina und Heilerin. Waffen: Disaster and Remorse Signatur (CRIT Rate plus SCH%-Buff für alle seine Schadensquellen, mit Hexerei-Effekt); Primordial Jade Winged-Spear, Staff of Homa, Skyward Spine, Deathmatch, White Tassel (F2P). Rotation: Supports zuerst → Skill (Zustand aktivieren) → [Normal Attack ×1 → Charged Attack] ×2 → Sonder-Skill → wiederholen; der Burst ist optional (jede zweite Rotation, da er Willens-Stapel verbraucht). Teams: bestes Team Lohen/Durin/Citlali/Nicole (Melt – Durin im Dunkel-Modus); Freeze Lohen/Furina/Escoffier/Mona (Mona aktiviert die Hexerei-Passiv); F2P Lohen/Bennett/Xiangling/Sucrose (oder Fischl). Hinweis: Willens-Stapel werden durch den Off-Field-Schaden der Teammitglieder erzeugt, also passen Sub-DPS mit hohem persönlichen Schaden am besten."
+}

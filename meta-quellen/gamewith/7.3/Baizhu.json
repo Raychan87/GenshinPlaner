@@ -1,0 +1,80 @@
+{
+ "waffen": [
+  {
+   "key": "JadefallsSplendor",
+   "rang": 1,
+   "notiz": "Signatur: HP-Substat (49,6 % bei Lv. 90) erhöht Heilung und Schaden; gibt Energie für die Burst-Uptime – beste Option für Schaden und Schild"
+  },
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 2,
+   "notiz": "HP-Substat; ATK-Buff für den als Nächstes aktiven Charakter – bei hoher Verfeinerung sehr starker Buff; 3★, leicht beschaffbar"
+  },
+  {
+   "key": "PrototypeAmber",
+   "rang": 3,
+   "notiz": "F2P-Schmiede: HP-Substat; stellt nach dem Burst für eine Zeit Energie und HP wieder her – Batterie für das Team, ersetzt die Signatur ähnlich oder sogar besser"
+  },
+  {
+   "key": "FavoniusCodex",
+   "rang": 4,
+   "notiz": "ER-Substat; Batterie für das Team, besonders bei hoher Verfeinerung; braucht CRIT-Rate-Investment für den Passiv"
+  },
+  {
+   "key": "WanderingEvenstar",
+   "rang": 5,
+   "notiz": "EM-Substat; bufft zusätzlich die Team-ATK – braucht ein EM-Build zur vollen Nutzung"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für den Dendro-Support-Build: senkt den Dendro-Widerstand; der Skill verfolgt und trifft 3 Gegner – der 4er-Effekt ist leicht aktivierbar"
+  },
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Bestes Set für den Heiler-Build: liefert bedeutende Heilung und macht daraus zusätzlichen Schaden"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 2,
+   "rang": 3,
+   "notiz": "2er-Beilage in Kombination mit einem weiteren 2er-Set (z. B. ER-2er + HP%-2er oder Heilungsbonus-2er + HP%-2er) als Übergang"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "hp_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "hp_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Baizhu ist Dendro-Heiler und Off-Field-Support (Tier SS Sustain/Off-Field): Skill und Burst heilen die Partie und tragen Off-Field-Dendro auf; der Burst-Schild gibt Unterbrechungswiderstand (schwacher Schild, aber alle 2,5 s erneuert – gegen mehrere starke Gegner nicht ausreichend). Sein Ascensions-Passiv stärkt Dendro-Reaktionen und skaliert mit seinen maximalen HP. Er braucht viel Energie für Konsistenz (der Burst kostet 80); als alleinige Dendro-Quelle im Team reicht seine Antragung nicht aus.",
+ "hinweis": "Stat Goals: ~50.000 HP bei sehr hoher Aufladerate. Support-Build: Deepwood Memories 4, Hauptwerte Sands/Goblet/Circlet alle HP%, Nebenwerte EM > ER > HP%. Heiler-Variante: Ocean-Hued Clam 4, Nebenwerte HP% > ER > EM, Sands HP% oder ER. Rotation: Skill und Burst wirken, dann zum Main DPS. Die Signatur Jadefall's Splendor lässt sich gut durch die schmiedbare Prototype Amber ersetzen; bei vertikalem Investment sind Konstellationen (C2 > C1) wertvoller als die Signatur. Teams: mit Cyno (Aggravate braucht lange Dendro-Antragung), Nahida (Team-Buffs + EM), Furina/Xingqiu (Off-Field-Hydro; der HP-Drain wird durch seine Heilung abgefangen). F2P: Lisa/Xingqiu/Sucrose (Budget-Spread/Hyperbloom)."
+}

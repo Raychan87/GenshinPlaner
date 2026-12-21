@@ -1,0 +1,90 @@
+{
+ "waffen": [
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 1,
+   "notiz": "Beste Wahl: viel ER plus Team-Buff aus 100 EM und 20 % ATK – mit C6 sogar 300 EM, dann kann der Pyro-DPS voll auf ATK bauen"
+  },
+  {
+   "key": "SacrificialBow",
+   "rang": 2,
+   "notiz": "Beste 4★-Option: setzt die lange Skill-Abklingzeit zurück – mehr Partikel und besserer Schild-Uptime; ER-Substat hält den Burst am Laufen"
+  },
+  {
+   "key": "BreezeborneRefrain",
+   "rang": 3,
+   "notiz": "Limitiert – beste Wahl für Stellar-Conduct- und Stellar-Swirl-Teams: der Passiv gibt dem ganzen Team 24 % Stellar-Glimmer-SCH; der mehrfache Skill baut die 3 Stapel schnell auf, auch off-field; die CRIT-Rate-Substat heißt, dass die ER nur aus dem Passiv kommt – höhere Verfeinerung erleichtert den Burst"
+  },
+  {
+   "key": "SilvershowerHeartstrings",
+   "rang": 4,
+   "notiz": "HP-Statstick: stärkt Schild-HP und Heilung deutlich; die vollen 3 Stapel für den Sideeffekt schafft sie nicht, da ihr Bond of Life fehlt"
+  },
+  {
+   "key": "FavoniusWarbow",
+   "rang": 5,
+   "notiz": "Beste F2P-Option (gratis über Archon-Quest in Mondstadt): ER-Quelle plus Extra-Partikel fürs Team; etwas CRIT Rate aus Artefakten für den Passiv builden"
+  },
+  {
+   "key": "EndOfTheLine",
+   "rang": 6,
+   "notiz": "2. F2P-Option (Sumeru-Fischer): gute ER-Quelle; der Passiv-SCH bleibt gering, da sie auf HP und ER statt ATK buildet"
+  },
+  {
+   "key": "FadingTwilight",
+   "rang": 7,
+   "notiz": "3. F2P-Option (2.7-Event): ordentliche ER-Stat und erhöht ihren Schaden"
+  },
+  {
+   "key": "RecurveBow",
+   "rang": 8,
+   "notiz": "4. F2P-Option (Truhen oder Banner): gutes Early-Game-Bogen – der HP-Schub heißt, die Artefakte sollten auf ER fokussieren"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Standard: Team-ATK-Buff – viele Cryo- und Pyro-DPS skalieren mit ATK; der Burst-SCH-Bonus des Sets stärkt auch ihren eigenen Burst"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Mehr HP heißt stärkerer Schild; der Team-ATK-Buff bleibt im Stellar-Conduct-Team konsistent aufrecht, weil Choice Treasures zusätzliche Icy Paws feuert, sobald Stellar-Conduct ausgelöst wird"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "hp_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "heal_",
+   "hp_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "critRate_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Diona ist Cryo-Off-Field-Support und Heilerin (4★, Tier A): Ihr Skill (Icy Paws) feuert Cryo-Projektile, die einen HP-skalierenden Schild erzeugen – getippt kürzere Standzeit und weniger Projektile, gehalten stärker; die Projektile suchen Gegner von selbst, daher ist keine präzise Platzierung nötig, und die mehrfachen Treffer lassen Sacrificial- und Favonius-Waffen zuverlässig funktionieren. Ihr Burst erzeugt einen Kreis (Drunken Mist), der periodisch AoE-Cryo-SCH macht und Verbündete über Zeit heilt – die Feldreichweite ist allerdings klein und kann bei sehr mobilen On-Field-Charakteren limitieren. Die Off-Field-Cryo-Auftragung macht sie gut in Melt-Teams; über ihren Passiv trägt sie Cryo für Superconduct-Teams physischer DPS auf – dort braucht sie C6, das Superconduct- und Stellar-Conduct-SCH um 40 % bufft und Sandrone Elementar-Meisterschaft im Burst gibt. Witch's-Revolution-Buff: Stellar-Conduct-Teams sind ihr bester Einsatzzweck – ihr Passiv Choice Treasures feuert zusätzliche Icy Paws, sobald Stellar-Conduct ausgelöst wird.",
+ "hinweis": "Stat Goals: ER 220 %+, HP 30.000+ – ER hält den Burst jede Rotation bereit (Heilung), HP stärkt Schild und Heilung. 2er-HP plus 2er-ER mit sehr guten Substats sind der beste Übergang, solange das 4er-Set fehlt. Breezeborne Refrain ist die erste Wahl für Stellar-Conduct- und Stellar-Swirl-Teams, Silvershower Heartstrings ein reiner HP-Statstick. F2P: Favonius Warbow (gratis über Archon-Quest), End of the Line (Sumeru-Fischer), Fading Twilight (2.7-Event), Recurve Bow (frühe Truhen-Bogen). Rotation: Supports zuerst, dann Diona (Skill halten für mehr Projektile und Standzeit, dann Burst), dann der On-Field-DPS. Teams: Stellar-Conduct mit Sandrone (bestes Team – Schild und Heilung, zusätzliche Icy Paws bei Stellar-Conduct, C6 bufft die Reaktions-SCH; Odette übernimmt den letzten Slot für weitere Cryo-Auftragung und ihren Heart-of-the-Furnace-Buff), Melt-Teams, Superconduct mit C6."
+}

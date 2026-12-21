@@ -1,0 +1,124 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusWarbow",
+   "rang": 1,
+   "notiz": "Beste Wahl: macht ihn zur Batterie – hohe ER-Substat (61,3 %); verlangt CRIT-Rate-Investition für den Passiv"
+  },
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 2,
+   "notiz": "Vents erste Signatur: hohe ER plus Team-ATK- und EM-Buff; der EM-Buff passt zu Lunar-Crystallize-Teams und stärkt dort z. B. Zibais Lunar-Crystallize-SCH"
+  },
+  {
+   "key": "SacrificialBow",
+   "rang": 3,
+   "notiz": "Schwächere ER (30,6 %); der R5-Effekt erzeugt zusätzliche Partikel, kostet aber Feldzeit, und der Skill-Reset greift per Zufall"
+  },
+  {
+   "key": "SnareHook",
+   "rang": 4,
+   "notiz": "Beste F2P-Option (Nod-Krai-Schmiede): die höchste ER unter allen F2P-Bögen – dieselbe ER wie Favonius und dauerhaft herstellbar; der Passiv bringt ihm nichts, sie ist ein reiner ER-Statstick"
+  },
+  {
+   "key": "EndOfTheLine",
+   "rang": 5,
+   "notiz": "2. F2P-Option (Fischen): ER-Statstick mit niedrigerem Wert als Snare Hook"
+  },
+  {
+   "key": "RainbowSerpentsRainBow",
+   "rang": 6,
+   "notiz": "3. F2P-Option (6.2-Event): ER-Statstick mit niedrigerem Wert als Snare Hook"
+  },
+  {
+   "key": "FadingTwilight",
+   "rang": 7,
+   "notiz": "4. F2P-Option (2.7-Event): ER-Statstick mit niedrigerem Wert als Snare Hook"
+  }
+ ],
+ "sets": [
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für Lunar-Crystallize-Teams – der 4er-Effekt gibt dem ganzen Team EM, was den Lunar-Crystallize-SCH stärkt; die 4★-Hauptwerte sind niedriger, was die C4-Heilung leicht reduziert"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "2er-ER plus 2er Silken Moon's Serenade ergibt zusammen +40 % ER – hält den Burst zuverlässig, die Buffs hängen nicht an seinen anderen Werten; keine Team-Buffs; mit Husk of Opulent Dreams (2er) stärkt das statt dessen Heilung und Burst-Dauer"
+  },
+  {
+   "key": "SilkenMoonsSerenade",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "2er-Effekt gibt +20 % ER – in Kombination mit Emblem of Severed Fate (2er) zusammen +40 % ER für zuverlässigen Burst-Takt; keine Team-Buffs"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Beste Wahl für Mono-Geo-Teams ohne Reactionen – der Team-ATK-Buff gibt Itto und Noelle einen kleinen Schub"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Für Geo-Teams mit Pyro-/Electro-/Cryo-/Hydro-Support – seine Geo-Angriffe lösen Kristallisation aus, danach bekommt das Team einen Elementar-SCH-Bonus (auch für Geo)"
+  },
+  {
+   "key": "TheExile",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Stellt dem Team nach seinem Burst Energie wieder her – hilft Teammitgliedern mit hohen Burstkosten; die 4★-Hauptwerte sind niedriger, was die C4-Heilung leicht reduziert"
+  },
+  {
+   "key": "HuskOfOpulentDreams",
+   "teile": 2,
+   "rang": 6,
+   "notiz": "2er gibt DEF% – mit Emblem of Severed Fate (2er-ER) zusammen stärkt das seine Heilung (C4 skaliert mit DEF) und den Burst-Takt"
+  },
+  {
+   "key": "MaidenBeloved",
+   "teile": 4,
+   "rang": 7,
+   "notiz": "Erst ab C4 sinnvoll (sein Burst heilt dann das Team) – erhöht die Heilung stark; nützlich, wenn Gorou die einzige Sustain-Quelle ist"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_"
+  ],
+  "goblet": [
+   "geo_dmg_",
+   "def_"
+  ],
+  "circlet": [
+   "critRate_",
+   "def_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "def_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Gorou ist Geo-Off-Field-Support (4★, Tier B): dedizierter Buffer für Geo-SCH-Skaler mit DEF-Skalierung (Itto, Albedo, Noelle). Sein Skill (Inuzuka-Allzweckaufstellung) erzeugt ein statisches Feld (10 s), das DEF, Geo-SCH-Bonus und Unterbrechungsfestigkeit gibt – je nach Zahl der Geo-Charaktere im Team: 1 Geo nur DEF-Bonus, 2 Geo zusätzlich Unterbrechungsfestigkeit, 3 Geo alle Buffs; beim Auslösen macht es Geo-Flächenschaden (Energiepartikel – vor dem Burst einsetzen). Sein Burst (Juuga – Vorwärts zum Sieg) erzeugt ein dem Charakter folgendes Feld (9 s) mit denselben Buffs und zieht nahe Splitter der Kristallisation an; das Passiv gibt nach dem Burst dem ganzen Team 25 % DEF für 12 s – länger als die Feld-Buffs. Die Skill-Buffs skalieren mit der Talentstufe (nur der DEF-Anstieg; Unterbrechungsfestigkeit und Geo-SCH-Bonus sind feste Werte) – nicht mit seinen eigenen Werten, deshalb baut er ER. C4 heilt aktive Charaktere (50 % seines DEF alle 1,5 s), C6 gibt dem Team für 12 s 10/20/40 % Geo-CRIT-DMG (je nach Zahl der Geo-Charaktere). Schwächen: C6 ist für den wichtigsten Buff (Geo-CRIT-DMG) nötig – ohne ihn nutzbar, aber deutlich schwächer; die C4-Heilung ist zu unzuverlässig als Haupt-Sustain.",
+ "hinweis": "Stat Goals: ER 200 %+, CRIT Rate 85 %+ (für den Favonius-Passiv), DEF und CRIT DMG optional – sein Burst kostet 80 Energie und er bleibt kurz auf dem Feld, deshalb ER vor allem; DEF nur für Eigenschaden und C4-Heilung. Main Stats: Sands ER, Goblet Geo-SCH% oder DEF%, Kreis CRIT Rate oder DEF%; Nebenwerte ER > DEF% > CRIT Rate > CRIT DMG. Sets je nach Team: Instructor 4 für Lunar-Crystallize-Teams, Emblem 2 plus Silken Moon's Serenade 2 (zusammen +40 % ER), Noblesse 4 für Mono Geo, Scroll of the Hero of Cinder City 4 für Geo-Teams mit Pyro-/Electro-/Cryo-/Hydro-Support, The Exile 4 (Energie fürs Team), Emblem 2 plus Husk of Opulent Dreams 2 (ER plus DEF%), Maiden Beloved 4 erst ab C4. Waffen: Favonius Warbow beste Wahl (Batterie – CRIT-Rate-Kreis und Substats für den Passiv); Elegy for the End (ER plus Team-ATK/-EM – der EM-Buff passt zu Lunar-Crystallize-Teams, z. B. für Zibai); Snare Hook beste F2P (Nod-Krai-Schmiede – dieselbe ER wie Favonius, dauerhaft herstellbar); End of the Line (Fischen), Rainbow Serpent (6.2-Event) und Fading Twilight (2.7-Event) sind ER-Statsticks mit niedrigerem Wert; Sacrificial Bow (R5-Partikelgenerierung kostet Feldzeit). Rotation: erst die Supports und Sub-DPS, dann Gorou Skill (Energiepartikel), dann Burst, dann zum DPS – seine Buffs halten kurz, er kommt zuletzt; unterstützt er Itto, sollen die Partikel zu ihm fließen: dann kommt der Skill zuletzt, damit der Favonius-Effekt für Itto wirkt. Teams: Lunar-Crystallize mit Zibai/Illuga/Columbina (sein höchster-SCH-Team – Zibai ist die Haupt-DPS, Illugas Buffs stärken ihren Lunar-Crystallize-SCH am meisten; sein Geo-SCH-Buff wirkt nicht auf Lunar-Crystallize, aber seine DEF-Buffs stärken Zibai sehr; mit 3 Geo-Charakteren gibt er alle Buffs), Mono Geo mit Itto/Zhongli/Chiori (Itto und Chiori skalieren beide mit DEF; Zhonglios Schild schützt Ittos Charged-Attack-Kette; keine Reactionen → Noblesse), Geo-Team mit Pyro-Support Itto/Albedo/Durin (Albedo und Durin aktivieren die Hexerei-Synergie, senken Geo-RES und geben Itto einen kleinen SCH-Buff; seine Geo-Angriffe lösen mit Durins Pyro Kristallisation aus → aktiveren das Scroll-Set), F2P mit Noelle/Yun Jin/Bennett (Yun Jin bufft Noelles Normal-Angriffe, Bennett heilt und bufft ATK; nur Yun Jin braucht Artifacts-Investment). Konstellationen: C6 > C1-C5 – C6 gibt 10/20/40 % Geo-CRIT-DMG (je nach Geo-Zahl) und ist für Geo-Teams so wichtig wie Faruzans C6 für Anemo-Teams; C1 senkt bei Geo-SCH den Skill-Abklang um 2 s, C2 verlängert den Burst bei Kristallisations-Splittern (max. +3 s); C0 funktioniert."
+}

@@ -1,0 +1,89 @@
+{
+ "waffen": [
+  {
+   "key": "ThrillingTalesOfDragonSlayers",
+   "rang": 1,
+   "notiz": "Beste Wahl und F2P aus Bannern: ER-Substat plus ATK%-Buff für den On-Field-DPS nach dem Wechsel – leicht mehrere Kopien erhältlich"
+  },
+  {
+   "key": "StarcallersWatch",
+   "rang": 2,
+   "notiz": "Premium-Option (Citlalis Signatur): löst ihren Passiv zuverlässig aus (SCH-Buff für den aktiven Charakter); EM hilft ihrem eigenen SCH"
+  },
+  {
+   "key": "SacrificialFragments",
+   "rang": 3,
+   "notiz": "EM-Substat; Skill-Reset wird zuverlässiger bei höherer Verfeinerung (mehr Energie)"
+  },
+  {
+   "key": "WanderingEvenstar",
+   "rang": 4,
+   "notiz": "EM-Substat; mäßiger ATK-Buff – auf niedriger Verfeinerung vom Thrilling-Tales-Buff eingeholt"
+  },
+  {
+   "key": "FavoniusCodex",
+   "rang": 5,
+   "notiz": "ER-Substat plus Energie-Passiv für das Team – CRIT-Rate-Bau nötig; wenigerwertig wegen fehlendem Buff"
+  },
+  {
+   "key": "PrototypeAmber",
+   "rang": 6,
+   "notiz": "F2P (Liyue-Schmiede): Energie-Passiv plus kleine Heilung als zusätzliche Sustain – meist schwächer als Thrilling Tales"
+  },
+  {
+   "key": "HakushinRing",
+   "rang": 7,
+   "notiz": "F2P (Inazuma-Schmiede): ER-Substat; besser in bestimmten Electro-Charged-Teams, die DMG%-Buffs wollen"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set – als Anemo-Support shreddet sie den RES des geswirbelten Elements; Mystic Offerings erlauben das Umwandeln anderer Artefakte statt Domain-Farmen"
+  },
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Wenn das Team schon RES-Shred hat oder ihr Off-Field-SCH stärken wollt – verliert aber deutlich an Nutzen gegenüber Viridescent"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "atk_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  8,
+  10,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "LanYan ist eine Anemo-Off-Field-Support-Charakterin mit Schild (4★, Tier B; On-Field C, Sustain S): ihr Skill (Schwalbenschnitt-Tanz) lässt sie vorbeisprinten und einen Anemo-Schild um den aktiven Charakter bilden, der nach ihrer ATK skaliert (250 % Absorption gegen Anemo). In der Luft kann sie den Skill oder einen Normal-Angriff drücken, um Feathermoon-Ringe auszusenden, die zwischen nahe Gegner springen (AoE-Anemo-SCH) – so löst sie Swirls und den Viridescent-Venerer-Effekt effizient aus. Ihr Passiv (Wahrsagung durch vier Klingen) infundiert den Schild mit dem per Dash geswirbelten Element (PHEC) – dann absorbiert er dieses Element mit 250 % Effektivität, und die Ringe machen zusätzlichen Elementar-SCH (50 % des Originals, gilt als Skill-SCH). Ihr Burst (Blendender Mondaufgang) erzeugt ein Feld, das nahe Gegner anzieht und mehrfach AoE-Anemo-SCH macht – gut zum Sammeln lighter Gegner, aber nicht zwingend. Ein separates Passiv skaliert ihren Skill- und Burst-SCH mit ihrer EM. Vorteile: leicht zu nutzen und zu bauen; der Schild kann als alleinige Sustain genügen; sie kann Viridescent tragen und auslösen; Burst zum Sammeln, Skill zum Erkunden (halten zielt den Dash). Schwächen: der Skill-Abklang ist länger als der Schild hält – kurzzeitig Lücke; kein eigener Team-Buff ausserhalb von Artefakt und Waffe; der Burst kann keine schweren Gegner sammeln.",
+ "hinweis": "Build: Stat Goals ATK 2000+ (flach), ER 160-220 %; Main Stats Sands, Goblet und Kreis alle ATK% (mehr ATK gibt einen besseren Schild); Nebenwerte ER > ATK% (dann CRIT Rate oder DMG oder EM für ihren persönlichen SCH). Der Burst ist meist nicht prioritär – lieber viel ATK für starke Schilde; EM nur, wenn sie auch Schaden machen soll. Sets: Viridescent Venerer 4 ist das beste Set (shreddet den RES des geswirbelten Elements), Golden Troupe 4 wenn das Team schon Shred hat. Waffen: Thrilling Tales of Dragon Slayers ist beste Wahl und F2P (ER plus ATK-Buff fürs Team); Starcaller (Citlalis Signatur) ist die synergiefähigste Premium-Option; Sacrificial Fragments, Wandering Evenstar und Favonius Codex folgen; F2P weiter Prototype Amber (Liyue-Schmiede) und Hakushin Ring (Inazuma-Schmiede). Rotation: Supports mit langer Dauer zuerst → LanYan Burst (falls bereit) → Skill → in der Luft Normal-Angriff oder Skill erneut drücken (Ringe greifen an) → zum On-Field-DPS; fehlt ER, den Burst nur jede zweite Rotation. Nur PHEC-Elemente lassen sich mit dem Dash swirlen (Anemo, Geo und Dendro nicht). Teams: Arlecchino-Vaporize mit Yelan/Bennett (ihr Schild gibt Arlecchino Unterbrechungsfestigkeit plus Thrilling-Tales-Buff; da Arlecchino durch ihr Bond of Life keine Heilung von aussen annimmt, ist der Schild eine wichtige zweite Verteidigungslinie), Clorinde-Aggravate mit Fischl/Nahida (Aggravate profitiert vom VV-RES-Shred; Nahida ist der beste Aggravate-Support), F2P mit Sethos/Fischl/Yaoyao (Yaoyao ist die Haupt-Sustain plus Off-Field-Dendro). Konstellationen: C2 > C6 > C4 – C2 ist ein guter Stopp (solange der Schild aktiv ist, heilen Normal-Angriffe des aktiven Charakters 40 % der Schild-Absorption zurück, maximaler Wert, alle 2 s – eine Stapelung ähnlich dem Schild von Thoma, dadurch überraschend zäh); C0 ist in ihrer Nische durchschnittlich und ersetzbar, mit genug Investition kann sie aber Inhalte schaffen."
+}

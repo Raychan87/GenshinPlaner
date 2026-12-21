@@ -1,0 +1,168 @@
+{
+ "waffen": [
+  {
+   "key": "SunnyMorningSleepIn",
+   "rang": 1,
+   "notiz": "Beste Wahl (EM-Driver): Mizukis Signatur – mehrere EM-Quellen aus Substat und Passiv erhöhen seinen SCH-Beitrag stark"
+  },
+  {
+   "key": "AThousandFloatingDreams",
+   "rang": 2,
+   "notiz": "EM-Substat für die Zielwerte plus kleiner Team-EM-Buff"
+  },
+  {
+   "key": "NightweaversLookingGlass",
+   "rang": 3,
+   "notiz": "EM-Substat – immer willkommen bei einem EM-Skalierer; die Passivs davon kann Ifa nicht zuverlässig auslösen, daher ein reiner Statstick"
+  },
+  {
+   "key": "WanderingEvenstar",
+   "rang": 4,
+   "notiz": "EM-Substat plus Team-ATK%-Buff auf Basis seiner EM – gut für ATK-skalierende Sub-DPS; R5 am besten, aber auf limitierten Bannern schwer zu verfeinern"
+  },
+  {
+   "key": "FavoniusCodex",
+   "rang": 5,
+   "notiz": "ER-Substat plus Energiepartikel bei CRIT-Treffer – hilft auch Teammitgliedern mit hohem ER-Bedarf; Ifa braucht etwas CRIT Rate für den zuverlässigen Passiv"
+  },
+  {
+   "key": "SacrificialFragments",
+   "rang": 6,
+   "notiz": "EM-Substat für die Zielwerte; der Skill-Reset des Passivs funktioniert nicht mit Ifas Kit – Statstick, falls vorhanden"
+  },
+  {
+   "key": "EtherlightSpindlelute",
+   "rang": 7,
+   "notiz": "Beste F2P-Option (Event-Belohnung): ER-Substat für den Burst jede Rotation; EM-Schub nach dem Skill; R5"
+  },
+  {
+   "key": "FruitOfFulfillment",
+   "rang": 8,
+   "notiz": "2. F2P-Option (Sumeru-Schmiede): ER-Substat; der Passiv gibt EM, senkt aber ATK – für Ifa egal, da er nicht mit ATK skaliert; eine Elementarreaktion alle 6 s hält die Stapel"
+  },
+  {
+   "key": "HakushinRing",
+   "rang": 9,
+   "notiz": "3. F2P-Option (Inazuma-Schmiede): ER-Substat für mehr Freiheit bei den Artifacts; nach einer Electro-Reaktion kleiner SCH%-Buff an Teammitglieder der beteiligten Elemente – gut für Electro-Charged und Aggravate, für Lunar-Charged schwächer"
+  },
+  {
+   "key": "MagicGuide",
+   "rang": 10,
+   "notiz": "4. F2P-Option (3★ aus Bannern): EM-Substat für Swirl-SCH und Heilung; der Passiv stärkt Swirl nicht"
+  },
+  {
+   "key": "CashflowSupervision",
+   "rang": 11,
+   "notiz": "Beste Wahl (CRIT-DPS): ATK plus Normal-Angriffs-SCH – passt zu seinen Anemo-Schüssen im Nachtseelensegen; Furinas HP-Wechsel füllen 3 Stapel"
+  },
+  {
+   "key": "TulaytullahsRemembrance",
+   "rang": 12,
+   "notiz": "CRIT-DMG-Substat (44,1 %) und hohe Basis-ATK; der Normal-Angriffs-SCH-Buff (bis 48 %) passt zu seinen Schüssen, der Skill hilft beim Auslösen"
+  },
+  {
+   "key": "VividNotions",
+   "rang": 13,
+   "notiz": "Viel ATK und CRIT DMG; den Passiv kann Ifa nicht auslösen – Statstick"
+  },
+  {
+   "key": "LostPrayerToTheSacredWinds",
+   "rang": 14,
+   "notiz": "Standard-Banner: CRIT-Rate-Substat (33,1 %); der Elementar-SCH-Bonus wächst mit der Feldzeit – mit Obsidian Codex auf zu viel CRIT Rate achten"
+  },
+  {
+   "key": "SkywardAtlas",
+   "rang": 15,
+   "notiz": "ATK% und Elementar-SCH-Bonus für ausgewogenen Schaden; der Folgeangriff kann über seine Normal-Angriffe zünden"
+  },
+  {
+   "key": "TheWidsith",
+   "rang": 16,
+   "notiz": "Beste F2P-Option für den CRIT-Build: CRIT-DMG-Katalysator – jeder seiner zufälligen Buffs ist stark, besonders bei hoher Verfeinerung"
+  },
+  {
+   "key": "FlowingPurity",
+   "rang": 17,
+   "notiz": "2. F2P-Option (Fontaine-Schmiede): Heilung erhöht den Elementar-SCH stark – mit seiner eigenen Heilung auslösbar"
+  },
+  {
+   "key": "BalladOfTheBoundlessBlue",
+   "rang": 18,
+   "notiz": "3. F2P-Option (Event, nicht mehr verfügbar): bis 48 % Normal-Angriffs-SCH plus ER für den Burst"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für beide Builds – stärkt den Swirl-SCH und shredet den RES für Sub-DPS-Teammitglieder; in Electro-Charged- und Lunar-Charged-Teams shreddet es zwei Elemente auf einmal"
+  },
+  {
+   "key": "ObsidianCodex",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Das CRIT-Set: 40 % CRIT Rate, sobald Nachtseelenpunkte konsumiert werden (beim Angreifen ständig); der 2er-Effekt gibt +15 % SCH, solange er im Nachtseelensegen auf dem Feld ist; am besten für Hypercarry, besonders bei C6"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Gutes Set für die Support-Sub-DPS-Variante – Ifa hat Zugang zum Nachtseelensegen, muss dafür aber den Skill nutzen, um hineinzukommen"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Gut für mehr Elementar-Meisterung"
+  },
+  {
+   "key": "MarechausseeHunter",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Nur empfehlenswert mit Furina – deren HP-Wechsel lösen den CRIT-Rate-Bonus aus; erhöht den Normal-Angriffs-SCH, aber Obsidian Codex ist besser"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "enerRech_",
+   "atk_"
+  ],
+  "goblet": [
+   "eleMas",
+   "anemo_dmg_"
+  ],
+  "circlet": [
+   "eleMas",
+   "heal_",
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  8
+ ],
+ "krit_wert": null,
+ "notiz": "Ifa ist ein Anemo-On-Field-Driver (4★, Tier B): sein Skill (Prophylaxe aus der Luft) versetzt ihn in den Nachtseelensegen – er schwebt in der Luft, seine Normal-Angriffe werden zu unterstützenden Anemo-Schüssen, die bei Treffern die ganze Party anhand seiner EM heilen. Sein Burst (Sammelsedierungsfeld) zieht Gegner zusammen und macht AoE-Anemo-SCH – dadurch mehrere Swirls auf einmal; Gegner mit Hydro, Pyro, Cryo oder Electro nehmen zusätzlichen Schaden dieses Elements (klein). Sein Passiv (Vereinbarung zur gegenseitigen Hilfe) stärkt den Team-SCH von Swirl, Electro-Charged und Lunar-Charged um 1,5 % pro Punkt der Team-Nachtseelenpunkte, bis 225 % – dafür braucht er einen zweiten Natlan-Charakter (ab 70 Punkten voll); Ororon ist der beste Partner, weil er off-field Punkte erholt. Da er im Nachtseelensegen Normal-Angriffe macht, harmoniert er mit Normal-Attack-Proc-Sub-DPS wie Xingqiu, Furina und Yelan; sein Schweben weicht Nahkampfangriffen aus und erleichtert das Positionieren. Schwächen: seine Heilung ist sehr schwach – mit Furina braucht er einen eigenen Heiler; der Buff verlangt den zweiten Natlan-Charakter; sein Swirl-SCH ist gegen Gruppen am stärksten, gegen Einzelziele sinkt er. Mit einem CRIT-Build wird er selbst zum Anemo-DPS (Hypercarry mit Faruzan, Furina und Bennett – braucht C6 Faruzan, funktioniert am besten mit C6 Ifa).",
+ "hinweis": "Zwei Builds – EM-Driver und CRIT-DPS. EM-Driver: Main Stats Sands EM oder ER, Goblet EM, Kreis EM oder Heilungs-Bonus; Nebenwerte ER > EM > CRIT Rate (mit Favonius Codex); Stat Goals: EM 800-1000 (EM ist der einzige Wert, der seinen Swirl-SCH stärkt), ER 130-150 %, CRIT Rate mindestens ~30 % mit Favonius Codex, ATK und CRIT DMG optional. Er ist meist der einzige Anemo im Team – die Partikel der Teammitglieder helfen ihm wenig; sein C1 stellt Energie bei Treffern seiner Anemo-Schüsse wieder her. CRIT-DPS: Main Stats Sands ATK%, Goblet Anemo-SCH%, Kreis CRIT Rate oder DMG; Nebenwerte CRIT > ATK% > EM > ER; Stat Goals: ATK 1800+, CRIT Rate 40-60 % (mit Obsidian Codex – gibt im Kampf 40 %, daher Kreis mit CRIT DMG wählen, CRIT über 100 % ist Verschwendung), CRIT DMG 120 %+, ER 130-150 % (mit Faruzan 100-120 %); in Lunar-Charged-Teams können Sands und Goblet gegen Gruppen auf EM getauscht werden. Sets: Viridescent Venerer 4 ist das beste Set für beide Builds, Obsidian Codex 4 ist das CRIT-Set, Scroll of the Hero of Cinder City 4 für die Support-Variante, Gilded Dreams 4 für mehr EM, Marechaussee Hunter 4 nur mit Furina. Waffen (EM-Driver): Sunny Morning Sleep-In ist beste Wahl, A Thousand Floating Dreams die EM-Alternative mit Team-Buff, Nightweaver's Looking Glass und Wandering Evenstar EM-Statsticks (Evenstars Team-ATK-Buff skaliert mit seiner EM), Favonius Codex (ER plus Energie bei CRIT – CRIT für den Passiv nötig), Sacrificial Fragments (Statstick). F2P: Etherlight Spindlelute (bestes Event-F2P) und Fruit of Fulfillment (Sumeru-Schmiede) etwa gleichauf, Hakushin Ring (Inazuma-Schmiede – nach Electro-Reaction kleiner SCH%-Buff, für Lunar-Charged schwächer), Magic Guide (3★). Waffen (CRIT): Cashflow Supervision beste Wahl (ATK plus Normal-Angriffs-SCH; Furinas HP-Wechsel füllen 3 Stapel), Tulaytullah's Remembrance (CRIT DMG plus Normal-Angriffs-SCH), Vivid Notions (ATK/CRIT-Statstick), Lost Prayer to the Sacred Winds und Skyward Atlas folgen; F2P: The Widsith, Flowing Purity (Fontaine-Schmiede – Heilung erhöht Elementar-SCH) und Ballad of the Boundless Blue (Event). Rotation: erst die Teammitglieder, dann Ifa – Burst (zieht Gegner zusammen) vor Skill (Nachtseelensegen), dann die Normal-Angriffe halten, bis die Punkte aus sind; der Burst lässt sich auch zwischen Team-Rotationen zum Sammeln nutzen. Teams: bestes Team Lunar-Charged mit Columbina/Ineffa/Ororon (solider Driver für den Columbina-Ineffa-Kern; Ineffas Schild macht die schwache Heilung entspannbar; Columbina kann Prototype Amber tragen), Hypercarry mit Faruzan/Furina/Bennett (CRIT-Build; braucht C6 Faruzan, am besten mit C6 Ifa; Ifas und Bennetts Heilung hilft Furina beim Stapeln), Electro-Charged-Swirl mit Ororon/Fischl/Xingqiu (alles 4★; Electro-Charged gibt viele Swirls – hoher SCH gegen Gruppen; Ororon erhöht die Nachtseelenpunkte und bufft mit dem Scroll-Set), Hyperbloom mit Nahida/Xingqiu/Raiden (Raiden komplett auf EM bauen), F2P-Freeze mit Xingqiu/Layla/Rosaria (gut gegen Gruppengegner)."
+}

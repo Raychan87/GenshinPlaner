@@ -1,0 +1,101 @@
+{
+ "waffen": [
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 1,
+   "notiz": "Beste Wahl: ER-Substat plus Team-Buff aus Elementar-Meisterschaft und ATK – solide für Bloom-Teams"
+  },
+  {
+   "key": "FavoniusWarbow",
+   "rang": 2,
+   "notiz": "Zweite Wahl und beste F2P-Option (gratis über Archon-Quest Akt 3 in Mondstadt): ER-Substat, Partikel bei CRIT-Treffern fürs ganze Team – etwas CRIT Rate builden; R5"
+  },
+  {
+   "key": "SacrificialBow",
+   "rang": 3,
+   "notiz": "ER-Substat; kann den Skill-CD zurücksetzen – mehr Energie; bei hoher Verfeinerung besser"
+  },
+  {
+   "key": "TheStringless",
+   "rang": 4,
+   "notiz": "EM-Substat für mehr Reaktionsschaden; der Passiv stärkt Skill- und Burst-SCH"
+  },
+  {
+   "key": "EndOfTheLine",
+   "rang": 5,
+   "notiz": "Fischer-Belohnung: ER-Substat, gratis auf R5 steigerbar; der Extraschaden ist nur ein kleiner Bonus"
+  }
+ ],
+ "sets": [
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Standard: senkt den Dendro-RES der Gegner um 30 % – ihr Eigenschaden ist gering, also ideale Trägerin"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Team-EM-Buff nach Reaktion, wenn jemand sonst Deepwood trägt; 4★-Set ohne Domain – Teile von Elitegegnern und Boss-Belohnungen behalten"
+  },
+  {
+   "key": "FlowerOfParadiseLost",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "EM-Set für Bloom-Teams, in denen sie selbst Blooms auslöst (z. B. mit Nilou) – etwa gleich stark wie Gilded Dreams, nehmen was leicht zu farmen ist"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "EM-Set für Bloom-Teams, in denen sie selbst Blooms auslöst – beide EM-Sets etwa gleich stark"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "ER und Burst-SCH passen zu ihrem Burst-Fokus; stärkt den Skill-SCH aber nicht – gut, wenn jemand sonst Deepwood trägt"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 6,
+   "notiz": "Aktiviert den 12 %-SCH-Buff auch ohne Nightsoul Burst, solange sie eine Reaktion auslöst; gibt zusätzlich Energie, wenn ein Teammitglied einen Nightsoul Burst hat"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "eleMas"
+  ],
+  "goblet": [
+   "dendro_dmg_"
+  ],
+  "circlet": [
+   "eleMas"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  1,
+  8,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Collei ist Dendro-Off-Field-Sub-DPS und Applicatorin (4★, Tier B): Ihr Burst beschwört eine Zone, die periodisch Flächen-Dendro-SCH macht – sie ist ihre wichtigste Fähigkeit, also auf ihn builden (jede Rotation). Der Skill ist ein Boomerang, der zweimal trifft, kann aber gelegentlich daneben gehen; ihre Antragszone ist sehr klein. Sie hat keine eigenen Buffs und eine schwache Skalierung – ihr Eigenschaden ist gering, Alternativen wie Nahida bieten oft mehr; mit Konstellationen wird die Antragung besser. Gratis über Spiral Abyss Etage 4. Sie trägt idealerweise Deepwood Memories zum RES-Shred.",
+ "hinweis": "Stat Goals: ER 180 %+ mit weiterem Dendro-Teammate, 200 %+ ohne (sie verbringt wenig Zeit on-field und sammelt nur wenige eigene Partikel); EM 200+; ATK 1800+ und CRIT 50/100 optional. Elegy for the End ist die beste Waffe (Team-Buff aus EM und ATK); Favonius Warbow die beste F2P-Option (gratis, R5 – etwas CRIT Rate für den Passiv builden); Sacrificial Bow setzt den Skill-CD zurück (mehr Energie); End of the Line (Fischer, gratis R5) als einfache ER-Option. Deepwood Memories 4 ist Standard; Instructor 4, wenn jemand sonst Deepwood trägt; Flower of Paradise Lost oder Gilded Dreams, wenn sie in Bloom-Teams (z. B. mit Nilou) selbst Blooms auslöst; Emblem of Severed Fate bei Burst-Fokus; Scroll of the Hero of Cinder City nur nischig. Empfohlenes Team der Übersicht: Nilou, Lauma, Kokomi."
+}

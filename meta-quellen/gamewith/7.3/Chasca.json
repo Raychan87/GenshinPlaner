@@ -1,0 +1,118 @@
+{
+ "waffen": [
+  {
+   "key": "AstralVulturesCrimsonPlumage",
+   "rang": 1,
+   "notiz": "Signatur: ATK%-Buff bei Swirl-Auslösung; Verwüstungs-Angriffs- und Burst-SCH-Buff, wenn 2+ Teammitglieder einen anderen Elementar-Typ als sie haben"
+  },
+  {
+   "key": "TheFirstGreatMagic",
+   "rang": 2,
+   "notiz": "Erhöht Verwüstungs-Angriffs-SCH und gibt einen kleinen ATK%-Buff – eine der besseren CRIT-Optionen"
+  },
+  {
+   "key": "AquaSimulacra",
+   "rang": 3,
+   "notiz": "SCH%-Buff, leicht aufrechtzuerhalten – gleicher Rang wie The First Great Magic"
+  },
+  {
+   "key": "FlowerWreathedFeathers",
+   "rang": 4,
+   "notiz": "Stapelnder Verwüstungs-Angriffs-SCH%-Buff, den sie leicht hält und ausbaut; besser mit Verfeinerung"
+  },
+  {
+   "key": "ThunderingPulse",
+   "rang": 5,
+   "notiz": "Hoher CRIT DMG und ATK-Buff; der Stapel-Effekt funktioniert bei ihr kaum, aber die Basis-Stats sind stark"
+  },
+  {
+   "key": "SkywardHarp",
+   "rang": 6,
+   "notiz": "Hohe Basis-ATK, ausgewogene CRIT Stats; die CRIT Rate kann mit Obsidian Codex überlaufen"
+  },
+  {
+   "key": "Hamayumi",
+   "rang": 7,
+   "notiz": "Beste F2P-Option (Inazuma-Schmiede): R5 stärkt Verwüstungs-Angriffe stark, verlangt aber volle Energie – den Burst dafür nicht nutzen"
+  },
+  {
+   "key": "ChainBreaker",
+   "rang": 8,
+   "notiz": "Natlan-Schmiede: ATK% und EM, wenn 3 Teammitglieder andere Elementar-Typen haben – R5 Pflicht"
+  },
+  {
+   "key": "SongOfStillness",
+   "rang": 9,
+   "notiz": "Fontaine-Schmiede: SCH-Bonus nach Heilung – braucht einen Heiler wie Bennett im Team"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ObsidianCodex",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: stärkt ihren Schaden und gibt im Kampf +40 % CRIT Rate – daher am Statbildschirm nur 40-60 % CRIT Rate anpeilen"
+  },
+  {
+   "key": "DesertPavilionChronicle",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Der Anemo-SCH-Bonus wirkt nur auf wenige Kugeln, aber die 40 % Verwüstungs-Angriffs-SCH erhöhen auch den Schaden ihrer Kugeln"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Nach ihrem Swirl bekommt das ganze Team bis zu 40 % SCH für das ausgelöste Element; stapelt nicht mit einem zweiten Scroll"
+  },
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Erhöht Swirl-SCH und senkt den RES des ausgelösten Elements – für die Team-SCH"
+  },
+  {
+   "key": "WanderersTroupe",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Verwüstungs-Angriffs-SCH% plus EM-Buff – hilft dem Swirl-SCH"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "critDMG_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  10,
+  9
+ ],
+ "krit_wert": 180,
+ "notiz": "Chasca ist Anemo-On-Field-DPS (5★, Tier S): Ihre elementaren Kugeln ändern den Elementar-SCH nach den Team-Elementar-Typen (Pyro, Electro, Cryo, Hydro) – mit 3 solchen Elementen am besten, mit 2 noch okay. Der Skill lässt sie aufsteigen, gehaltener Angriff lädt die Kugeln; der Burst ändert 2 von 6 Kugeln. Auto-Targeting macht sie einfach zu spielen; ihr Team kann fast nur aus Supports bestehen, da sie deren Elemente selbst aufträgt. Sie verträgt sich nicht mit Sub-DPS, die Normal-Attacken-Procs brauchen, und stationäre Buffs (Bennett Burst) sind wegen der nötigen Bewegung schwierig.",
+ "hinweis": "Stat Goals: ATK ~2000, CRIT Rate 40-60 % am Statbildschirm (Obsidian Codex gibt +40 % im Kampf – über 100 % im Kampf ist Verschwendung), CRIT DMG 180-200 %+, ER 170-200 % nur, wenn der Burst jede Rotation genutzt wird (sonst ~110 % – der Burst ist nur ein kleiner Teil ihres Schadens). ATK%-Goblet für Flexibilität: die Kugeln skalieren mit ATK. Hamayumi braucht volle Energie für den vollen Buff – den Burst dafür nicht nutzen. Obsidian Codex 4 ist das beste Set; Desert Pavilion Chronicle und Wanderer's Troupe boosten Verwüstungs-Angriffe, Scroll of the Hero of Cinder City gibt dem Team nach Swirl bis 40 % SCH für das ausgelöste Element (stapelt nicht mit einem zweiten Scroll), Viridescent Venerer stärkt Swirl-SCH und senkt den RES. Empfohlenes Team der Übersicht: Citlali, Mavuika, Bennett."
+}

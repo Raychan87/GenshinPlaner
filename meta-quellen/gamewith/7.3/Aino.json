@@ -1,0 +1,101 @@
+{
+ "waffen": [
+  {
+   "key": "FavoniusGreatsword",
+   "rang": 1,
+   "notiz": "ER-Substat; braucht etwas CRIT Rate für den zuverlässigen Partikel-Passiv – ihr Skill trifft zweimal, also zwei Chancen; am besten R5"
+  },
+  {
+   "key": "SacrificialGreatsword",
+   "rang": 2,
+   "notiz": "ER-Substat; der Passiv kann den Skill-CD zurücksetzen – erneuter Skill für mehr Partikel"
+  },
+  {
+   "key": "SkywardPride",
+   "rang": 3,
+   "notiz": "ER-Substat; der Passiv-SCH ist ein netter Bonus"
+  },
+  {
+   "key": "MakhairaAquamarine",
+   "rang": 4,
+   "notiz": "EM-Substat; der Team-ATK-Buff ist besonders nützlich in Lunar-Charged-Teams; liefert keine Energie – mehr ER-Würfel nötig; nur über das spezifische Rate-up-Banner"
+  },
+  {
+   "key": "FlameForgedInsight",
+   "rang": 5,
+   "notiz": "Beste F2P-Option (Event-Belohnung, nicht mehr verfügbar): EM-Substat; stellt Energie bei Electro-Charged-, Lunar-Charged- oder Bloom-Reaktionen wieder her; R5"
+  },
+  {
+   "key": "ForestRegalia",
+   "rang": 6,
+   "notiz": "Sumeru-Schmiede: ER-Substat; bei Dendro-Reaktionen entsteht ein Blatt mit EM – für Dendro-Teams, sonst nur wegen ER nutzbar"
+  },
+  {
+   "key": "KatsuragikiriNagamasa",
+   "rang": 7,
+   "notiz": "Inazuma-Schmiede: ER-Substat; der Skill-SCH-Bonus ist egal, dafür kehrt der Passiv alle 2 s 3 Energie zurück – theoretisch gut, in der Praxis weniger komfortabel"
+  },
+  {
+   "key": "MasterKey",
+   "rang": 8,
+   "notiz": "Nod-Krai-Schmiede: hohe ER-Substat; der EM-Buff nach Reaktionen ist stark, braucht aber einen weiteren Nod-Krai-Charakter im Team"
+  }
+ ],
+ "sets": [
+  {
+   "key": "SilkenMoonsSerenade",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "2er gibt ER, 4er erhöht die EM der ganzen Partie je nach Moonsign-Level und stärkt Lunar-Reaktionen; der 4er-Effekt stapelt nicht – nur eine Figur pro Team; am besten von Aino selbst tragen (der 2er-Effekt hilft ihrer Burst-Uptime)"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Gute Alternative: Team-ATK-Buff nach dem Burst, besonders in Lunar-Charged-Teams; nehmen, wenn jemand sonst Silken Moon's Serenade trägt"
+  },
+  {
+   "key": "Instructor",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "EM-Buff fürs Team nach Reaktion – für Reaktions-Teams wie Lunar-Bloom; nur wenn jemand sonst Silken Moon's Serenade trägt; als 4★-Set mit niedrigeren Stats"
+  },
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Für Bloom-Teams (senkt den Dendro-Widerstand); wenn möglich besser einem Dendro-Charakter geben"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_"
+  ],
+  "goblet": [
+   "eleMas"
+  ],
+  "circlet": [
+   "eleMas",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "eleMas"
+  }
+ ],
+ "talente": [
+  1,
+  8,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Aino ist Hydro-Off-Field-Support (4★, Nod-Krai, Tier A): Skill und Burst tragen Hydro über einen Bereich auf; sie erhöht den Moonsign-Level der Partie um 1 – mit zwei Nod-Krai-Charakteren (Ascendant Gleam) trägt der Burst Hydro häufiger und über eine größere Fläche auf. Ihr Burst-SCH bekommt 50 % ihrer EM hinzu. Sie wandelt keine Reaktionen in Lunar-Reaktionen um; ohne zweiten Nod-Krai-Charakter ist ihre Hydro-Antragung verglichen mit anderen Off-Field-Hydro langsam – am besten zu Lunar-Charged, das am wenigsten Hydro braucht.",
+ "hinweis": "Stat Goals: ER 200-250 % (mit C4 160-210 %, mit Favonius Greatsword 150-200 %), CRIT Rate 50 %+ (mit Favonius Greatsword), EM optional nach Erreichen der ER (Lunar-Reaktionen nutzen die Stats der ganzen Partie). Rotation: Zuerst die Fähigkeiten der anderen, dann Skill, sofort Burst (bevor Partikel absorbiert werden); da sie meist Silken Moon's Serenade trägt, vor dem On-Field-Charakter auswechseln (kurze Buff-Dauer) – der Burst kann den Effekt off-field erneut auslösen. Ihr Skill ist ein Dash für Energie und Positionierung. Lunar-Crystallize (Zibai-Team) braucht mehr Hydro als Lunar-Charged und liegt dahinter; Lunar-Bloom (Nefer-Team) wird durch ihre langsame Hydro-Antragung und die Burst-Fläche am stärksten begrenzt."
+}

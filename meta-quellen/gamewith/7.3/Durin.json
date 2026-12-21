@@ -1,0 +1,123 @@
+{
+ "waffen": [
+  {
+   "key": "AthameArtis",
+   "rang": 1,
+   "notiz": "Signatur: CRIT-Rate-Substat plus CRIT-DMG für den Burst im Passiv; nach dem Burst ATK%-Buff für sich selbst und ein kleinerer für nahe Teammitglieder – die Passiv-Effekte werden stärker, sobald eine Hexerei: Secret Rite aktiv ist"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 2,
+   "notiz": "CRIT-Rate-Hauptstat erleichtert das gewünschte CRIT-Verhältnis; der universelle Passiv ist mindestens teilweise nutzbar"
+  },
+  {
+   "key": "MistsplitterReforged",
+   "rang": 3,
+   "notiz": "CRIT-DMG-Hauptstat für ein ausgewogenes Verhältnis; der Passiv hilft ihm, aber alle 3 Stapel hält er typischerweise nicht aufrecht"
+  },
+  {
+   "key": "Absolution",
+   "rang": 4,
+   "notiz": "Geteilter 4. Rang: CRIT-Hauptstat als Statstick – die Passivs sind für ihn wertlos"
+  },
+  {
+   "key": "HaranGeppakuFutsu",
+   "rang": 5,
+   "notiz": "Geteilter 4. Rang: CRIT-Hauptstat als Statstick – die Passivs sind für ihn wertlos"
+  },
+  {
+   "key": "LightOfFoliarIncision",
+   "rang": 6,
+   "notiz": "Geteilter 4. Rang: CRIT-Hauptstat als Statstick – die Passivs sind für ihn wertlos"
+  },
+  {
+   "key": "MoonweaversDawn",
+   "rang": 7,
+   "notiz": "Premium-Rang 5 und beste F2P-Option: gibt ordentlich Burst-SCH%; eine Kopie gibt es gratis nach der World Quest 'Polkka Beneath the Moon's Oracle' (Nod-Krai); bei maximaler Verfeinerung konkurrenzfähig mit 5★-Statsticks"
+  },
+  {
+   "key": "WolfFang",
+   "rang": 8,
+   "notiz": "Battle Pass: CRIT-Rate-Hauptstat; erhöht zusätzlich die CRIT Rate des Bursts – passt zu einem Sub-DPS, der Schaden machen soll"
+  },
+  {
+   "key": "LionsRoar",
+   "rang": 9,
+   "notiz": "Kann eine starke Option sein – vor allem bei R5, wenn Durin in einem Overload-Team spielt"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 10,
+   "notiz": "EM-Hauptstat – theoretisch gut in Teams, die viel EM wollen (z. B. Burgeon); bufft Teammitglieder, kostet aber Eigenschaden"
+  },
+  {
+   "key": "HarbingerOfDawn",
+   "rang": 11,
+   "notiz": "2. F2P-Option (3★, über Banner oder Kaeyas Story-Quest): CRIT-DMG-Hauptstat; off-field leicht zu erfüllen – bei R5 am besten; über Banner gibt es mehrere Kopien"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ADayCarvedFromRisingWinds",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "BiS-Set: ATK allein schon, wenn eine seiner Fähigkeiten Gegner trifft; die 4er-CRIT-Rate öffnet er sich über die Witch's-Homework-Aufgabe; Resin-effizient, wenn andere Hexerei-/Nod-Krai-Charaktere Aubade of Morningstar and Moon aus derselben Domain nutzen können"
+  },
+  {
+   "key": "CelestialGift",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Support-Set für Hexerei-Teams: Team-DMG%-Buff nach dem Element des Trägers; bei mehr als 2 Hexerei-Charakteren stärker für das Element des Trägers und des aktiven Charakters (gleiches Element bufft nicht doppelt) – opfert Eigenschaden für den On-Field-DPS"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "2er Burst-SCH plus Team-ATK-Buff nach seinem Burst – tragbar, wenn niemand sonst Noblesse trägt; Rising Winds bleibt die erste Wahl"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Burst-SCH wächst mit der ER – selbst ohne ER-Build gibt der 2er-Effekt rund 25 % Burst-SCH"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "pyro_dmg_",
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  10
+ ],
+ "krit_wert": 170,
+ "notiz": "Durin ist Pyro-Off-Field-Sub-DPS und Support (5★, Tier SS). Nach dem Skill wechselt er in eine von zwei Formen: Skill zweimal → Dragon of White Flame (Confirmation of Purity): der Burst wird zu breiter AoE-Pyro-Auftragung, die dem aktiven Charakter folgt, und senkt nach einer Pyro-Reaktion den RES für Pyro, Geo, Anemo, Dendro und Electro – mit einem weiteren Hexerei-Charakter (Hexerei: Secret Rite-Resonanz via Witch's-Homework-Quest) ist der Shred stärker; das ist seine Support-Rolle in den meisten Teams. Skill, dann Normal-Angriff → Dragon of Dark Decay (Denial of Darkness): der Burst verstärkt seinen Melt-/Vape-SCH und feuert dafür drei Projektile auf ein einzelnes Ziel – reiner Einzielschaden ohne RES-Shred; er will EM und passt zu Cryo- oder Hydro-On-Field-DPS wie Lohen. Beide Burst-Formen bestehen nach dem Switch weiter und folgen dem aktiven Charakter. Der Skill regeneriert eine feste Energiemenge (bei Stufe 10: 33; der Burst kostet 70 – effektiv braucht er dann nur noch etwa 37); deshalb das Skill-Talent nicht außer Acht lassen. Schwächen: ohne weiteren Hexerei-Charakter ist der RES-Shred nicht maximal; Cryo und Hydro werden nicht gemindert – für Hydro-/Cryo-DPS nur bedingt gut; der Eigenschaden liegt ohne Team-Buffs am unteren Ende.",
+ "hinweis": "Stat Goals: ATK 2500+ (wegen des Passivs empfohlen), CRIT Rate/DMG 70/140 oder 80/160 (1:2), EM 200+ für Vape/Melt (Dark-Decay-Form), ER 100-150 % mit weiterem Pyro-Teammate bzw. 120-150 % ohne – dank Skill-Energieregenerierung niedrig. Main Stats: Sands ATK%, Goblet Pyro-SCH% oder ATK%, Kreis CRIT Rate oder DMG; Nebenwerte CRIT = CRIT > ATK% > EM. 2er Burst-SCH plus 2er Pyro-SCH ist die ideale Übergangskombination, solange das 4er-Set fehlt. Moonweaver's Dawn gibt es gratis nach der World Quest 'Polkka Beneath the Moon's Oracle' (Nod-Krai); Harbinger of Dawn (3★, CRIT-DMG-Hauptstat, über Banner oder Kaeyas Story-Quest) ist die F2P-Alternative – die Bedingung ist off-field leicht zu erfüllen. Rotation: Supports mit langer Dauer zuerst → Durin Skill → erneut Skill (White Flame) oder Normal-Angriff (Dark Decay) → Burst → Supports mit kurzer Dauer → On-Field-DPS. Teams: Varka-Premium (Durin/Varka/Nicole/Prune – Durin senkt in der Dragon-of-White-Flame-Form den RES und profitiert voll von Nicole-Buffs), Vape-Team mit Lohen (+Nicole/Citlali – Lohens schnelle Cryo-Auftragung ermöglicht Durins Dark-Decay-Form), F2P mit Fischl/Noelle/Bennett (aktiviert Fischls Hex-Effekt, senkt Geo-RES für Noelle, Bennett gibt ATK)."
+}

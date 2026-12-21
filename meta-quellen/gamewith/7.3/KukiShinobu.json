@@ -1,0 +1,103 @@
+{
+ "waffen": [
+  {
+   "key": "XiphosMoonlight",
+   "rang": 1,
+   "notiz": "Hyperbloom-Bestwahl: EM-Substat; erhöht die Team-ER auf Basis ihrer EM"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 2,
+   "notiz": "EM plus Team-Buffs – in einigen Teams wirkungslos, bufft aber mehr als Xiphos' Moonlight"
+  },
+  {
+   "key": "KeyOfKhajNisut",
+   "rang": 3,
+   "notiz": "Heiler-Bestwahl: HP plus 80 % und Team-EM auf Basis ihrer HP – stärkt Heilung und Reaktionen"
+  },
+  {
+   "key": "TheDockhandsAssistant",
+   "rang": 4,
+   "notiz": "Heiler: HP-Substat plus EM-Buff für mehr Heilung und Energie-Regeneration"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 5,
+   "notiz": "Heiler: HP je nach Verfeinerung; CRIT-Buff wird als Heilerin kaum genutzt"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 6,
+   "notiz": "Heiler: ER statt HP; macht sie zur Batterie – CRIT-Rate-Investition nötig"
+  },
+  {
+   "key": "IronSting",
+   "rang": 7,
+   "notiz": "F2P (Schmiede): guter EM-Anstieg; der Reaktions-SCH-Bonus verlangt Feldzeit – für beide Builds nutzbar"
+  },
+  {
+   "key": "ToukabouShigure",
+   "rang": 8,
+   "notiz": "F2P (3.3-Event): EM-Statstick wie Iron Sting; mehr Schaden gegen markierte Gegner – betrifft Hyperbloom nicht"
+  },
+  {
+   "key": "SapwoodBlade",
+   "rang": 9,
+   "notiz": "F2P (Sumeru-Schmiede): EM-Buff fürs Team bei Dendro-Reaktionen – beste F2P-Option für die Heilerin, da es kein F2P-HP-Schwert gibt"
+  }
+ ],
+ "sets": [
+  {
+   "key": "FlowerOfParadiseLost",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Hyperbloom-Set – erhöht Hyperbloom-SCH und EM"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Hyperbloom-Alternative – stärkt EM stark, ohne Hyperbloom-SCH-Bonus"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Bestes Heiler-Set – ihr Skill schafft Off-Field-SCH und löst den ATK-Buff aus; der HP-Bonus stärkt die Heilung"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "eleMas",
+   "hp_"
+  ],
+  "goblet": [
+   "eleMas",
+   "hp_"
+  ],
+  "circlet": [
+   "eleMas",
+   "hp_",
+   "heal_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "eleMas"
+  },
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  7,
+  10,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Kuki Shinobu ist eine Electro-Off-Field-Heilerin und Sub-DPS (4★, Tier A; Off-Field S): Hybrid aus Heilerin und Electro-Applierin. Ihr Skill (Grasring der Reinigung) erzeugt einen Grasring um den aktiven Charakter, der alle 1,5 s Electro-SCH macht und nach ihrer maximalen HP heilt – kostet aber 30 % ihrer HP (kann sie nur auf 20 % senken). Ihre Heilung skaliert mit HP und EM; ihr Burst ist optional und macht als reine Heilerin ohne CRIT wenig Schaden, deshalb braucht sie keine ER. Zwei Wege: als Hyperbloom-Sub-DPS mit vollem EM-Bau (die Heilung bleibt ähnlich) oder als reine Heilerin mit HP-Bau. Vorteile: sie braucht nur den Skill für Heilung und Off-Field-SCH; mit vollem EM ist sie Heilerin und Hyperbloom-Sub-DPS in einem. Nachteil: vor C6 kann sie Ausschlag geben, weil der Skill 30 % ihrer HP zieht und der Ring ohne Unverwundbarkeitsframe wirkt. Sie ist eine sehr gute Heilerin, wenn das Team Heilung braucht.",
+ "hinweis": "Zwei Builds. Hyperbloom (Sub-DPS): Stat Goals EM 1000+, HP 20.000 – als Hyperbloom-Sub-DPS zählt nur EM und ihr Level; Main Stats Sands, Goblet und Kreis alle EM; Nebenwerte EM > HP%. Heilerin: Stat Goals HP 30.000, EM 200; Main Stats Sands HP%, Goblet HP%, Kreis Heilungs-Bonus oder HP%; Nebenwerte HP% > EM. Sets: Flower of Paradise Lost 4 ist das beste Hyperbloom-Set (Hyperbloom-SCH plus EM), Gilded Dreams 4 als EM-Alternative, Tenacity of the Millelith 4 das beste Heiler-Set (ATK-Buff fürs Team plus HP). Waffen (Hyperbloom): Xiphos' Moonlight beste Wahl (EM plus Team-ER), Freedom-Sworn und Key of Khaj-Nisut folgen; F2P Iron Sting (bevorzugt, noch erhältlich) oder Toukabou Shigure. Waffen (Heiler): Key of Khaj-Nisut beste Wahl, The Dockhand's Assistant und Primordial Jade Cutter, Favonius Sword (Batterie); F2P Sapwood Blade (beste, da es kein F2P-HP-Schwert gibt), Iron Sting, Toukabou Shigure. Rotation: andere Supports aktivieren → zu Shinobu wechseln und den Skill nutzen → zum On-Field-Charakter (sie geht vorher, damit die Heilung sofort wirkt). Teams: Hyperbloom mit Alhaitham/Nahida/Yelan (nur Skill in der Rotation; Alhaitham macht Dendro-SCH, Nahida shreddet Dendro; Furina würde Alhaitham buffen, aber Shinobus Heilung ist dann zu niedrig), Aggravate mit Clorinde/Nahida/Xilonen (sie ist Batterie und ATK-Buffer für Clorinde, Xilonen bufft Electro; Nahida trägt Dendro off-field auf), F2P-Hyperbloom mit Barbara/Dendro-Reisendem/Collei (Barbara trägt Hydro auf, Shinobu und Barbara heilen). Konstellationen: C2 > C4 oder C6 – C2 (+3 s Ring-Dauer) ist ein guter Stopp, da die meisten Teams stark von ihrem Grasring abhängen; C4 (AoE-Electro-Nachschlagenschaden bei Normal-/Charged-/Sturztreffern, 9,7 % ihrer max. HP, hält die Quicken-Aura etwas länger); C6 ist der größte SCH-Anstieg (Überleben bei tödlichem Schaden plus 150 EM unter 25 % HP); C0 ist ohne Probleme nutzbar."
+}

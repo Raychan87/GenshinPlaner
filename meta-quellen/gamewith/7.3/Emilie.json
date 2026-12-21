@@ -1,0 +1,98 @@
+{
+ "waffen": [
+  {
+   "key": "LumidouceElegy",
+   "rang": 1,
+   "notiz": "Signatur: CRIT-Rate-Hauptstat erleichtert den CRIT-DMG-Aufbau; alle Passiv-Boni wirken bei ihr stark, und der zusätzliche Energiegewinn hält den Burst zuverlässig am Laufen – ein Pull lohnt sich auch ohne Emilie"
+  },
+  {
+   "key": "CalamityQueller",
+   "rang": 2,
+   "notiz": "Große ATK-Werte – gut für ihren Off-Field-SCH"
+  },
+  {
+   "key": "StaffOfTheScarletSands",
+   "rang": 3,
+   "notiz": "Geteilter 3. Rang: limitierter 5★-CRIT-Statstick – ähnliche Leistung mit kleinen Unterschieden, nutzbar, wenn man ihn hat"
+  },
+  {
+   "key": "StaffOfHoma",
+   "rang": 4,
+   "notiz": "Geteilter 3. Rang: limitierter 5★-CRIT-Statstick – ähnliche Leistung mit kleinen Unterschieden, nutzbar, wenn man ihn hat"
+  },
+  {
+   "key": "Deathmatch",
+   "rang": 5,
+   "notiz": "Battle Pass: CRIT-Hauptstat erleichtert das Gleichgewicht; enttäuscht allerdings ohne volle Verfeinerung"
+  },
+  {
+   "key": "MissiveWindspear",
+   "rang": 6,
+   "notiz": "Beste F2P-Option (Event Of Ballads and Brews, nicht mehr verfügbar): viel ATK%, das sie gut gebrauchen kann"
+  },
+  {
+   "key": "BlackcliffPole",
+   "rang": 7,
+   "notiz": "2. F2P-Option (Starglitter-Shop): CRIT-DMG-Hauptstat für das ideale CRIT-Verhältnis; der Passiv braucht Gegnerkills und ist in Einzel- wie Multi-Ziel-Kämpfen schwer aufrechtzuerhalten"
+  },
+  {
+   "key": "KitainCrossSpear",
+   "rang": 8,
+   "notiz": "3. F2P-Option (Inazuma-Schmiede): gibt Energie, die sie für den Burst bei Bedarf braucht, plus ordentlich ATK; der EM-Teil ist suboptimal, da der Großteil des Laternen-Schadens aus dem Passiv Nachklingender Wohlgeruch kommt (kein Skill-SCH) – ohne andere Option die nutzbarste Schmiedewaffe"
+  }
+ ],
+ "sets": [
+  {
+   "key": "UnfinishedReverie",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "BiS-Set: Schadensbuff nach Kampfende und gegen brennende Gegner – maximiert den Eigenschaden als Burning-Sub-DPS"
+  },
+  {
+   "key": "DeepwoodMemories",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Gibt ihr Dendro-SCH-Bonus und den Dendro-RES-Shred für einen Dendro-DPS wie Kinich – opfert Eigenschaden, ist aber die bessere Wahl, wenn sonst niemand im Team das Set trägt"
+  },
+  {
+   "key": "GildedDreams",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Nur die Wahl, wenn sie in Nilou-Teams spielt (oder 2er-EM) – ihr Burst trägt AoE-Dendro, aber es ist nicht die idealste Nutzung ihres Kits"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "atk_"
+  ],
+  "goblet": [
+   "dendro_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  9,
+  10
+ ],
+ "krit_wert": 180,
+ "notiz": "Emilie ist Dendro-Off-Field-Sub-DPS (5★, Tier S): Ihr Skill erschafft eine Laterne des sanften Lichts – ihre Haupt-Schadensquelle; sie steigt von Stufe 1 auf 3, wenn sie Essenz von brennenden Gegnern (Burning) sammelt; mehr Stufe bedeutet mehr Schaden, mehr Reichweite und mehr Feuerrate. Am besten läuft sie in Burning-Teams mit Pyro-Charakteren, die Burning verlängern, und einem On-Field-DPS, der von der konsistenten Pyro-Auftragung profitiert (Melt, Vape, Mono-Pyro oder Burning-orientiert). Sehr einfach zu spielen, trägt ordentlich bei und braucht weder Konstellationen noch die Signatur zwingend. EM ist unnötig: die Burning-Verstärkung skaliert mit ATK, und der Großteil des Laternen-Schadens kommt aus ihrem Passiv Nachklingender Wohlgeruch (kein Skill-SCH). C6 lässt sie auch als On-Field-DPS mit Normal-Angriffen spielen. Schwächen: keine Team-Buffs – sie ist oft ersetzbar, sogar in ihren besseren Teams; ihr Pull-Wert ist niedriger als der von stärkeren DPS oder Buffern; die F2P-Waffenoptionen sind begrenzt.",
+ "hinweis": "Stat Goals: ATK 2000+ (2400 ideal), CRIT Rate 80-90 %+, CRIT DMG 210-220 %+; etwas ER für Burst-Uptime – der Burst macht viel Schaden. Main Stats: Sands ATK%, Goblet Dendro-SCH%, Kreis CRIT Rate oder DMG; Nebenwerte CRIT = CRIT > ATK% > ER – EM meiden, ihr Schaden kommt nicht direkt aus der Burning-Reaktion. Lumidouce Elegy gibt zusätzlich Energie – der Burst läuft dadurch zuverlässig. F2P: Missive Windspear am besten (Event, nicht mehr verfügbar), Blackcliff Pole (Starglitter-Shop), Kitain Cross Spear (Inazuma-Schmiede – Energie plus ATK; EM-Teil suboptimal). Team der Übersicht: Bennett, Mavuika, Kinich (Burning)."
+}

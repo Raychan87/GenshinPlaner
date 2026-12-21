@@ -1,0 +1,100 @@
+{
+ "waffen": [
+  {
+   "key": "KeyOfKhajNisut",
+   "rang": 1,
+   "notiz": "Beste Wahl: HP-Substat (66,2 %) plus weiteren HP-Buff macht den Schild deutlich stärker; Team-EM nach ihrer max. HP; der Skill muss Gegner auf dem Feld treffen"
+  },
+  {
+   "key": "FreedomSworn",
+   "rang": 2,
+   "notiz": "Bufft Team-ATK und Normal-/Charged-/Sturz-SCH; sie muss zweimal Reaktionen auslösen (off-field möglich); macht den Schild nicht stärker, hilft aber dem DPS"
+  },
+  {
+   "key": "PrimordialJadeCutter",
+   "rang": 3,
+   "notiz": "CRIT-Rate-Substat (44,1 %) plus 20 % HP; beste Wahl, wenn sie mehr Schaden machen soll (ihr Burst-SCH basiert auf max. HP)"
+  },
+  {
+   "key": "TheDockhandsAssistant",
+   "rang": 4,
+   "notiz": "Beste F2P-Option für den Schild: HP-Substat (41,3 %); EM und Energie bei Heilung – da ihr Schild sie aber selten heilen lässt, wirkt das wenig; limitiert"
+  },
+  {
+   "key": "SacrificialSword",
+   "rang": 5,
+   "notiz": "ER-Substat (61,3 %); Skill-Reset für einen frischen Schild; sie braucht wenig ER, deshalb ist die Substat schwach"
+  },
+  {
+   "key": "HarbingerOfDawn",
+   "rang": 6,
+   "notiz": "CRIT-DMG-Substat (46,9 %) plus großer CRIT-Rate-Buff (nur über 90 % HP); als 3★ leicht auf R5; macht den Schild nicht stärker, aber erhöht den Schaden stark"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 7,
+   "notiz": "Erzeugt Energie-Partikel fürs Team (nur auf dem Feld – mit dem ersten Skill-Treffer auslösen); macht den Schild nicht stärker"
+  },
+  {
+   "key": "FesteringDesire",
+   "rang": 8,
+   "notiz": "F2P (altes Event): ER-Substat (45,9 %); erhöht den Skill-SCH inklusive Sternschnuppen; nicht mehr erhältlich"
+  }
+ ],
+ "sets": [
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set – der 2er-HP-Bonus stärkt Schild und Burst-SCH, der 4er-Effekt gibt dem Team ATK plus stärkere Schilde; löst aus, wenn ihr Skill-SCH trifft"
+  },
+  {
+   "key": "BlizzardStrayer",
+   "teile": 2,
+   "rang": 2,
+   "notiz": "2er-Cryo-SCH plus 2er HP (z. B. Tenacity) – balanciert Schildstärke und Schaden; gut als Übergang beim Farmen"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Der 4er-Effekt erhöht Team-ATK bei ihrem Burst (Dauer passt zum Burst); darauf achten, dass kein anderes Teammitglied Noblesse trägt"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_"
+  ],
+  "goblet": [
+   "hp_",
+   "cryo_dmg_"
+  ],
+  "circlet": [
+   "hp_",
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  }
+ ],
+ "talente": [
+  7,
+  10,
+  9
+ ],
+ "krit_wert": null,
+ "notiz": "Layla ist eine Cryo-Off-Field-Schild-Trägerin (4★, Tier A; Off-Field A, Sustain A): ihr Skill (Nacht des feierlichen Fokus) hebt einen nach ihrer max. HP skalierenden Schild (250 % Absorption gegen Cryo) und macht AoE-Cryo-SCH. Der Schild hält 12 s, der Skill-Abklang beträgt ebenfalls 12 s – sie kann das Team also durchgehend schilden. Solange der Schild aktiv ist, sammelt er Nachtsterne; bei 4 schießen sie als suchende Sternschnuppen (Cryo-SCH) auf Gegner, und jeder Nachtstern stärkt den Schild um 6 % (max. 4). Nachtsterne gibt es alle 1,5 s (solange der Schild hält), 2 wenn der geschilderte Charakter einen Skill nutzt, und 1 bei jedem Burst-Treffer. Ihr Burst (Traum des Sternenstrom-Schüttlers, 40 Energie, 12 s) feuert off-field HP-basierte Geschosse auf Gegner – gut gegen einzelne Ziele wie Bosse und zuverlässig für Reaktionen mit Hydro oder Pyro. Die Paarung mit Charakteren, die oft Skills nutzen, beschleunigt die Sternschnuppen. Vorteile: Schild immer verfügbar (eine der stärksten 4★-Schilde); Sternschnuppen und Burst tragen Cryo konstant off-field auf (gut für Freeze und Melt); Schild-, Burst- und Sternschnuppen-SCH skalieren alle mit max. HP (einfach zu bauen); Burst kostet nur 40 Energie. Schwächen: ihr persönlicher Schaden ist recht niedrig; bis C4 gibt es keine Team-Buffs; die erste Sternschnuppen-Welle kommt erst nach 4 Nachtsternen; sie erzeugt wenige Energie-Partikel.",
+ "hinweis": "Build: Stat Goals max. HP 30.000+ (HP entscheidet über Schild, Burst- und Sternschnuppen-SCH), ER 100-120 % (100 %+ mit einem weiteren Cryo-Charakter); CRIT nur optional für einen Schadensbau (50 %+ Rate, 100 %+ DMG). Main Stats Sands HP%, Goblet HP% oder Cryo-SCH%, Kreis HP% oder CRIT Rate/DMG; Nebenwerte HP% > ER > CRIT Rate (mit Favonius Sword) > CRIT DMG. Sets: Tenacity of the Millelith 4 ist das beste Set (HP plus Team-ATK und stärkere Schilde), 2er HP plus 2er Cryo (Blizzard Strayer) balanciert Schild und Schaden, Noblesse Oblige 4 gibt Team-ATK bei ihrem Burst. Waffen: Key of Khaj-Nisut beste Wahl (HP plus Team-EM), Freedom-Sworn (Team-Buffs) und Primordial Jade Cutter (für mehr Eigenschaden) folgen; F2P The Dockhand's Assistant (Schild), Sacrificial Sword oder Favonius Sword (Team-Support), Harbinger of Dawn (leichter SCH-Anstieg), Festering Desire (Skill-SCH). Layla hat keine Signatur. Rotation: nur kurz Feldzeit – Skill (Schild), dann Burst, dann wechseln; Schild und Burst halten je 12 s und decken die ganze DPS-Kombo ab. Teams: bestes Team das Skirk-Freeze-Team mit Escoffier/Furina (nur Hydro und Cryo für Skirks Passiv-Buff; Escoffier senkt Hydro- und Cryo-RES um bis zu 55 %; Laylas Tenacity erhöht Skirk ATK, ab C4 auch deren Normal-/Charged-SCH; Furina bufft das Team; Alternativen Wriothesley/Ayato, Mika/Charlotte, Mona/Kokomi), Arlecchino-Melt mit Bennett/Citlali (zwei Cryo-Applier für häufigeres Melt; zwei Schilde machen es sicher), Chasca-Team mit Furina/Bennett (drei Elemente für vollen Buff; C4 bufft ihren Charged Attack), Ayaka-Freeze mit Yelan/Kokomi (Cryo hält Freeze; Hydro-Resonanz erhöht ihre max. HP), F2P mit Chongyun/Xingqiu/Barbara (mit Chongyuns Cryo-Infusion kann Layla On-Field-DPS sein). Konstellationen: C1 > C3 > C6 – C1 ist ihre stärkste (Schild-Absorption plus 20 % und ein schwächerer Schild für nahe Teammitglieder ohne Schild – nützlich im Koop), C3 (+3 Skill-Stufen), C6 (+40 % SCH für Sternschnuppen und Burst-Geschosse, schnellere Nachtsterne); als 4★ kommen ihre Konstellationen über Rate-ups und den Laden oft nebenbei zustande; C0 funktioniert bereits gut als Schilder."
+}

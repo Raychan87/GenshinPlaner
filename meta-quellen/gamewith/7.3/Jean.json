@@ -1,0 +1,91 @@
+{
+ "waffen": [
+  {
+   "key": "FreedomSworn",
+   "rang": 1,
+   "notiz": "Kazuhis Signatur: zusätzlicher Buff für ihre Support-Fähigkeiten plus hohe Basis-ATK für mehr Heilung"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 2,
+   "notiz": "Hohe ER-Substat – mehr Energie pro Partikel; der Passiv erzeugt zusätzlich Partikel – niedrigerere Basis-ATK, aber ausgezeichnet für den Burst-Takt"
+  },
+  {
+   "key": "AquilaFavonia",
+   "rang": 3,
+   "notiz": "Hohe Basis-ATK für mehr Heilung – die Physical-Substat bringt ihr wenig"
+  },
+  {
+   "key": "SkywardBlade",
+   "rang": 4,
+   "notiz": "ER- und ATK-Statstick"
+  },
+  {
+   "key": "AmenomaKageuchi",
+   "rang": 5,
+   "notiz": "Beste F2P-Option (Inazuma-Schmiede): ATK-Mainstat erhöht die Heilung; pro verwendetem Skill werden bis zu 12 fixe Energie bei Burst zurückerstattet; R5"
+  },
+  {
+   "key": "SerenitysCall",
+   "rang": 6,
+   "notiz": "2. F2P-Option (Nod-Krai-Schmiede): bester ER-Statstick – dieselbe ER wie Favonius Sword; da sie vom HP-Buff nicht profitiert, braucht sie keine Maximalverfeinerung"
+  },
+  {
+   "key": "FinaleOfTheDeep",
+   "rang": 7,
+   "notiz": "3. F2P-Option (Fontaine-Schmiede): ATK-Statstick; den Bond of Life per Skill lässt sie per Burst leicht löschen; R5 für den vollen ATK-Anstieg"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set für ihre Support-Rolle – shreddet den RES des geswirbelten Elements um 40 % für 10 s, sodass Pyro-, Hydro-, Electro- und Cryo-Charaktere mehr Schaden machen"
+  },
+  {
+   "key": "SongOfDaysPast",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Zweites bestes Support-Set – erhöht die Heilung und wandelt sie in einen Team-SCH-Buff um (bis 15.000 erfasste Heilung inklusive Überfluss; 8 % davon als Buff für den aktiven Charakter)"
+  },
+  {
+   "key": "OceanHuedClam",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Schadensorientierte Heiler-Variante – erhöht die Heilung und macht Physical-SCH basierend auf der geheilten Menge (inklusive Überfluss)"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "heal_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  8,
+  9,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Jean ist eine Anemo-Off-Field-Heilerin und Support (5★, Tier A; Sustain S): Heilerin und Viridescent-Venerer-Trägerin für jedes Team – ihr Burst (Löwenzahnbrise) heilt sofort und über Zeit im Feld, trägt den Figuren dauerhaft Anemo auf (mit Bennetts Burst entsteht so die Sunfire-Kombination: ständig neue Pyro-Auftragung über Swirl) und macht Schaden an Gegnern, die das Feld betreten oder verlassen. Ihr Skill (Luftdruckschwert) hebt Gegner an und wirft sie weg (Fall-SCH – man kann sie so auch in die Leere oder Wasser werfen; so gestorbene Gegner lassen keine Beute fallen). Ihr Passiv Folge dem Wind erstattet 20 % der Burst-Energie zurück (16 von 80) – dadurch reichen moderatere ER-Werte; ihre Normal-Angriffe haben zudem eine 50-%-Chance, dem Team Heilung nach 15 % ihrer ATK zu geben (kleiner Zufalls-Bonus – macht sie als On-Field-Heilerin nutzbar, aber unzuverlässig). Schaden und Heilung skalieren mit ihrer ATK – zwei ATK%-Hauptwerte sind valide, ein ER-Sands ebenfalls (die Heilung kommt überwiegend aus dem Burst). Schwächen: ihr Heil-Feld ist statisch (bei Kampfverlagerung muss man umpositionieren); ihr Skill-SCH ist gut, aber schwächer als bei spezialisierten DPS.",
+ "hinweis": "Zwei Builds – Heiler und Sunfire. Heiler: ATK 2000+, ER 180 %+ (ihr Burst kostet 80 Energie, aber ihr Passiv erstattet 20 % davon; mit Favonius Sword und auf sie gelenkten Partikeln sicher jede Rotation); Main Stats Sands ER oder ATK%, Goblet ATK%, Kreis Heilungs-Bonus oder CRIT Rate (mit Favonius Sword erst CRIT Rate sicherstellen); Nebenwerte CRIT Rate (mit Favonius) > ER > ATK%. Sunfire: EM 1000+ und ER 180 %+ – Bennett übernimmt die Heilung, EM stärkt ihre Swirl-SCH und beschleunigt das Abschmelzen von Gegnerschilden; Main Stats Sands ER oder EM, Goblet EM, Kreis EM; Nebenwerte EM > ER > ATK%. Ein 2er-ER-Set geht auch – die ER bekommt man aber über Waffe und Hauptwerte leicht. Sets: Viridescent Venerer 4 ist das beste Set für ihre Support-Rolle, Song of Days Past 4 das zweite Support-Set, Ocean-Hued Clam 4 für die schadensorientierte Heiler-Variante. Waffen: Freedom-Sworn ist beste Wahl (Kazuhis Signatur – zusätzlicher Buff für ihre Support-Fähigkeiten plus hohe Basis-ATK); Favonius Sword die ausgezeichnete 4★-Option (ER plus Partikel); Aquila Favonia und Skyward Blade sind Statsticks – Jean hat als Standard-Banner-Charakterin keine Signatur. F2P: Amenoma Kageuchi (beste – Inazuma-Schmiede: ATK plus Energie-Rückerstattung bei Burst), Serenity's Call (Nod-Krai-Schmiede – bester ER-Statstick), Finale of the Deep (Fontaine-Schmiede – ATK-Statstick; Bond of Life per Skill, per Burst löschbar; R5 nötig). Rotation: als VV-Trägerin direkt vor dem Haupt-DPS (der VV-Debuff hält kurz): Supports aktivieren → Element zum Swirlen auftragen → Jean Skill → Burst → DPS; ohne VV flexibel – mit Furina nach Furina, im Sunfire-Team nach Bennett. Teams: bestes Team Furina/Mavuika/Citlali (als VV-Trägerin und Heilerin unterstützt sie jeden PHEC-Schadensdealer ohne Team-Auflagen; Furinas Fanfare stapelt schneller durch ihre Heilung; Citlali kann das Scroll-Set tragen, damit Jean ein Heil-Set nutzt); in Lunar-Charged-Teams gibt sie neben Heilung und RES-Shred wenig – dort bufft Sucrose mit EM stärker; Sunfire-Team mit Bennett/Raiden/Furina (Bennetts Selbst-Auftragung plus ihr Burst tragen Pyro schnell auf; Raiden ist DPS und Electro-Applier, Furina bufft und trägt Hydro auf); F2P-Overload mit Razor/Fischl/Bennett (Razor und Fischl sind Hexerei-Charaktere, die sich gegenseitig buffen). Konstellationen: C4 > C2 – C4 senkt im Burst-Feld den Anemo-RES aller Gegner um 40 %, C2 gibt beim Einsammeln von Partikeln +15 % Lauftempo und Angriffstempo für 15 s; Jean ist bereits mit C0 großartig – Konstellationen sind willkommene Bonusse; als Zieh-Priorität gilt Primordial Jade Cutter > C4 > C2 (universelle 5★-Klinge mit CRIT Rate; ihr HP-zu-ATK-Passiv profitiert direkt von ihrer ATK-Skalierung)."
+}

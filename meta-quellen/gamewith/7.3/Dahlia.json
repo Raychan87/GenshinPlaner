@@ -1,0 +1,92 @@
+{
+ "waffen": [
+  {
+   "key": "KeyOfKhajNisut",
+   "rang": 1,
+   "notiz": "HP-Statstick für Schwert-Charaktere; der EM-Buff passt nicht zu ihm – die beste Premium-Option"
+  },
+  {
+   "key": "TheDockhandsAssistant",
+   "rang": 2,
+   "notiz": "2. bester HP-Statstick; ähnlich wie Key of Khaj-Nisut ist der EM-Buff für sein Kit wertlos"
+  },
+  {
+   "key": "FavoniusSword",
+   "rang": 3,
+   "notiz": "Aufladeraten-Statstick; braucht etwas CRIT, damit die Partikel zuverlässig entstehen"
+  },
+  {
+   "key": "SacrificialSword",
+   "rang": 4,
+   "notiz": "Gleiche ER-Substat wie Favonius; der Reset-Effekt ist schwächer, weil sein Skill nur einmal trifft – Sacrifice-Waffen leben von Multi-Hit-Skills"
+  },
+  {
+   "key": "FleuveCendreFerryman",
+   "rang": 5,
+   "notiz": "Beste F2P-Option (Fontaine-Fischer): ER-Substat und Skill-basierter Buff – stark für die ER-Ziele"
+  },
+  {
+   "key": "SapwoodBlade",
+   "rang": 6,
+   "notiz": "2. F2P-Option (Sumeru-Schmiede): ER-Statstick; der Passiv ist in Dendro-Reaktions-Teams gut"
+  },
+  {
+   "key": "SkyriderSword",
+   "rang": 7,
+   "notiz": "3. F2P-Option (Banner oder NPC Pan Guan'er): die höchste ER-Substat unter den F2P-Optionen; der Bewegungs-Geschwindigkeits-Buff ist für ihn wertlos"
+  },
+  {
+   "key": "FesteringDesire",
+   "rang": 8,
+   "notiz": "4. F2P-Option (1.2-Event): ER-Statstick; der Skill-SCH ist für ihn, der nicht Schaden machen soll, unnötig"
+  }
+ ],
+ "sets": [
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Standard: Team-ATK-Buff nach dem Burst (der jede Rotation kommt); der Burst-SCH-Bonus des Sets hat bei ihm wenig Zweck"
+  },
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Wenn jemand sonst Noblesse trägt; kleiner Team-SCH-Buff (er hat keinen Zugang zum Nightsoul-Zustand), zusätzlich Energie-Restore, wenn Natlan-Charaktere im Team sind"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Alternative: der 2er gibt HP, der 4er Team-ATK bei Skill-Treffer"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "hp_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "hp_"
+  ],
+  "circlet": [
+   "hp_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "hp_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  1,
+  8,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Dahlia ist Hydro-Off-Field-Support (4★, Tier C): Sein Burst gibt dem aktiven Charakter Favonian Favor – ein HP-skalierendes Schild plus Angriffs-Geschwindigkeits-Buff (0,5 % je 1.000 max. HP, Cap 20 %; nur 2 % schwächer als Mikas Buff) – und ist damit auf normale Angriffe schnelle DPS spezialisiert. Benison-Stapel erneuern das Schild (vier Normal-Attacken-Treffer des aktiven Charakters = 1 Stapel, Freeze-Auslösung = 2 Stapel; beides setzt den aktiven Burst voraus). Er kann nicht regelmäßig Hydro auftragen und braucht dafür einen zweiten Hydro-Charakter. Das Schild ist auch mit hohen HP zerbrechlich; der Angriffs-Geschwindigkeits-Buff setzt einen aktiven Schild voraus – Ausweichmanöver halten ihn aufrecht. Er skaliert nur mit max. HP und ist dadurch leicht zu builden; burst-abhängig, weshalb ER neben HP Vorrang hat. Der Skill kann auch für Höhen genutzt werden.",
+ "hinweis": "Stat Goals: HP 40.000+, ER 180 %+. Noblesse Oblige 4 ist Standard, Scroll of the Hero of Cinder City 4 wenn jemand sonst Noblesse trägt; 2er-ER/2er-HP mit sehr guten Substats als Übergang, solange das 4er-Set fehlt. Rotation: zuerst die Fähigkeiten der anderen, dann Dahlia (Skill tippen, dann Burst), dann der On-Field-DPS – am besten als letzten Support einsetzen, weil sein Buff kurze Standzeit hat; der Skill hat eine gehaltene Version zur Positionierung; mit Scroll-Set zuerst das zu buffende Element auftragen. Teams: Skirk/Escoffier/Furina (Freeze – die Elementar-Resonanz senkt Skirks CRIT-Bedarf, Furina skaliert mit HP), Arlecchino-Hydro-Resonanz (Bennett/Yelan; Xingqiu als Alternative für Unterbrechungswiderstand), F2P mit Freminet/Fischl/Xingqiu (Superconduct-Shatter – Freminets Normal-Angriffe profitieren vom Angriffs-Tempo, Xingqius Freeze gibt gelegentlich Benison-Stapel)."
+}

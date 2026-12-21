@@ -1,0 +1,103 @@
+{
+ "waffen": [
+  {
+   "key": "SymphonistOfScents",
+   "rang": 1,
+   "notiz": "Escoffiers Signatur: ATK plus weiterer ATK, solange der Träger off-field ist; wenn der Träger heilt, bekommt das Team einen großen ATK-Buff – leicht auslösbar; bringt aber keine ER – die gleicht er über Artifacts aus"
+  },
+  {
+   "key": "CalamityQueller",
+   "rang": 2,
+   "notiz": "Viel ATK; ihre Passiv-Bedingungen erfüllt sie leicht; keine Energie – über ER-Sands und Substats ausgleichen"
+  },
+  {
+   "key": "EngulfingLightning",
+   "rang": 3,
+   "notiz": "Der ATK-Anstieg folgt ihrer ER über 100 %; nach dem Burst mehr ER – besonders gut ohne weiteren Electro-Charakter im Team"
+  },
+  {
+   "key": "FavoniusLance",
+   "rang": 4,
+   "notiz": "ER-Substat plus Energie für das ganze Team; CRIT Rate für den zuverlässigen Passiv nötig; R5 am besten"
+  },
+  {
+   "key": "SkywardSpine",
+   "rang": 5,
+   "notiz": "ER plus hohe Basis-ATK als Statstick – keine weitere Team-Nützlichkeit"
+  },
+  {
+   "key": "VortexVanquisher",
+   "rang": 6,
+   "notiz": "Hohe Basis-ATK plus ATK%-Substat für ihren Buff – die ER fehlt, kommt aber über Artifacts"
+  },
+  {
+   "key": "TamayurateiNoOhanashi",
+   "rang": 7,
+   "notiz": "Beste F2P-Option (Event, nicht mehr verfügbar): ER-Substat; solide Basis-ATK plus ATK- und Tempobuff 10 s nach dem Skill; R5"
+  },
+  {
+   "key": "MissiveWindspear",
+   "rang": 8,
+   "notiz": "2. F2P-Option (Event, nicht mehr verfügbar): ähnliche Basis-ATK und ATK-Buff wie Tamayuratei, aber ohne ER-Substat – als einzige Electro im Team schwerer zu handhaben; R5"
+  },
+  {
+   "key": "PrototypeStarglitter",
+   "rang": 9,
+   "notiz": "Geteilter 3. F2P-Rang (Schmiede): ER-Substat für den Burst-Takt; R5; bis zur besseren Waffe nutzbar"
+  },
+  {
+   "key": "TheCatch",
+   "rang": 10,
+   "notiz": "Geteilter 3. F2P-Rang (Fischen und Schmiede): ER-Substat; R5; bis zur besseren Waffe nutzbar"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bestes Set: der 2er-Effekt gibt Energie, wenn ein nahes Teammitglied Energie gibt (hilft beim Burst-Laden); der 4er-Effekt gibt als Natlan-Charakterin viel Elementar-SCH-Bonus – leicht auslösbar"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Gute Option wegen des ATK%-Buffs – sinnvoll, wenn sonst schon das Cinder-City-Set getragen wird"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_",
+   "atk_"
+  ],
+  "goblet": [
+   "atk_"
+  ],
+  "circlet": [
+   "atk_",
+   "critRate_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "atk_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "atk"
+  }
+ ],
+ "talente": [
+  1,
+  7,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Iansan ist eine Electro-Off-Field-Support (4★, Tier S; Support-Bewertung SS): ATK-Buffer für ATK-skalierende Charaktere – ihr Burst (Drei Prinzipien der Stärke) gewährt dem aktiven Charakter einen ATK-Buff, der auf Iansans totaler ATK und ihren Nachtseelenpunkten basiert (nicht auf Basis-ATK – ähnlich wie Shenhe). Der Buff-Mechanismus folgt dem Charakter (kein Kreisradius wie bei Bennett), verbraucht 6 Nachtseelenpunkte pro Sekunde und verschwindet, wenn sie aufgebraucht sind oder die Dauer endet. Ab 42 Nachtseelenpunkten gibt er einen kräftigen ATK-Anteil (27 % ihrer totalen ATK, maximal je nach Talentstufe), darunter nur wenig pro Punkt – Punkte gewinnt sie, wenn sich der On-Field-Charakter bewegt (Dashes und Sturzangriffe zählen) oder Nachtseelenpunkte verbraucht oder erholt; mobile DPS wie Varesa, Kinich, Mavuika oder Chasca halten den Buff daher am höchsten. Zusätzlich heilt sie für 10 s lang den On-Field-Charakter, sobald sie Nachtseelenpunkte erzeugt – sehr gering (alle 2,8 s), nur als Add-on zum ATK-Buff. Ihr Skill (Schnell wie der Blitz) ist ein Mobilitäts-Skill mit Sprint – großartig zur Erkundung, besonders in Natlan. Schwächen: verlangt hohe Mobilität des On-Field-Charakters; der Buff fällt unter 42 Punkten stark ab; die Heilung reicht nicht als alleinige Sustain.",
+ "hinweis": "Stat Goals: ATK 3000+, CRIT Rate 50 %+ (mit Favonius Lance), CRIT DMG optional, ER 220-270 % ohne Electro-Teammitglied bzw. 155-180 % mit Electro-Teammitglied – der ER-Bedarf variiert je nach Team, Waffe und Artifacts; der 2er-Effekt von Cinder City und Favonius helfen gegen den Energiebedarf. Ihr ATK-Buff gibt 27 % ihrer totalen ATK (Talent 8: max. +610 bei 2260 ATK; Talent 10: +690 bei 2556; Talent 13: +810 bei 3000) – deshalb ATK vor allem. Main Stats: Sands ER oder ATK%, Goblet ATK%, Kreis ATK% oder CRIT Rate (mit Favonius Lance); Nebenwerte ER > ATK% > CRIT Rate (mit Favonius) > flache ATK. Sets: Scroll of the Hero of Cinder City 4 ist das beste Set, Noblesse Oblige 4 die gute Alternative, wenn sonst schon Cinder City getragen wird. Waffen: Symphonist of Scents ist beste Wahl (ATK plus weitere ATK-Buffs – bei Escoffier selbst aber wahrscheinlich besser), Calamity Queller und Engulfing Lightning folgen (beide viel ATK, kein ER – über Sands und Substats ausgleichen), Favonius Lance die starke 4★-Wahl (Energie fürs Team – CRIT für den Passiv nötig, R5), Skyward Spine und Vortex Vanquisher als Statsticks. F2P: Tamayuratei No Ohanashi (bestes Event-F2P – ER plus ATK und Tempo nach Skill), Missive Windspear (ähnlich, ohne ER), Prototype Starglitter und The Catch (geteilter Platz – ER; R5). Rotation: Supports (längste Dauer zuerst) → Iansan Skill → bei C0 ein Normal-Angriff → Burst → Supports mit kurzer Dauer oder Bedingungen (Chevreuse braucht erst Overload) → On-Field-DPS; ab C2 entfällt der Normal-Angriff (Skill → Burst). Teams: bestes Team Varesa/Mavuika/Chevreuse (Overload – Varesas Bewegung hält den Buff voll, Chevreuse senkt Pyro- und Electro-RES und bufft mit C6, Mavuikas Folge-Angriffe lösen Overload leicht; drei Buffer, besonders stark gegen Bosse und große Gegner), Mavuika-Melt mit Bennett/Citlali (ihre Charged Attacks bewegen sie viel; ATK-Buffs stapeln sich; Citlali trägt Cryo auf und schildert), Kinich-Burning mit Emilie/Mavuika (Kinichs Haken deckt viel Distanz – hält den Buff hoch; bei instabiler Sustain Mavuika durch Thoma ersetzen), ATK-Buffer-Team mit Clorinde/Fischl/Bennett (Clorinde dashert ständig; Bennetts Pyro löst Overload für das Scroll-Set; ATK-Buffs stapeln sich), F2P mit Xiangling/Xingqiu/Bennett (Bennett on-field für Energie für Xiangling, deren Pyronado den Haupt-SCH macht; Xingqiu für Vaporize darauf). Konstellationen: C6 > C2 – C2 nimmt den Normal-Angriff zwischen Skill und Burst heraus und gibt +30 % ATK für den aktiven Charakter (solange der Passiv-Buff aktiv ist), C6 verlängert den Buff-Mechanismus um 3 s und gibt bei Überlauf +25 % SCH für 3 s; C2 ist ein guter Stopp-Punkt."
+}

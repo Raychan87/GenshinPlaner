@@ -1,0 +1,111 @@
+{
+ "waffen": [
+  {
+   "key": "FootprintOfTheRainbow",
+   "rang": 1,
+   "notiz": "Beste Wahl und kostenlos (Natlan-Schmiede): DEF-Substat (51,7 %) erhöht ihren Schaden stark; schon R1 stark genug"
+  },
+  {
+   "key": "Deathmatch",
+   "rang": 2,
+   "notiz": "Battle Pass: CRIT-Rate-Substat (36,8 %); bedingt, aber erhöht auch DEF – ausgezeichnet für starken Eigenschaden"
+  },
+  {
+   "key": "FavoniusLance",
+   "rang": 3,
+   "notiz": "ER-Substat (30,6 %) für den Burst-Takt plus Partikel fürs Team; CRIT Rate für den zuverlässigen Passiv nötig – löst off-field nicht aus"
+  },
+  {
+   "key": "StaffOfTheScarletSands",
+   "rang": 4,
+   "notiz": "Sehr hohe CRIT-Rate-Substat (44,1 %); der Effekt bringt ihr wenig, den ATK-Brauch sie nicht"
+  },
+  {
+   "key": "MountainBracingBolt",
+   "rang": 5,
+   "notiz": "Erhöht ER und Skill-SCH; der reduzierte Ausdauerverbrauch beim Klettern hilft bei der Erkundung"
+  },
+  {
+   "key": "TheCatch",
+   "rang": 6,
+   "notiz": "Beste F2P-Option (Fischen): ER-Substat (45,9 %) für den Burst-Takt; erhöht Burst-SCH – guter Statstick"
+  },
+  {
+   "key": "PrototypeStarglitter",
+   "rang": 7,
+   "notiz": "2. F2P-Option (Schmiede): ER-Substat (45,9 %); reiner Statstick"
+  },
+  {
+   "key": "KitainCrossSpear",
+   "rang": 8,
+   "notiz": "3. F2P-Option (Inazuma-Schmiede): der Skill-SCH-Buff passt zu ihrem Bohr-Begleiter; erholt Energie bei Skill-Treffern; von ihrer EM hat sie wenig"
+  }
+ ],
+ "sets": [
+  {
+   "key": "ScrollOfTheHeroOfCinderCity",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Ihr eigentliches Set – löst ihr Bohr-Begleiter Kristallisation aus (solange sie im Nachtseelensegen ist), bekommt das Team bis 40 % SCH-Bonus für das reagierende Element und Geo; funktioniert off-field; der 2er-Effekt hilft dem Burst-Takt; stapelt nicht mit einem zweiten Scroll-Träger"
+  },
+  {
+   "key": "GoldenTroupe",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Für den Fokus auf den Eigenschaden – erhöht den Skill-SCH um bis zu 70 % off-field; den Burst-SCH stärkt er nicht"
+  },
+  {
+   "key": "HuskOfOpulentDreams",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Schadensorientiert – erhöht DEF und Geo-SCH; dauert etwas, bis die 4 Stapel stehen"
+  },
+  {
+   "key": "ObsidianCodex",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Bestes Set für die On-Field-Haupt-DPS-Variante – Reiten verbraucht Nachtseelenpunkte und löst so den 40 %-CRIT-Rate-Buff aus"
+  },
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 5,
+   "notiz": "Ausgezeichnet zur Unterstützung ATK-skalierender Teams – erhöht Schildstärke und Team-ATK"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "def_",
+   "enerRech_"
+  ],
+  "goblet": [
+   "geo_dmg_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "def_"
+  },
+  {
+   "stat": "enerRech_"
+  }
+ ],
+ "talente": [
+  7,
+  10,
+  9
+ ],
+ "krit_wert": 160,
+ "notiz": "Kachina ist eine Geo-Off-Field-Sub-DPS (4★, Tier C; Off-Field-Bewertung B): ihr Skill (Los, kleiner Wirbelwind!) lässt sie mit einem Bohr-Begleiter kämpfen, der auch nach ihrem Auswechseln weiter angreift (Geo-SCH nach ihrer DEF, AoE in Abständen); per Halten reitet sie ihn selbst – als On-Field-DPS mit schnellen Normal-Angriffen, schnellerem Movement und Wänden, die er erklettern kann (verbraucht Nachtseelenpunkte statt Ausdauer). Beim Beschwören tritt sie in den Nachtseelensegen (60 Punkte) – dadurch trägt sie auch off-field das Scroll-Set. Ihr Burst (Jetzt wird es ernst!) erzeugt für 12 s ein Bohr-Feld, das den Angriffsbereich und das Tempo des Begleiters vergrößert (kostet 70 Energie). Ihr eigentlicher Team-Wert: als Scroll-Trägerin – Kristallisation des Begleiters gibt dem Team bis 40 % Elementar-SCH-Bonus. Ein Passiv (Gebirgsechos) gibt ihr nach einem Nachtseelen-Burst naher Teammitglieder +20 % Geo-SCH-Bonus für 12 s – mit zwei Natlan-Charakteren (Nachtseelen-Burst alle 12 s) bleibt er dauerhaft aktiv. Erkundung: schnell klettern, in Natlan heilt sie 20 Ausdauer bei der Interaktion mit einigen Erntegegenständen und zeigt Spezialitäten auf der Karte an; kostenlos über die Kapitel-5-Akt-1-Archon-Quest. Schwächen: ihr Begleiter trifft nur einen kleinen Bereich (gegen verstreute Gegner schwächer – dann das Burst nutzen); der Burst kostet 70 Energie (eine ganze Menge ER); außerhalb Natlanns sind die Erkundungs-Vorteile schwach.",
+ "hinweis": "Stat Goals: DEF 2000+, CRIT Rate 70 %+, CRIT DMG 140 %+, ER 170 % – in Mono-Geo- oder Doppel-Geo-Teams reicht weniger ER; als Haupt-DPS zusätzlich CRIT bauen. Main Stats: Sands DEF% oder ER, Goblet Geo-SCH%, Kreis CRIT Rate oder DMG; Nebenwerte CRIT DMG > CRIT Rate > DEF% > ER. Sets: Scroll of the Hero of Cinder City 4 ist ihr eigentliches Set (Team-weiter Elementar-SCH-Buff bei Kristallisation – auch off-field; 2er hilft dem Burst-Takt; stapelt nicht mit einem zweiten Scroll-Träger), Golden Troupe 4 für den Eigenschaden-Fokus (Skill-SCH bis +70 % off-field), Husk of Opulent Dreams 4 zur Damage-Maximierung (DEF plus Geo-SCH), Obsidian Codex 4 für die On-Field-Haupt-DPS-Variante, Tenacity of the Millelith 4 zur Unterstützung ATK-skalierender Teams. Waffen: Footprint of the Rainbow ist beste Wahl und kostenlos (Natlan-Schmiede – DEF-Substat; schon R1 stark); Deathmatch (Battle Pass – CRIT plus bedingter DEF-Schub), Favonius Lance (ER plus Partikel – CRIT nötig, löst off-field nicht aus), Staff of the Scarlet Sands (sehr hohe CRIT Rate; Effekt bringt ihr wenig), Mountain-Bracing Bolt (ER plus Skill-SCH; weniger Ausdauer beim Klettern). F2P: The Catch (beste – Fischen: ER 45,9 % plus Burst-SCH), Prototype Starglitter (Schmiede – ER-Statstick), Kitain Cross Spear (Inazuma-Schmiede – Skill-SCH-Buff passt zum Begleiter; erholt Energie bei Skill-Treffern). Rotation: nur wenige Sekunden Feldzeit – Skill tippen (der Begleiter greift autonom an), Burst (vergrößert seinen Bereich), dann wechseln; On-Field-Variante: Burst → Skill halten → Normal-Angriffe im Ritt, bis die Nachtseelenpunkte aus sind. Teams: bestes Team das Budget-Navia-Team mit Navia/Xiangling/Bennett (Navia-Crystallize-Team – zwei Geo und zwei Pyro aktivieren beide Resonanzen; Xianglings starke Pyro-Auftragung erzeugt viele Splitter der Kristallisation für Navias Skill; Bennetts ATK-Buff stärkt Navia, und Xianglings Pyronado fixiert ihn als Snapshot; premium: Durin und Nicole ersetzen Xiangling und Bennett für mehr Schaden), Noelle-Team mit Furina/Chiori (Scroll bufft Geo- und Hydro-SCH; ihr Begleiter zählt als Geo-Konstrukt → Chiori beschwört einen zweiten Tamoto; Noelles Team-Heilung baut Furinas Fanfare schnell auf), Mono-Hydro mit Mualani/Furina/Sigewinne (Kristallisation auf hydro-beeinflusste Gegner → Scroll bufft den Team-Hydro-SCH; Sigewinnes Heilung baut Fanfare), On-Field-DPS-Variante mit Gorou/Zhongli/Chiori (drei oder mehr Geo – Gorus Buffs erhöhen DEF und Geo-SCH; einfach zu spielen, aber deutlich weniger SCH als in der Support-Rolle), F2P mit Noelle/Xiangling/Bennett (premium ersetzt Xiangling oder Bennett durch Furina). Konstellationen: C1 = C6 > C2 – C1 macht ihren Energiebedarf deutlich leichter (absorbiert Splitter der Kristallisation beim Auf- und Absteigen; 3 Energie bei Splitter-Aufnahme oder Lunar-Crystallize), C6 lässt sie bei Ersatz oder Zerstörung des Schilds des aktiven Charakters 200 % ihrer DEF als AoE-Geo-SCH machen (alle 5 s; Kristallisations-Schilde zählen mit); C2 gibt beim Burst 20 Nachtseelenpunkte zurück und ruft den Begleiter neu herbei, falls er fehlt. Kachina hat keine Signatur – ihre beste Waffe Footprint of the Rainbow ist kostenlos."
+}

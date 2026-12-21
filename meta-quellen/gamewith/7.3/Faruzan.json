@@ -1,0 +1,95 @@
+{
+ "waffen": [
+  {
+   "key": "ElegyForTheEnd",
+   "rang": 1,
+   "notiz": "Beste Support-Waffe: ER-Substat deckt den hohen Energiebedarf; der Passiv gibt dem Team EM und ATK%, wenn ihr Skill oder Burst Gegner trifft – am besten, wenn der Burst jede Rotation sitzt (mit C6 leichter)"
+  },
+  {
+   "key": "BreezeborneRefrain",
+   "rang": 2,
+   "notiz": "Beste Waffe in Stellar-Swirl-Teams: der Passiv gibt dem Team nach 3 Skill- oder Burst-Treffern 24 % Stellar-Glimmer-SCH – auch off-field; dazu 20 % ER; die CRIT-Rate-Substat hilft nicht gegen den Energiebedarf, daher auf hoher Verfeinerung besser"
+  },
+  {
+   "key": "FavoniusWarbow",
+   "rang": 3,
+   "notiz": "Beste F2P-Option und gratis über die Archon-Quest (Prolog 3, Aufgabe A Long Shot): ER-Substat plus Energie bei CRIT – CRIT-Rate-Kreis und etwas CRIT Rate als Substats für den Passiv; R5 am besten"
+  },
+  {
+   "key": "RainbowSerpentsRainBow",
+   "rang": 4,
+   "notiz": "2. F2P-Option (Event-Belohnung): hohe ER-Substat; der ATK-Passiv zündet nur bei C6 Faruzan richtig"
+  },
+  {
+   "key": "EndOfTheLine",
+   "rang": 5,
+   "notiz": "3. F2P-Option (Fischen): reine ER-Statstick – der Passiv ist für sie nutzlos"
+  },
+  {
+   "key": "FadingTwilight",
+   "rang": 6,
+   "notiz": "4. F2P-Option (Perilous-Trail-Event, nicht mehr verfügbar): ER-Substat; der SCH-orientierte Passiv bringt wenig – Übergangslösung bis zur besseren Waffe"
+  }
+ ],
+ "sets": [
+  {
+   "key": "TenacityOfTheMillelith",
+   "teile": 4,
+   "rang": 1,
+   "notiz": "Bei C6: extra Utility-Schicht – Team-ATK-Buff; alle On-Field-Anemo-DPS skalieren mit ATK, also auch bei mehreren Anemo-DPS nicht tauchbar; hilft aber nicht gegen den Energiebedarf (deshalb vor C6 lieber ein anderes Set)"
+  },
+  {
+   "key": "NoblesseOblige",
+   "teile": 4,
+   "rang": 2,
+   "notiz": "Stabilste Wahl für C5 oder niedriger – Team-ATK-Buff nach dem Burst; genug ER über die anderen Stats sicherstellen"
+  },
+  {
+   "key": "ViridescentVenerer",
+   "teile": 4,
+   "rang": 3,
+   "notiz": "Für Teams, die Pyro-, Electro-, Cryo- oder Hydro-SCH machen (z. B. Stellar Swirl) – der RES-Shred stärkt das Element, das sie reagiert; auch gut, um Off-Field-SCH wie den von Odette zu stärken; hilft Anemo-DPS nicht"
+  },
+  {
+   "key": "EmblemOfSeveredFate",
+   "teile": 4,
+   "rang": 4,
+   "notiz": "Der 2er-ER-Effekt erleichtert die Zielwerte; der 4er-Effekt (Burst-SCH) ist optional – mit beliebigen Teilen mit guten ER-Rollen mischen"
+  }
+ ],
+ "hauptwerte": {
+  "sands": [
+   "enerRech_"
+  ],
+  "goblet": [
+   "anemo_dmg_",
+   "atk_"
+  ],
+  "circlet": [
+   "critRate_",
+   "critDMG_"
+  ]
+ },
+ "nebenwerte": [
+  {
+   "stat": "enerRech_"
+  },
+  {
+   "stat": "critRate_"
+  },
+  {
+   "stat": "critDMG_"
+  },
+  {
+   "stat": "atk_"
+  }
+ ],
+ "talente": [
+  1,
+  8,
+  10
+ ],
+ "krit_wert": null,
+ "notiz": "Faruzan ist Anemo-Off-Field-Support (4★, Tier A): Kern-Puffer für On-Field-Anemo-DPS (Wanderer, Xiao, Venti nach der Witch's-Homework-Quest) und Support für Vesna in Stellar-Swirl-Teams. Ihr Burst senkt den Anemo-RES (über den Passiv auch über ihre Charged Attacks) und erhöht nach dem Gebrauch den Anemo-SCH-Bonus des Teams; nach ihrem Skill erzeugen ihre Charged Attacks einen Sog-Effekt und liefern dabei zusätzliche Energie. Bestes Team ist Stellar Swirl mit Vesna und Odette – ihr C6-CRIT-DMG-Buff wirkt auf die Anemo-Seite von Vesnas Stellar-Swirl-SCH. Einfach zu spielen, starke Buffs schon bei C0, braucht außer ER und ATK keine besonderen Werte. Schwächen: teurer Burst mit hohem Energiebedarf; vor C6 muss ein Charged Attack treffen, damit der Burst jede Rotation wieder lädt – in der Praxis sperrig; C6 verstärkt den Buff und entspannt die Energie, aber eine 4★ auf C6 zu heben ist mit knappem Budget selten.",
+ "hinweis": "Stat Goals: ER 230 %+ (C5 oder niedriger), 200 %+ (C6) – ER hat immer Vorrang, auch wenn dafür 2er-Kombinationen gemischt werden müssen, denn ihr ganzer Nutzen hängt am Burst; mit Favonius Warbow mindestens rund 50 % CRIT Rate. Main Stats: Sands ER, Goblet Anemo-SCH% oder ATK%, Kreis CRIT Rate oder DMG; Nebenwerte ER > CRIT > ATK%. Sets je nach Konstellation und Team: Tenacity 4 bei C6, Noblesse 4 bei C5 oder niedriger, Viridescent Venerer 4 in Pyro-/Electro-/Cryo-/Hydro-SCH-Teams, Emblem 4 (2er-ER reicht) als Übergang. Rotation: erst die Supports, dann Faruzan – Skill, danach die Charged Attacks als Energiequelle, dann der Burst; vor C6 muss die Charged Attack treffen, damit der Burst wieder lädt. Team der Übersicht: Stellar Swirl mit Vesna, Odette und Vodyanitsa."
+}
