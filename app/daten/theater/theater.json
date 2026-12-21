@@ -1,0 +1,30 @@
+{
+  "aktuell": {
+    "id": "2026-12-01",
+    "saison": 30,
+    "startsAt": "2026-12-01T04:00:00.000Z",
+    "endsAt": "2027-01-01T03:59:59.000Z",
+    "elemente": [
+      "Pyro",
+      "Hydro",
+      "Geo"
+    ],
+    "startCharaktere": [
+      "Arlecchino",
+      "Bennett",
+      "Furina",
+      "Xingqiu",
+      "Navia",
+      "Illuga"
+    ],
+    "specialGuests": [
+      "Chasca",
+      "Varesa",
+      "Kinich",
+      "Iansan"
+    ],
+    "sourceUrl": "https://genshin-impact.fandom.com/wiki/Imaginarium_Theater%2FSeasons%2F2026-12-01"
+  },
+  "generatedAt": "2026-12-01T05:00:07Z",
+  "quelle": "Watchfuls/imaginarium-theater-planner (Fandom-Wiki, community-pflege)"
+}

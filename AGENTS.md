@@ -25,6 +25,7 @@ Sprache: Oberfläche, Kommentare, Commit-Texte und Antworten an den Nutzer sind 
 | `tools/bilder/` | Lädt alle Bilder lokal (`go run ./tools/bilder`) |
 | `tools/einspielen/` | Trägt neue Charaktere/Waffen/Sets/Items aus einer kleinen Datei in alle Stammdaten ein (`go run ./tools/einspielen neu/x.json`) |
 | `tools/metawerk/` | Meta: `fehlt`, `neu`, `neueversion`, `alle` (baut `app/daten/meta/…` aus `meta-quellen/`) |
+| `tools/theateraktualisieren/` | Lädt die monatlichen Theater-Daten (Imaginarium Theater: Elemente, Start-Charaktere, Special Guests) und schreibt `app/daten/theater/theater.json`. Quelle: raw.githubusercontent.com/Watchfuls/imaginarium-theater-planner (erzeugt aus dem Fandom-Wiki). `-datei <json>` nutzen, wenn das Netz hinter einer Firewall liegt (Go hat dort keinen direkten Zugriff; PowerShell `Invoke-WebRequest` schon) |
 | `tools/pruefen/` | Datenprüfung: Pflichtfelder, Material-/Meta-/Team-Verweise (`go run ./tools/pruefen`, Exit 1 bei Fehlern) |
 | `tools/referenz/` | Python-Referenzskripte, wie Talente, Farm-Profile und Herkunft aus yatta erzeugt wurden (nicht direkt ausführbar) |
 | `app/KI-Vorlage-Patch-Update.md` | Ablauf für neue Patches (Charaktere, Waffen, Sets, Meta) |
@@ -39,6 +40,7 @@ Sprache: Oberfläche, Kommentare, Commit-Texte und Antworten an den Nutzer sind 
 - Daten prüfen (nach jeder Datenänderung): `go run ./tools/pruefen`
 - Neue Inhalte einspielen: `go run ./tools/einspielen -trocken neu/x.json`, dann ohne `-trocken`. Rezepte in `app/KI-Rezepte.md`.
 - Meta: `go run ./tools/metawerk fehlt` / `neu <quelle> <version> <Key>` / `alle`
+- Theater-Daten monatlich aktualisieren: `go run ./tools/theateraktualisieren` (ggf. mit `-datei`)
 - Es gibt keine Unit-Tests. Die Web-App prüft man im Browser. Headless-Beispiel: `google-chrome --headless=new --no-sandbox --virtual-time-budget=15000 --dump-dom <url>`, mit einem eingespritzten `<script>` vor `</body>`, das das Ergebnis in `document.title` schreibt. Danach das Testskript nicht ins Repo legen.
 
 ## Regeln
@@ -53,7 +55,7 @@ Sprache: Oberfläche, Kommentare, Commit-Texte und Antworten an den Nutzer sind 
 
 ## Konventionen in `GenshinPlaner.html`
 - Globaler Zustand: `D` (geladene Daten), `S` (Spielstand, wird mit `save()` per PUT gespeichert), `T` (eigene Teams). Der Scanner-Export steckt in `S.export` (GOOD-Format). Handeingaben im Bearbeiten-Modus landen dort ebenfalls (`source: "Genshin-Planer (manuell)"`).
-- Render-Funktionen je Reiter: `renderChars`, `renderTodo`, `renderOwn`, `renderAi`, `renderCalc`, `renderInv`. Karten werden als HTML-Strings gebaut (`gcard`, `udetail`), Klicks laufen über delegierte `document.addEventListener('click', …)` mit `data-*`-Attributen.
+- Render-Funktionen je Reiter: `renderChars`, `renderTodo`, `renderOwn`, `renderAi`, `renderCalc`, `renderInv`, `renderTheater`. Karten werden als HTML-Strings gebaut (`gcard`, `udetail`), Klicks laufen über delegierte `document.addEventListener('click', …)` mit `data-*`-Attributen.
 - Auswahllisten mit Bildern sind `ipick(...)` (Pfeiltasten, Mausrad, Tippen). Beim Neuzeichnen Fokus und Scrollposition erhalten (siehe `renderCalc`).
 - Texte immer mit `esc()` in HTML einsetzen.
 - Stil: lila Design mit Element-Rahmen; Besitz grün, Abweichung vom Ziel gold, Bearbeiten-Modus türkis (`--edc`). Layout in voller Breite, Seitenleiste in voller Fensterhöhe.

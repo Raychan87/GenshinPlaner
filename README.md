@@ -9,6 +9,7 @@ Ein lokaler Planer für Genshin Impact: Charaktere, Wunschziele, ToDo-Liste für
 - **Eigene Teams** per Drag and Drop, mit Elementarresonanz, Hexerei, Mondomen, Stellar-Reaktionen usw. über dem Team.
 - **Charakter-Planer**: Ist-Stand übernehmen, C0–C6, Level, Waffe, Artefakte mit allen Nebenwerten, Talent-Fenster, Index gegen das Meta-Ideal, als Wunschziel speichern.
 - **Meta-Stand** pro Quelle und Patch umschaltbar (`app/daten/meta/`, erzeugt aus `meta-quellen/`), dazu KI-Rezepte und Werkzeuge, mit denen auch eine kleine KI neue Charaktere, Waffen, Sets, Items und Meta fehlerfrei einpflegt.
+- **Theater** (Imaginarium Theater): Monat aussuchen, die erlaubten Elemente des Monats sehen und deine eigenen passenden Charaktere nach Level sortiert. Deine Charaktere lassen sich wie im Reiter Charaktere anpassen (Wunschziele, Bearbeiten-Modus) und zwischen kompakter Übersicht und voller Detailansicht umschalten; Start-Charaktere und Sonderehren-gäste bleiben als kompakter Überblick daftar. Die Monats-Daten kommen aus dem Genshin-Wiki (via `tools/theateraktualisieren`).
 - **Daten kommen von dir**: entweder GOOD-Export aus einem Scanner (z. B. Irminsul, Inventory Kamera) oder von Hand im **Bearbeiten-Modus**.
 
 ## Screenshots
@@ -66,6 +67,7 @@ Im Debug-Fenster (Strg+Umschalt+D) oben auswählen:
 | `VERSION` | Versionsnummer (wird eingebettet, erscheint im Titel) |
 | `tools/einspielen/` | Trägt neue Charaktere, Waffen, Sets und Items aus einer kleinen Datei in alle Stammdaten ein (`go run ./tools/einspielen neu/x.json`) |
 | `tools/metawerk/` | Meta: `fehlt`, `neu`, `neueversion`, `alle` (baut `app/daten/meta/…` aus `meta-quellen/`) |
+| `tools/theateraktualisieren/` | Lädt die monatlichen Theater-Daten (Imaginarium Theater) und schreibt `app/daten/theater/theater.json` (`go run ./tools/theateraktualisieren`; Quelle: Watchfuls/imaginarium-theater-planner, erzeugt aus dem Genshin-Wiki) |
 | `meta-quellen/` | Meta-Daten, eine Datei pro Charakter (Quelle der erzeugten Meta-Dateien) |
 | `app/KI-Rezepte.md` | Einfache Rezepte für KIs: neuer Charakter, Waffe, Set, Item, Meta |
 | `tools/pruefen/` | Prüft die Datenbank auf Pflichtfelder und Tippfehler (`go run ./tools/pruefen`) |
